@@ -5327,13 +5327,40 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
 .st-act{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 
 .disc{background:var(--surface2);border-bottom:1px solid var(--line);color:var(--faint);font-size:12px;line-height:1.4;text-align:center;padding:5px 14px}
-.about{padding:56px 0 64px;border-top:1px solid var(--line)}
-.about-grid{display:grid;grid-template-columns:132px 1fr;gap:28px;align-items:start;margin-top:18px;max-width:860px}
-.about-grid img{width:132px;height:132px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:1px solid var(--line)}
-.about p{font-size:16.5px;line-height:1.65;color:var(--ink);margin:0 0 10px}
-.about ul{margin:0 0 12px;padding-left:20px;color:var(--mute);line-height:1.7;font-size:15.5px}
-.about .ct{font-size:15px;color:var(--mute)}.about .ct a{color:var(--accent)}
-@media(max-width:640px){.about-grid{grid-template-columns:1fr}}
+.about{padding:72px 0 80px;border-top:1px solid var(--line);position:relative;overflow:hidden}
+.about::before{content:"";position:absolute;inset:-20% -10% auto auto;width:520px;height:520px;background:radial-gradient(closest-side,rgba(228,0,43,.07),transparent 70%);pointer-events:none}
+.ab-card{position:relative;display:grid;grid-template-columns:168px 1fr;gap:36px;align-items:start;margin-top:22px;max-width:920px;padding:34px;background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:0 1px 2px rgba(19,38,58,.04),0 18px 48px -24px rgba(19,38,58,.18)}
+.ab-photo{position:relative;width:168px;height:168px;border-radius:50%;padding:4px;background:conic-gradient(from 0deg,var(--accent),var(--gold),var(--brand2),var(--accent));animation:abSpin 9s linear infinite}
+.ab-photo::after{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--surface)}
+.ab-photo img{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);border-radius:50%;object-fit:cover;object-position:50% 20%;z-index:1;animation:abSpin 9s linear infinite reverse}
+.ab-loc{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:13px;color:var(--mute);font-weight:600}
+.ab-loc svg{width:15px;height:15px;color:var(--accent)}
+@keyframes abSpin{to{transform:rotate(360deg)}}
+.ab-lead{font-size:18px;line-height:1.65;color:var(--ink);margin:0 0 20px;max-width:62ch}
+.ab-lead b{font-size:20px;letter-spacing:-.01em}
+.ab-list{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:10px}
+.ab-list li{display:flex;gap:14px;align-items:flex-start;padding:13px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface2);color:var(--mute);font-size:15.5px;line-height:1.55;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,border-color .25s}
+.ab-list li:hover{transform:translateX(4px);border-color:rgba(228,0,43,.35);box-shadow:0 8px 22px -14px rgba(19,38,58,.35)}
+.ab-ic{flex:none;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(228,0,43,.12),rgba(217,162,27,.16));color:var(--accent)}
+.ab-ic svg{width:20px;height:20px}
+.ab-sub{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--faint);margin:0 0 10px}
+.ab-hob{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none}
+.ab-hob li{display:inline-flex;align-items:center;gap:8px;padding:8px 14px 8px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:14px;font-weight:600;color:var(--ink);transition:transform .25s cubic-bezier(.2,.8,.2,1),background .25s,border-color .25s}
+.ab-hob li:hover{transform:translateY(-3px) rotate(-1.5deg);border-color:var(--accent);background:rgba(228,0,43,.05)}
+.ab-hob svg{width:18px;height:18px;color:var(--accent)}
+.ab-ct{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.ab-ct .lbl{font-size:14px;color:var(--mute);margin-right:4px}
+.ab-btn{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border-radius:12px;font-size:14.5px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .25s,color .25s,border-color .25s}
+.ab-btn svg{width:18px;height:18px;flex:none;transition:transform .3s}
+.ab-btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px -12px rgba(19,38,58,.4)}
+.ab-btn:hover svg{transform:scale(1.15) rotate(-6deg)}
+.ab-btn.mail:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.ab-btn.li:hover{background:#0A66C2;border-color:#0A66C2;color:#fff}
+.ab-btn:focus-visible,.ab-hob li:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+html.js-rv .ab-card .ab-i{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d,0)*.09s)}
+html.js-rv .ab-card.in .ab-i{opacity:1;transform:none}
+@media(max-width:720px){.ab-card{grid-template-columns:1fr;padding:24px;gap:22px;justify-items:start}.ab-photo{width:132px;height:132px}.ab-lead{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.ab-photo,.ab-photo img{animation:none}html.js-rv .ab-card .ab-i{opacity:1;transform:none;transition:none}.ab-list li,.ab-hob li,.ab-btn{transition:none}}
 </style>
 </head><body>
 
@@ -6466,16 +6493,33 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
 </div></section>
 <section id="about" class="about"><div class="wrap">
   <div class="eyebrow">About the author</div>
-  <div class="about-grid">
-    <img src="assets/ashish.jpg" alt="Ashish Anand" width="132" height="132" loading="lazy">
+  <div class="ab-card rv">
+    <div class="ab-i" style="--d:0">
+      <div class="ab-photo"><img src="assets/ashish.jpg" alt="Ashish Anand" width="152" height="152" loading="lazy"></div>
+      <span class="ab-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Paris, France</span>
+    </div>
     <div>
-      <p><b>Ashish Anand</b> is a product manager based in Paris, working on agentic AI products. This is a personal concept, written to think through what an orchestration layer for enterprise AI could look like.</p>
-      <ul>
-        <li>15+ years in B2B software, fintech and payments, now focused on AI agents and how to evaluate them.</li>
-        <li>Started as a software engineer in banking systems.</li>
-        <li>Interested in evals, guardrails and human review for AI in production.</li>
+      <p class="ab-lead ab-i" style="--d:1"><b>Ashish Anand</b> is a product manager based in Paris, working on agentic AI products. This is a personal concept, written to think through what an orchestration layer for enterprise AI could look like.</p>
+      <ul class="ab-list">
+        <li class="ab-i" style="--d:2"><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><span>15+ years in B2B software, fintech and payments, now focused on AI agents and how to evaluate them.</span></li>
+        <li class="ab-i" style="--d:3"><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></span><span>Started as a software engineer in banking systems.</span></li>
+        <li class="ab-i" style="--d:4"><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.500 7-10V6l-7-3z"/><path d="m9 12 2 2 4-4"/></svg></span><span>Interested in evals, guardrails and human review for AI in production.</span></li>
       </ul>
-      <p class="ct">Feedback welcome: <a href="mailto:ashishanand1701@gmail.com">ashishanand1701@gmail.com</a> · <a href="https://www.linkedin.com/in/aa7" rel="noopener">LinkedIn</a></p>
+      <div class="ab-i" style="--d:5">
+        <p class="ab-sub">Outside work</p>
+        <ul class="ab-hob">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v6m0 0-4 7m4-7 4 7M6 11h12"/></svg>Yoga</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 20 6-11 4 6 3-4 5 9z"/><circle cx="17" cy="6" r="1.5"/></svg>Hiking</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="4.500" r="1.800"/><path d="m11 21 2-6-3-3 2-4 4 2 3 1M7 12l3-3"/></svg>Running</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c2 3 2 5 0 7-2-2-2-4 0-7zM5 20c0-4 3-6 7-6s7 2 7 6M3 20h18"/></svg>Vipassana meditation</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.500 2.500-6 6-6s6 2.500 6 6M17 7a3 3 0 0 1 0 6M21 20c0-2.500-1.500-4.500-4-5.500"/></svg>Product mentoring</li>
+        </ul>
+      </div>
+      <div class="ab-ct ab-i" style="--d:6">
+        <span class="lbl">Feedback welcome:</span>
+        <a class="ab-btn mail" href="mailto:ashishanand1701@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="m3.500 7.500 8.500 6 8.500-6"/></svg>ashishanand1701@gmail.com</a>
+        <a class="ab-btn li" href="https://www.linkedin.com/in/aa7" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.450 20.450h-3.550v-5.570c0-1.330-.03-3.040-1.850-3.040-1.850 0-2.140 1.450-2.140 2.940v5.670H9.350V9h3.410v1.560h.05c.48-.9 1.640-1.850 3.370-1.850 3.600 0 4.270 2.370 4.270 5.460v6.280zM5.340 7.430a2.060 2.060 0 1 1 0-4.130 2.060 2.060 0 0 1 0 4.130zM7.120 20.450H3.560V9h3.560v11.450zM22.220 0H1.770C.79 0 0 .77 0 1.730v20.540C0 23.230.79 24 1.770 24h20.450c.98 0 1.780-.77 1.780-1.730V1.730C24 .77 23.200 0 22.220 0z"/></svg>LinkedIn</a>
+      </div>
     </div>
   </div>
 </div></section>
