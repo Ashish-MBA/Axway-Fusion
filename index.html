@@ -5289,6 +5289,27 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
   .exec-foot{grid-template-columns:1fr;gap:14px}
 }
 
+
+/* plain-language additions */
+.pl-sec{padding:64px 0}.pl-sec .lede6{max-width:760px}
+.pl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.pl-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.pl-card i{font-style:normal;display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;margin-bottom:10px}
+.pl-card b{display:block;font-size:19px;margin-bottom:6px;color:var(--ink)}
+.pl-card span{color:var(--mute);line-height:1.55;font-size:15.5px}
+.pl-story{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:start;margin-top:24px}
+.pl-story p{font-size:17.5px;line-height:1.7;color:var(--ink);margin:0 0 14px}
+.pl-quote{background:var(--surface2);border-left:4px solid var(--accent);padding:16px 20px;border-radius:8px;color:var(--mute);font-size:16px;line-height:1.6}
+.pl-ba{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.pl-ba>div{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--surface)}
+.pl-ba h3{font-size:18px;margin:0 0 12px}.pl-ba .after{border-color:var(--accent)}
+.pl-ba ul{margin:0;padding-left:20px;line-height:1.8;color:var(--ink);font-size:16px}
+.pl-close{text-align:center;max-width:760px;margin:0 auto}
+.pl-close h2{margin-bottom:12px}.pl-close .entry-actions{justify-content:center;margin-top:18px}
+.pl-gloss dl{display:grid;grid-template-columns:max-content 1fr;gap:10px 22px;margin:18px 0 0}
+.pl-gloss dt{font-weight:700;color:var(--ink)}.pl-gloss dd{margin:0;color:var(--mute)}
+abbr[title]{text-decoration:underline dotted;cursor:help}
+@media(max-width:860px){.pl-grid,.pl-story,.pl-ba{grid-template-columns:1fr}}
 </style>
 </head><body>
 
@@ -5297,19 +5318,19 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
 <header class="appbar"><div class="wrap">
   <a class="brand" href="#overview"><svg class="ax-logo" viewBox="0 0 132 32" height="26" aria-label="Axway" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0,2) scale(0.28)"><path d="M0 2 L0 15.4 L90.2 58.4 L90.4 38.5 L99.8 42.6 L99.8 28.9 L79.5 18.9 L79.1 39.6 Z" fill="#D9272D"/><path d="M10.9 27.5 L11.1 41.2 L74.0 71.5 L90.2 65.6 Z" fill="#D9272D"/><path d="M54.3 68.8 L20.3 52.7 L20.3 66.2 L35.0 73.2 L11.5 97.9 L26.8 97.9 Z" fill="#D9272D"/></g><text x="35" y="23.5" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.03em" fill="currentColor">axway</text></svg><span class="ax-brand-sep" aria-hidden="true"></span><span>Amplify Fusion</span><small>Orchestration &amp; Integration</small></a>
   <nav class="tabs" aria-label="Sections">
-    <a href="#exec-summary">Summary</a>
-    <a href="#sec-01" data-jump="sec-01">01 People</a>
-    <a href="#sec-02" data-jump="sec-02">02 The Shift</a>
-    <a href="#sec-03" data-jump="sec-03">03 Context</a>
-    <a href="#sec-04" data-jump="sec-04">04 Platform</a>
-    <a href="#sec-05" data-jump="sec-05">05 Lifecycle</a>
-    <a href="#sec-06" data-jump="sec-06">06 Evals</a>
+    <a href="#story">The story</a>
+    <a href="#sec-01" data-jump="sec-01">01 The problem</a>
+    <a href="#sec-02" data-jump="sec-02">02 Why now</a>
+    <a href="#sec-03" data-jump="sec-03">03 Where it fits</a>
+    <a href="#sec-04" data-jump="sec-04">04 How it's built</a>
+    <a href="#sec-05" data-jump="sec-05">05 A day in the life</a>
+    <a href="#sec-06" data-jump="sec-06">06 Safety checks</a>
   </nav>
   <span class="sp"></span>
   <button class="iconbtn" data-act="theme" aria-label="Dark presentation mode" aria-pressed="false" title="Toggle theme">
     <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor"/></svg>
   </button>
-  <button type="button" class="ax-launch-btn" data-axopen="traffic">Open prototype</button>
+  <button type="button" class="ax-launch-btn" data-axopen="traffic">Try the demo</button>
   <span class="progress"></span>
 </div></header>
 
@@ -5319,34 +5340,61 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
   <div class="hero-bg" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="intro-grid">
     <div class="intro-copy">
-      <div class="hero-thesis"><i></i>Sovereign Hybrid AI &amp; Integration Fabric</div>
-      <h1>Every flow connected.<br><em>Every execution governed.</em></h1>
-      <p class="lede">Cloud-only iPaaS tools wire SaaS apps. Amplify Fusion governs the regulated hybrid backbone where money, supply chains, MFT, B2B/EDI, APIs, and AI agents actually run.</p>
+      <div class="hero-thesis"><i></i>One control room for how your business systems talk to each other</div>
+      <h1>See every handoff.<br><em>Fix problems before they cost money.</em></h1>
+      <p class="lede">Companies send money, orders and invoices between dozens of systems every minute. When one handoff breaks, nobody can see where. Amplify Fusion shows it all in one place, helps fix problems fast, and keeps AI assistants inside the rules.</p>
       <div class="entry-actions">
-        <button type="button" class="jbtn pri" data-axopen="traffic">Open interactive prototype</button>
+        <a class="jbtn pri" href="#story" style="text-decoration:none">Read the 2-minute story</a>
+        <button type="button" class="jbtn" data-axopen="traffic">Or try the demo</button>
       </div>
       <ul class="intro-benefits">
-        <li><b>Regulated hybrid core</b><span>APIs, Kafka, SecureTransport, B2Bi, Transfer CFT, and SAP in one spine.</span></li>
-        <li><b>Governed AI &amp; MCP edge</b><span>Granular tool allowlists, PII redaction, and live LLM token caps.</span></li>
-        <li><b>Mirror-verified autonomy</b><span>Every flow, map, and agent proved on a read-only mirror before prod.</span></li>
+        <li><b>One view of everything</b><span>Your old and new systems, files, orders and payments, all in a single place.</span></li>
+        <li><b>AI with guardrails</b><span>AI assistants only touch what you allow, personal data is hidden, and costs have a cap.</span></li>
+        <li><b>Test before it goes live</b><span>Every change is tried on a safe copy of real traffic before it touches the real thing.</span></li>
       </ul>
     </div>
 
     <aside class="alert-story rv in" aria-label="Live incident preview">
       <div class="alert-heading">
-        <div><span class="alert-id">LIVE SCENARIO · €14.2M CUT-OFF AT RISK</span><h2>EDI X12 → Fusion → B2Bi → SAP</h2></div>
-        <span class="priority-score">14m left</span>
+        <div><span class="alert-id">A DAY IN THE LIFE · €14.2M PAYMENT AT RISK</span><h2>One stuck order. Six steps to fix it.</h2></div>
+        <span class="priority-score">14 min left</span>
       </div>
       <ol class="alert-events">
-        <li style="--i:0"><b>X12 order + 13 files stall at Axway B2Bi</b><small>Cert #991</small></li>
-        <li style="--i:1"><b>Shadow AI agent tries SAP vendor IBAN write</b><small>Blocked · 19ms</small></li>
-        <li style="--i:2"><b>Fusion correlates 4 runtimes in 1.4 sec</b><small>1 OTel ID</small></li>
-        <li style="--i:3"><b>Mirror proves Map v2.4 across 482 tests</b><small>0 breaks</small></li>
-        <li class="human-decision" style="--i:4"><b>Engineer signs 1-click cert &amp; batch replay</b><small>Human gate</small></li>
-        <li style="--i:5"><b>SAP commits · €14.2M clears cut-off</b><small>Audited</small></li>
+        <li style="--i:0"><b>A big order and 13 files get stuck at a partner gateway</b><small>An expired security certificate</small></li>
+        <li style="--i:1"><b>An unapproved AI tool tries to change a supplier's bank account</b><small>Blocked instantly</small></li>
+        <li style="--i:2"><b>Fusion finds the cause across 4 systems in 1.4 seconds</b><small>One tracking number</small></li>
+        <li style="--i:3"><b>The fix is tested on a safe copy: 482 checks</b><small>Nothing breaks</small></li>
+        <li class="human-decision" style="--i:4"><b>An engineer approves the fix with one click</b><small>A person decides</small></li>
+        <li style="--i:5"><b>The payment goes through, €14.2M on time</b><small>Fully recorded</small></li>
       </ol>
-      <div class="alert-footer"><span><strong>1.4s</strong> root cause</span><span><strong>0</strong> lost euros</span><span><strong>Full</strong> proof</span></div>
+      <div class="alert-footer"><span><strong>1.4s</strong> to find the cause</span><span><strong>0</strong> euros lost</span><span><strong>Every</strong> step recorded</span></div>
     </aside>
+  </div>
+</div></section>
+
+<!-- ==================== STORY (plain language) ==================== -->
+<section id="story" class="pl-sec"><div class="wrap">
+  <div class="eyebrow">The story in 2 minutes</div>
+  <h2>Meet Maria. She has 14 minutes.</h2>
+  <p class="lede6">Maria runs operations at a large manufacturer. Every day, orders, invoices and payments travel between her company, its suppliers and its banks. Most of the time it just works. Today it doesn't.</p>
+  <div class="pl-story">
+    <div>
+      <p><b>9:46 am.</b> A €14.2 million payment has to leave by 10:00. But a big order and 13 files are stuck at the gateway that talks to a partner. Nobody knows why.</p>
+      <p><b>The old way:</b> Maria opens four different tools, asks three teams, and reads logs line by line. It takes hours, and the cut-off passes.</p>
+      <p><b>With Amplify Fusion:</b> one screen shows the problem in about a second: a security certificate expired. It also shows the fix, tests that fix on a safe copy of real traffic, and waits for an engineer to click approve. The payment goes out with minutes to spare.</p>
+      <p>Meanwhile, an unapproved AI tool tried to change a supplier's bank account. Fusion blocked it before anything happened, and wrote it down.</p>
+    </div>
+    <div class="pl-quote"><b>Why it matters</b><br>Most tools only move data from A to B. Fusion also answers three questions every leader asks: <i>Where is it stuck? Is it safe to fix? Who approved it?</i><br><br>It works with the systems you already have. Nothing gets thrown out.</div>
+  </div>
+</div></section>
+
+<section id="how-it-works" class="pl-sec" style="padding-top:0"><div class="wrap">
+  <div class="eyebrow">How it works</div>
+  <h2>Connect. Watch. Fix safely.</h2>
+  <div class="pl-grid">
+    <div class="pl-card"><i>1</i><b>Connect</b><span>Plug in the systems you already use, such as SAP, file transfers, partner orders and APIs. You don't replace anything.</span></div>
+    <div class="pl-card"><i>2</i><b>Watch</b><span>Every order, file and payment gets one tracking number, so you can follow it across all your systems on one screen.</span></div>
+    <div class="pl-card"><i>3</i><b>Fix safely</b><span>AI assistants find the cause and suggest a fix. The fix is tested on a safe copy, and a named person approves it before it goes live.</span></div>
   </div>
 </div></section>
 
@@ -5354,52 +5402,52 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
 <section id="exec-summary" class="exec-sum" aria-labelledby="exec-sum-title"><div class="wrap">
   <div class="exec-card">
     <div class="exec-head">
-      <span class="exec-kicker">Executive Summary</span>
-      <h2 id="exec-sum-title">Amplify Fusion unifies regulated hybrid integration and AI governance without replacing core engines</h2>
+      <span class="exec-kicker">The short version</span>
+      <h2 id="exec-sum-title">Amplify Fusion gives you one place to run your connections and your AI safely, using the systems you already have</h2>
     </div>
 
     <div class="exec-cols">
       <div class="exec-col is-prob">
         <div class="exec-col-h">
           <span class="exec-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span>
-          <div><small>01 · Situation</small><b>The Challenge</b></div>
+          <div><small>01 · Today</small><b>What goes wrong</b></div>
         </div>
         <ul class="exec-list">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><b>Fragmented runtimes.</b> APIs, MFT, B2B/EDI, and ERPs run in separate consoles.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><b>Manual engineering glue.</b> Teams rebuild maps and stitch logs across four tools.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><b>Unmanaged Shadow AI.</b> Copilots reach core systems without central access policy.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><b>Too many separate tools.</b> Orders, files and payments each live in their own screen.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><b>Slow detective work.</b> Engineers piece together logs from four tools by hand.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><b>AI tools with no rules.</b> Staff connect AI assistants to core systems without anyone setting limits.</span></li>
         </ul>
       </div>
 
       <div class="exec-col">
         <div class="exec-col-h">
           <span class="exec-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></span>
-          <div><small>02 · Resolution</small><b>The Architecture</b></div>
+          <div><small>02 · With Fusion</small><b>What changes</b></div>
         </div>
         <ul class="exec-list">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span><b>Zero rip-and-replace.</b> Keeps SecureTransport, B2Bi, Transfer CFT, and SAP intact.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span><b>Unified correlation spine.</b> One OpenTelemetry trace links APIs, files, EDI, and AI.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span><b>Scoped agentic ops.</b> Agents draft flows, triage failures, and flag drift overnight.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span><b>Keep what you have.</b> Your current systems, including SAP, stay exactly as they are.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span><b>One tracking number.</b> Follow any order or payment across every system.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span><b>AI helpers with a small job.</b> They draft fixes and spot problems overnight. They can't change anything on their own.</span></li>
         </ul>
       </div>
 
       <div class="exec-col">
         <div class="exec-col-h">
           <span class="exec-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
-          <div><small>03 · Control</small><b>Governance &amp; Proof</b></div>
+          <div><small>03 · Trust</small><b>How it stays safe</b></div>
         </div>
         <ul class="exec-list">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Deterministic fast path.</b> Healthy traffic commits in milliseconds with zero LLM latency.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Governed AI edge.</b> Enforces MCP allowlists, PII redaction, and live token caps.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Mirror-verified releases.</b> Replays YAML suites on a read-only mirror before human sign-off.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Normal traffic stays fast.</b> Healthy orders go straight through. AI only steps in when something fails.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Guardrails on AI.</b> Each assistant has a list of what it may touch, personal data is hidden, and spending is capped.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Test, then approve.</b> Every change is tried on a safe copy first, then a person signs off.</span></li>
         </ul>
       </div>
     </div>
 
     <div class="exec-foot">
-      <div class="exec-fitem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg><div><b>Hybrid Backbone</b><span>APIs, Kafka, SecureTransport, Transfer CFT, B2Bi, and SAP</span></div></div>
-      <div class="exec-fitem"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg><div><b>Human Authority</b><span>Named engineers approve every promotion, cert rotation, and policy change</span></div></div>
-      <div class="exec-fitem"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3V9Z"/></svg><div><b>Interactive Proof</b><span>11-screen operational prototype and full-screen Agentic Eval Canvas</span></div></div>
+      <div class="exec-fitem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg><div><b>Works with your setup</b><span>Cloud and on-site systems, file transfers, partner orders and SAP</span></div></div>
+      <div class="exec-fitem"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg><div><b>People stay in charge</b><span>A named engineer approves every change that goes live</span></div></div>
+      <div class="exec-fitem"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3V9Z"/></svg><div><b>Try it yourself</b><span>An 11-screen demo and a full safety-check workspace</span></div></div>
     </div>
   </div>
 </div></section>
@@ -5408,8 +5456,8 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
 <section class="story-roadmap" aria-labelledby="roadmap-title"><div class="wrap">
   <div class="roadmap-head">
     <div>
-      <div class="eyebrow">Product Architecture &amp; Story</div>
-      <h2 id="roadmap-title">From fragmented runtimes to governed execution</h2>
+      <div class="eyebrow">Go deeper</div>
+      <h2 id="roadmap-title">Six short chapters: from the problem to the proof</h2>
     </div>
     <div class="roadmap-ctl">
       <button type="button" class="roadmap-btn" id="ax-toggle-all" aria-expanded="false">Expand all</button>
@@ -5422,20 +5470,20 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
     <details class="chap-item" id="sec-01">
       <summary>
         <span class="chap-num">01</span>
-        <span class="chap-title"><small>The problem</small>The people &amp; where work breaks</span>
-        <span class="chap-desc">Where integration stalls across five stages and four compounding failure loops.</span>
+        <span class="chap-title"><small>The problem</small>Where does work get stuck?</span>
+        <span class="chap-desc">Follow one business process from start to finish and see where it breaks today.</span>
         <span class="chap-tag">5 stages</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
         <section class="ppl" id="people"><div class="wrap">
   <div class="eyebrow">The people</div>
-  <h2>One enterprise flow, five stages, where work breaks</h2>
-  <p class="lede6">Every critical exchange passes through five stages. Click any stage or walk the journey to see where fragmented tools break today.</p>
+  <h2>Where does work get stuck?</h2>
+  <p class="lede6">Every important exchange, like an order or a payment, goes through five stages. Click a stage, or press the walk-through button, to see where things break today.</p>
 
   <div class="pj-ctl">
     <button class="jbtn pri" data-pj="play">▶ Walk the journey</button>
-    <p class="pj-say" aria-live="polite">Design, govern, orchestrate, operate, and assure: who owns each stage and where work stalls.</p>
+    <p class="pj-say" aria-live="polite">Design it, set the rules, run it, watch it, and prove it works. Each stage has an owner, and each is a place where work can stall.</p>
   </div>
 
   <div class="pj">
@@ -5599,23 +5647,23 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
     <details class="chap-item" id="sec-02">
       <summary>
         <span class="chap-num">02</span>
-        <span class="chap-title"><small>The shift &amp; scenarios</small>From legacy pipes to an agentic fabric</span>
-        <span class="chap-desc">Twenty years of integration waves and three visual Before-vs-After transformations.</span>
-        <span class="chap-tag">Visual · 3 shifts</span>
+        <span class="chap-title"><small>Why now</small>From old plumbing to smart helpers</span>
+        <span class="chap-desc">Twenty years of tools that moved data, and what's different now. Three before-and-after examples.</span>
+        <span class="chap-tag">3 examples</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
         <section class="fy" id="shift"><div class="wrap">
           <div class="eyebrow">02 · The evolution &amp; scenarios</div>
-          <h2>Twenty years of tools that only connected pipes</h2>
-          <p class="lede6">Each wave moved data faster, yet engineers still hand-coded maps and chased logs across consoles. Agents handle prep, correlation, and overnight verification; your teams own policy and production promotion.</p>
+          <h2>Why do things still break between our systems?</h2>
+          <p class="lede6">Each new generation of tools moved data faster, but engineers still wrote custom code by hand and hunted through logs. Now AI helpers can do the prep work and overnight checks, while your people make the decisions.</p>
 
           <ol class="fy-eras rv">
-            <li style="--i:0"><small>2006</small><b>ESBs &amp; scripts</b><span>Brittle XML buses and custom glue.</span></li>
-            <li style="--i:1"><small>2011</small><b>API gateways</b><span>Secured REST, left MFT and EDI siloed.</span></li>
-            <li style="--i:2"><small>2016</small><b>Cloud iPaaS</b><span>Fast SaaS connectors, outside core MFT/B2B.</span></li>
-            <li style="--i:3"><small>2021</small><b>Federated APIs</b><span>Multi-cloud discovery, manual ops.</span></li>
-            <li style="--i:4" class="now"><small>Now</small><b>Agentic fabric</b><span>Acts, connects, and anticipates across runtimes.</span></li>
+            <li style="--i:0"><small>2006</small><b>Custom wiring</b><span>Fragile, hand-built connections.</span></li>
+            <li style="--i:1"><small>2011</small><b>Secure web connections</b><span>Good for apps, but files and partner orders were left out.</span></li>
+            <li style="--i:2"><small>2016</small><b>Cloud connectors</b><span>Quick to set up, but not for your core systems.</span></li>
+            <li style="--i:3"><small>2021</small><b>Many clouds</b><span>Easier to find things, still fixed by hand.</span></li>
+            <li style="--i:4" class="now"><small>Now</small><b>AI helpers</b><span>Spot problems and suggest fixes across all your systems.</span></li>
           </ol>
 
           <div class="fy-cards">
@@ -5735,20 +5783,20 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
     <details class="chap-item" id="sec-03">
       <summary>
         <span class="chap-num">03</span>
-        <span class="chap-title"><small>Architecture boundary</small>What the platform sits between</span>
-        <span class="chap-desc">How partners, Axway engines, and customer ERPs converge without rip-and-replace.</span>
+        <span class="chap-title"><small>Where it fits</small>How it fits with your systems</span>
+        <span class="chap-desc">Partners, Axway products and your own software meet in one place, with nothing thrown out.</span>
         <span class="chap-tag">Diagram · 6 steps</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
         <section class="fig6" id="sits-between">
           <div class="eyebrow">03 · The context</div>
-          <h2>What the platform sits between</h2>
-          <p class="lede6">External ecosystems, Axway engines, and your enterprise stack meet at Amplify Fusion with zero rip-and-replace.</p>
+          <h2>How does it fit with what we already have?</h2>
+          <p class="lede6">Your partners, Axway's products and your own software all meet in Amplify Fusion. Nothing needs to be replaced.</p>
           <div class="tk3">
-            <div style="--tc:#4A3AA7"><i>1</i><b>Three worlds, one fabric</b><span>Partners, Axway runtimes, and your apps converge at Fusion.</span></div>
-            <div style="--tc:#4A3AA7"><i>2</i><b>No rip-and-replace</b><span>B2Bi, SecureTransport, and ERPs stay intact as systems of record.</span></div>
-            <div style="--tc:#4A3AA7"><i>3</i><b>Federated authority</b><span>Promotion gates, MCP allowlists, and audit sit underneath.</span></div>
+            <div style="--tc:#4A3AA7"><i>1</i><b>Three worlds, one place</b><span>Partners, Axway products and your own apps meet in Fusion.</span></div>
+            <div style="--tc:#4A3AA7"><i>2</i><b>Nothing thrown out</b><span>Your current partner-order, file-transfer and SAP systems stay as they are.</span></div>
+            <div style="--tc:#4A3AA7"><i>3</i><b>Rules in one place</b><span>Approvals, AI permission lists and the audit trail sit underneath it all.</span></div>
           </div>
           <figure class="fbig">
             <div class="fbig-bar">
@@ -5856,20 +5904,20 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
     <details class="chap-item" id="sec-04">
       <summary>
         <span class="chap-num">04</span>
-        <span class="chap-title"><small>System architecture</small>The platform, from entry point to record</span>
-        <span class="chap-desc">Eight entry points, one API and AI Gateway, and hybrid cloud plus on-prem data planes.</span>
+        <span class="chap-title"><small>How it's built</small>From the front door to the final record</span>
+        <span class="chap-desc">Eight ways in, one front door, and one record of everything, in the cloud or on your own servers.</span>
         <span class="chap-tag">Diagram · 9 steps</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
         <section class="fig6" id="platform">
           <div class="eyebrow">04 · The platform</div>
-          <h2>The platform, from entry point to record</h2>
-          <p class="lede6">Eight entry points, one Amplify API &amp; AI Gateway, one routing gate, and one hybrid connector boundary.</p>
+          <h2>What happens from the front door to the final record?</h2>
+          <p class="lede6">Eight ways things can come in, one shared front door, one set of routing rules, and a safe link to your own servers.</p>
           <div class="tk3">
-            <div style="--tc:#0C2340"><i>1</i><b>One unified gateway</b><span>People, APIs, events, MFT/EDI, and MCP agents share one edge.</span></div>
-            <div style="--tc:#0C2340"><i>2</i><b>Eight focused capabilities</b><span>Deterministic engines run volume; scoped agents prep and triage.</span></div>
-            <div style="--tc:#0C2340"><i>3</i><b>Hybrid data planes</b><span>Runs across cloud, multi-cloud, and on-prem with one audit store.</span></div>
+            <div style="--tc:#0C2340"><i>1</i><b>One front door</b><span>People, apps, events, files, partner orders and AI assistants all come in the same way.</span></div>
+            <div style="--tc:#0C2340"><i>2</i><b>Eight clear jobs</b><span>Reliable engines handle the volume. Small AI helpers prepare and sort problems.</span></div>
+            <div style="--tc:#0C2340"><i>3</i><b>Cloud or your own servers</b><span>Works across clouds and on-site systems, with a single record of everything.</span></div>
           </div>
           <figure class="fbig">
             <div class="fbig-bar">
@@ -6035,20 +6083,20 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
     <details class="chap-item" id="sec-05">
       <summary>
         <span class="chap-num">05</span>
-        <span class="chap-title"><small>Runtime execution</small>Trigger in, governed execution out</span>
-        <span class="chap-desc">Deterministic millisecond fast path with agentic triage triggered on exceptions only.</span>
+        <span class="chap-title"><small>A day in the life</small>What happens when something arrives</span>
+        <span class="chap-desc">Normal traffic flows straight through. AI only gets involved when something goes wrong.</span>
         <span class="chap-tag">Diagram · 12 steps</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
         <section class="fig6" id="lifecycle">
           <div class="eyebrow">05 · The lifecycle</div>
-          <h2>Trigger in, governed execution out</h2>
-          <p class="lede6">Healthy payloads commit straight through in milliseconds. Only drift, failures, or policy blocks trigger agentic triage and human approval.</p>
+          <h2>What happens when something arrives?</h2>
+          <p class="lede6">Normal traffic goes straight through in a fraction of a second. Only failures or rule violations bring in the AI helpers and a human approver.</p>
           <div class="tk3">
-            <div style="--tc:#B4233C"><i>1</i><b>Fast path first</b><span>99%+ valid traffic runs deterministically with zero LLM latency.</span></div>
-            <div style="--tc:#B4233C"><i>2</i><b>Agentic exception triage</b><span>Correlates 4 runtimes and pre-tests fixes in sandbox.</span></div>
-            <div style="--tc:#B4233C"><i>3</i><b>Safe replay &amp; feedback</b><span>Engineers approve promotion; fixes become YAML regression tests.</span></div>
+            <div style="--tc:#B4233C"><i>1</i><b>Normal first</b><span>Over 99% of traffic is fine and goes straight through, with no AI delay.</span></div>
+            <div style="--tc:#B4233C"><i>2</i><b>AI looks into problems</b><span>It checks all 4 systems for the cause and tests a fix on a safe copy.</span></div>
+            <div style="--tc:#B4233C"><i>3</i><b>Approve, replay, learn</b><span>An engineer approves the fix. It then becomes a permanent test so the problem can't return.</span></div>
           </div>
           <figure class="fbig">
             <div class="fbig-bar">
@@ -6201,20 +6249,20 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
     <details class="chap-item" id="sec-06">
       <summary>
         <span class="chap-num">06</span>
-        <span class="chap-title"><small>Quality &amp; safety proof</small>Agentic Eval System &amp; Production Mirror</span>
-        <span class="chap-desc">Code checks, Golden YAML suites, and read-only Production Mirror release gates.</span>
-        <span class="chap-tag">Full-Screen Eval</span>
+        <span class="chap-title"><small>Safety checks</small>Proving every change is safe</span>
+        <span class="chap-desc">Automatic tests on a safe copy of real traffic, before anything goes live.</span>
+        <span class="chap-tag">Full-screen demo</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
         <section class="fig6" id="eval-system">
           <div class="eyebrow">06 · The eval system</div>
-          <h2>Prove every flow and agent before production</h2>
-          <p class="lede6">Deterministic code checks run first, versioned YAML suites replay in a PII-scrubbed production mirror, and contract breaks block release automatically.</p>
+          <h2>How do we know a change is safe before it goes live?</h2>
+          <p class="lede6">Quick automatic checks run first. Then the change is replayed on a safe copy of real traffic with personal data removed. If anything breaks, the release stops by itself.</p>
           <div class="tk3">
-            <div style="--tc:#0E7C86"><i>1</i><b>Code checks before judges</b><span>Schema, tool calls, and latency assertions run deterministically first, cutting eval cost 40–60%.</span></div>
-            <div style="--tc:#0E7C86"><i>2</i><b>Read-only production mirror</b><span>Replays YAML suites against real API specs, EDI contracts, and certs with zero production writes.</span></div>
-            <div style="--tc:#0E7C86"><i>3</i><b>Human promotion guardrails</b><span>Prod promotions, MCP write allowlists, and Critical-tier changes stay with named engineers.</span></div>
+            <div style="--tc:#0E7C86"><i>1</i><b>Simple checks first</b><span>Fast, rule-based tests run before any AI review, which cuts testing costs by 40–60%.</span></div>
+            <div style="--tc:#0E7C86"><i>2</i><b>A safe copy of real life</b><span>Tests run against real partner formats and certificates, but never change anything live.</span></div>
+            <div style="--tc:#0E7C86"><i>3</i><b>People approve go-live</b><span>Going live, letting an AI change data, and any high-risk change always need a named engineer.</span></div>
           </div>
           <figure class="fbig">
             <div class="fbig-bar">
@@ -6396,6 +6444,42 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
     </details>
 
   </div>
+</div></section>
+<section id="before-after" class="pl-sec"><div class="wrap">
+  <div class="eyebrow">The difference</div>
+  <h2>Before and after</h2>
+  <div class="pl-ba">
+    <div><h3>Today</h3><ul><li>4 separate tools to check</li><li>Hours to find what went wrong</li><li>AI tools used with no rules</li><li>Fixes tried straight on live systems</li><li>"Who approved that?" is hard to answer</li></ul></div>
+    <div class="after"><h3>With Amplify Fusion</h3><ul><li>1 screen for everything</li><li>About a second to find the cause</li><li>Every AI helper has a clear permission list</li><li>Fixes tested on a safe copy first</li><li>Every approval has a name and a record</li></ul></div>
+  </div>
+</div></section>
+
+<section id="next-step" class="pl-sec"><div class="wrap"><div class="pl-close">
+  <h2>What a first step could look like</h2>
+  <p class="lede6" style="margin-left:auto;margin-right:auto">Start small: pick one process that causes pain today, such as a partner order flow or a payment run. Connect it, watch it for a few weeks, and see how many problems get caught and fixed faster. Nothing you use today has to change.</p>
+  <div class="entry-actions"><button type="button" class="jbtn pri" data-axopen="traffic">Try the demo</button><a class="jbtn" href="#story" style="text-decoration:none">Back to the story</a></div>
+</div></div></section>
+
+<section id="glossary" class="pl-sec pl-gloss"><div class="wrap">
+  <details>
+    <summary style="cursor:pointer;font-weight:800;font-size:18px">Plain-English glossary (tap to open)</summary>
+    <dl>
+      <dt>EDI / X12</dt><dd>A standard format companies use to exchange orders and invoices automatically.</dd>
+      <dt>B2Bi</dt><dd>An Axway product that exchanges those documents with business partners.</dd>
+      <dt>MFT / SecureTransport</dt><dd>Secure, tracked file transfer between companies.</dd>
+      <dt>SAP / ERP</dt><dd>The main system a company uses to run finance, orders and supply chain.</dd>
+      <dt>API</dt><dd>A way for two software systems to talk to each other.</dd>
+      <dt>iPaaS</dt><dd>A cloud service for connecting business apps together.</dd>
+      <dt>OpenTelemetry (OTel) trace</dt><dd>One tracking number that follows an order across every system.</dd>
+      <dt>MCP</dt><dd>A standard way for AI assistants to use tools and data. Fusion controls which ones each assistant may use.</dd>
+      <dt>Allowlist</dt><dd>A list of things something is allowed to do. Anything not on it is blocked.</dd>
+      <dt>PII</dt><dd>Personal data, such as names or bank details, which gets hidden during tests.</dd>
+      <dt>Mirror / sandbox</dt><dd>A safe copy of real traffic where changes can be tried without any risk.</dd>
+      <dt>YAML suite</dt><dd>A saved set of test cases written in a simple text format.</dd>
+      <dt>Shadow AI</dt><dd>AI tools staff use without approval from IT or security.</dd>
+      <dt>Four-eyes approval</dt><dd>A change needs sign-off from a second person before it goes live.</dd>
+    </dl>
+  </details>
 </div></section>
 </main>
 
@@ -7387,17 +7471,17 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
   const SCREENS = [
-    { id: "traffic",  grp: "Runtime & Triage",     ic: "⚡", lbl: "Live Traffic",           role: "lead", cap: "Live APIs, Kafka, B2Bi EDI, MFT, and MCP calls. Click any row to inspect OTel payload." },
-    { id: "triage",   grp: "Runtime & Triage",     ic: "▤",  lbl: "Exception Triage",       role: "lead", cap: "318 exceptions grouped into 4 root causes. Inspect Why, reassign, or approve plan." },
-    { id: "bulk",     grp: "Runtime & Triage",     ic: "❐",  lbl: "Batch Recovery (G1)",    role: "ops",  cap: "140 drifted EDI 810 invoices. 6 high-value held; replay 134 safely in one click." },
-    { id: "queue",    grp: "Ops & Engineering",    ic: "⌂",  lbl: "Ops & Eng Queue",        role: "ops",  cap: "Tier 1 Ops (pull & retry) and Tier 2 Engineering escalations." },
-    { id: "trace",    grp: "Ops & Engineering",    ic: "◎",  lbl: "Trace & 4 Runtimes",     role: "ops",  cap: "FLOW-8842 topology across API Gateway, Fusion, B2Bi, MFT & SAP + 4-runtime timeline." },
-    { id: "patch",    grp: "Ops & Engineering",    ic: "⇄",  lbl: "AI Mapping & Sandbox",   role: "eng",  cap: "EDI X12 810 map v2.3 → v2.4 diff + live 140-invoice production-mirror sandbox replay." },
-    { id: "onboard",  grp: "Ops & Engineering",    ic: "✚",  lbl: "Partner Onboarding",     role: "eng",  cap: "1-action onboarding bundle across B2Bi, SecureTransport, Fusion & MCP allowlist." },
-    { id: "sec",      grp: "Governance & Evals",   ic: "🛡", lbl: "AI Governance (T3)",     role: "sec",  cap: "Four-eyes approvals for certs, mapping patches, onboarding & blocked MCP writes." },
-    { id: "evals",    grp: "Governance & Evals",   ic: "✓",  lbl: "Mirror & YAML Evals",    role: "sec",  cap: "Production-mirror YAML suites proving 0 contract breaks, 0 duplicates & 0 PII leaks." },
-    { id: "reports",  grp: "Intelligence & Build", ic: "▥",  lbl: "360° Analysis & Reports",role: "lead", cap: "3 executive deep-work analyses: €840K Costed Fixes, Hybrid Latency Bottlenecks, and Live AI FinOps." },
-    { id: "studio",   grp: "Intelligence & Build", ic: "✦",  lbl: "Fusion Studio & Engage", role: "lead", cap: "8 domain agents, live MCP allowlist switches, Engage Marketplace & Policy Engine." }
+    { id: "traffic",  grp: "Runtime & Triage",     ic: "⚡", lbl: "Live Traffic",           role: "lead", cap: "Everything flowing through your systems right now. Click any row to see its details." },
+    { id: "triage",   grp: "Runtime & Triage",     ic: "▤",  lbl: "Exception Triage",       role: "lead", cap: "318 problems grouped into 4 causes. See why, reassign, or approve the plan." },
+    { id: "bulk",     grp: "Runtime & Triage",     ic: "❐",  lbl: "Batch Recovery",         role: "ops",  cap: "140 stuck invoices. 6 high-value ones are held for review; resend the other 134 in one click." },
+    { id: "queue",    grp: "Ops & Engineering",    ic: "⌂",  lbl: "Work Queue",              role: "ops",  cap: "Day-to-day issues for the operations team, and harder ones passed up to engineers." },
+    { id: "trace",    grp: "Ops & Engineering",    ic: "◎",  lbl: "Follow One Order",        role: "ops",  cap: "Follow one order (FLOW-8842) through every system it touched, step by step." },
+    { id: "patch",    grp: "Ops & Engineering",    ic: "⇄",  lbl: "AI Fix & Test",           role: "eng",  cap: "See what the AI changed in the invoice format, and test it on 140 real invoices on a safe copy." },
+    { id: "onboard",  grp: "Ops & Engineering",    ic: "✚",  lbl: "Add a Partner",           role: "eng",  cap: "Set up a new business partner in one action instead of many manual steps." },
+    { id: "sec",      grp: "Governance & Evals",   ic: "🛡", lbl: "Approvals & AI Rules",     role: "sec",  cap: "Two people must approve certificate changes, fixes and new partners. See what the AI was blocked from doing." },
+    { id: "evals",    grp: "Governance & Evals",   ic: "✓",  lbl: "Safety Checks",           role: "sec",  cap: "Test results showing nothing broke, nothing was duplicated, and no personal data leaked." },
+    { id: "reports",  grp: "Intelligence & Build", ic: "▥",  lbl: "Reports for Leaders",     role: "lead", cap: "3 executive reports: €840K of savings found, where things are slow, and what AI is costing." },
+    { id: "studio",   grp: "Intelligence & Build", ic: "✦",  lbl: "Build & Settings",        role: "lead", cap: "Meet the 8 AI helpers, switch what each one may touch, and manage your rules." }
   ];
 
   const S = {
@@ -7561,7 +7645,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     const chip = st => st==="Committed"?"g":st==="Retrying"?"a":"r";
     return `<div class="axp-scr">
       <div class="axp-sh">
-        <div><small>1 · Edge Intake</small><h2>Live Multi-Pattern Traffic</h2><p>APIs, events, MFT, B2Bi EDI, and MCP agent calls under one OpenTelemetry trace ID.</p></div>
+        <div><small>1 · Edge Intake</small><h2>Live Multi-Pattern Traffic</h2><p>Everything moving through your systems right now, each item with its own tracking number. <span style="display:block;margin-top:6px;opacity:.85"><b>Try this:</b> click any row marked as blocked or stuck.</span></p></div>
         <div class="axp-sh-r">
           <button class="axp-btn" data-go="reports">360° Reports (€840K) →</button>
           <button class="axp-btn pri" data-go="triage">Exception Triage (${S.bulkReplayed?184:318}) →</button>
@@ -7606,7 +7690,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     const owners = ["Priya Nair (T1)", "Marcus Lind (T2)", "Daniel Moreau (T3)"];
     return `<div class="axp-scr">
       <div class="axp-sh">
-        <div><small>2 · Exception Triage Agent</small><h2>Root-Cause Triage Plan</h2><p>318 exceptions clustered into 4 root causes with recommended owners.</p></div>
+        <div><small>2 · Exception Triage Agent</small><h2>Root-Cause Triage Plan</h2><p>318 problems sorted into 4 causes, each with a suggested owner. <span style="display:block;margin-top:6px;opacity:.85"><b>Try this:</b> open a cause and read the plain-English "why".</span></p></div>
         <div class="axp-sh-r">
           <button class="axp-btn ${S.triageApproved?"ok":"pri"}" data-act="approve-triage">${S.triageApproved?"✓ Plan Dispatched":"✓ Approve Plan"}</button>
           <button class="axp-btn" data-go="bulk">Batch Recovery →</button>
@@ -7638,7 +7722,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     ];
     return `<div class="axp-scr">
       <div class="axp-sh">
-        <div><small>3 · Batch Recovery · Group G1</small><h2>140 Quarantined EDI 810 Invoices</h2><p>134 passed Mapping v2.4 in sandbox; 6 high-value anomalies (&gt;€100k) held for review.</p></div>
+        <div><small>3 · Batch Recovery · Group G1</small><h2>140 Quarantined EDI 810 Invoices</h2><p>140 invoices got stuck. 134 passed the fix on a safe copy. 6 large ones (over €100k) wait for a person to check them. <span style="display:block;margin-top:6px;opacity:.85"><b>Try this:</b> resend the 134 safe invoices.</span></p></div>
         <div class="axp-sh-r">
           <button class="axp-btn ${S.bulkReplayed?"ok":"red"}" data-act="replay-bulk" ${S.bulkReplayed?"disabled":""}>${S.bulkReplayed?"✓ 134 Replayed Safely":"✓ Replay 134 Invoices"}</button>
           <button class="axp-btn" data-go="patch">Inspect Map Diff →</button>
@@ -7667,7 +7751,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     ].concat(common.filter(c=>S.pulledIds.includes(c.id)));
     return `<div class="axp-scr">
       <div class="axp-sh">
-        <div><small>4 · Tier 1 &amp; Tier 2 Workspaces</small><h2>Ops &amp; Engineering Queue</h2><p>Handle live retries and pull shared incidents (Tier 1), or inspect escalated patches (Tier 2).</p></div>
+        <div><small>4 · Tier 1 &amp; Tier 2 Workspaces</small><h2>Ops &amp; Engineering Queue</h2><p>The operations team handles everyday retries. Harder problems go to engineers. <span style="display:block;margin-top:6px;opacity:.85"><b>Try this:</b> pick up an item from the shared queue.</span></p></div>
         <div class="axp-sh-r"><button class="axp-btn pri" data-go="trace">Trace FLOW-8842 →</button></div>
       </div>
       <div class="axp-card">
@@ -7724,7 +7808,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     ];
     return `<div class="axp-scr">
       <div class="axp-sh">
-        <div><small>5 · Cross-Runtime Trace · otel-9f8842</small><h2>FLOW-8842 · Topology &amp; 4-Runtime Lineage</h2><p>Click any hop or switch to the 4-runtime timeline for one sourced root cause.</p></div>
+        <div><small>5 · Cross-Runtime Trace · otel-9f8842</small><h2>FLOW-8842 · Topology &amp; 4-Runtime Lineage</h2><p>Follow one order through every system it passed, and see exactly where it stopped. <span style="display:block;margin-top:6px;opacity:.85"><b>Try this:</b> click the step that turned red.</span></p></div>
         <div class="axp-sh-r">
           <button class="axp-btn red" data-go="sec">Approve Cert #992</button>
           <button class="axp-btn pri" data-go="patch">Next: AI Mapping Diff →</button>
@@ -7778,7 +7862,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
   function renderPatch() {
     return `<div class="axp-scr">
       <div class="axp-sh">
-        <div><small>6 · Schema &amp; Mapping Agent</small><h2>AI Mapping Diff &amp; Sandbox Replay</h2><p>Helios Pharma X12 810 patch (v2.3 → v2.4). Verify in mirror sandbox before Tier 3 promotion.</p></div>
+        <div><small>6 · Schema &amp; Mapping Agent</small><h2>AI Mapping Diff &amp; Sandbox Replay</h2><p>The AI changed how one partner's invoices are read (version 2.3 to 2.4). Test it on a safe copy before it goes live. <span style="display:block;margin-top:6px;opacity:.85"><b>Try this:</b> press the replay button to run the test.</span></p></div>
         <div class="axp-sh-r">
           <button class="axp-btn ${S.sandboxRan?"ok":"pri"}" data-act="run-sandbox">${S.sandboxRan?"✓ Sandbox Passed (140/140)":"▶ Run Sandbox Replay"}</button>
           <button class="axp-btn ${S.patchSubmitted?"ok":"red"}" data-act="submit-patch" ${!S.sandboxRan||S.patchSubmitted?"disabled":""}>${S.patchSubmitted?"✓ Submitted to T3":"Submit for Promotion"}</button>
@@ -7814,7 +7898,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     const checks = ["B2Bi AS2 profile generated","SecureTransport SFTP + S3 route verified","Fusion SAP flow compiled","AI Gateway read-only MCP scope set","12/12 unit tests passed"];
     return `<div class="axp-scr">
       <div class="axp-sh">
-        <div><small>7 · Partner Onboarding Agent</small><h2>1-Action Partner Onboarding</h2><p>Replace 18 manual steps across B2Bi, MFT, and APIs with one validated bundle.</p></div>
+        <div><small>7 · Partner Onboarding Agent</small><h2>1-Action Partner Onboarding</h2><p>Setting up a new partner used to take 18 manual steps. Now it takes one checked action. <span style="display:block;margin-top:6px;opacity:.85"><b>Try this:</b> review the bundle, then approve it.</span></p></div>
         <div class="axp-sh-r">
           <button class="axp-btn ${S.onboardChecked?"ok":"pri"}" data-act="check-onboard">${S.onboardChecked?"✓ 12/12 Checks Pass":"▶ Run Pre-Flight"}</button>
           <button class="axp-btn ${S.onboardSubmitted?"ok":"red"}" data-act="submit-onboard" ${!S.onboardChecked||S.onboardSubmitted?"disabled":""}>${S.onboardSubmitted?"✓ Submitted to T3":"Submit Bundle"}</button>
@@ -7847,7 +7931,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     ];
     return `<div class="axp-scr">
       <div class="axp-sh">
-        <div><small>8 · Tier 3 Governance · Daniel Moreau</small><h2>Four-Eyes Approvals &amp; AI Guardrails</h2><p>Every production change requires named sign-off and writes an immutable audit log.</p></div>
+        <div><small>8 · Tier 3 Governance · Daniel Moreau</small><h2>Four-Eyes Approvals &amp; AI Guardrails</h2><p>Every change that goes live needs a named person's approval, and is written to a record that can't be edited. <span style="display:block;margin-top:6px;opacity:.85"><b>Try this:</b> look at what the AI was blocked from doing.</span></p></div>
         <div class="axp-sh-r"><button class="axp-btn pri" data-go="evals">Mirror &amp; YAML Evals →</button></div>
       </div>
       <div class="axp-kpis">
@@ -7876,7 +7960,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     const totalCases = S.evalCaseAdded ? 483 : 482;
     return `<div class="axp-scr">
       <div class="axp-sh">
-        <div><small>9 · Agentic Eval System &amp; Production Mirror</small><h2>Mirror Replay &amp; YAML Regression Gates</h2><p>Code assertions run first (−50% eval cost); PII-scrubbed mirror blocks release if any contract breaks.</p></div>
+        <div><small>9 · Agentic Eval System &amp; Production Mirror</small><h2>Mirror Replay &amp; YAML Regression Gates</h2><p>Quick checks run first, which halves testing cost. Then tests run on a safe copy with personal data removed. Anything that breaks stops the release. <span style="display:block;margin-top:6px;opacity:.85"><b>Try this:</b> find the "0 breaks" result.</span></p></div>
         <div class="axp-sh-r">
           <button type="button" class="axp-btn pri" data-axeval="1">Open Full Eval Canvas ↗</button>
           <button class="axp-btn ${S.evalCaseAdded?"ok":"pri"}" data-act="add-eval" ${S.evalCaseAdded?"disabled":""}>${S.evalCaseAdded?"✓ G1 Case Added":"+ Add G1 to YAML Suite"}</button>
@@ -7968,7 +8052,7 @@ mirror_assert:
 
     return `<div class="axp-scr">
       <div class="axp-sh">
-        <div><small>10 · Deep-Work Intelligence · 3 Executive Analyses</small><h2>360° Analysis &amp; Executive Reports</h2><p>Headline findings first, costed fixes, interactive simulators, and one-click governed approvals.</p></div>
+        <div><small>10 · Deep-Work Intelligence · 3 Executive Analyses</small><h2>360° Analysis &amp; Executive Reports</h2><p>Three leadership reports. Each starts with the main finding, shows what a fix is worth, and lets you approve in one click. <span style="display:block;margin-top:6px;opacity:.85"><b>Try this:</b> open the €840K savings report.</span></p></div>
         <div class="axp-sh-r">
           <button class="axp-btn" data-act="export-pack">⬇ Audit Pack</button>
           <button class="axp-btn pri" data-go="studio">Fusion Studio →</button>
@@ -8114,7 +8198,7 @@ mirror_assert:
     ];
     return `<div class="axp-scr">
       <div class="axp-sh">
-        <div><small>11 · Build &amp; Extend</small><h2>Amplify Fusion Studio &amp; Engage</h2><p>Toggle live MCP tool allowlists, inspect 8 domain agents, install Engage assets, and manage policies.</p></div>
+        <div><small>11 · Build &amp; Extend</small><h2>Amplify Fusion Studio &amp; Engage</h2><p>Meet the 8 AI helpers, switch what each is allowed to touch, and manage your rules. <span style="display:block;margin-top:6px;opacity:.85"><b>Try this:</b> switch one permission off and see what changes.</span></p></div>
       </div>
       <div class="axp-studio">
         <nav class="axp-st-nav">
