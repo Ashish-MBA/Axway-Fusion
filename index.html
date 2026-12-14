@@ -1,4 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0C2340">
 <title>Axway Amplify Fusion · Orchestration &amp; Integration</title>
 <meta name="description" content="Axway Amplify Fusion sovereign hybrid orchestration, integration, interactive prototype, and Agentic Eval System.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><path d=%22M0 2 L0 15.4 L90.2 58.4 L90.4 38.5 L99.8 42.6 L99.8 28.9 L79.5 18.9 L79.1 39.6 Z%22 fill=%22%23D9272D%22/><path d=%22M10.9 27.5 L11.1 41.2 L74.0 71.5 L90.2 65.6 Z%22 fill=%22%23D9272D%22/><path d=%22M54.3 68.8 L20.3 52.7 L20.3 66.2 L35.0 73.2 L11.5 97.9 L26.8 97.9 Z%22 fill=%22%23D9272D%22/></svg>">
@@ -5326,19 +5327,20 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
 .st-chain span.gate{background:#FFF4E5;border-color:#F2C27A}.st-chain i{font-style:normal;color:#98A2B3}
 .st-act{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 
+.disc::before{content:"i";display:inline-grid;place-items:center;width:14px;height:14px;margin-right:8px;border-radius:50%;border:1px solid currentColor;font:italic 700 10px/1 Georgia,serif;vertical-align:1px;opacity:.7}
 .disc{background:var(--surface2);border-bottom:1px solid var(--line);color:var(--faint);font-size:12px;line-height:1.4;text-align:center;padding:5px 14px}
 .about{padding:72px 0 80px;border-top:1px solid var(--line);position:relative;overflow:hidden}
 .about::before{content:"";position:absolute;inset:-20% -10% auto auto;width:520px;height:520px;background:radial-gradient(closest-side,rgba(228,0,43,.07),transparent 70%);pointer-events:none}
-.ab-card{position:relative;display:grid;grid-template-columns:168px 1fr;gap:36px;align-items:start;margin-top:22px;max-width:920px;padding:34px;background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:0 1px 2px rgba(19,38,58,.04),0 18px 48px -24px rgba(19,38,58,.18)}
+.ab-card{position:relative;display:grid;grid-template-columns:190px minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:start;margin-top:22px;max-width:none;padding:38px 40px;background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:0 1px 2px rgba(19,38,58,.04),0 18px 48px -24px rgba(19,38,58,.18)}
 .ab-photo{position:relative;width:168px;height:168px;border-radius:50%;padding:4px;background:conic-gradient(from 0deg,var(--accent),var(--gold),var(--brand2),var(--accent));animation:abSpin 9s linear infinite}
 .ab-photo::after{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--surface)}
 .ab-photo img{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);border-radius:50%;object-fit:cover;object-position:50% 20%;z-index:1;animation:abSpin 9s linear infinite reverse}
 .ab-loc{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:13px;color:var(--mute);font-weight:600}
 .ab-loc svg{width:15px;height:15px;color:var(--accent)}
 @keyframes abSpin{to{transform:rotate(360deg)}}
-.ab-lead{font-size:18px;line-height:1.65;color:var(--ink);margin:0 0 20px;max-width:62ch}
+.ab-lead{font-size:18px;line-height:1.65;color:var(--ink);margin:0 0 20px;max-width:none}
 .ab-lead b{font-size:20px;letter-spacing:-.01em}
-.ab-list{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:10px}
+.ab-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .ab-list li{display:flex;gap:14px;align-items:flex-start;padding:13px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface2);color:var(--mute);font-size:15.5px;line-height:1.55;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,border-color .25s}
 .ab-list li:hover{transform:translateX(4px);border-color:rgba(228,0,43,.35);box-shadow:0 8px 22px -14px rgba(19,38,58,.35)}
 .ab-ic{flex:none;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(228,0,43,.12),rgba(217,162,27,.16));color:var(--accent)}
@@ -5348,7 +5350,12 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
 .ab-hob li{display:inline-flex;align-items:center;gap:8px;padding:8px 14px 8px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:14px;font-weight:600;color:var(--ink);transition:transform .25s cubic-bezier(.2,.8,.2,1),background .25s,border-color .25s}
 .ab-hob li:hover{transform:translateY(-3px) rotate(-1.5deg);border-color:var(--accent);background:rgba(228,0,43,.05)}
 .ab-hob svg{width:18px;height:18px;color:var(--accent)}
+.ab-side{padding-left:40px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:6px;align-self:stretch}
 .ab-ct{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.ab-ct .lbl{flex-basis:100%;margin:0 0 2px}
+.ab-side .ab-sub{margin-top:0}
+.ab-hob{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:26px}
+.ab-hob li{border-radius:14px;padding:12px 14px}
 .ab-ct .lbl{font-size:14px;color:var(--mute);margin-right:4px}
 .ab-btn{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border-radius:12px;font-size:14.5px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .25s,color .25s,border-color .25s}
 .ab-btn svg{width:18px;height:18px;flex:none;transition:transform .3s}
@@ -5359,6 +5366,28 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
 .ab-btn:focus-visible,.ab-hob li:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 html.js-rv .ab-card .ab-i{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d,0)*.09s)}
 html.js-rv .ab-card.in .ab-i{opacity:1;transform:none}
+@media(max-width:1100px){.ab-card{grid-template-columns:170px minmax(0,1fr)}.ab-side{grid-column:1/-1;padding:24px 0 0;border-left:0;border-top:1px solid var(--line)}.ab-hob{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
+
+/* ---- UI polish pass ---- */
+::selection{background:rgba(228,0,43,.18);color:inherit}
+html{-webkit-tap-highlight-color:transparent;accent-color:var(--accent)}
+body{text-rendering:optimizeLegibility}
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
+a:not([class]){text-underline-offset:3px;text-decoration-thickness:1px}
+a:not([class]):hover{text-decoration-thickness:2px}
+button,[role=button],summary{-webkit-user-select:none;user-select:none}
+button:not(:disabled):active{transform:scale(.97)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+a[href^="mailto:"]{overflow-wrap:anywhere}
+section[id]{scroll-margin-top:72px}
+.chap-item>summary{transition:background .2s ease}
+.chap-item>summary:hover{background:rgba(228,0,43,.04)}
+img{height:auto}
+#sp-bar{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),var(--gold));z-index:9999;pointer-events:none;will-change:transform}
+@media(hover:none){button,.ab-btn{min-height:44px}}
+@media print{#sp-bar,.disc,[data-axopen],#themeBtn{display:none!important}details>*{display:block!important}.rv{opacity:1!important;transform:none!important}}
+@media(prefers-reduced-motion:reduce){#sp-bar{display:none}}
 @media(max-width:720px){.ab-card{grid-template-columns:1fr;padding:24px;gap:22px;justify-items:start}.ab-photo{width:132px;height:132px}.ab-lead{font-size:17px}}
 @media(prefers-reduced-motion:reduce){.ab-photo,.ab-photo img{animation:none}html.js-rv .ab-card .ab-i{opacity:1;transform:none;transition:none}.ab-list li,.ab-hob li,.ab-btn{transition:none}}
 </style>
@@ -6498,13 +6527,15 @@ html.js-rv .ab-card.in .ab-i{opacity:1;transform:none}
       <div class="ab-photo"><img src="assets/ashish.jpg" alt="Ashish Anand" width="152" height="152" loading="lazy"></div>
       <span class="ab-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Paris, France</span>
     </div>
-    <div>
+    <div class="ab-main">
       <p class="ab-lead ab-i" style="--d:1"><b>Ashish Anand</b> is a product manager based in Paris, working on agentic AI products. This is a personal concept, written to think through what an orchestration layer for enterprise AI could look like.</p>
       <ul class="ab-list">
         <li class="ab-i" style="--d:2"><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><span>15+ years in B2B software, fintech and payments, now focused on AI agents and how to evaluate them.</span></li>
         <li class="ab-i" style="--d:3"><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></span><span>Started as a software engineer in banking systems.</span></li>
         <li class="ab-i" style="--d:4"><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.500 7-10V6l-7-3z"/><path d="m9 12 2 2 4-4"/></svg></span><span>Interested in evals, guardrails and human review for AI in production.</span></li>
       </ul>
+    </div>
+    <div class="ab-side">
       <div class="ab-i" style="--d:5">
         <p class="ab-sub">Outside work</p>
         <ul class="ab-hob">
@@ -8578,4 +8609,6 @@ mirror_assert:
 })();
 
 </script>
+<div id="sp-bar" aria-hidden="true"></div>
+<script>(function(){var b=document.getElementById("sp-bar"),t=0;function u(){t=0;var h=document.documentElement,m=h.scrollHeight-innerHeight;b.style.transform="scaleX("+(m>0?Math.min(1,scrollY/m):0)+")"}addEventListener("scroll",function(){t||(t=requestAnimationFrame(u))},{passive:true});u()})();</script>
 </body></html>
