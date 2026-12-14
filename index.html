@@ -5400,7 +5400,7 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
     <div class="maria-txt">
       <p>Maria runs integration operations at a global manufacturer. Orders, invoices, and payments move between partners, SAP, banks, and a growing number of AI agents. This morning an expired certificate froze 14 queued orders.</p>
       <p><b>Without an orchestration layer,</b> she opens four consoles, one at a time, and reads logs.</p>
-      <p><b>With one,</b> a single trace shows the cause in 1.4 seconds. An agent drafts the fix, the fix is proven on a read-only copy of production, and Maria approves it with one click.</p>
+      <p><b>With one,</b> a single trace shows the cause in 1.4 seconds. An agent drafts the fix as a reviewable change, it is proven on a read-only copy of production, and Maria approves it with one click.</p>
       <p>The same layer blocked an unapproved copilot from editing a supplier's IBAN. Agents get speed. People keep authority.</p>
     </div>
   </div>
@@ -5412,6 +5412,7 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
     <div class="exec-head">
       <span class="exec-kicker">Executive Summary</span>
       <h2 id="exec-sum-title">The orchestration layer that lets enterprise AI work with core systems safely, without replacing them</h2>
+      <p class="exec-note" style="margin:10px 0 0;color:var(--mute);font-size:16px;line-height:1.55">AI helps build and fix integrations. Tested, rule-based flows run the day-to-day traffic.</p>
     </div>
 
     <div class="exec-cols">
@@ -8160,7 +8161,7 @@ mirror_assert:
   const ST_CFG = {
     integrations: { one:"integration", ph:"Describe the connection, e.g. Send approved purchase orders from SAP to a partner over SFTP.", chips:["SAP orders to a partner over SFTP","REST API to gRPC bridge","Kafka events to a data lake"],
       opts:[["Connects to",["SAP S/4HANA","REST API","Kafka","SFTP / MFT","B2Bi (EDI)"]],["Security",["OAuth 2.0","mutual TLS","Key from vault"]]],
-      parts:o=>[["Connects to",o[0]],["Security",o[1]],["Field mapping","14 fields mapped automatically"],["If it fails","Retry 3 times, then queue for review"]] },
+      parts:o=>[["Connects to",o[0]],["Security",o[1]],["Field mapping","14 fields mapped automatically"],["Tests included","Generated from the API contract · 24 tests"],["If it fails","Retry 3 times, then queue for review"]] },
     skills: { one:"skill", ph:"Describe what the skill should do, e.g. Check that a vendor's VAT number is valid before an order is released.", chips:["Validate a VAT number","Summarize a failed batch","Look up a partner's certificate expiry"],
       opts:[["Build from",["A description in words","An OpenAPI spec","An existing script","An MCP server"]],["Allowed to change data?",["Read-only","Writes need approval"]]],
       parts:o=>[["Built from",o[0]],["Access",o[1]],["Inputs and outputs","Detected from your description"],["Guardrails","Personal data masked before any AI call"]] },
