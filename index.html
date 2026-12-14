@@ -5325,10 +5325,20 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
 .st-chain span{padding:6px 10px;border-radius:8px;background:#EFF5FD;border:1px solid #BFD6F5;font-size:12px;font-weight:700;color:#0C2340}
 .st-chain span.gate{background:#FFF4E5;border-color:#F2C27A}.st-chain i{font-style:normal;color:#98A2B3}
 .st-act{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+
+.disc{background:var(--surface2);border-bottom:1px solid var(--line);color:var(--faint);font-size:12px;line-height:1.4;text-align:center;padding:5px 14px}
+.about{padding:56px 0 64px;border-top:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:132px 1fr;gap:28px;align-items:start;margin-top:18px;max-width:860px}
+.about-grid img{width:132px;height:132px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:1px solid var(--line)}
+.about p{font-size:16.5px;line-height:1.65;color:var(--ink);margin:0 0 10px}
+.about ul{margin:0 0 12px;padding-left:20px;color:var(--mute);line-height:1.7;font-size:15.5px}
+.about .ct{font-size:15px;color:var(--mute)}.about .ct a{color:var(--accent)}
+@media(max-width:640px){.about-grid{grid-template-columns:1fr}}
 </style>
 </head><body>
 
 <a class="skip-link" href="#overview">Skip to content</a>
+<div class="disc" role="note">Independent concept by Ashish Anand, built from public information. Illustrative figures. Not affiliated with or endorsed by Axway.</div>
 
 <header class="appbar"><div class="wrap">
   <a class="brand" href="#overview"><svg class="ax-logo" viewBox="0 0 132 32" height="26" aria-label="Axway" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0,2) scale(0.28)"><path d="M0 2 L0 15.4 L90.2 58.4 L90.4 38.5 L99.8 42.6 L99.8 28.9 L79.5 18.9 L79.1 39.6 Z" fill="#D9272D"/><path d="M10.9 27.5 L11.1 41.2 L74.0 71.5 L90.2 65.6 Z" fill="#D9272D"/><path d="M54.3 68.8 L20.3 52.7 L20.3 66.2 L35.0 73.2 L11.5 97.9 L26.8 97.9 Z" fill="#D9272D"/></g><text x="35" y="23.5" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.03em" fill="currentColor">axway</text></svg><span class="ax-brand-sep" aria-hidden="true"></span><span>Amplify Fusion</span><small>Orchestration &amp; Integration</small></a>
@@ -6452,6 +6462,21 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
       </div>
     </details>
 
+  </div>
+</div></section>
+<section id="about" class="about"><div class="wrap">
+  <div class="eyebrow">About the author</div>
+  <div class="about-grid">
+    <img src="assets/ashish.jpg" alt="Ashish Anand" width="132" height="132" loading="lazy">
+    <div>
+      <p><b>Ashish Anand</b> is a product manager based in Paris, working on agentic AI products. This is a personal concept, written to think through what an orchestration layer for enterprise AI could look like.</p>
+      <ul>
+        <li>15+ years in B2B software, fintech and payments, now focused on AI agents and how to evaluate them.</li>
+        <li>Started as a software engineer in banking systems.</li>
+        <li>Interested in evals, guardrails and human review for AI in production.</li>
+      </ul>
+      <p class="ct">Feedback welcome: <a href="mailto:ashishanandparis@gmail.com">ashishanandparis@gmail.com</a> · <a href="https://www.linkedin.com/in/aa7" rel="noopener">LinkedIn</a></p>
+    </div>
   </div>
 </div></section>
 </main>
