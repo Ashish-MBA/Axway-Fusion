@@ -5376,6 +5376,150 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
 .rp-prog{height:9px;border-radius:99px;background:#E7ECF2;overflow:hidden;margin:8px 0}.rp-prog i{display:block;height:100%;background:linear-gradient(90deg,#1E9E63,#6CE9A6);transition:width .3s}
 @media(max-width:760px){.st-seg{grid-template-columns:1fr}.st-mrow{grid-template-columns:1fr}.st-mrow b{text-align:left}.rn-kpis{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){.rn-arrow{animation:none}.st-bar i,.rp-prog i{transition:none}}
+/* ---- Studio: build, run, govern ---- */
+.tier.t-Human{background:#F2F4F7;color:#475467;border-color:#D0D7E0}
+.lnk{background:none;border:0;padding:0;color:#3538CD;font:inherit;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.lnk:hover{color:#0C2340}
+.spk{vertical-align:middle}
+.st-strip{display:flex;align-items:center;gap:12px;border:1px solid #B7E4CB;background:#F4FBF7;border-radius:10px;padding:8px 12px;margin-bottom:12px}
+.st-strip.off{border-color:#F2A4B1;background:#FFF8F9}
+.st-strip div{flex:1;min-width:0}.st-strip b{display:block;font-size:13px}.st-strip small{display:block;font-size:11.5px;color:#667085}
+.st-strip .dot{flex:none;width:9px;height:9px;border-radius:50%;background:#1E9E63;animation:stPulse 2s infinite}
+.st-strip.off .dot{background:#E4002B;animation:none}
+@keyframes stPulse{0%{box-shadow:0 0 0 0 rgba(30,158,99,.5)}70%,100%{box-shadow:0 0 0 7px rgba(30,158,99,0)}}
+.st-bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px;align-items:start}
+.st-in{display:flex;flex-direction:column;min-width:0}
+.st-out{display:flex;flex-direction:column;gap:12px;min-width:0}
+.st-out .st-draft,.st-out .st-meter,.st-out .st-contract{margin-top:0}
+.st-empty{border:1px dashed #C4CCD6;border-radius:12px;background:#fff;padding:16px 18px;color:#475467;font-size:13px}
+.st-empty b{display:block;color:#0C2340;font-size:14px;margin-bottom:4px}.st-empty p{margin:0}
+.st-empty ul{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:7px}
+.src{font-style:normal;font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:1px 7px;border-radius:999px;border:1px solid #D0D7E0;color:#667085;margin-left:8px;white-space:nowrap;vertical-align:1px}
+.src.ai{background:#F4EBFF;border-color:#D9C2F7;color:#6941C6}.src.fx{background:#E8F7EF;border-color:#B7E4CB;color:#146C43}
+.st-fine{display:block;font-size:11.5px;color:#667085;margin:6px 0 0}
+.st-hint{font-size:12px;color:#475467;background:#F2F4F7;border-radius:8px;padding:7px 10px;margin:8px 0 0}
+.st-ev{border:1px solid #E3E8EE;border-radius:10px;background:#fff;padding:11px 12px}
+.st-ev h5{display:flex;justify-content:space-between;align-items:center;margin:0 0 8px;font-size:13px}
+.st-ev table{width:100%;border-collapse:collapse;font-size:12px}
+.st-ev th{font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:#667085;text-align:left;padding:3px 6px;border-bottom:1px solid #EEF1F4}
+.st-ev td{padding:5px 6px;border-bottom:1px solid #F4F6F8;vertical-align:middle}
+.st-ev .evn{font-size:11.5px;color:#475467;margin:8px 0 0}
+.st-rel{display:flex;flex-direction:column;gap:3px;margin-top:10px;font-size:11.5px;font-weight:700;color:#667085}
+.st-rel select{height:32px;border-radius:8px;border:1px solid #D0D7E0;background:#fff;font-size:12.5px;padding:0 8px;color:#101828}
+.st-rn{display:block;font-size:11.5px;color:#667085;margin-top:4px}
+.st-comp{border:1px solid #BFD6F5;border-radius:10px;background:#F5F9FF;padding:11px 12px}
+.st-comp.done{border-color:#B7E4CB;background:#F4FBF7}
+.st-comp h5{margin:0 0 5px;font-size:13px}.st-comp p{margin:0 0 8px;font-size:12.5px;color:#344054}
+.st-cmp2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 10px}
+.st-cmp2 span{font-size:11.5px;color:#667085;border:1px solid #D6E4F7;border-radius:8px;padding:6px 8px;background:#fff}.st-cmp2 b{display:block;font-size:12.5px;color:#101828;margin-top:2px}
+.bl{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:2px 8px;margin:0 4px 3px 0;border:1px solid}
+.bl.r{background:#E0EAFF;color:#3538CD;border-color:#C3D3FA}.bl.w{background:#FEF0C7;color:#B54708;border-color:#F4D58C}
+.st-contract dd small{color:#667085;font-size:11.5px}
+.st-item{display:flex;flex-direction:column;gap:6px}
+.st-item .top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.st-item .d{font-size:12.5px;color:#475467;margin:0}
+.st-item .meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.st-item .hl{display:inline-flex;align-items:center;gap:5px;margin-left:auto;font-size:11px;color:#667085;font-weight:700}
+.st-item .own{font-size:11px;color:#98A2B3}
+.st-item .ctn{margin-top:0}
+.st-item .rel{font-size:12px;color:#344054;background:#F2F8FF;border:1px solid #D6E4F7;border-radius:8px;padding:6px 8px;margin:0}
+/* run: routing */
+.rt-intro{font-size:12.5px;color:#475467;margin:0 0 10px;max-width:78ch}
+.rt-grid,.gv-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(240px,.85fr);gap:14px;align-items:start}
+.rt-tbl td.n{width:34px;color:#98A2B3;font-weight:800}.rt-tbl td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rt-tbl td.act{white-space:nowrap;text-align:right}.rt-tbl td.act .axp-btn{margin-right:4px}.rt-tbl td.act .axp-sw{vertical-align:middle}
+.rt-tbl tr.off td{opacity:.45}.rt-tbl tr.draft td{background:#FBF9FF}.rt-tbl tr.fb td{background:#FFF8F9}.rt-tbl tr.sel td{background:#EEF4FF}
+.rt-test{border:1px solid #E3E8EE;border-radius:12px;background:#fff;padding:12px}.rt-test h5{margin:0 0 8px;font-size:13px}
+.rt-sel{display:grid;gap:8px;margin-bottom:10px}
+.rt-sel label,.st-opts label{display:flex;flex-direction:column;gap:3px;font-size:11.5px;font-weight:700;color:#667085}
+.rt-sel select{height:32px;border-radius:8px;border:1px solid #D0D7E0;background:#fff;font-size:12.5px;padding:0 8px;color:#101828}
+.rt-res,.gv-res{border-radius:10px;padding:10px 12px;border:1px solid #B7E4CB;background:#F4FBF7;font-size:12.5px}
+.rt-res.warn,.gv-res.a{border-color:#F2C27A;background:#FFF9EE}.gv-res.r{border-color:#F2A4B1;background:#FFF8F9}
+.rt-res b{display:block;margin:6px 0 2px}.rt-res p,.gv-res p{margin:6px 0 8px}
+.rt-meta{display:flex;gap:6px;flex-wrap:wrap}.rt-meta span{font-size:11px;font-weight:700;color:#146C43;background:#fff;border:1px solid #B7E4CB;border-radius:999px;padding:1px 8px}
+/* run: exception lane */
+.ex-sum{border:1px solid #E3E8EE;border-radius:12px;padding:12px 14px;background:#fff;margin-bottom:12px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.ex-sum .big{font-size:32px;font-weight:800;color:#146C43;font-variant-numeric:tabular-nums;line-height:1}
+.ex-sum small{display:block;font-size:12px;color:#667085;margin-top:4px}
+.ex-split{flex:1;min-width:240px}
+.ex-split .bar{display:flex;height:12px;border-radius:99px;overflow:hidden;background:#E7ECF2}
+.ex-split .bar i{display:block;height:100%}.ex-split .bar i.a{background:linear-gradient(90deg,#1E9E63,#6CE9A6)}.ex-split .bar i.b{background:#F79009;flex:1;min-width:5px}
+.ex-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:10px;margin-bottom:14px}
+.ex-card{border:1px solid #E3E8EE;border-radius:12px;background:#fff;padding:12px;display:flex;flex-direction:column;gap:7px}
+.ex-card.done{background:#F9FDFB;border-color:#CDEBDA}
+.ex-card .h{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.ex-card .n{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1}.ex-card .n small{font-size:11px;font-weight:700;color:#667085}
+.ex-card h6{margin:0;font-size:13px;color:#0C2340}
+.ex-card dl{display:grid;grid-template-columns:78px 1fr;gap:3px 8px;margin:0;font-size:11.5px}.ex-card dt{color:#667085;font-weight:700}.ex-card dd{margin:0}
+.ex-learn{border:1px solid #E3E8EE;border-radius:12px;background:#fff;padding:12px 14px}
+.ex-learn h5{margin:0 0 3px;font-size:13.5px}.ex-learn>p{margin:0 0 6px;font-size:12.5px;color:#475467}
+.ex-pat{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:9px 0;border-top:1px solid #EEF1F4;flex-wrap:wrap}
+.ex-pat b{display:block;font-size:12.5px}.ex-pat small{font-size:11.5px;color:#667085}
+.ex-trend{display:flex;align-items:flex-end;gap:7px;height:96px;margin:12px 0 4px}
+.ex-trend div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:3px;height:100%}
+.ex-trend i{display:block;width:100%;border-radius:5px 5px 0 0;background:linear-gradient(#F79009,#FDB022);transition:height .6s cubic-bezier(.2,.8,.2,1)}
+.ex-trend i.proj{background:repeating-linear-gradient(45deg,#C7E8D6 0 4px,#E8F7EF 4px 8px);border:1px dashed #1E9E63}
+.ex-trend small{font-size:10px;color:#667085}
+/* run: volume simulator */
+.sm-ctl{display:flex;gap:20px;align-items:flex-end;flex-wrap:wrap;margin-bottom:12px;padding:12px;border:1px solid #E3E8EE;border-radius:12px;background:#FAFBFD}
+.sm-ctl b{display:block;font-size:11.5px;color:#667085;margin-bottom:5px}
+.sm-verdict{border-radius:10px;padding:10px 12px;font-size:13px;margin-bottom:12px;border:1px solid}
+.sm-verdict.ok{background:#F4FBF7;border-color:#B7E4CB}.sm-verdict.bad{background:#FFF8F9;border-color:#F2A4B1}
+.sm-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-bottom:12px}
+.sm-card{border:1px solid #E3E8EE;border-top:3px solid #1E9E63;border-radius:12px;background:#fff;padding:11px 12px}
+.sm-card.bad{border-top-color:#E4002B;background:#FFFBFB}
+.sm-card .h{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:12px}
+.sm-bar{position:relative;height:9px;border-radius:99px;background:#E7ECF2}
+.sm-bar .cap{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,#1E9E63,#6CE9A6);transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.sm-card.bad .sm-bar .cap{background:linear-gradient(90deg,#B54708,#F79009)}
+.sm-bar .mk{position:absolute;top:-4px;width:3px;height:17px;background:#101828;border-radius:2px;text-decoration:none}
+.sm-axis{display:block;font-size:11px;color:#667085;margin:7px 0 9px}
+.sm-card dl{display:grid;grid-template-columns:1fr auto;gap:4px 10px;margin:0;font-size:12px}.sm-card dt{color:#667085}.sm-card dd{margin:0;font-weight:700;text-align:right}
+.sm-chart{border:1px solid #E3E8EE;border-radius:12px;background:#fff;padding:11px 12px}.sm-chart h5{margin:0 0 6px;font-size:12.5px}.sm-chart svg{width:100%;max-width:780px;height:auto;display:block;margin:0 auto}
+.sm-line{stroke-dasharray:1;stroke-dashoffset:1;animation:smDraw 1.4s ease-out forwards}
+@keyframes smDraw{to{stroke-dashoffset:0}}
+/* govern: registry, versions, guardrails */
+.rg-tbl td small{white-space:nowrap}
+.rg-tbl tr.clk:focus-visible td{background:#EEF4FF}
+.im{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,1fr);gap:12px;align-items:stretch;margin-top:14px}
+.im-col{border:1px dashed #C4CCD6;border-radius:10px;padding:10px 12px;background:#fff}
+.im-col h6{margin:0 0 7px;font-size:10.5px;text-transform:uppercase;letter-spacing:.07em;color:#667085}
+.im-col ul{margin:0;padding:0;list-style:none;display:grid;gap:5px}.im-col li{font-size:12.5px;border:1px solid #E3E8EE;border-radius:8px;padding:5px 8px;background:#FAFBFD}
+.im-mid{border:1px solid #0C2340;border-radius:10px;padding:11px 12px;background:#fff}
+.im-res{margin-top:10px;border-radius:10px;padding:10px 12px;font-size:12.5px;border:1px solid}
+.im-res.ok{background:#F4FBF7;border-color:#B7E4CB}.im-res.bad{background:#FFF8F9;border-color:#F2A4B1}
+.im-res .df,.rp .df{font-family:ui-monospace,Menlo,monospace;font-size:12px;border-radius:8px;background:#101828;color:#E4E7EC;padding:8px 10px;margin:8px 0}
+.im-res .df .m{color:#FDA29B}.im-res .df .a{color:#6CE9A6}
+.vr-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:14px;align-items:start}
+.vr-list{position:relative;padding-left:18px}
+.vr-list::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:2px;background:#E3E8EE}
+.vr-item{position:relative;display:block;width:100%;text-align:left;border:1px solid #E3E8EE;border-radius:10px;background:#fff;padding:9px 11px;margin-bottom:8px;cursor:pointer;font:inherit;transition:border-color .2s,box-shadow .2s}
+.vr-item::before{content:"";position:absolute;left:-17px;top:14px;width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid #98A2B3}
+.vr-item.live::before{background:#1E9E63;border-color:#1E9E63}
+.vr-item.on{border-color:#0C2340;box-shadow:0 0 0 2px rgba(12,35,64,.12)}
+.vr-item b{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:13px}.vr-item small{display:block;font-size:11.5px;color:#667085;margin-top:2px}
+.vr-det{border:1px solid #E3E8EE;border-radius:12px;background:#fff;padding:12px 14px}
+.vr-det dl{display:grid;grid-template-columns:100px 1fr;gap:4px 10px;margin:8px 0;font-size:12.5px}.vr-det dt{color:#667085;font-weight:700}.vr-det dd{margin:0}
+.vr-diff{font-family:ui-monospace,Menlo,monospace;font-size:12px;background:#101828;color:#E4E7EC;border-radius:8px;padding:8px 10px;margin:8px 0 10px;white-space:pre-wrap}
+.vr-diff .m{color:#FDA29B}.vr-diff .a{color:#6CE9A6}
+.vr-conf{border:1px solid #F2C27A;background:#FFF9EE;border-radius:10px;padding:10px 12px;font-size:12.5px}.vr-conf ul{margin:6px 0 8px 16px;padding:0}
+.bk-row{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #EEF1F4;flex-wrap:wrap}.bk-row:first-child{border-top:0;padding-top:0}
+.bk-row b{min-width:96px;font-size:13px}.bk-row .s{flex:1;font-size:12.5px;color:#344054;min-width:240px}
+.bk-row select{height:30px;border:1px solid #D0D7E0;border-radius:8px;background:#fff;font-size:12.5px;margin:0 4px;padding:0 6px}
+.bk-flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:10px}
+.bk-flow div{border:1px solid #E3E8EE;border-radius:10px;padding:8px 10px;font-size:12px;background:#fff;color:#344054}
+.bk-flow b{display:block;color:#0C2340;font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:2px}
+tr.off td{opacity:.5}
+/* extend: packs */
+.pk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin-bottom:18px}
+.pk{border:1px solid #E3E8EE;border-radius:12px;background:#fff;padding:12px;display:flex;flex-direction:column;gap:7px}
+.pk h6{margin:0;font-size:13.5px;color:#0C2340}.pk p{margin:0;font-size:12.5px;color:#475467}
+.pk-mix{display:flex;height:8px;border-radius:99px;overflow:hidden;background:#E7ECF2}
+.pk-mix i{display:block}.pk-mix i.f{background:#1E9E63}.pk-mix i.a{background:#E39A1B}.pk-mix i.o{background:#7A4BD6}
+.pk-lg{font-size:11px;color:#667085}
+.pk-inc{display:flex;flex-wrap:wrap;gap:4px}.pk-inc span{font-size:11px;background:#F2F4F7;border-radius:999px;padding:2px 8px;color:#344054;font-weight:600}
+@media(max-width:1000px){.rt-grid,.gv-grid,.vr-grid,.im{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.sm-line{animation:none;stroke-dashoffset:0}.st-strip .dot{animation:none}.ex-trend i,.sm-bar .cap{transition:none}}
 
 .disc::before{content:"i";display:inline-grid;place-items:center;width:14px;height:14px;margin-right:8px;border-radius:50%;border:1px solid currentColor;font:italic 700 10px/1 Georgia,serif;vertical-align:1px;opacity:.7}
 .disc{background:var(--surface2);border-bottom:1px solid var(--line);color:var(--faint);font-size:12px;line-height:1.4;text-align:center;padding:5px 14px}
@@ -7624,7 +7768,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     { id: "sec",      grp: "Governance & Evals",   ic: "🛡", lbl: "Approvals & AI Rules",     role: "sec",  cap: "Two-person approvals for certificates, mapping fixes and onboarding, plus blocked MCP writes." },
     { id: "evals",    grp: "Governance & Evals",   ic: "✓",  lbl: "Safety Checks",           role: "sec",  cap: "Tests on a safe copy of production: 0 contract breaks, 0 duplicates, 0 personal-data leaks." },
     { id: "reports",  grp: "Intelligence & Build", ic: "▥",  lbl: "Executive Reports",       role: "lead", cap: "Three leadership analyses: €840K of costed fixes, latency bottlenecks, and live AI spend." },
-    { id: "studio",   grp: "Intelligence & Build", ic: "✦",  lbl: "Studio",                 role: "lead", cap: "Build integrations, skills, agents and workflows. Test them on a safe copy, then publish under policy." }
+    { id: "studio",   grp: "Intelligence & Build", ic: "✦",  lbl: "Studio",                 role: "lead", cap: "Build, run and govern integrations, skills, agents and workflows. AI drafts, fixed flows carry the volume, and every agent stays inside written limits." }
   ];
 
   const S = {
@@ -7646,12 +7790,40 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     trendMode: "all",
     finopsCacheTtl: 60,
     finopsRateCap: 120,
-    studioTab: "integrations", studioPolicyTab: "mcp", policyVer: "4.2", rp: { stage:0, n:0, sel:1 },
-    st: { tier:{}, vol:1000000, paused:false, stage:{}, text:{}, opt:{}, items:{
-      integrations:[["SAP S/4HANA RFC","Live","Orders and invoices to and from SAP."],["B2Bi AS2 gateway","Live","Partner EDI over AS2 with certificate checks."],["Kafka + OpenTelemetry","Live","Event streams with one trace per message."],["SFTP partner drop","Draft","Nightly file exchange, not yet tested."]],
-      skills:[["Validate IBAN","Live","Checks bank account numbers before a payment."],["Summarize failed transfers","Live","Turns error logs into a short, readable brief."],["Mask personal data","Live","Hides names and bank details before any AI call."]],
-      agents:[["Schema & Mapping","Act with approval","Drafts and compares EDI, JSON and SAP mappings."],["Partner Onboarding","Act with approval","Builds the full set of partner connections."],["Exception Triage","Suggest only","Finds the cause across four systems."],["Drift & Cert Watch","Suggest only","Flags format changes and expiring certificates."],["AI Policy Guard","Fixed rules","Enforces tool allowlists and data masking."],["Replay & Recovery","Act with approval","Resends failed batches after sign-off."],["Multi-Pattern Orchestrator","Fixed rules","Runs APIs, Kafka, files and EDI at volume."],["SLA & FinOps","Suggest only","Models rate caps and AI token budgets."]],
-      workflows:[["Failed transfer to replay","Live","Triage, propose fix, test, approve, replay."],["Certificate expiring","Live","Warn, prepare renewal, approve, rotate."],["Nightly drift check","Draft","Compare formats at 02:00, queue fixes by 08:00."]]
+    studioTab: "integrations", studioPolicyTab: "mcp", policyVer: "4.2",
+    rp: { stage:0, n:0, sel:1 },
+    sim: { vol:1000000, peak:10, ran:false },
+    route: { order:["r1","r2","r3","r4","r5"], extra:[], off:{}, test:{ partner:"Acme GmbH", doc:"Invoice (810)", size:"Under €10K" }, draft:null, approved:false },
+    exc: { promoted:{} },
+    reg: { filter:"All", sel:"api", tested:{}, pinned:{}, reviewed:{} },
+    ver: { sel:13, rolled:null, confirm:false },
+    appr: { refund:"€50", replay:"5,000", t:{ action:"Change supplier bank details", by:"An agent", size:"Small" } },
+    ident: { revoked:{} },
+    brk: { err:"2%", spend:"150%", rate:"50", loop:"10", tripped:false, last:"" },
+    pauseAll: false,
+    st: { tier:{}, vol:1000000, paused:false, compiled:{}, prevTier:{}, release:{}, stage:{}, text:{}, opt:{}, items:{
+      integrations:[
+        { n:"SAP S/4HANA RFC", st:"Live", d:"Orders and invoices to and from SAP.", tier:"Fixed", owner:"ERP team", rev:"3 Dec" },
+        { n:"B2Bi AS2 gateway", st:"Live", d:"Partner EDI over AS2 with certificate checks.", tier:"Fixed", owner:"B2B team", rev:"28 Nov" },
+        { n:"Kafka + OpenTelemetry", st:"Live", d:"Event streams with one trace per message.", tier:"Fixed", owner:"Platform team", rev:"19 Nov" },
+        { n:"SFTP partner drop", st:"Draft", d:"Nightly file exchange, not yet tested.", tier:"Fixed", owner:"Integration ops", rev:"Today" }],
+      skills:[
+        { n:"Validate IBAN", st:"Live", d:"Checks bank account numbers before a payment.", tier:"Fixed", owner:"Finance ops", rev:"10 Dec" },
+        { n:"Summarize failed transfers", st:"Live", d:"Turns error logs into a short, readable brief.", tier:"Assisted", owner:"Integration ops", rev:"2 Dec" },
+        { n:"Mask personal data", st:"Live", d:"Hides names and bank details before any AI call.", tier:"Fixed", owner:"Security", rev:"8 Dec" }],
+      agents:[
+        { n:"Schema & Mapping", st:"Live", ag:"Act with approval", d:"Drafts and compares EDI, JSON and SAP mappings.", tier:"Assisted", owner:"B2B team", rev:"9 Dec" },
+        { n:"Partner Onboarding", st:"Live", ag:"Act with approval", d:"Builds the full set of partner connections.", tier:"Open", owner:"Onboarding team", rev:"5 Dec" },
+        { n:"Exception Triage", st:"Live", ag:"Suggest only", d:"Finds the cause across four systems.", tier:"Open", owner:"Integration ops", rev:"9 Dec" },
+        { n:"Drift & Cert Watch", st:"Live", ag:"Suggest only", d:"Flags format changes and expiring certificates.", tier:"Assisted", owner:"Integration ops", rev:"8 Dec" },
+        { n:"AI Policy Guard", st:"Live", ag:"Fixed rules", d:"Enforces tool allowlists and data masking.", tier:"Fixed", owner:"Security", rev:"11 Dec" },
+        { n:"Replay & Recovery", st:"Live", ag:"Act with approval", d:"Resends failed batches after sign-off.", tier:"Assisted", owner:"Integration ops", rev:"30 Nov" },
+        { n:"Multi-Pattern Orchestrator", st:"Live", ag:"Fixed rules", d:"Runs APIs, Kafka, files and EDI at volume.", tier:"Fixed", owner:"Platform team", rev:"2 Dec" },
+        { n:"SLA & FinOps", st:"Live", ag:"Suggest only", d:"Models rate caps and AI token budgets.", tier:"Assisted", owner:"FinOps", rev:"1 Dec" }],
+      workflows:[
+        { n:"Failed transfer to replay", st:"Live", d:"Triage, propose fix, test, approve, replay.", tier:"Assisted", owner:"Integration ops", rev:"2 Dec" },
+        { n:"Certificate expiring", st:"Live", d:"Warn, prepare renewal, approve, rotate.", tier:"Fixed", owner:"B2B team", rev:"8 Nov" },
+        { n:"Nightly drift check", st:"Draft", d:"Compare formats at 02:00, queue fixes by 08:00.", tier:"Fixed", owner:"Integration ops", rev:"Today" }]
     } },
     chatOpen: false,
     chatMsgs: [{ who: "a", text: "Ask me about FLOW-8842, the €840K savings plan, SAP RFC latency, or MCP policies." }],
@@ -8328,131 +8500,495 @@ mirror_assert:
     </div>`;
   }
 
+  // =====================================================================
+  // Studio: build, run and govern
+  // =====================================================================
   const ST_CFG = {
     integrations: { one:"integration", ph:"Describe the connection, e.g. Send approved purchase orders from SAP to a partner over SFTP.", chips:["SAP orders to a partner over SFTP","REST API to gRPC bridge","Kafka events to a data lake"],
       opts:[["Connects to",["SAP S/4HANA","REST API","Kafka","SFTP / MFT","B2Bi (EDI)"]],["Security",["OAuth 2.0","mutual TLS","Key from vault"]]],
-      parts:o=>[["Connects to",o[0]],["Security",o[1]],["Field mapping","14 fields mapped automatically"],["Tests included","Generated from the API contract · 24 tests"],["If it fails","Retry 3 times, then queue for review"]] },
+      steps:["Receive","Check format","Map fields","Send","Retry"],
+      parts:o=>[["Connects to",o[0],"set"],["Security",o[1],"set"],["Field mapping","14 fields mapped automatically","ai"],["Tests included","Generated from the API contract · 24 tests","ai"],["If it fails","Retry 3 times, then queue for review","fx"]] },
     skills: { one:"skill", ph:"Describe what the skill should do, e.g. Check that a vendor's VAT number is valid before an order is released.", chips:["Validate a VAT number","Summarize a failed batch","Look up a partner's certificate expiry"],
       opts:[["Build from",["A description in words","An OpenAPI spec","An existing script","An MCP server"]],["Allowed to change data?",["Read-only","Writes need approval"]]],
-      parts:o=>[["Built from",o[0]],["Access",o[1]],["Inputs and outputs","Detected from your description"],["Guardrails","Personal data masked before any AI call"]] },
+      steps:["Read the input","Check the rule","Return the result"],
+      parts:o=>[["Built from",o[0],"set"],["Access",o[1],"set"],["Inputs and outputs","Detected from your description","ai"],["Guardrails","Personal data masked before any AI call","fx"],["Cannot",o[1]==="Read-only"?"Change data, call other tools or keep what it reads":"Write without a named approver, call other tools or keep what it reads","fx"]] },
     agents: { one:"agent", ph:"Describe the agent's job, e.g. Watch partner invoices and propose a fix when the format changes.", chips:["Invoice exception agent","Partner onboarding assistant","Cost watcher for AI usage"],
       opts:[["Autonomy",["Suggest only","Act with approval","Act within set limits"]],["Tools it may use",["Read-only tools","Read and replay tools"]]],
-      parts:o=>[["Autonomy",o[0]],["Tools",o[1]],["Spend cap","$200 per month"],["Escalates to","The engineer on duty"]] },
+      steps:["Read the case","Find the cause","Draft a fix","Test the fix","Ask an approver"],
+      parts:o=>[["Autonomy",o[0],"set"],["Tools",o[1],"set"],["Spend cap","$200 per month","fx"],["Escalates to","The engineer on duty","fx"]] },
     workflows: { one:"workflow", ph:"Describe the process, e.g. When a transfer fails, find the cause, propose a fix, and ask an engineer to approve.", chips:["Failed transfer to replay","Partner onboarding approval","Nightly format check"],
       opts:[["Starts when",["A transfer fails","A file arrives","A certificate nears expiry","Every night at 02:00"]],["Final step",["Ask a person to approve","Run automatically"]]],
-      parts:o=>[["Starts when",o[0]],["Steps","Check, agent proposes, test on safe copy"],["Final step",o[1]],["Records","Every step written to the audit log"]] }
+      steps:["Trigger","Check","Propose a fix","Test on safe copy","Approve"],
+      parts:o=>[["Starts when",o[0],"set"],["Steps","Check, agent proposes, test on safe copy","ai"],["Final step",o[1],"set"],["Records","Every step written to the audit log","fx"]] }
   };
-  const ST_NAV = [["h","Build"],["integrations","⇄","Integrations"],["skills","✦","Skills"],["agents","◎","Agents"],["workflows","⇢","Workflows"],["h","Run"],["runs","◉","Live runs"],["h","Manage"],["market","▦","Marketplace"],["guard","🛡","Guardrails"]];
+  const ST_NAV = [["h","Build"],["integrations","⇄","Integrations"],["skills","✦","Skills"],["agents","◎","Agents"],["workflows","⇢","Workflows"],
+    ["h","Run"],["runs","◉","Live runs"],["routes","⇉","Routing rules"],["exc","⚠","Exception lane"],["sim","◷","Volume simulator"],
+    ["h","Govern"],["registry","▤","Registry & impact"],["guard","🛡","Guardrails"],["versions","⟲","Versions"],
+    ["h","Extend"],["market","▦","Packs & marketplace"]];
 
-
+  // ---------- small helpers ----------
   const TIERS = [["Fixed","Compiled flow. No model at run time."],["Assisted","Fixed path. A model handles one bounded step."],["Open","Agent picks tools inside its contract."]];
   const TIER_DEF = { integrations:"Fixed", skills:"Fixed", agents:"Open", workflows:"Fixed" };
   const tierOf = (tab) => S.st.tier[tab] || TIER_DEF[tab];
   const fmtN = n => n >= 1e6 ? (n/1e6)+"M" : (n/1e3)+"K";
+  const fmtK = n => n >= 1e6 ? (n/1e6).toFixed(1)+"M" : n >= 1e3 ? Math.round(n/1e3)+"K" : String(Math.round(n));
+  const fmtR = n => n < 10 ? n.toFixed(1) : fmtK(n);
+  const fmtWait = m => m < 90 ? Math.max(1, Math.round(m))+" min" : m < 2880 ? (m/60).toFixed(1)+" hours" : (m/1440).toFixed(1)+" days";
   const eur = n => n < 1 ? "€0" : "€" + Math.round(n).toLocaleString("en-US");
+  const num = n => n.toLocaleString("en-US");
+  const me = () => ROLE_SEL.selectedOptions[0].textContent.split(" · ")[0];
+  const hashN = s => { let h = 7; for (const ch of String(s)) h = (Math.imul(h, 31) + ch.charCodeAt(0)) | 0; return Math.abs(h); };
+  const selOpts = (list, cur) => list.map(v => `<option ${v===cur?"selected":""}>${v}</option>`).join("");
+  const okPct = s => (99.2 + (hashN(s) % 8) / 10).toFixed(1) + "%";
+  function spark(seed, col) {
+    let h = hashN(seed) || 1; const pts = [];
+    for (let i = 0; i < 12; i++) { h = (Math.imul(h, 1103515245) + 12345) & 0x7fffffff; pts.push((h % 100) / 100); }
+    const w = 56, hh = 16;
+    const d = pts.map((v, i) => (i * (w / 11)).toFixed(1) + "," + (hh - 2 - (0.4 + 0.5 * v) * (hh - 4)).toFixed(1)).join(" ");
+    return `<svg class="spk" viewBox="0 0 ${w} ${hh}" width="${w}" height="${hh}" aria-hidden="true"><polyline points="${d}" fill="none" stroke="${col || "#1E9E63"}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+  }
+  const stOpts = tab => { const c = ST_CFG[tab], st = S.st; return c.opts.map((x,i)=> (st.opt[tab+i] && x[1].includes(st.opt[tab+i])) ? st.opt[tab+i] : x[1][0]); };
+  const stName = tab => { const t = (S.st.text[tab]||"").trim(); return t ? t.replace(/[.]+$/,"").split(/\s+/).slice(0,6).join(" ") : "New " + ST_CFG[tab].one; };
+
+  // ---------- shared numbers (live runs, exception lane, routing and registry all read these) ----------
+  function excCounts() {
+    const rp = S.rp;
+    return { ex1: rp.stage === 3 ? 0 : 1820 - (rp.stage === 2 ? rp.n : 0), ex2: S.route.approved ? 0 : 96, ex3: 214, ex4: 5 };
+  }
+  const liveVer = () => S.ver.rolled ? S.ver.rolled.as : (S.rp.stage >= 3 ? 14 : 13);
+
+  // ---------- builder: cost meter, contract, compile, release gate ----------
   function stMeter(tab) {
     const t = tierOf(tab), v = S.st.vol;
-    const M = { Fixed:{share:0,lat:"4 ms",per:0,w:2}, Assisted:{share:2,lat:"4 ms · 180 ms with a model",per:38,w:22}, Open:{share:100,lat:"6 to 20 seconds",per:1800,w:100} }[t];
-    const day = v/1e6*M.per;
+    const M = { Fixed:{share:0,lat:"4 ms",per:0,w:2}, Assisted:{share:2,lat:"4 ms · 190 ms with a model",per:38,w:22}, Open:{share:100,lat:"6 to 20 seconds",per:1800,w:100} }[t];
+    const day = v/1e6*M.per, per1k = M.per/1000;
     const warn = t==="Open" && v>=1e6 ? `<p class="st-warn">At ${fmtN(v)} a day, an agent choosing every path is slow and costly. Let it draft the flow once, then compile it to Fixed or Assisted.</p>` : t==="Assisted" && v>=1e7 ? `<p class="st-warn">Keep the model step behind a confidence threshold so most messages stay on the fast path.</p>` : "";
     return `<div class="st-meter"><h5><span>Run cost and speed <span class="tier t-${t}">${t}</span></span><span class="st-vol">${[1e4,1e6,1e7].map(x=>`<button type="button" class="${v===x?"on":""}" data-act="st-vol" data-v="${x}">${fmtN(x)}/day</button>`).join("")}</span></h5>
       <div class="st-mrow"><span>Messages that call a model</span><div class="st-bar"><i style="width:${M.share}%"></i></div><b>${M.share===0?"0":M.share===100?"All":"~"+M.share+"%"}</b></div>
       <div class="st-mrow"><span>Typical speed (p95)</span><div class="st-bar"><i style="width:${M.w}%"></i></div><b>${M.lat}</b></div>
+      <div class="st-mrow"><span>Cost per 1,000 messages</span><div class="st-bar"><i style="width:${Math.min(100,per1k/1.8*100)}%"></i></div><b>${per1k===0?"€0":"€"+per1k.toFixed(2)}</b></div>
       <div class="st-mrow"><span>Model cost per day</span><div class="st-bar"><i style="width:${Math.min(100,Math.max(2,day/180))}%"></i></div><b>${eur(day)}</b></div>${warn}
-      <small style="display:block;margin-top:6px;color:#98A2B3;font-size:11px">Illustrative figures.</small></div>`;
+      <small class="st-fine">Illustrative figures. <button type="button" class="lnk" data-act="sttab" data-v="sim">Test this at volume →</button></small></div>`;
   }
   function stContract(o) {
-    const tools = o[1]==="Read and replay tools" ? "Get transfer status · Read partner profile · Search audit log · Replay a failed message" : "Get transfer status · Read partner profile · Search audit log";
+    const replay = o[1]==="Read and replay tools";
+    const tools = replay ? "Get transfer status · Read partner profile · Search audit log · Replay a failed message" : "Get transfer status · Read partner profile · Search audit log";
     const appr = o[0]==="Suggest only" ? "Every action is a suggestion a person applies" : o[0]==="Act with approval" ? "Changes wait for a named approver" : "Acts alone only inside the limits below";
+    const blast = [["B2Bi","read","r"],["Audit log","write","w"],["SAP", replay?"replay, up to 50 records":"read","r"]];
     return `<div class="st-contract"><h5><span>Agent contract <span class="tier t-Open">Open</span></span><button type="button" class="axp-btn sm" data-act="st-pause">${S.st.paused?"▶ Resume agent":"⏸ Pause agent"}</button></h5>
       ${S.st.paused?`<p class="st-warn" style="margin:0 0 8px">Paused. This agent cannot call any tool until resumed.</p>`:""}
       <dl><dt>Can use</dt><dd>${tools}</dd><dt>Can read</dt><dd>Message details with personal data masked</dd><dt class="no">Cannot</dt><dd>Change bank details · Delete data · Call any tool outside this list</dd>
-      <dt>Limits</dt><dd>$200 a month · 10 steps a run · 60 second timeout</dd><dt>Approval</dt><dd>${appr}</dd><dt>If it goes wrong</dt><dd>At most 50 records and 3 systems touched per run</dd><dt>Identity</dt><dd>Its own short-lived credential, renewed every 15 minutes</dd></dl></div>`;
+      <dt>Limits</dt><dd>$200 a month · 10 steps a run · 60 second timeout</dd><dt>Approval</dt><dd>${appr}</dd>
+      <dt>Blast radius</dt><dd>${blast.map(b=>`<span class="bl ${b[2]}">${b[0]} · ${b[1]}</span>`).join("")}<br><small>If it goes wrong: at most 50 records, 3 systems, per run.</small></dd>
+      <dt>Identity</dt><dd>Its own short-lived credential, renewed every 15 minutes, acting for the person who started the run</dd></dl></div>`;
   }
-  function stRuns() {
-    const rp = S.rp, failed = rp.stage===3 ? 0 : 1820 - (rp.stage===2 ? rp.n : 0);
-    const steps = [
-      ["Receive","Fixed",1240000,"3 ms",0,"Files and API calls arrive over AS2, SFTP and REST. Each gets one trace ID."],
-      ["Validate format","Fixed",1240000,"5 ms",failed,"Checked against the partner's contract. "+(rp.stage===3?"The invoice format fix is now live.":"1,820 invoices fail because a partner renamed a field.")],
-      ["Route by rules","Fixed",1238180+(rp.stage===3?1820:0),"2 ms",0,"A rules table decides the destination. No model involved, so it holds up at any volume."],
-      ["Map unusual fields","Assisted",26400,"190 ms",0,"Only messages with unknown fields (2.1%) go to a model, and only above a confidence threshold. Everything else skips this step."],
-      ["Send to SAP","Fixed",1238180+(rp.stage===3?1820:0),"11 ms",0,"Delivered with a retry policy and an idempotency key, so a replay never creates a duplicate."]
-    ];
-    const sel = steps[rp.sel] || steps[1];
-    const flow = steps.map((x,i)=>`<button type="button" class="rn-step ${rp.sel===i?"on":""} ${x[4]?"bad":""}" data-act="rn-sel" data-i="${i}"><span class="tier t-${x[1]}">${x[1]}</span><b>${x[0]}</b><span class="n">${x[2].toLocaleString("en-US")}</span><small>p95 ${x[3]}</small>${x[4]?`<span class="f">${x[4].toLocaleString("en-US")} failed</span>`:`<span class="f ok">0 failed</span>`}</button>${i<steps.length-1?'<span class="rn-arrow" aria-hidden="true"></span>':""}`).join("");
-    const kp = [["Messages today","1.24M"],["Speed (p95)","38 ms"],["Messages that called a model","2.1%"],["Failed, waiting for a fix",failed.toLocaleString("en-US")]];
-    const pct = Math.round((rp.stage===3?1820:rp.n)/1820*100);
-    const panel = rp.stage===0 ? `<div class="rp"><h5>1,820 invoices failed at “Validate format”</h5><p>Same cause for all of them: a partner changed the invoice format overnight. They are held safely in the exception lane, and an agent has drafted a fix.</p><div class="df"><span class="m">- Tax</span><br><span class="a">+ VAT</span>  <span style="opacity:.6">(invoice format v3)</span></div><div class="st-act"><button class="axp-btn pri" data-act="rp-patch">Review the fix</button></div></div>`
-      : rp.stage===1 ? `<div class="rp"><h5>Fix ready · tested on 50 of the failed invoices</h5><p><b style="color:#146C43">✓ 50 of 50 passed</b> on a read-only copy. Only the 1,820 failed messages will be replayed. The 1.24M that succeeded stay untouched.</p><div class="df"><span class="m">- Tax</span><br><span class="a">+ VAT</span></div><div class="st-act"><button class="axp-btn pri" data-act="rp-run">Replay 1,820 messages</button><button class="axp-btn" data-act="rp-reset">Cancel</button></div></div>`
-      : rp.stage===2 ? `<div class="rp"><h5>Replaying…</h5><div class="rp-prog"><i style="width:${pct}%"></i></div><p>${rp.n.toLocaleString("en-US")} of 1,820 replayed</p></div>`
-      : `<div class="rp done"><h5>✓ 1,820 of 1,820 replayed</h5><p>0 duplicates (idempotency keys) · 0 still failing · written to the audit log with the approver and the version change.</p><div class="st-act"><button class="axp-btn" data-act="rp-reset">Reset demo</button></div></div>`;
-    return `<div class="axp-ch"><b>Partner orders to SAP</b><small>Live run view · one flow, step by step</small></div>
-      <div class="rn-kpis">${kp.map(k=>`<div><small>${k[0]}</small><b>${k[1]}</b></div>`).join("")}</div>
-      <div class="rn-flow">${flow}</div>
-      <div class="rn-detail"><b>${sel[0]}</b> <span class="tier t-${sel[1]}">${sel[1]}</span><p>${sel[5]}</p></div>
-      ${panel}
-      <small style="display:block;margin-top:8px;color:#98A2B3;font-size:11px">Illustrative figures.</small>`;
+  function stCompile(tab) {
+    const c = ST_CFG[tab], t = tierOf(tab);
+    const chain = c.steps.map(s => `<span>${s}</span>`).join("<i>→</i>");
+    if (S.st.compiled[tab]) return `<div class="st-comp done"><h5>✓ Compiled to a fixed flow</h5><p>${c.steps.length} steps frozen as version 1, with 24 tests generated. Future runs use no model. Anything the flow does not recognise still goes to the exception lane.</p><div class="st-chain">${chain}</div><button type="button" class="axp-btn sm" data-act="st-uncompile">Undo compile</button></div>`;
+    if (t === "Fixed") return "";
+    return `<div class="st-comp"><h5>Compile to a fixed flow</h5><p>The AI chose these steps once. Freeze them as a reviewed, versioned flow so future runs need no model.</p><div class="st-chain">${chain}</div>
+      <div class="st-cmp2"><span>Now · ${t}<b>${t==="Open"?"6 to 20 s · €1.80 per 1,000":"4 ms, 190 ms with a model · €0.04 per 1,000"}</b></span><span>Compiled · Fixed<b>4 ms · €0 per 1,000</b></span></div>
+      <button type="button" class="axp-btn sm pri" data-act="st-compile">Compile to Fixed</button></div>`;
+  }
+  function stHint(tab) {
+    const t = tierOf(tab);
+    if (S.st.compiled[tab]) return "";
+    if (tab === "agents" && t === "Open") return "Use an open agent to investigate and handle exceptions. Do not use it to route every message.";
+    if (tab !== "agents" && t !== "Fixed") return "Lookups, conversions and routing do not need a model. A Fixed flow is faster and costs nothing per message.";
+    if (t === "Fixed") return "Same answer every time and no model cost. A good default for high volume.";
+    return "";
+  }
+  function stEvidence(tab, o) {
+    const t = tierOf(tab);
+    const need = tab === "agents" ? o[0] : "Act with approval";
+    const needPct = need === "Act within set limits" ? 98 : need === "Act with approval" ? 95 : 90;
+    const rows = [["Contract and mapping tests","24 of 24","100%",true],["Replay on real traffic","10,000 of 10,000","100%",true]];
+    if (t !== "Fixed") rows.push(["Model-step test set","196 of 200 (98%)","98%",true],["Prompt-injection cases","40 of 40","100%",true],["Personal-data leak cases","0 leaks in 60","0 leaks",true]);
+    if (t === "Open") rows.push(["Task success, agent test set","192 of 200 (96%)",needPct+"%",96 >= needPct]);
+    return { rows, ok: rows.every(r => r[3]), p95: t==="Fixed" ? "4 ms" : t==="Assisted" ? "5 ms (p99 190 ms)" : "14 s", need, needPct };
+  }
+  const REL = [["Shadow","Shadow","Runs beside the live flow and changes nothing. You compare its answers first."],["Canary","Canary","Handles 5% of traffic. Roll back in one click."],["Live","Live","Handles all traffic."]];
+  const relOf = tab => S.st.release[tab] || (tierOf(tab)==="Fixed" ? "Live" : tierOf(tab)==="Assisted" ? "Canary" : "Shadow");
+  function stGate(tab, o) {
+    const e = stEvidence(tab, o), rel = relOf(tab);
+    return `<div class="st-ev"><h5><span>Release gate</span><span class="axp-chip ${e.ok?"g":"r"}">${e.ok?"Passed":"Blocked"}</span></h5>
+      <table><thead><tr><th>Check</th><th>Result</th><th>Needs</th><th></th></tr></thead><tbody>${e.rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td><span class="axp-chip ${r[3]?"g":"r"}">${r[3]?"✓":"✕"}</span></td></tr>`).join("")}</tbody></table>
+      <p class="evn">Ran on 10,000 real messages (read-only copy) · p95 ${e.p95} · 0 duplicates · 0 personal-data leaks.</p>
+      ${e.ok ? "" : `<p class="st-warn">More autonomy needs more evidence. “${e.need}” needs ${e.needPct}% task success and this agent reached 96%. Choose “Act with approval”, or add test cases.</p>`}
+      <label class="st-rel">Release as<select data-act="st-rel">${REL.map(r=>`<option value="${r[0]}" ${rel===r[0]?"selected":""}>${r[1]}</option>`).join("")}</select></label><small class="st-rn">${REL.find(r=>r[0]===rel)[2]}</small></div>`;
   }
 
   function stBuilder(tab) {
-    const c = ST_CFG[tab], st = S.st, stage = st.stage[tab] || 0;
-    const o = c.opts.map((x,i)=> (st.opt[tab+i] && x[1].includes(st.opt[tab+i])) ? st.opt[tab+i] : x[1][0]);
-    const text = st.text[tab] || "";
-    const name = text.trim() ? text.trim().replace(/[.]+$/,"").split(/\s+/).slice(0,6).join(" ") : "New " + c.one;
+    const c = ST_CFG[tab], st = S.st, stage = st.stage[tab] || 0, o = stOpts(tab), text = st.text[tab] || "", name = esc(stName(tab));
     const steps = ["Describe","Draft","Test","Publish"].map((l,i)=>`<span class="${i<stage?"done":i===stage?"on":""}">${i+1} · ${l}</span>`).join("");
     const chain = tab==="workflows" ? `<div class="st-chain"><span>${o[0]}</span><i>→</i><span>Check</span><i>→</i><span>Agent proposes</span><i>→</i><span>Test on safe copy</span><i>→</i><span class="gate">${o[1]==="Run automatically"?"Run":"Person approves"}</span></div>` : "";
-    return `<div class="st-build">
-      <div class="axp-ch"><b>New ${c.one}</b><small>Describe it, review the draft, test, publish</small></div>
-      <div class="st-steps">${steps}</div>
-      <textarea class="st-ta" data-act="st-text" placeholder="${c.ph}">${text}</textarea>
+    const gate = stage >= 2 ? stEvidence(tab, o) : null;
+    const tag = { set:"You set", ai:"AI-drafted", fx:"Fixed rule" };
+    const hint = stHint(tab);
+    const draft = `<div class="st-draft"><h5>Draft: ${name} <span class="tier t-${tierOf(tab)}">${tierOf(tab)}</span></h5>${chain}<dl>${c.parts(o).map(p=>`<dt>${p[0]}</dt><dd>${p[1]}<em class="src ${p[2]}">${tag[p[2]]}</em></dd>`).join("")}</dl><p class="st-fine">Review the AI-drafted lines. Fixed rules never change by themselves.</p></div>`;
+    const left = `<div class="st-in">
+      <textarea class="st-ta" data-act="st-text" placeholder="${c.ph}" aria-label="Describe the ${c.one}">${esc(text)}</textarea>
       <div class="st-chips">${c.chips.map(x=>`<button type="button" data-act="st-chip" data-v="${x}">${x}</button>`).join("")}</div>
       <div class="st-opts">${c.opts.map((x,i)=>`<label>${x[0]}<select data-act="st-opt" data-k="${tab+i}">${x[1].map(v=>`<option ${v===o[i]?"selected":""}>${v}</option>`).join("")}</select></label>`).join("")}</div>
       <div class="st-dial"><b>How it runs</b><div class="st-seg" role="group" aria-label="How it runs">${TIERS.map(t=>`<button type="button" class="t-${t[0]} ${tierOf(tab)===t[0]?"on":""}" aria-pressed="${tierOf(tab)===t[0]}" data-act="st-tier" data-v="${t[0]}"><b>${t[0]}</b><small>${t[1]}</small></button>`).join("")}</div></div>
-      ${stage>=1 ? `<div class="st-draft"><h5>Draft: ${name} <span class="tier t-${tierOf(tab)}">${tierOf(tab)}</span></h5>${chain}<dl>${c.parts(o).map(p=>`<dt>${p[0]}</dt><dd>${p[1]}</dd>`).join("")}</dl>${stage>=2?`<p style="margin:10px 0 0;font-size:12.5px;color:#146C43"><b>✓ 24 of 24 checks passed</b> on a read-only copy of production traffic.</p>`:""}</div>${stMeter(tab)}${tab==="agents"?stContract(o):""}` : ""}
+      ${hint ? `<p class="st-hint">${hint}</p>` : ""}
       <div class="st-act">
         ${stage===0?`<button class="axp-btn pri" data-act="st-draft">Generate draft</button>`:""}
         ${stage===1?`<button class="axp-btn pri" data-act="st-test">Test on safe copy</button>`:""}
-        ${stage===2?`<button class="axp-btn pri" data-act="st-publish">Publish under policy</button>`:""}
+        ${stage===2?`<button class="axp-btn pri" data-act="st-publish" ${gate.ok?"":"disabled"}>Publish with guardrails</button>`:""}
         ${stage>0?`<button class="axp-btn" data-act="st-reset">Start over</button>`:""}
-      </div></div>`;
+      </div>
+      ${stage===2?`<p class="st-fine">Attaches policy v${S.policyVer}, approval rules, a spend cap and the audit log.</p>`:""}
+    </div>`;
+    const right = stage >= 1
+      ? `<div class="st-out">${draft}${stage>=2?stGate(tab,o):""}${stCompile(tab)}${stMeter(tab)}${tab==="agents"?stContract(o):""}</div>`
+      : `<div class="st-out st-empty"><b>Your draft appears here</b><p>Describe the job in your own words. The AI drafts it once. You review it, test it on a safe copy, then publish.</p><ul><li><span class="tier t-Fixed">Fixed</span> for high volume</li><li><span class="tier t-Assisted">Assisted</span> when one step needs judgment</li><li><span class="tier t-Open">Open</span> for exceptions and investigations</li></ul></div>`;
+    return `<div class="st-build">
+      <div class="axp-ch"><b>New ${c.one}</b><small>Describe it, review the draft, test, publish</small></div>
+      <div class="st-steps">${steps}</div>
+      <div class="st-bgrid">${left}${right}</div></div>`;
+  }
+  function stCard(tab, a, i) {
+    const chip = a.st==="Draft" ? "a" : a.st==="Live" ? "g" : (a.st==="Shadow"||a.st==="Canary") ? "b" : "v";
+    const stage = a.st==="Shadow" || a.st==="Canary";
+    return `<div class="axp-card st-item">
+      <div class="top"><b>${esc(a.n)}</b><span class="axp-chip ${chip}">${a.st}</span></div>
+      <p class="d">${esc(a.d)}</p>
+      <div class="meta"><span class="tier t-${a.tier}">${a.tier}</span>${a.ag?`<span class="axp-chip v">${a.ag}</span>`:""}${a.st==="Live"?`<span class="hl">${spark(a.n)}${okPct(a.n)} ok</span>`:""}</div>
+      <small class="own">Owner ${esc(a.owner)} · Reviewed ${a.rev}</small>
+      ${tab==="agents" && a.tier!=="Fixed" ? `<span class="ctn">Contained: 3 tools · $200 a month · 10 steps${S.pauseAll?" · paused":""}</span>` : ""}
+      ${a.rel ? `<p class="rel">${a.rel}</p>` : ""}
+      ${stage ? `<div class="st-act"><button type="button" class="axp-btn sm pri" data-act="st-promote" data-t="${tab}" data-i="${i}">Promote to Live</button></div>` : ""}
+    </div>`;
+  }
+  function stStrip() {
+    const ag = S.st.items.agents, ai = ag.filter(a => a.st === "Live" && a.tier !== "Fixed").length, fx = ag.filter(a => a.st === "Live" && a.tier === "Fixed").length, p = S.pauseAll;
+    return `<div class="st-strip ${p?"off":""}" role="status"><span class="dot"></span><div><b>${ai} AI agents ${p?"paused":"running"}</b><small>${fx} fixed-rule agents ${p?"still running":"running"} · Fixed flows run either way${S.brk.tripped?" · "+S.brk.tripped:""}</small></div><button type="button" class="axp-btn sm ${p?"ok":"red"}" data-act="st-pauseall">${p?"▶ Resume AI agents":"⏸ Pause all AI agents"}</button></div>`;
   }
 
-  function renderStudio() {
-    const tab = S.studioTab;
+  // ---------- Run: live runs and failure replay ----------
+  function stRuns() {
+    const rp = S.rp, e = excCounts();
+    const routeIn = 1240000 - e.ex1, sendIn = routeIn - e.ex2;
+    const steps = [
+      ["Receive","Fixed",1240000,"3 ms",0,"","Files and API calls arrive over AS2, SFTP and REST. Each gets one trace ID that follows it everywhere."],
+      ["Validate format","Fixed",1240000,"5 ms",e.ex1,"failed","Checked against the partner's contract. "+(rp.stage===3?"The invoice format fix is now live (version 14).":"1,820 invoices fail because a partner renamed a field.")],
+      ["Route by rules","Fixed",routeIn,"2 ms",e.ex2,"no rule","A rules table decides the destination. No model involved, so it holds up at any volume. "+(S.route.approved?"A newly approved rule re-routed 96 messages.":"96 messages matched no rule and wait in the exception lane.")],
+      ["Map unusual fields","Assisted",26400,"190 ms",0,"","Only messages with unknown fields (2.1%) go to a model, and only above a confidence threshold. Everything else skips this step."],
+      ["Send to SAP","Fixed",sendIn,"11 ms",e.ex4,"held","Delivered with a retry policy and an idempotency key, so a replay never creates a duplicate. 214 were retried after an automatic certificate renewal. 5 look like duplicate payments and wait for Finance ops."]
+    ];
+    const sel = steps[rp.sel] || steps[1];
+    const flow = steps.map((x,i)=>`<button type="button" class="rn-step ${rp.sel===i?"on":""} ${x[4]?"bad":""}" data-act="rn-sel" data-i="${i}"><span class="tier t-${x[1]}">${x[1]}</span><b>${x[0]}</b><span class="n">${num(x[2])}${i===3?' <small>model calls</small>':""}</span><small>p95 ${x[3]}</small>${x[4]?`<span class="f">${num(x[4])} ${x[5]}</span>`:`<span class="f ok">0 failed</span>`}</button>${i<steps.length-1?'<span class="rn-arrow" aria-hidden="true"></span>':""}`).join("");
+    const waiting = e.ex1 + e.ex2 + e.ex4;
+    const kp = [["Messages today","1.24M"],["Speed (p95)","38 ms"],["Messages that called a model","2.1%"],["In the exception lane",num(waiting)]];
+    const pct = Math.round((rp.stage===3?1820:rp.n)/1820*100);
+    const panel = rp.stage===0 ? `<div class="rp"><h5>1,820 invoices failed at “Validate format”</h5><p>Same cause for all of them: a partner changed the invoice format overnight. They are held safely in the exception lane, and an agent has drafted a fix.</p><div class="df"><span class="m">- Tax</span><br><span class="a">+ VAT</span>  <span style="opacity:.6">(invoice format v3)</span></div><div class="st-act"><button class="axp-btn pri" data-act="rp-patch">Review the fix</button></div></div>`
+      : rp.stage===1 ? `<div class="rp"><h5>Fix ready · tested on 50 of the failed invoices</h5><p><b style="color:#146C43">✓ 50 of 50 passed</b> on a read-only copy. Only the 1,820 failed messages will be replayed. The 1.24M that succeeded stay untouched.</p><div class="df"><span class="m">- Tax</span><br><span class="a">+ VAT</span></div><div class="st-act"><button class="axp-btn pri" data-act="rp-run">Replay 1,820 messages</button><button class="axp-btn" data-act="rp-reset">Cancel</button></div></div>`
+      : rp.stage===2 ? `<div class="rp"><h5>Replaying…</h5><div class="rp-prog"><i style="width:${pct}%"></i></div><p>${num(rp.n)} of 1,820 replayed</p></div>`
+      : `<div class="rp done"><h5>✓ 1,820 of 1,820 replayed</h5><p>0 duplicates (idempotency keys) · 0 still failing · written to the audit log with the approver. The fix is now version 14. <button type="button" class="lnk" data-act="sttab" data-v="versions">See versions or roll back →</button></p><div class="st-act"><button class="axp-btn" data-act="rp-reset">Reset demo</button></div></div>`;
+    return `<div class="axp-ch"><b>Partner orders to SAP</b><small>Live run view · one flow, step by step</small></div>
+      <div class="rn-kpis">${kp.map(k=>`<div><small>${k[0]}</small><b>${k[1]}</b></div>`).join("")}</div>
+      <div class="rn-flow">${flow}</div>
+      <div class="rn-detail"><b>${sel[0]}</b> <span class="tier t-${sel[1]}">${sel[1]}</span><p>${sel[6]}</p><div class="st-act"><button type="button" class="axp-btn sm" data-go="trace">Open the trace →</button><button type="button" class="axp-btn sm" data-act="sttab" data-v="exc">Exception lane →</button></div></div>
+      ${panel}
+      <small class="st-fine">Illustrative figures.</small>`;
+  }
+
+  // ---------- Run: routing rules ----------
+  const RT_BASE = [
+    { id:"r1", v:"Over €1M", k:1, m:"Known partner · value over €1M", dest:"Approval gate, then SAP", hits:37 },
+    { id:"r2", p:"Acme GmbH", d:"Invoice (810)", m:"Acme GmbH · Invoice (810)", dest:"SAP S/4HANA · invoice posting", hits:412008 },
+    { id:"r3", p:"Nordic Retail", d:"Purchase order (850)", m:"Nordic Retail · Purchase order (850)", dest:"SAP S/4HANA · sales orders", hits:288441 },
+    { id:"r4", d:"Shipping notice (856)", k:1, m:"Known partner · Shipping notice (856)", dest:"Warehouse system · SFTP drop", hits:201330 },
+    { id:"r5", k:1, m:"Any known partner · any other document", dest:"Default queue · standard handling", hits:336268 }
+  ];
+  const rtAll = () => { const all = RT_BASE.concat(S.route.extra); return S.route.order.map(id => all.find(r => r.id === id)).filter(Boolean); };
+  const rtMatch = (r, m) => (!r.p || r.p === m.partner) && (!r.d || r.d === m.doc) && (!r.v || r.v === m.size) && (!r.k || m.partner !== "Unknown partner");
+  const rtFind = () => rtAll().find(r => !S.route.off[r.id] && rtMatch(r, S.route.test)) || null;
+  function stRoutes() {
+    const R = S.route, rules = rtAll(), m = R.test, hit = rtFind(), e = excCounts();
+    const rows = rules.map((r,i) => { const off = !!R.off[r.id];
+      return `<tr class="${hit&&hit.id===r.id?"sel":""} ${off?"off":""}"><td class="n">${i+1}</td><td><b>${r.m}</b>${r.ai?` <span class="axp-chip v">AI-drafted, approved</span>`:""}</td><td>${r.dest}</td><td class="num">${num(r.hits)}</td>
+      <td class="act"><button type="button" class="axp-btn sm" data-act="rt-up" data-id="${r.id}" ${i===0?"disabled":""} aria-label="Move rule ${i+1} up">↑</button><button type="button" class="axp-btn sm" data-act="rt-down" data-id="${r.id}" ${i===rules.length-1?"disabled":""} aria-label="Move rule ${i+1} down">↓</button><label class="axp-sw"><input type="checkbox" data-act="rt-toggle" data-id="${r.id}" ${off?"":"checked"} aria-label="Rule ${i+1} on or off"></label></td></tr>`; }).join("");
+    const d = R.draft;
+    const draftRow = d ? `<tr class="draft"><td class="n">new</td><td><b>${d.m}</b> <span class="axp-chip v">AI-drafted</span><small>${d.note}</small></td><td>${d.dest}</td><td class="num">Not live yet</td><td class="act"><button type="button" class="axp-btn sm ok" data-act="rt-approve">Approve</button><button type="button" class="axp-btn sm" data-act="rt-discard">Discard</button></td></tr>` : "";
+    const fb = `<tr class="fb ${hit?"":"sel"}"><td class="n">·</td><td><b>Nothing above matches</b></td><td>Exception lane</td><td class="num">${num(e.ex2)}</td><td class="act"><span class="axp-chip">Always last</span></td></tr>`;
+    const idx = hit ? rules.findIndex(r => r.id === hit.id) + 1 : 0;
+    const result = hit
+      ? `<div class="rt-res"><span class="axp-chip g">Rule ${idx} matches</span><b>${hit.m}</b><p>Send to <b style="display:inline">${hit.dest}</b></p><div class="rt-meta"><span>Decided in 0.2 ms</span><span>0 model calls</span><span>Same answer every time</span></div></div>`
+      : `<div class="rt-res warn"><span class="axp-chip a">No rule matches</span><b>This goes to the exception lane</b>${R.draft ? `<p>An agent has drafted a rule. Review it in the table.</p>` : `<p>An agent can draft a rule from similar messages. A person approves it before it is used.</p><button type="button" class="axp-btn sm pri" data-act="rt-draft">Ask an agent to draft a rule</button>`}</div>`;
+    return `<div class="axp-ch"><b>Routing rules</b><small>Where each message goes</small></div>
+      <p class="rt-intro">Routing is a lookup, not a reasoning task. The first rule that matches wins, in the order shown. No model is involved, so it is fast and gives the same answer every time.</p>
+      <div class="rt-grid">
+        <div class="axp-tw"><table class="axp-tbl rt-tbl"><thead><tr><th></th><th>If the message is</th><th>Send it to</th><th>Today</th><th></th></tr></thead><tbody>${rows}${draftRow}${fb}</tbody></table></div>
+        <div class="rt-test"><h5>Try a message</h5><div class="rt-sel">
+          <label>Partner<select data-act="rt-sel" data-k="partner">${selOpts(["Acme GmbH","Nordic Retail","Helios Pharma","Unknown partner"], m.partner)}</select></label>
+          <label>Document<select data-act="rt-sel" data-k="doc">${selOpts(["Invoice (810)","Purchase order (850)","Shipping notice (856)","Payment advice (820)"], m.doc)}</select></label>
+          <label>Value<select data-act="rt-sel" data-k="size">${selOpts(["Under €10K","Over €1M"], m.size)}</select></label></div>${result}</div>
+      </div>
+      <small class="st-fine">Illustrative figures. Try moving a rule up or down and watch where the same message lands.</small>`;
+  }
+
+  // ---------- Run: exception lane ----------
+  function stExc() {
+    const e = excCounts(), rp = S.rp, X = S.exc;
+    const waiting = e.ex1 + e.ex2 + e.ex4, pct = ((1240000 - waiting) / 1240000 * 100).toFixed(2);
+    const cards = [
+      { n:e.ex1, tot:1820, t:"A partner renamed an invoice field", step:"Validate format", by:"An agent drafted a fix", kind:"Open", wait:"41 min", sla:"1 h 19 min left",
+        st: rp.stage===3 ? ["g","Resolved"] : rp.stage===2 ? ["b","Replaying"] : rp.stage===1 ? ["g","Fix tested"] : ["a","Fix ready for approval"], btn: rp.stage===3 ? "" : `<button type="button" class="axp-btn sm pri" data-act="sttab" data-v="runs">Review the fix</button>` },
+      { n:e.ex2, tot:96, t:"No routing rule matches", step:"Route by rules", by:"An agent drafts a rule", kind:"Open", wait:"12 min", sla:"3 h left",
+        st: S.route.approved ? ["g","Resolved: rule added"] : S.route.draft ? ["a","Rule drafted"] : ["a","Needs a rule"], btn: S.route.approved ? "" : `<button type="button" class="axp-btn sm pri" data-act="sttab" data-v="routes">Open routing rules</button>` },
+      { n:e.ex3, tot:214, t:"A partner certificate expired", step:"Send to SAP", by:"A fixed rule renews it and retries", kind:"Fixed", wait:"None", sla:"No one needed", st:["g","Resolved automatically"], btn:"", done:true },
+      { n:e.ex4, tot:5, t:"Possible duplicate payments", step:"Send to SAP", by:"Held for a person", kind:"Human", wait:"14 min", sla:"46 min left", st:["a","Waiting for Finance ops"], btn:`<button type="button" class="axp-btn sm pri" data-go="queue">Open the work queue</button>` }
+    ];
+    const cardHtml = cards.map(c => { const done = c.done || c.n === 0;
+      return `<div class="ex-card ${done?"done":""}"><div class="h"><span class="tier t-${c.kind}">${c.kind==="Human"?"Person":c.kind}</span><span class="axp-chip ${c.st[0]}">${c.st[1]}</span></div>
+        <div class="n">${c.n===0&&!c.done?"0":num(c.n)} <small>${c.n===0&&!c.done?"left of "+num(c.tot):"messages"}</small></div><h6>${c.t}</h6>
+        <dl><dt>Failed at</dt><dd>${c.step}</dd><dt>Handled by</dt><dd>${c.by}</dd><dt>Waiting</dt><dd>${c.wait}</dd><dt>Time left</dt><dd>${c.sla}</dd></dl>${c.btn?`<div>${c.btn}</div>`:""}</div>`; }).join("");
+    const pats = [
+      { id:"pa", t:"Field renamed from Tax to VAT", s:"Fixed the same way for 4 partners this quarter, each time by an agent and a person." },
+      { id:"pc", t:"New sender, known document type", s:"Sent to the default queue after a manual check 9 times." },
+      { id:"pb", t:"Certificate expired", s:"Renewed and retried 31 times with the same steps.", done:"Already a fixed rule since version 11" }
+    ];
+    const promoted = Object.keys(X.promoted).length;
+    const trend = [0.92,0.81,0.77,0.52,0.41,0.33,0.24,0.17], labels = ["W-7","W-6","W-5","W-4","W-3","W-2","W-1","Now"];
+    if (promoted) { trend.push(+(0.17 * Math.pow(0.6, promoted)).toFixed(2)); labels.push("Next"); }
+    const bars = trend.map((v,i) => `<div><small class="v">${v.toFixed(2)}%</small><i class="${i===8?"proj":""}" style="height:${Math.round(v/0.95*58)+3}px"></i><small>${labels[i]}</small></div>`).join("");
+    return `<div class="axp-ch"><b>Exception lane</b><small>What the fixed path could not handle</small></div>
+      <div class="ex-sum"><div><div class="big">${pct}%</div><small>went straight through with no model and no person</small></div>
+        <div class="ex-split"><div class="bar" role="img" aria-label="${pct}% straight through, ${num(waiting)} in the lane"><i class="a" style="width:${pct}%"></i><i class="b"></i></div><small>${num(waiting)} of 1.24M messages are in the exception lane. Each one has an owner and a deadline.</small></div></div>
+      <div class="ex-cards">${cardHtml}</div>
+      <div class="ex-learn"><h5>Exceptions teach the rules</h5><p>When the same exception is fixed the same way again and again, promote it to a fixed rule. The next one needs no model and no person.</p>
+        ${pats.map(p => `<div class="ex-pat"><div><b>${p.t}</b><small>${p.s}</small></div>${p.done ? `<span class="axp-chip g">${p.done}</span>` : X.promoted[p.id] ? `<span class="axp-chip b">Sent to the architect for review</span>` : `<button type="button" class="axp-btn sm" data-act="ex-promote" data-id="${p.id}">Promote to a fixed rule</button>`}</div>`).join("")}
+        <div class="ex-trend" role="img" aria-label="Exceptions as a share of all messages, by week">${bars}</div><small class="st-fine">Exceptions as a share of all messages. ${promoted ? "The dashed bar shows next week if the promoted rules are approved." : "Each promoted rule removes a whole class of exceptions."} Illustrative figures.</small></div>`;
+  }
+
+  // ---------- Run: volume simulator ----------
+  const SIMT = { Fixed:{cap:20000,p50:"3 ms",p99:"9 ms",per:0,model:0}, Assisted:{cap:20000,p50:"4 ms",p99:"190 ms",per:38,model:0.02}, Open:{cap:27,p50:"8 s",p99:"19 s",per:1800,model:1} };
+  function simCalc() {
+    const v = S.sim.vol, peak = v / 86400 * S.sim.peak;
+    return ["Fixed","Assisted","Open"].map(t => { const m = SIMT[t];
+      const cap = t === "Assisted" ? Math.min(m.cap, 1200 / m.model) : m.cap, keeps = peak <= cap, growth = keeps ? 0 : peak - cap, backlog = growth * 3600;
+      return { t, cap, peak, keeps, backlog, waitMin: keeps ? 0 : backlog / cap / 60, cost: v / 1e6 * m.per, p50: m.p50, p99: m.p99 }; });
+  }
+  const lg = n => Math.min(100, Math.max(0, Math.log10(Math.max(1, n)) / 5 * 100));
+  function simChart(res) {
+    const W = 560, H = 176, L = 44, R = 128, T = 12, B = 26, pw = W - L - R, ph = H - T - B;
+    const maxB = Math.max(...res.map(r => r.backlog), 1), col = { Fixed:"#1E9E63", Assisted:"#E39A1B", Open:"#7A4BD6" };
+    const y = b => T + ph - (b / maxB) * ph;
+    const lines = res.map(r => { const off = r.t === "Assisted" ? -3 : 0, y1 = y(r.backlog) + off, y0 = y(0) + off;
+      const ly = r.t === "Fixed" ? y1 + 13 : r.t === "Assisted" ? y1 - 5 : y1 + 4;
+      return `<path d="M${L},${y0.toFixed(1)} L${L+pw},${y1.toFixed(1)}" pathLength="1" fill="none" stroke="${col[r.t]}" stroke-width="2.4" stroke-linecap="round" class="sm-line"/><text x="${L+pw+7}" y="${ly.toFixed(1)}" font-size="10.5" font-weight="700" fill="${col[r.t]}">${r.t}${r.backlog>0?" · "+fmtK(r.backlog)+" waiting":""}</text>`; }).join("");
+    const xl = [0,15,30,45,60].map(m => `<text x="${L+pw*m/60}" y="${H-8}" font-size="10" fill="#667085" text-anchor="middle">${m===0?"0":m+" min"}</text>`).join("");
+    const grid = [0,.5,1].map(f => `<line x1="${L}" x2="${L+pw}" y1="${y(maxB*f).toFixed(1)}" y2="${y(maxB*f).toFixed(1)}" stroke="#EEF1F4"/>`).join("");
+    const yl = `<text x="${L-6}" y="${y(0)+3}" font-size="10" fill="#667085" text-anchor="end">0</text><text x="${L-6}" y="${y(maxB)+4}" font-size="10" fill="#667085" text-anchor="end">${res.some(r=>r.backlog>0)?fmtK(maxB):""}</text>`;
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Messages waiting during the peak hour, by way of running">${grid}${yl}${xl}${lines}${res.some(r=>r.backlog>0)?"":`<text x="${L+pw/2}" y="${T+ph/2-8}" font-size="12" fill="#667085" text-anchor="middle">Nothing waits at this volume</text>`}</svg>`;
+  }
+  function stSim() {
+    const s = S.sim, res = simCalc(), open = res[2];
+    const ctl = `<div class="sm-ctl">
+      <div><b>Messages per day</b><div class="st-vol">${[1e4,1e6,1e7,5e7].map(x=>`<button type="button" class="${s.vol===x?"on":""}" data-act="sm-vol" data-v="${x}">${fmtN(x)}</button>`).join("")}</div></div>
+      <div><b>Peak vs average</b><div class="st-vol">${[3,10].map(x=>`<button type="button" class="${s.peak===x?"on":""}" data-act="sm-peak" data-v="${x}">${x}×</button>`).join("")}</div></div>
+      <button type="button" class="axp-btn pri" data-act="sm-run">▶ ${s.ran?"Run again":"Run simulation"}</button></div>`;
+    let out;
+    if (!s.ran) out = `<div class="st-empty"><b>See what happens at real volume</b><p>Replays a typical day of partner orders through each way of running a flow. Choose a volume and a peak, then run it.</p></div>`;
+    else {
+      const verdict = open.keeps ? `<b>All three keep up at ${fmtN(s.vol)} a day.</b> Use Open only where the work needs judgment, not speed.` : `<b>At ${fmtN(s.vol)} messages a day with ${s.peak}× peaks, an agent choosing every path ends the peak hour ${fmtWait(open.waitMin)} behind.</b> Fixed and Assisted keep up.`;
+      out = `<div class="sm-verdict ${open.keeps?"ok":"bad"}">${verdict}</div>
+        <div class="sm-cards">${res.map(r=>`<div class="sm-card ${r.keeps?"":"bad"}"><div class="h"><span class="tier t-${r.t}">${r.t}</span><span class="axp-chip ${r.keeps?"g":"r"}">${r.keeps?"Keeps up":"Falls behind"}</span></div>
+          <div class="sm-bar"><i class="cap" style="width:${lg(r.cap)}%"></i><u class="mk" style="left:${lg(r.peak)}%" title="Peak load"></u></div>
+          <small class="sm-axis">Capacity ${fmtK(r.cap)} msg/s · peak load ${fmtR(r.peak)} msg/s</small>
+          <dl><dt>Typical speed</dt><dd>${r.p50}</dd><dt>Slowest 1% (p99)</dt><dd>${r.keeps?r.p99:"waits "+fmtWait(r.waitMin)}</dd><dt>Model cost per day</dt><dd>${eur(r.cost)}</dd></dl></div>`).join("")}</div>
+        <div class="sm-chart"><h5>Messages waiting during the peak hour</h5>${simChart(res)}</div>
+        <p class="st-fine">Illustrative model, not a benchmark. Assumes Fixed at 20,000 messages a second per cluster, a model step limited to 1,200 calls a second, and Open at 220 parallel runs of about 8 seconds each. Model cost per 1M messages: Fixed €0, Assisted €38, Open €1,800.</p>`;
+    }
+    return `<div class="axp-ch"><b>Volume simulator</b><small>Test a design against real volume before it goes live</small></div>${ctl}${out}`;
+  }
+
+  // ---------- Govern: registry and impact ----------
+  function regData() {
+    const rp = S.rp, R = S.reg, drift = rp.stage < 3;
+    const list = [
+      { id:"cft", n:"Transfer status lookup", ty:"MCP tool", src:"From marketplace", own:"Platform team", v:"2.3", err:"0.1%", rev:"3 Dec", st:"OK", use:["Exception Triage","Drift & Cert Watch","Replay & Recovery"], dep:["Transfer CFT"], tests:18 },
+      { id:"sap", n:"SAP order status", ty:"MCP tool", src:"Built here", own:"ERP team", v:"1.8", err:"0.4%", rev:"28 Nov", st:"OK", use:["Exception Triage","Partner orders to SAP"], dep:["SAP S/4HANA RFC"], tests:22 },
+      { id:"bank", n:"Update supplier bank details", ty:"MCP tool · writes", src:"Built here", own:"Finance ops", v:"1.2", err:"0%", rev:"3 Sep", st:"Review overdue", use:["Partner Onboarding"], dep:["SAP S/4HANA RFC","Approval rule: bank details"], tests:31, write:true },
+      { id:"replay", n:"Replay a failed batch", ty:"MCP tool · writes", src:"Built here", own:"Integration ops", v:"3.0", err:"0.2%", rev:"30 Nov", st:"OK", use:["Replay & Recovery"], dep:["Partner orders to SAP"], tests:27, write:true },
+      { id:"api", n:"Partner invoice API", ty:"API contract", src: drift ? "Pinned to v2" : "Pinned to v3", own:"B2B team", v: drift ? "2 (partner now serves v3)" : "3", err: drift ? "1.5%" : "0.1%", rev: drift ? "12 Dec" : "Today", st: drift ? "Drift detected" : "OK", use:["Partner orders to SAP","Schema & Mapping","Exception Triage"], dep:["Partner gateway"], tests:24 },
+      { id:"flow", n:"Partner orders to SAP", ty:"Flow · Fixed", src:"Built here", own:"Integration ops", v:String(liveVer()), err:"0.15%", rev:"2 Dec", st:"OK", use:["Exception Triage","Replay & Recovery","Schema & Mapping"], dep:["Partner invoice API","Validate IBAN","SAP S/4HANA RFC"], tests:48 },
+      { id:"triage", n:"Exception Triage", ty:"Agent · Open", src:"Built here", own:"Integration ops", v:"4", err:"0.6%", rev:"9 Dec", st:"OK", use:["Partner orders to SAP"], dep:["Transfer status lookup","SAP order status","Partner invoice API"], tests:60 },
+      { id:"proc", n:"Procurement assistant", ty:"Agent · External", src:"Imported via A2A", own:"Procurement IT", v:"n/a", err:"0.9%", rev:"1 Dec", st:"OK", use:[], dep:["SAP order status"], tests:12 },
+      { id:"iban", n:"Validate IBAN", ty:"Skill · Fixed", src:"Built here", own:"Finance ops", v:"2.1", err:"0%", rev:"10 Dec", st:"OK", use:["Partner Onboarding","Partner orders to SAP"], dep:[], tests:40 }
+    ];
+    return list.map(r => R.reviewed[r.id] ? Object.assign({}, r, { st:"OK", rev:"Today" }) : r);
+  }
+  function stRegistry() {
+    const R = S.reg, flt = R.filter, all = regData();
+    const FL = ["All","Agents","MCP tools","Flows & APIs","Skills","External"];
+    const match = r => flt==="All" || (flt==="Agents"&&r.ty.startsWith("Agent")) || (flt==="MCP tools"&&r.ty.startsWith("MCP")) || (flt==="Flows & APIs"&&(r.ty.startsWith("Flow")||r.ty.startsWith("API"))) || (flt==="Skills"&&r.ty.startsWith("Skill")) || (flt==="External"&&r.src.startsWith("Imported"));
+    const rows = all.filter(match);
+    const sel = all.find(r => r.id === R.sel) || all[0];
+    const chip = s => s==="OK" ? "g" : s==="Drift detected" ? "r" : "a";
+    const tbl = rows.map(r => `<tr class="clk ${sel.id===r.id?"sel":""}" data-act="rg-sel" data-id="${r.id}" tabindex="0"><td><b>${r.n}</b><small>${r.ty} · ${r.src}</small></td><td>${r.own}</td><td>${r.v}${R.pinned[r.id]?` <span class="axp-chip b">Pinned</span>`:""}</td><td>${r.err} ${spark(r.id, r.st==="Drift detected"?"#E4002B":"#1E9E63")}</td><td>${r.use.length}</td><td>${r.rev}</td><td><span class="axp-chip ${chip(r.st)}">${r.st}</span></td></tr>`).join("");
+    const drift = sel.st === "Drift detected", n = sel.use.length;
+    const risk = sel.write || n >= 3 ? ["r","High"] : n >= 2 ? ["a","Medium"] : ["g","Low"];
+    const t = R.tested[sel.id];
+    let res = "";
+    if (t) res = n === 0 ? `<div class="im-res ok">No assets depend on this yet, so there is nothing to re-test.</div>`
+      : drift ? `<div class="im-res bad"><b>Ran ${sel.tests} tests across ${n} dependents: ${n-1} passed, 1 fails.</b><br>“Schema & Mapping” reads the field Tax, which the partner no longer sends. <button type="button" class="lnk" data-act="sttab" data-v="runs">Let the agent draft the fix →</button></div>`
+      : `<div class="im-res ok"><b>Ran ${sel.tests} tests across ${n} dependents: all passed.</b> Safe to change.</div>`;
+    const diff = drift ? `<div class="im-res bad"><b>The partner now sends version 3 of this contract.</b> This flow is still pinned to version 2.<div class="df"><span class="m">- Tax</span><br><span class="a">+ VAT</span></div></div>` : "";
+    const detail = `<div class="im"><div class="im-col"><h6>Depends on →</h6><ul>${sel.dep.length?sel.dep.map(x=>`<li>${x}</li>`).join(""):"<li>Nothing else</li>"}</ul></div>
+      <div class="im-mid"><div class="axp-ch" style="margin:0 0 6px"><b>${sel.n}</b><span class="axp-chip ${chip(sel.st)}">${sel.st}</span></div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px"><span class="axp-chip ${risk[0]}">Change risk: ${risk[1]}</span><span class="axp-chip">${sel.tests} tests cover it</span><span class="axp-chip">Owner ${sel.own}</span></div>
+        <p style="margin:0 0 8px;font-size:12.5px;color:#344054">Changing this affects ${n} ${n===1?"asset":"assets"}${sel.write?" and it can write data":""}.</p>
+        <div class="st-act" style="margin-top:0"><button type="button" class="axp-btn sm pri" data-act="rg-test">Re-test all dependents</button><button type="button" class="axp-btn sm" data-act="rg-pin">${R.pinned[sel.id]?"Unpin version":"Pin this version"}</button>${sel.st==="Review overdue"?`<button type="button" class="axp-btn sm" data-act="rg-review">Mark as reviewed</button>`:""}</div></div>
+      <div class="im-col"><h6>→ Used by</h6><ul>${n?sel.use.map(x=>`<li>${x}</li>`).join(""):"<li>Nothing yet</li>"}</ul></div></div>${diff}${res}${R.pinned[sel.id]?`<p class="st-fine">Pinned. Flows keep using this version until someone reviews and updates it, so a quiet change upstream cannot alter a live flow.</p>`:""}`;
+    return `<div class="axp-ch"><b>Registry & impact</b><small>Every agent, tool, flow and skill, wherever it was built</small></div>
+      <div class="axp-pills">${FL.map(f=>`<button type="button" class="axp-pill ${flt===f?"on":""}" data-act="rg-filter" data-v="${f}">${f}</button>`).join("")}</div>
+      <div class="axp-tw"><table class="axp-tbl rg-tbl"><thead><tr><th>Name</th><th>Owner</th><th>Version</th><th>Errors</th><th>Used by</th><th>Reviewed</th><th>Status</th></tr></thead><tbody>${tbl}</tbody></table></div>
+      ${detail}<small class="st-fine">Select a row to see what depends on it. Agents built in other platforms appear here too, under the same rules. Illustrative figures.</small>`;
+  }
+
+  // ---------- Govern: versions and rollback ----------
+  function verList() {
+    const rp = S.rp, V = S.ver;
+    const list = [
+      { v:14, when:"Today 09:41", who:"Exception Triage agent", appr: rp.stage>=3 ? "Approved by Elena Rossi" : "Waiting for approval", sum:"Rename invoice field Tax to VAT", d:["- field: Tax","+ field: VAT"], pending: rp.stage < 3 },
+      { v:13, when:"2 Dec", who:"Priya Nair", appr:"Approved by Elena Rossi", sum:"Add a routing rule for Nordic Retail purchase orders", d:["+ rule 3: Nordic Retail · Purchase order (850) → SAP sales orders"] },
+      { v:12, when:"21 Nov", who:"Marcus Lind", appr:"Approved by Elena Rossi", sum:"Raise SFTP retries from 3 to 5", d:["- retries: 3","+ retries: 5"] },
+      { v:11, when:"8 Nov", who:"Drift & Cert Watch agent", appr:"Approved by Daniel Moreau", sum:"Renew expiring certificates automatically", d:["- certificate renewal: manual ticket","+ certificate renewal: rule, renew then retry then notify"] },
+      { v:10, when:"29 Oct", who:"Priya Nair", appr:"Approved by Elena Rossi", sum:"Add idempotency keys to the SAP send step", d:["+ send step: idempotency key = message ID + version"] }
+    ];
+    if (V.rolled) list.unshift({ v:V.rolled.as, when:"Just now", who:me(), appr:"Approved by "+me(), sum:"Rolled back to version "+V.rolled.to, d:["= same as version "+V.rolled.to], rb:true });
+    return list;
+  }
+  function stVersions() {
+    const V = S.ver, list = verList(), live = liveVer();
+    const selV = list.find(x => x.v === V.sel) || list.find(x => x.v === live) || list[0];
+    const tl = list.map(x => `<button type="button" class="vr-item ${x.v===live&&!x.pending?"live":""} ${selV.v===x.v?"on":""}" data-act="vr-sel" data-v="${x.v}"><b><span>Version ${x.v}</span><span class="axp-chip ${x.pending?"a":x.v===live?"g":""}">${x.pending?"Not live yet":x.v===live?"Live now":x.when}</span></b><small>${x.sum}</small><small>${x.who} · ${x.appr}</small></button>`).join("");
+    const later = list.filter(x => x.v > selV.v && !x.pending && !x.rb);
+    let action;
+    if (V.rolled) action = `<button type="button" class="axp-btn sm" data-act="vr-reset">Reset demo</button>`;
+    else if (selV.pending) action = `<p class="st-fine" style="margin:0">Not live yet. <button type="button" class="lnk" data-act="sttab" data-v="runs">Approve the fix on Live runs →</button></p>`;
+    else if (selV.v === live) action = `<span class="axp-chip g">This is the live version</span>`;
+    else if (V.confirm) action = `<div class="vr-conf"><b>Roll back to version ${selV.v}?</b><ul>${later.map(x=>`<li>Undoes version ${x.v}: ${x.sum}</li>`).join("")}</ul><p style="margin:0 0 8px">Creates version 15, identical to version ${selV.v}. Messages already delivered are not changed. Recorded in the audit log.</p><div class="st-act" style="margin-top:0"><button type="button" class="axp-btn sm red" data-act="vr-confirm">Confirm rollback</button><button type="button" class="axp-btn sm" data-act="vr-cancel">Cancel</button></div></div>`;
+    else action = `<button type="button" class="axp-btn sm pri" data-act="vr-roll">Roll back to version ${selV.v}</button>`;
+    return `<div class="axp-ch"><b>Versions</b><small>Partner orders to SAP · every change, who wrote it, who approved it</small></div>
+      <div class="vr-grid"><div class="vr-list">${tl}</div>
+        <div class="vr-det"><div class="axp-ch" style="margin:0"><b>Version ${selV.v}</b><span class="tier t-${selV.who.includes("agent")?"Open":"Human"}">${selV.who.includes("agent")?"Agent-drafted":"Person-written"}</span></div>
+          <p style="margin:4px 0 0;font-size:13px">${selV.sum}</p>
+          <dl><dt>When</dt><dd>${selV.when}</dd><dt>Written by</dt><dd>${selV.who}</dd><dt>Approval</dt><dd>${selV.appr}</dd><dt>Tests</dt><dd>${selV.pending?"50 of 50 on failed messages":"24 of 24 passed"}</dd><dt>Model calls</dt><dd>2.1% of messages, unchanged</dd></dl>
+          <div class="vr-diff">${selV.d.map(l=>`<span class="${l[0]==="-"?"m":l[0]==="+"?"a":""}">${esc(l)}</span>`).join("\n")}</div>${action}</div></div>
+      <small class="st-fine">Every change, including ones an agent drafts, becomes a reviewed version you can compare and undo. Illustrative history.</small>`;
+  }
+
+  // ---------- Govern: guardrails (tools, approvals, identities, breakers) ----------
+  const AP_SIZE = [["Small","Small · €20 or 100 messages"],["Medium","Medium · €500 or 5,000 messages"],["Large","Large · €50,000 or 20,000 messages"]];
+  function apprEval() {
+    const A = S.appr, t = A.t, sv = { Small:{e:20,m:100}, Medium:{e:500,m:5000}, Large:{e:50000,m:20000} }[t.size];
+    const refund = +A.refund.replace(/[€,]/g,""), replay = +A.replay.replace(/,/g,"");
+    switch (t.action) {
+      case "Change supplier bank details": return t.by === "An agent" ? { c:"r", r:"Blocked", why:"Agents cannot start this change. A person must request it, then a controller and a second person approve it." } : { c:"a", r:"Needs approval", why:"Finance controller and a second person (four eyes). Waits up to 30 minutes, then the request is blocked, never approved." };
+      case "Refund or credit note": return sv.e <= refund ? { c:"g", r:"Approved automatically", why:"Within the "+A.refund+" limit. Recorded in the audit log." } : { c:"a", r:"Needs approval", why:"Finance ops. Waits up to 4 hours, then escalates to the Finance controller." };
+      case "Replay failed messages": return sv.m <= replay ? { c:"g", r:"Approved automatically", why:"Within the "+A.replay+"-message limit. Idempotency keys stop duplicates." } : { c:"a", r:"Needs approval", why:"Integration lead. Waits up to 1 hour, then escalates." };
+      case "Publish a new flow": return { c:"a", r:"Needs approval", why:"Architect. The release gate must also pass." };
+      default: return { c:"g", r:"Approved automatically", why:"Read-only lookups never need approval." };
+    }
+  }
+  function stAppr() {
+    const A = S.appr, t = A.t, ev = apprEval();
+    const rows = [["Change supplier bank details","Always","Finance controller and a second person","Never","30 min, then blocked"],["Refund or credit note","Above the limit","Finance ops","Up to "+A.refund,"4 h, then escalated"],["Replay failed messages","Above the limit","Integration lead","Up to "+A.replay+" messages","1 h, then escalated"],["Publish a new flow","Always","Architect","Never","24 h"],["Read-only lookups","Never","None needed","Always","None"]];
+    return `<p class="rt-intro">Approvals depend on risk, not on who is asking. Small, routine actions go through on their own. Anything that moves money or changes a partner needs a named person.</p>
+      <div class="gv-grid"><div><div class="axp-tw"><table class="axp-tbl"><thead><tr><th>Action</th><th>Needs approval</th><th>Approver</th><th>Automatic</th><th>If nobody answers</th></tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>`<td>${i===0?`<b>${c}</b>`:c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+        <div class="st-opts" style="margin-top:10px"><label>Refund limit<select data-act="ap-sel" data-k="refund">${selOpts(["€50","€500","€5,000"],A.refund)}</select></label><label>Replay limit (messages)<select data-act="ap-sel" data-k="replay">${selOpts(["1,000","5,000","20,000"],A.replay)}</select></label></div></div>
+        <div class="rt-test"><h5>Try an action</h5><div class="rt-sel">
+          <label>Action<select data-act="ap-t" data-k="action">${selOpts(["Change supplier bank details","Refund or credit note","Replay failed messages","Publish a new flow","Read a transfer status"],t.action)}</select></label>
+          <label>Requested by<select data-act="ap-t" data-k="by">${selOpts(["An agent","A person"],t.by)}</select></label>
+          <label>Size<select data-act="ap-t" data-k="size">${AP_SIZE.map(s=>`<option value="${s[0]}" ${t.size===s[0]?"selected":""}>${s[1]}</option>`).join("")}</select></label></div>
+          <div class="gv-res ${ev.c}"><span class="axp-chip ${ev.c}">${ev.r}</span><p>${ev.why}</p></div></div></div>`;
+  }
+  const IDENT = [
+    ["Exception Triage","Elena Rossi","Short-lived token · 15 min","Read transfers, partners and the audit log","11 min","2 min ago"],
+    ["Partner Onboarding","Onboarding team","Short-lived token · 15 min","Read, and draft bundles (cannot send)","7 min","1 h ago"],
+    ["Replay & Recovery","Marcus Lind","Short-lived token · 5 min","Replay up to 5,000 messages, with approval","3 min","18 min ago"],
+    ["Procurement assistant","Procurement IT (external, A2A)","Exchanged token · 1 h","Read purchase orders","42 min","9 min ago"]
+  ];
+  function stIdent() {
+    return `<p class="rt-intro">Each agent has its own short-lived credential and acts on behalf of a named person. The audit log reads “agent X, for person Y, approved by person Z”, never a shared service account.</p>
+      <div class="axp-tw"><table class="axp-tbl"><thead><tr><th>Agent</th><th>Acts for</th><th>Credential</th><th>Allowed to</th><th>Expires in</th><th>Last used</th><th></th></tr></thead><tbody>${IDENT.map((r,i)=>{ const off = S.ident.revoked[i];
+        return `<tr class="${off?"off":""}"><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${off?"Revoked":r[4]}</td><td>${r[5]}</td><td>${off?`<button type="button" class="axp-btn sm" data-act="id-reissue" data-i="${i}">Re-issue</button>`:`<button type="button" class="axp-btn sm red" data-act="id-revoke" data-i="${i}">Revoke</button>`}</td></tr>`; }).join("")}</tbody></table></div>
+      <small class="st-fine">Revoking takes effect on the next tool call. The agent cannot reach any system until a new credential is issued.</small>`;
+  }
+  const BRK = [["Error rate","err","Pause an agent if more than",["2%","5%","10%"],"of its tool calls fail within 5 minutes"],["Model spend","spend","Switch AI steps to the fixed fallback above",["120%","150%","200%"],"of the daily AI budget"],["Action rate","rate","Pause an agent that makes more than",["50","200","1,000"],"actions in one minute"],["Loop guard","loop","Pause an agent that repeats the same action",["5","10","20"],"times in a row"]];
+  function stBrk() {
+    const B = S.brk;
+    return `<p class="rt-intro">Circuit breakers stop an agent that misbehaves, automatically, before a person has to notice. Fixed flows keep running while agents are paused.</p>
+      <div class="rt-test">${BRK.map(b=>`<div class="bk-row"><b>${b[0]}</b><span class="s">${b[2]} <select data-act="brk-sel" data-k="${b[1]}" aria-label="${b[0]} limit">${selOpts(b[3],B[b[1]])}</select> ${b[4]}</span><span class="axp-chip ${B.tripped&&b[1]==="rate"?"a":"g"}">${B.tripped&&b[1]==="rate"?"Tripped":"Armed"}</span></div>`).join("")}
+        <div class="st-act"><button type="button" class="axp-btn sm pri" data-act="brk-sim">Simulate a spike: 212 actions in a minute</button>${S.pauseAll?`<button type="button" class="axp-btn sm" data-act="st-pauseall">Reset and resume</button>`:""}</div>${B.last?`<p class="st-warn" style="margin:8px 0 0">${B.last}</p>`:""}</div>
+      <div class="bk-flow"><div><b>1 · Stop</b>Agents stop calling tools.</div><div><b>2 · Carry on</b>Fixed flows keep running.</div><div><b>3 · Hold</b>Exceptions wait in the lane.</div><div><b>4 · Tell</b>The on-call engineer is paged.</div></div>`;
+  }
+  function stGuard() {
+    const pt = S.studioPolicyTab || "mcp";
+    const tabs = [["mcp","Tools"],["appr","Approvals"],["ident","Identities"],["brk","Circuit breakers"],["quotas","Limits"],["pii","Personal data"],["gates","Go-live"]];
+    let panel;
+    if (pt === "mcp") panel = `<p class="rt-intro">What each AI tool is allowed to do. Read-only tools are allowed by default. Anything that writes needs a named approver.</p><div class="axp-tw"><table class="axp-tbl"><thead><tr><th>MCP tool</th><th>Scope</th><th>Personal data</th><th>Volume</th><th>Policy</th></tr></thead>
+        <tbody>${S.mcpTools.map((m,i)=>`<tr><td><code>${m.name}</code></td><td><span class="axp-chip ${m.scope.includes("Write")?"r":"b"}">${m.scope}</span></td><td>${m.pii}</td><td>${m.calls}</td>
+        <td><label class="axp-sw"><input type="checkbox" data-act="toggle-mcp" data-idx="${i}" ${m.allowed?"checked":""}><span>${m.allowed?"Allowed":"Blocked"}</span></label></td></tr>`).join("")}</tbody></table></div>`;
+    else if (pt === "appr") panel = stAppr();
+    else if (pt === "ident") panel = stIdent();
+    else if (pt === "brk") panel = stBrk();
+    else panel = `<p style="font-size:13px;color:#344054;margin:8px 0 12px">${pt==="quotas"?"Rate cap: "+S.finopsRateCap+" requests/min · Cache: "+S.finopsCacheTtl+"s · Budget: $2,300/month.":pt==="pii"?"IBAN, VAT numbers and credentials are hidden automatically before any AI call.":"Dev to staging to production needs all tests passing, zero contract breaks, and a named approval."}</p>`;
+    return `<div class="axp-ch"><b>Guardrails</b><span class="axp-chip d">Policy v${S.policyVer}</span></div>
+      <div class="axp-pills">${tabs.map(p=>`<button type="button" class="axp-pill ${pt===p[0]?"on":""}" data-act="poltab" data-v="${p[0]}">${p[1]}</button>`).join("")}</div>${panel}
+      <div style="margin-top:12px"><button class="axp-btn sm pri" data-act="save-policy">Save policy version</button></div>`;
+  }
+
+  // ---------- Extend: packs and marketplace ----------
+  const PACKS = [
+    { id:"p-surge", n:"Partner surge", d:"Onboard many partners at once, without a ticket per partner.", mix:[5,1,0], has:["Bundle flow","Rate limits","Approval gate","12 tests"] },
+    { id:"p-cert", n:"Certificate expiry", d:"Warn, renew, retry and record. No one is paged for a routine renewal.", mix:[6,0,0], has:["Renewal flow","Auto-retry","Audit entry","8 tests"] },
+    { id:"p-dup", n:"Duplicate payment guard", d:"Spot a repeat, hold it, and ask Finance before anything is sent twice.", mix:[4,1,0], has:["Idempotency check","Hold and review","Four-eyes approval","10 tests"] },
+    { id:"p-drift", n:"Invoice format change", d:"Detect the change, draft the mapping fix, test it and replay only what failed.", mix:[4,1,1], has:["Drift detector","Agent contract","Replay flow","Eval set"] },
+    { id:"p-ack", n:"Missing acknowledgment", d:"Chase a partner who has not confirmed receipt, then escalate by deadline.", mix:[5,0,0], has:["Timer rules","Reminder flow","Escalation","6 tests"] },
+    { id:"p-cut", n:"Bank cut-off watch", d:"Move time-critical payments to a priority lane before the cut-off.", mix:[5,1,0], has:["Priority lane","Deadline timers","Approval rules","9 tests"] }
+  ];
+  function stMarket() {
     const mkt = [
       { id:"m-x12", cat:"Template", n:"EDI X12 to SAP S/4HANA", d:"Pre-mapped B2Bi, Fusion and SAP replay." },
       { id:"m-cft-mcp", cat:"MCP Server", n:"Transfer CFT MCP server", d:"Read-only transfer status for AI agents." },
       { id:"m-otel", cat:"Connector", n:"OpenTelemetry + Fluent Bit", d:"Unified traces and JSON logs to Datadog or Splunk." },
       { id:"m-grpc", cat:"Connector", n:"REST to gRPC bridge", d:"Proto ingestion and streaming microservices." }
     ];
-    let body;
-    if (ST_CFG[tab]) {
-      const items = S.st.items[tab];
-      body = stBuilder(tab) + `<div class="axp-ch"><b>Your ${tab}</b><small>${items.length}</small></div>
-        <div class="axp-grid2 eq">${items.map(a=>`<div class="axp-card"><div style="display:flex;justify-content:space-between;gap:8px"><b>${a[0]}</b><span class="axp-chip ${a[1]==="Draft"?"a":a[1]==="Live"?"g":"v"}">${a[1]}</span></div><p style="font-size:12.5px;color:#475467;margin:5px 0 0">${a[2]}</p><div style="margin-top:7px"><span class="tier t-${a[3]||TIER_DEF[tab]}">${a[3]||TIER_DEF[tab]}</span></div>${tab==="agents"?`<span class="ctn">Contained: 3 tools · $200 a month · 10 steps</span>`:""}</div>`).join("")}</div>`;
-    } else if (tab === "runs") {
-      body = stRuns();
-    } else if (tab === "market") {
-      body = `<div class="axp-ch"><b>Marketplace</b><small>Install ready-made integrations, skills and MCP servers</small></div><div class="axp-grid2 eq">${mkt.map(m=>{const inst=!!S.marketplaceInstalled[m.id]; return `<div class="axp-card" style="display:flex;flex-direction:column;gap:5px">
+    const packs = PACKS.map(p => { const inst = !!S.marketplaceInstalled[p.id], tot = p.mix[0]+p.mix[1]+p.mix[2];
+      return `<div class="pk"><h6>${p.n}</h6><p>${p.d}</p><div class="pk-mix" role="img" aria-label="${p.mix[0]} fixed, ${p.mix[1]} assisted, ${p.mix[2]} open steps"><i class="f" style="width:${p.mix[0]/tot*100}%"></i><i class="a" style="width:${p.mix[1]/tot*100}%"></i><i class="o" style="width:${p.mix[2]/tot*100}%"></i></div>
+        <div class="pk-lg">${p.mix[0]} fixed · ${p.mix[1]} assisted · ${p.mix[2]} open</div><div class="pk-inc">${p.has.map(h=>`<span>${h}</span>`).join("")}</div>
+        <div><button type="button" class="axp-btn sm ${inst?"ok":"pri"}" data-act="install-pack" data-id="${p.id}" ${inst?"disabled":""}>${inst?"✓ Installed as a draft":"+ Install pack"}</button></div></div>`; }).join("");
+    return `<div class="axp-ch"><b>Starter packs by situation</b><small>A flow, its limits, its tests and its approvals, ready to adapt</small></div><div class="pk-grid">${packs}</div>
+      <div class="axp-ch"><b>Connectors, templates and MCP servers</b><small>Install ready-made integrations, skills and MCP servers</small></div><div class="axp-grid2 eq">${mkt.map(m=>{const inst=!!S.marketplaceInstalled[m.id]; return `<div class="axp-card" style="display:flex;flex-direction:column;gap:5px">
         <span class="axp-chip b" style="align-self:start">${m.cat}</span><b>${m.n}</b><small style="color:#475467">${m.d}</small>
         <div style="margin-top:6px"><button class="axp-btn sm ${inst?"ok":"pri"}" data-act="install-mkt" data-id="${m.id}" ${inst?"disabled":""}>${inst?"✓ Installed":"+ Install"}</button></div></div>`;}).join("")}</div>`;
-    } else {
-      body = `<div class="axp-ch"><b>What each AI tool is allowed to do</b><small>Toggle live</small></div>
-        <div class="axp-tw"><table class="axp-tbl"><thead><tr><th>MCP tool</th><th>Scope</th><th>Personal data</th><th>Volume</th><th>Policy</th></tr></thead>
-        <tbody>${S.mcpTools.map((m,i)=>`<tr><td><code>${m.name}</code></td><td><span class="axp-chip ${m.scope.includes("Write")?"r":"b"}">${m.scope}</span></td><td>${m.pii}</td><td>${m.calls}</td>
-        <td><label class="axp-sw"><input type="checkbox" data-act="toggle-mcp" data-idx="${i}" ${m.allowed?"checked":""}><span>${m.allowed?"Allowed":"Blocked"}</span></label></td></tr>`).join("")}</tbody></table></div>
-        <div class="axp-ch" style="margin-top:16px"><b>Policy</b><span class="axp-chip d">v${S.policyVer}</span></div>
-        <div class="axp-pills">${[["mcp","Tools"],["quotas","Limits"],["pii","Personal data"],["gates","Go-live"]].map(p=>`<button class="axp-pill ${S.studioPolicyTab===p[0]?"on":""}" data-act="poltab" data-v="${p[0]}">${p[1]}</button>`).join("")}</div>
-        <p style="font-size:13px;color:#344054;margin:8px 0 12px">${S.studioPolicyTab==="mcp"?"Read-only tools are allowed by default. Anything that writes needs a named approver.":S.studioPolicyTab==="quotas"?"Rate cap: "+S.finopsRateCap+" requests/min · Cache: "+S.finopsCacheTtl+"s · Budget: $2,300/month.":S.studioPolicyTab==="pii"?"IBAN, VAT numbers and credentials are hidden automatically before any AI call.":"Dev to staging to production needs all tests passing, zero contract breaks, and a named approval."}</p>
-        <button class="axp-btn sm pri" data-act="save-policy">Save policy version</button>`;
-    }
+  }
+
+  function renderStudio() {
+    const tab = S.studioTab;
+    let body;
+    if (ST_CFG[tab]) body = stBuilder(tab) + `<div class="axp-ch" style="margin-top:6px"><b>Your ${tab}</b><small>${S.st.items[tab].length}</small></div><div class="axp-grid2 eq">${S.st.items[tab].map((a,i)=>stCard(tab,a,i)).join("")}</div>`;
+    else if (tab === "runs") body = stRuns();
+    else if (tab === "routes") body = stRoutes();
+    else if (tab === "exc") body = stExc();
+    else if (tab === "sim") body = stSim();
+    else if (tab === "registry") body = stRegistry();
+    else if (tab === "versions") body = stVersions();
+    else if (tab === "market") body = stMarket();
+    else body = stGuard();
     return `<div class="axp-scr">
       <div class="axp-sh">
-        <div><small>11 · Build &amp; Extend</small><h2>Studio</h2><p>Build integrations, skills, agents and workflows in one place. Test each on a safe copy, then publish under policy.</p></div>
+        <div><small>11 · Build, Run &amp; Govern</small><h2>Studio</h2><p>Build integrations, skills, agents and workflows, run them at volume, and govern them in one place. AI drafts, fixed flows carry the traffic, and every agent stays inside written limits.</p></div>
       </div>
       <div class="axp-studio">
-        <nav class="axp-st-nav">${ST_NAV.map(n=> n[0]==="h" ? `<h6>${n[1]}</h6>` : `<button class="${tab===n[0]?"on":""}" data-act="sttab" data-v="${n[0]}"><span>${n[1]} ${n[2]}</span></button>`).join("")}</nav>
-        <div class="axp-st-body">${body}</div>
+        <nav class="axp-st-nav" aria-label="Studio sections">${ST_NAV.map(n=> n[0]==="h" ? `<h6>${n[1]}</h6>` : `<button type="button" class="${tab===n[0]?"on":""}" data-act="sttab" data-v="${n[0]}"><span>${n[1]} ${n[2]}</span></button>`).join("")}</nav>
+        <div class="axp-st-body">${stStrip()}${body}</div>
       </div>
     </div>`;
   }
@@ -8610,30 +9146,80 @@ mirror_assert:
     else if (act === "fd-no") { delete S.fdState[actEl.dataset.id]; render(); }
     else if (act === "fd-ok") { const id = actEl.dataset.id; S.fdState[id] = "done"; pushNotif("Deep-Work Fix", "Applied: " + actEl.dataset.title, "Verified & reversible in 1 click."); showToast("Fix approved & applied · reversible", () => { delete S.fdState[id]; }); render(); }
     else if (act === "fd-undo") { delete S.fdState[actEl.dataset.id]; showToast("Change rolled back cleanly"); render(); }
-    else if (act === "sttab") { S.studioTab = actEl.dataset.v; render(); }
+    else if (act === "sttab") { S.studioTab = actEl.dataset.v; render(); MAIN.scrollTop = 0; }
     else if (act === "st-chip") { S.st.text[S.studioTab] = actEl.dataset.v; render(); }
     else if (act === "st-draft") { if (!(S.st.text[S.studioTab]||"").trim()) { showToast("Describe it first, or pick a suggestion"); return; } S.st.stage[S.studioTab] = 1; showToast("Draft ready to review"); render(); }
-    else if (act === "st-test") { S.st.stage[S.studioTab] = 2; showToast("24/24 checks passed on a safe copy"); render(); }
-    else if (act === "st-publish") { const t = S.studioTab, c = ST_CFG[t], x = (S.st.text[t]||"").trim().replace(/[.]+$/,""); S.st.items[t].unshift([x.split(/\s+/).slice(0,6).join(" ")||("New "+c.one), t==="agents"?(S.st.opt[t+"0"]||c.opts[0][1][0]):"Live", x.length>60?x.slice(0,57)+"...":x, tierOf(t)]); S.st.stage[t]=0; S.st.text[t]=""; pushNotif("Studio", "Published a new "+c.one, "Under policy v"+S.policyVer+"."); showToast("Published to your "+t); render(); }
-    else if (act === "st-tier") { S.st.tier[S.studioTab] = actEl.dataset.v; render(); }
+    else if (act === "st-test") { const t = S.studioTab, ok = stEvidence(t, stOpts(t)).ok; S.st.stage[t] = 2; showToast(ok ? "Release gate passed" : "Release gate blocked: more evidence needed"); render(); }
+    else if (act === "st-publish") {
+      const t = S.studioTab, c = ST_CFG[t], o = stOpts(t);
+      if (!stEvidence(t, o).ok) { showToast("Release gate blocked. Add evidence or lower autonomy."); return; }
+      const x = (S.st.text[t]||"").trim().replace(/[.]+$/,""), tier = tierOf(t), rel = relOf(t);
+      const a = { n: stName(t), st: rel, d: x.length > 60 ? x.slice(0,57) + "..." : x, tier, owner: me(), rev: "Today" };
+      if (t === "agents") a.ag = o[0];
+      if (rel === "Shadow") a.rel = "Shadow results: agreed with the live flow on 9,396 of 9,500 messages (98.9%). 104 differences to review.";
+      if (rel === "Canary") a.rel = "Canary: handling 5% of traffic · error rate 0.1% · speed same as live.";
+      S.st.items[t].unshift(a);
+      S.st.stage[t] = 0; S.st.text[t] = ""; S.st.compiled[t] = false; delete S.st.tier[t]; delete S.st.release[t];
+      pushNotif("Studio", "Published a new " + c.one + " (" + rel + ")", "Under policy v" + S.policyVer + ".");
+      showToast("Published to your " + t + " as " + rel); render();
+    }
+    else if (act === "st-promote") { const t = actEl.dataset.t, a = S.st.items[t][+actEl.dataset.i]; if (a) { a.st = "Live"; a.rel = ""; a.rev = "Today"; pushNotif("Studio", a.n + " promoted to Live", "Approved by " + me() + "."); showToast(a.n + " is now live"); render(); } }
+    else if (act === "st-tier") { S.st.tier[S.studioTab] = actEl.dataset.v; S.st.compiled[S.studioTab] = false; render(); }
+    else if (act === "st-compile") { const t = S.studioTab; S.st.prevTier[t] = tierOf(t); S.st.tier[t] = "Fixed"; S.st.compiled[t] = true; showToast("Compiled to a fixed flow. 24 tests generated."); render(); }
+    else if (act === "st-uncompile") { const t = S.studioTab; S.st.tier[t] = S.st.prevTier[t] || TIER_DEF[t]; S.st.compiled[t] = false; render(); }
     else if (act === "st-vol") { S.st.vol = +actEl.dataset.v; render(); }
     else if (act === "st-pause") { S.st.paused = !S.st.paused; showToast(S.st.paused ? "Agent paused" : "Agent resumed"); render(); }
+    else if (act === "st-pauseall") { S.pauseAll = !S.pauseAll; if (!S.pauseAll) { S.brk.tripped = false; S.brk.last = ""; } pushNotif("Studio", S.pauseAll ? "All AI agents paused" : "AI agents resumed", "Fixed flows keep running."); showToast(S.pauseAll ? "AI agents paused. Fixed flows keep running." : "AI agents resumed"); render(); }
+    else if (act === "st-reset") { S.st.stage[S.studioTab] = 0; S.st.compiled[S.studioTab] = false; render(); }
     else if (act === "rn-sel") { S.rp.sel = +actEl.dataset.i; render(); }
     else if (act === "rp-patch") { S.rp.stage = 1; render(); }
     else if (act === "rp-reset") { S.rp.stage = 0; S.rp.n = 0; render(); }
-    else if (act === "rp-run") { S.rp.stage = 2; S.rp.n = 0; render(); const iv = setInterval(() => { S.rp.n = Math.min(1820, S.rp.n + 260); if (S.rp.n >= 1820) { clearInterval(iv); S.rp.stage = 3; showToast("1,820 messages replayed · 0 duplicates"); } if (S.cur === "studio" && S.studioTab === "runs") render(); }, 330); }
-    else if (act === "st-reset") { S.st.stage[S.studioTab] = 0; render(); }
+    else if (act === "rp-run") { S.rp.stage = 2; S.rp.n = 0; render(); const iv = setInterval(() => { S.rp.n = Math.min(1820, S.rp.n + 260); if (S.rp.n >= 1820) { clearInterval(iv); S.rp.stage = 3; showToast("1,820 messages replayed · 0 duplicates · now version 14"); } if (S.cur === "studio") render(); }, 330); }
+    else if (act === "rt-up" || act === "rt-down") { const o = S.route.order, i = o.indexOf(actEl.dataset.id), j = act === "rt-up" ? i - 1 : i + 1; if (i > -1 && j >= 0 && j < o.length) { const tmp = o[i]; o[i] = o[j]; o[j] = tmp; } render(); }
+    else if (act === "rt-draft") { const m = S.route.test; S.route.draft = { p: m.partner, d: m.doc, m: m.partner + " · " + m.doc, dest: "Partner check, then the default queue", note: "Drafted by the Exception Triage agent from similar messages. Not live until a person approves it." }; showToast("Rule drafted. Review it in the table."); render(); }
+    else if (act === "rt-approve") { const d = S.route.draft; if (d) { const id = "rx" + (S.route.extra.length + 1), first = !S.route.approved; S.route.extra.push({ id, p: d.p, d: d.d, m: d.m, dest: d.dest, hits: first ? 96 : 0, ai: true }); S.route.order.push(id); S.route.draft = null; S.route.approved = true; pushNotif("Routing", "New routing rule approved", (first ? "96 held messages re-routed. " : "") + "Approved by " + me() + "."); showToast(first ? "Rule added. 96 held messages re-routed." : "Rule added."); render(); } }
+    else if (act === "rt-discard") { S.route.draft = null; render(); }
+    else if (act === "ex-promote") { S.exc.promoted[actEl.dataset.id] = true; pushNotif("Studio", "Rule promotion sent for review", "An architect approves it before it goes live."); showToast("Sent to the architect. Not live until approved."); render(); }
+    else if (act === "sm-vol") { S.sim.vol = +actEl.dataset.v; render(); }
+    else if (act === "sm-peak") { S.sim.peak = +actEl.dataset.v; render(); }
+    else if (act === "sm-run") { S.sim.ran = true; render(); }
+    else if (act === "rg-filter") { S.reg.filter = actEl.dataset.v; render(); }
+    else if (act === "rg-sel") { S.reg.sel = actEl.dataset.id; render(); const im = document.querySelector(".im"); if (im) im.scrollIntoView({ block: "nearest", behavior: "smooth" }); }
+    else if (act === "rg-test") { S.reg.tested[S.reg.sel] = true; render(); }
+    else if (act === "rg-pin") { S.reg.pinned[S.reg.sel] = !S.reg.pinned[S.reg.sel]; showToast(S.reg.pinned[S.reg.sel] ? "Version pinned" : "Version unpinned"); render(); }
+    else if (act === "rg-review") { S.reg.reviewed[S.reg.sel] = true; pushNotif("Registry", "Marked as reviewed", "By " + me() + "."); showToast("Marked as reviewed"); render(); }
+    else if (act === "vr-sel") { S.ver.sel = +actEl.dataset.v; S.ver.confirm = false; render(); }
+    else if (act === "vr-roll") { S.ver.confirm = true; render(); }
+    else if (act === "vr-cancel") { S.ver.confirm = false; render(); }
+    else if (act === "vr-confirm") { const to = S.ver.sel, as = 15; S.ver.rolled = { to, as }; S.ver.sel = as; S.ver.confirm = false; pushNotif("Versions", "Rolled back to version " + to, "New version " + as + " created. Approved by " + me() + "."); showToast("Rolled back. Version " + as + " is live."); render(); }
+    else if (act === "vr-reset") { S.ver.rolled = null; S.ver.sel = liveVer(); S.ver.confirm = false; render(); }
+    else if (act === "id-revoke") { const i = +actEl.dataset.i; S.ident.revoked[i] = true; pushNotif("Identity", IDENT[i][0] + " credential revoked", "Takes effect on the next tool call."); showToast("Credential revoked"); render(); }
+    else if (act === "id-reissue") { delete S.ident.revoked[+actEl.dataset.i]; showToast("New credential issued"); render(); }
+    else if (act === "brk-sim") {
+      const lim = +S.brk.rate.replace(/,/g, "");
+      if (212 > lim) { S.pauseAll = true; S.brk.tripped = "Breaker tripped: action rate"; S.brk.last = "Exception Triage made 212 actions in one minute. Your limit is " + S.brk.rate + ", so it was paused automatically. Fixed flows kept running and exceptions are waiting in the lane."; pushNotif("Circuit breaker", "Exception Triage paused automatically", "212 actions in a minute (limit " + S.brk.rate + "). Fixed flows keep running."); showToast("Breaker tripped. AI agents paused."); }
+      else { S.brk.last = "212 actions in a minute stayed under your limit of " + S.brk.rate + ". Nothing was paused. Lower the limit to see it trip."; showToast("Under the limit. Nothing paused."); }
+      render();
+    }
+    else if (act === "install-pack") { const p = PACKS.find(x => x.id === actEl.dataset.id); if (p) { S.marketplaceInstalled[p.id] = true; S.st.items.workflows.unshift({ n: p.n + " pack", st: "Draft", d: p.d, tier: p.mix[2] ? "Open" : p.mix[1] ? "Assisted" : "Fixed", owner: me(), rev: "Today" }); pushNotif("Studio", "Installed the " + p.n + " pack", "Added to your workflows as a draft."); showToast("Installed. Find it under Workflows as a draft."); render(); } }
     else if (act === "poltab") { S.studioPolicyTab = actEl.dataset.v; render(); }
     else if (act === "install-mkt") { S.marketplaceInstalled[actEl.dataset.id] = true; showToast("Installed to Sandbox"); render(); }
     else if (act === "save-policy") { S.policyVer = (parseFloat(S.policyVer) + 0.1).toFixed(1); pushNotif("Policy", "Policy v" + S.policyVer + " saved", "Audited."); showToast("Saved Policy v" + S.policyVer); render(); }
   });
 
+  FS.addEventListener("keydown", e => { const r = e.target; if ((e.key === "Enter" || e.key === " ") && r && r.matches && r.matches("tr[data-act]")) { e.preventDefault(); r.click(); } });
   FS.addEventListener("change", e => {
     const t = e.target;
     if (t === ROLE_SEL) { S.role = t.value; go({ lead:"reports", ops:"queue", eng:"patch", sec:"sec" }[S.role] || "traffic"); return; }
     if (t === JUMP_SEL) { stopAuto(); go(t.value); return; }
     if (t.dataset.act === "reassign") { S.groupOwners[t.dataset.g] = t.value; showToast("Reassigned " + t.dataset.g); return; }
     if (t.dataset.act === "st-opt") { S.st.opt[t.dataset.k] = t.value; render(); return; }
+    if (t.dataset.act === "st-rel") { S.st.release[S.studioTab] = t.value; render(); return; }
+    if (t.dataset.act === "rt-sel") { S.route.test[t.dataset.k] = t.value; render(); return; }
+    if (t.dataset.act === "rt-toggle") { if (t.checked) delete S.route.off[t.dataset.id]; else S.route.off[t.dataset.id] = true; render(); return; }
+    if (t.dataset.act === "ap-sel") { S.appr[t.dataset.k] = t.value; render(); return; }
+    if (t.dataset.act === "ap-t") { S.appr.t[t.dataset.k] = t.value; render(); return; }
+    if (t.dataset.act === "brk-sel") { S.brk[t.dataset.k] = t.value; render(); return; }
     if (t.dataset.act === "toggle-mcp") {
       const m = S.mcpTools[+t.dataset.idx];
       if (m) { m.allowed = t.checked; pushNotif("AI Gateway", m.name + (m.allowed?" allowed":" blocked"), "Updated live."); showToast(m.name + ": " + (m.allowed?"Allowed":"Blocked")); render(); }
