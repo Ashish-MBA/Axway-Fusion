@@ -5700,113 +5700,56 @@ html.js-rv .intro-benefits>li:nth-child(2){animation-delay:.1s}html.js-rv .intro
 .tabs{gap:16px}.tabs a{white-space:nowrap}
 @media(max-width:1560px){.appbar .brand small{display:none}}
 @media(max-width:1380px){.tabs a .tn{display:none}.tabs{gap:14px}}
-/* ===== round 4: pillars, evidence tags, strategy chapter, presenter, process band, wave board, value ledger ===== */
+/* ===== strategy chapter, pillars, presenter, process band, wave board, value tracker ===== */
 .pc{--pc:#2E6DA4;display:inline-flex;align-items:center;gap:5px;height:22px;padding:0 9px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.02em;white-space:nowrap;background:color-mix(in srgb,var(--pc) 13%,transparent);color:var(--pc);border:1px solid color-mix(in srgb,var(--pc) 32%,transparent)}
 .pc::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--pc)}
 .pc.cn{--pc:#2E6DA4}.pc.gv{--pc:#6B4FA0}.pc.pv{--pc:#2F7D5F}.pc.op{--pc:#B36B0B}
 html.dark #story-main .pc.cn{--pc:#7DB3E6}html.dark #story-main .pc.gv{--pc:#B7A3E8}html.dark #story-main .pc.pv{--pc:#6FD1A4}html.dark #story-main .pc.op{--pc:#F0B561}
-.bsc{display:inline-flex;align-items:center;height:19px;padding:0 8px;border-radius:999px;font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;font-style:normal}
-.bsc.s{height:16px;padding:0 6px;font-size:9px;margin-left:6px;vertical-align:1px}
-.bsc.t{background:#E0EAFF;color:#3538CD}.bsc.m{background:#F4EBFF;color:#6941C6}.bsc.a{background:#FEF0C7;color:#B54708}.bsc.d{background:#EEF2F6;color:#344054}
-html.dark #story-main .bsc.t{background:rgba(125,160,255,.16);color:#A9C0FF}html.dark #story-main .bsc.m{background:rgba(183,163,232,.16);color:#CDBDF3}html.dark #story-main .bsc.a{background:rgba(240,181,97,.16);color:#F5CB8A}html.dark #story-main .bsc.d{background:rgba(255,255,255,.08);color:#C6D4DB}
-.fy-ratio .bsc{align-self:center}
-.fy-top-row .bsc{margin-left:auto;margin-right:6px}
+.pl-strip{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
 
-.pl-strip{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
-.pl-l{font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--faint);margin-right:2px}
-.pl-w{font-size:13.5px;color:var(--mute);margin-left:6px;line-height:1.4}
-.exec-legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:16px 4px 0;font-size:13px;color:var(--mute)}
-.exec-legend a{color:var(--accent);font-weight:700;text-decoration:none}.exec-legend a:hover{text-decoration:underline}
+.s7{display:grid;gap:22px}
+.s7-lbl{margin:0 0 8px;font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--faint)}
+.s7-bet{margin:0;padding:16px 20px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;background:var(--surface);font-size:19px;line-height:1.45;font-weight:650;letter-spacing:-.01em;color:var(--ink)}
+.s7-pil{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.s7-pc{--pc:#2E6DA4;display:flex;flex-direction:column;gap:6px;text-align:left;padding:14px;border:1px solid var(--line);border-top:3px solid var(--pc);border-radius:12px;background:var(--surface);cursor:pointer;font:inherit;transition:transform .15s,box-shadow .15s}
+.s7-pc:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(12,35,64,.1)}
+.s7-pc.cn{--pc:#2E6DA4}.s7-pc.gv{--pc:#6B4FA0}.s7-pc.pv{--pc:#2F7D5F}.s7-pc.op{--pc:#B36B0B}
+html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-pc.pv{--pc:#6FD1A4}html.dark .s7-pc.op{--pc:#F0B561}
+.s7-pc b{font-size:15.5px;color:var(--pc)}
+.s7-pc span{font-size:14.5px;line-height:1.45;color:var(--ink)}
+.s7-pc i{margin-top:auto;padding-top:4px;font-style:normal;font-size:12.5px;font-weight:700;color:var(--accent)}
+.s7-pc i::after{content:" \2192"}
+.s7-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.s7-box{padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.s7-box ul{margin:0;padding-left:18px}
+.s7-box li{margin:5px 0;font-size:14.5px;line-height:1.45;color:var(--ink)}
+.s7-box small{display:block;margin-top:10px;font-size:12.5px;line-height:1.45;color:var(--mute)}
+.s7-path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.s7-st{display:grid;grid-template-columns:auto 1fr;column-gap:10px;row-gap:2px;align-items:baseline;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.s7-st em{grid-row:1/3;align-self:start;width:24px;height:24px;display:grid;place-items:center;border-radius:7px;background:var(--surface2);color:var(--mute);font-style:normal;font-size:12px;font-weight:800}
+.s7-st b{font-size:15px;color:var(--ink)}
+.s7-st span{font-size:13.5px;line-height:1.4;color:var(--mute)}
+.s7-first{margin:10px 0 0;padding:12px 16px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;background:var(--surface);font-size:14.5px;line-height:1.5;color:var(--mute)}
+.s7-first b{color:var(--ink)}
+.s7-risk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.s7-rk{display:flex;flex-direction:column;gap:5px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.s7-rk b{font-size:14.5px;line-height:1.4;color:var(--ink)}
+.s7-rk span{font-size:13.5px;line-height:1.45;color:var(--mute)}
 
-.st7-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px;padding:5px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
-.st7-tabs button{height:34px;padding:0 13px;border:0;border-radius:8px;background:transparent;color:var(--mute);font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:background .15s,color .15s}
-.st7-tabs button:hover{background:var(--surface2);color:var(--ink)}
-.st7-tabs button.on{background:var(--brand);color:#fff}
-html.dark .st7-tabs button.on{background:#D9272D}
-.st7-p[hidden]{display:none}
-.st7-h{margin:0 0 6px;font-size:22px;line-height:1.2;color:var(--ink);letter-spacing:-.01em}
-.st7-lede{margin:0 0 18px;max-width:78ch;color:var(--mute);font-size:15.5px;line-height:1.55}
-.cv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.cv-c{display:flex;flex-direction:column;gap:8px;padding:16px 16px 14px;border:1px solid var(--line);border-top:3px solid var(--cc);border-radius:12px;background:var(--surface)}
-.cv-c small{font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--cc)}
-html.dark .cv-c small{filter:brightness(1.5)}
-.cv-c p{margin:0;color:var(--ink);font-size:14.5px;line-height:1.5}
-.cv-l{margin-top:auto;align-self:flex-start;padding:0;border:0;background:none;color:var(--accent);font:inherit;font-size:12.5px;font-weight:750;cursor:pointer}
-.cv-l::after{content:" \2192"}.cv-l:hover{text-decoration:underline}
-.pl4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:14px}
-.pl4-c{--pc:#2E6DA4;display:flex;flex-direction:column;gap:7px;padding:16px;border:1px solid var(--line);border-top:3px solid var(--pc);border-radius:12px;background:var(--surface)}
-.pl4-c.cn{--pc:#2E6DA4}.pl4-c.gv{--pc:#6B4FA0}.pl4-c.pv{--pc:#2F7D5F}.pl4-c.op{--pc:#B36B0B}
-.pl4-c .pc{align-self:flex-start}
-.pl4-c small{margin-top:4px;font-size:10.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--faint)}
-.pl4-c b{font-size:15.5px;line-height:1.35;color:var(--ink)}
-.pl4-c p{margin:0;font-size:14px;line-height:1.5;color:var(--mute)}
-.pl4-s{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
-.pl4-s button{height:26px;padding:0 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface2);color:var(--ink);font:inherit;font-size:12px;font-weight:700;cursor:pointer}
-.pl4-s button:hover{border-color:var(--pc);color:var(--pc)}
-.st7-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
-.st7-note{padding:14px 16px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;background:var(--surface);font-size:14.5px;line-height:1.55;color:var(--mute);margin-top:14px}
-.st7-2 .st7-note{margin-top:0}
-.st7-note b{color:var(--ink)}
-.st7-note ul{margin:8px 0 0;padding-left:18px}.st7-note li{margin:3px 0}
-.st7-tw{overflow-x:auto;margin-bottom:2px}
-.st7-t{width:100%;min-width:640px;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface);font-size:14px}
-.st7-t th{padding:10px 14px;text-align:left;background:var(--surface2);color:var(--faint);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line)}
-.st7-t td{padding:12px 14px;vertical-align:top;color:var(--mute);line-height:1.45;border-bottom:1px solid var(--line)}
-.st7-t tr:last-child td{border-bottom:0}
-.st7-t td:first-child{font-weight:700;color:var(--ink)}
-.ev{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:750;line-height:1.3;background:var(--surface2);border:1px solid var(--line);color:var(--mute)}
-.ev.p{background:rgba(47,125,95,.12);color:#2F7D5F;border-color:rgba(47,125,95,.3)}
-.ev.v{background:rgba(192,122,26,.12);color:#B36B0B;border-color:rgba(192,122,26,.32)}
-html.dark .ev.p{color:#6FD1A4}html.dark .ev.v{color:#F0B561}
-.lad{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.lad-c{position:relative;display:flex;flex-direction:column;gap:6px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
-.lad-c:not(:last-child)::after{content:"\2192";position:absolute;right:-13px;top:22px;z-index:2;width:22px;height:22px;display:grid;place-items:center;border-radius:50%;background:var(--surface);border:1px solid var(--line);color:var(--accent);font-size:12px;font-weight:800}
-.lad-n{width:28px;height:28px;display:grid;place-items:center;border-radius:8px;background:var(--brand);color:#fff;font-size:13px;font-weight:800}
-html.dark .lad-n{background:#D9272D}
-.lad-c b{font-size:17px;color:var(--ink)}
-.lad-c p{margin:0;font-size:14px;line-height:1.5;color:var(--mute)}
-.lad-c dl{margin:6px 0 0;display:grid;gap:2px}
-.lad-c dt{margin-top:6px;font-size:10.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--faint)}
-.lad-c dd{margin:0;font-size:13.5px;line-height:1.45;color:var(--ink)}
-.tl4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:16px}
-.tl4>div{padding:12px 14px;border:1px solid var(--line);border-top:3px solid var(--tc);border-radius:10px;background:var(--surface);display:grid;gap:2px}
-.tl4 small{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
-.tl4 b{color:var(--ink);font-size:15px}.tl4 span{font-size:13px;color:var(--mute);line-height:1.4}
-
-.ldg{--l-ink:var(--ink);--l-mute:var(--mute);--l-line:var(--line);--l-bg:var(--surface)}
-.axp-db .ldg{--l-ink:#13263A;--l-mute:#56687B;--l-line:#E2E8EF;--l-bg:#fff}
-.ldg-lg{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px}
-.ldg-lg li{display:flex;gap:8px;align-items:flex-start;font-size:12.5px;color:var(--l-mute);line-height:1.4}
-.ldg-lg .bsc{flex:none}
-.ldg-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.axp-db .ldg-list,.axp-db .ldg-lg{grid-template-columns:1fr}
-.ldg-r{padding:12px 14px;border:1px solid var(--l-line);border-radius:11px;background:var(--l-bg)}
-.ldg-t{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.ldg-t b{color:var(--l-ink);font-size:14px}
-.ldg-v{margin-left:auto;color:var(--l-ink);font-weight:800;font-size:14px}
-.ldg-r p{margin:6px 0 0;color:var(--l-mute);font-size:12.8px;line-height:1.45}
-.ldg-c em{font-style:normal;font-weight:750;color:var(--l-ink)}
-.ldg-r small{display:block;margin-top:6px;color:var(--l-mute);font-size:11.5px}
-
-/* prototype: pillars row, presenter, process band, wave board, value ledger */
+/* prototype: pillars, presenter, process band, wave board, value tracker */
 .axp-pl{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:8px}
-.axp-pl-l{font-size:10.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#98A2B3}
-.axp-pl-w{font-size:12.5px;color:#475467;margin-left:4px}
-.axp-lk{height:22px;padding:0 9px;border:1px solid #D0D5DD;border-radius:999px;background:#fff;color:#344054;font-size:11.5px;font-weight:700;cursor:pointer;margin-left:2px}
-.axp-lk:hover{background:#F2F4F7}
 .axp-hbtn.pres{background:rgba(242,201,76,.18);border-color:rgba(242,201,76,.5)}
 .axp-hbtn.pres.on{background:#F2C94C;border-color:#F2C94C;color:#0C2340}
 @media(max-width:900px){.axp-hbtn.pres .pt{display:none}}
-.axp-pres{position:absolute;right:16px;bottom:16px;z-index:36;width:min(430px,calc(100% - 32px));background:#0B1620;color:#E8EEF3;border-radius:14px;border:1px solid rgba(255,255,255,.12);box-shadow:0 14px 40px rgba(12,35,64,.4);overflow:hidden}
+.axp-pres{position:absolute;right:16px;bottom:16px;z-index:36;width:min(400px,calc(100% - 32px));background:#0B1620;color:#E8EEF3;border-radius:14px;border:1px solid rgba(255,255,255,.12);box-shadow:0 14px 40px rgba(12,35,64,.4);overflow:hidden}
 .axp-pres[hidden]{display:none}
 .axp-pres-h{display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.1)}
 .axp-pres-n{flex:none;padding:2px 8px;border-radius:999px;background:#F2C94C;color:#0C2340;font-size:11px;font-weight:800}
 .axp-pres-h b{flex:1;font-size:13.5px;line-height:1.25}
 .axp-pres-x{height:26px;min-width:26px;border-radius:7px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);color:#fff;cursor:pointer;font-size:11px}
 .axp-pres-b{padding:10px 14px 4px;display:grid;gap:7px}
-.axp-pres-b p{margin:0;font-size:12.8px;line-height:1.45;color:#DCE6EE}
+.axp-pres-b p{margin:0;font-size:13px;line-height:1.45;color:#DCE6EE}
 .axp-pres-b em{font-style:normal;font-weight:800;color:#F2C94C;margin-right:7px;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
-.axp-pres .pc.cn{--pc:#7DB3E6}.axp-pres .pc.gv{--pc:#B7A3E8}.axp-pres .pc.pv{--pc:#6FD1A4}.axp-pres .pc.op{--pc:#F0B561}
 .axp-pres.min .axp-pres-b,.axp-pres.min .axp-pres-f{display:none}
 .axp-pres-f{display:flex;align-items:center;gap:6px;padding:8px 12px 12px;flex-wrap:wrap}
 .axp-pres-f .axp-bar-btn:disabled{opacity:.4;cursor:default}
@@ -5814,57 +5757,32 @@ html.dark .lad-n{background:#D9272D}
 .axp-pres-d i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.25)}
 .axp-pres-d i.on{background:#F2C94C}.axp-pres-d i.done{background:#12B76A}
 
-.pr-head{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:10px}
-.pr-head div{padding:8px 12px;border-radius:10px;background:#F8FAFC;border:1px solid #EEF1F4}
-.pr-head span{display:block;font-size:11px;font-weight:750;color:#667085;text-transform:uppercase;letter-spacing:.06em}
-.pr-head b{font-size:22px;color:#0C2340;font-weight:800}
-.pr-head .w b{color:#B42318}.pr-head .z b{color:#067647}
 .pr-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .pr-c{display:flex;flex-direction:column;gap:3px;text-align:left;padding:11px 12px;border-radius:11px;border:1px solid #E3E8EE;border-top:3px solid #98A2B3;background:#fff;cursor:pointer;font:inherit;transition:transform .15s,box-shadow .15s}
 .pr-c:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(12,35,64,.1)}
 .pr-c.r{border-top-color:#E4002B}.pr-c.a{border-top-color:#F79009}.pr-c.g{border-top-color:#12B76A}
 .pr-n{font-size:12.5px;font-weight:800;color:#0C2340}
-.pr-c small{font-size:11.5px;color:#667085}
-.pr-c b{font-size:22px;color:#0C2340;font-weight:800;line-height:1.15;margin-top:4px}
-.pr-c em{font-style:normal;font-size:12px;color:#344054}
-.pr-t{font-size:11.5px;font-weight:750;color:#B42318;min-height:15px}
+.pr-c b{font-size:21px;color:#0C2340;font-weight:800;line-height:1.15;margin-top:2px}
+.pr-c em{font-style:normal;font-size:12px;color:#475467;line-height:1.35}
+.pr-t{font-size:11.5px;font-weight:750;color:#B42318}
 .pr-c.g .pr-t{color:#067647}.pr-c.a .pr-t{color:#B54708}
-.pr-why{font-size:11.5px;color:#667085;line-height:1.35}
 .pr-cta{margin-top:4px;font-size:12px;font-weight:750;color:#3538CD}
 
-.wv-stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:10px}
-.wv-bar{display:flex;height:10px;border-radius:6px;overflow:hidden;background:#EEF1F4;margin:2px 0 6px}
-.wv-bar i{display:block;height:100%}
-.wv-lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:#475467;margin-bottom:10px}
-.wv-lg span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c);margin-right:5px}
+.wv-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:10px}
 .wv-act{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
-.wv-note{font-size:12.5px;color:#475467;line-height:1.45;padding:9px 12px;border-radius:9px;background:#F8FAFC;border:1px solid #EEF1F4;margin-bottom:10px}
 .wv-tw{max-height:430px;overflow:auto;border:1px solid #EEF1F4;border-radius:10px}
 .wv-tw .axp-tbl thead th{position:sticky;top:0;z-index:1;background:#F8FAFC}
 .wv-tw .axp-tbl{margin:0}
-
-.vl-sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:10px}
-.vl-sum div{padding:8px 12px;border-radius:10px;background:#F8FAFC;border:1px solid #EEF1F4}
-.vl-sum span{display:block;font-size:11px;font-weight:750;color:#667085;text-transform:uppercase;letter-spacing:.06em}
-.vl-sum b{font-size:20px;color:#0C2340;font-weight:800}.vl-sum small{display:block;font-size:11.5px;color:#667085}
 .vl-act{display:flex;gap:6px;flex-wrap:wrap}
-.vl-bar{height:6px;border-radius:4px;background:#EEF1F4;overflow:hidden;margin-top:4px;min-width:70px}
-.vl-bar i{display:block;height:100%;background:#12B76A}.vl-bar i.lo{background:#F79009}
-.vl-note{margin:8px 2px 0;font-size:11.5px;color:#667085}
-.vl-sum .bsc{display:inline-flex;font-size:9px;letter-spacing:.05em;margin-left:4px}
 
 @media(max-width:1000px){
-  .cv{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .pl4,.lad,.tl4{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .lad-c:not(:last-child)::after{display:none}
-  .st7-2,.ldg-list,.ldg-lg{grid-template-columns:1fr}
+  .s7-pil,.s7-path{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .s7-2,.s7-risk{grid-template-columns:1fr}
   .pr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .wv-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .vl-sum{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:640px){
-  .cv,.pl4,.lad,.tl4{grid-template-columns:1fr}
-  .pr-head{grid-template-columns:1fr}
+  .s7-pil,.s7-path{grid-template-columns:1fr}
 }
 </style>
 </head><body>
@@ -6001,7 +5919,6 @@ html.dark .lad-n{background:#D9272D}
       <div class="exec-fitem"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg><div><b>Human Authority</b><span>Named engineers approve every promotion, cert rotation, and policy change</span></div></div>
       <div class="exec-fitem"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3V9Z"/></svg><div><b>Interactive Proof</b><span>11-screen operational prototype and full-screen Agentic Eval Canvas</span></div></div>
     </div>
-    <p class="exec-legend">Every figure is tagged <span class="bsc t">Target</span> <span class="bsc m">Modeled</span> <span class="bsc a">Assumed</span> or <span class="bsc d">Defined</span>. <a href="#sec-07" data-ledger>See how each number is defined</a></p>
   </div>
 </div></section>
 
@@ -6029,7 +5946,7 @@ html.dark .lad-n{background:#D9272D}
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
-        <div class="pl-strip"><span class="pl-l">Pillars</span><span class="pc cn">Connect</span><span class="pc op">Operate</span><span class="pl-w">Work breaks where systems do not connect and no one owns the whole path.</span></div>
+        <div class="pl-strip"><span class="pc cn">Connect</span><span class="pc op">Operate</span></div>
         <section class="ppl" id="people"><div class="wrap">
   <div class="eyebrow">The people</div>
   <h2>One enterprise flow, five stages, where work breaks</h2>
@@ -6207,7 +6124,7 @@ html.dark .lad-n{background:#D9272D}
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
-        <div class="pl-strip"><span class="pl-l">Pillars</span><span class="pc op">Operate</span><span class="pc pv">Prove</span><span class="pl-w">Three scenarios: act on a surge, find a cause fast, fix before it breaks.</span></div>
+        <div class="pl-strip"><span class="pc op">Operate</span><span class="pc pv">Prove</span></div>
         <section class="fy" id="shift"><div class="wrap">
           <div class="eyebrow">02 · The evolution &amp; scenarios</div>
           <h2>Twenty years of tools that only connected pipes</h2>
@@ -6225,7 +6142,7 @@ html.dark .lad-n{background:#D9272D}
             <!-- CARD 01: IT ACTS (VISUAL MICRO-DIAGRAM + HIGH STAKES) -->
             <article class="fy-c rv" data-w="acts" style="--wc:#3D63DD">
               <div class="fy-top">
-                <div class="fy-top-row"><span class="fy-n">01 · ACT</span><small class="bsc m">Modeled</small><span class="fy-stakes">€2.4M revenue unblocked</span></div>
+                <div class="fy-top-row"><span class="fy-n">01 · ACT</span><span class="fy-stakes">€2.4M revenue unblocked</span></div>
                 <b>Onboard 35 partners at peak, in one go</b>
                 <p>Instead of 35 separate tickets: one bundle, tested on a safe copy, ready to approve.</p>
               </div>
@@ -6246,7 +6163,7 @@ html.dark .lad-n{background:#D9272D}
                 <span class="mv-shield">12 safe-copy checks · published to Engage</span>
                 <em>1 architect approval · tamper-proof audit trail</em>
               </div>
-              <div class="fy-ratio"><span>4 weeks</span><i>→</i><b>12 min</b><small class="bsc a" title="Platform effort only. Partner waiting time is shown separately.">Assumed baseline</small></div>
+              <div class="fy-ratio"><span>4 weeks</span><i>→</i><b>12 min</b></div>
               <ul class="fy-ex">
                 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Generates B2Bi, SecureTransport &amp; SAP IDoc flows</span></li>
                 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Publishes read-only MCP tools via AI Gateway</span></li>
@@ -6259,7 +6176,7 @@ html.dark .lad-n{background:#D9272D}
             <!-- CARD 02: IT CONNECTS (VISUAL MICRO-DIAGRAM + HIGH STAKES) -->
             <article class="fy-c rv" data-w="connects" style="--wc:#1F8A5B">
               <div class="fy-top">
-                <div class="fy-top-row"><span class="fy-n">02 · INVESTIGATE</span><small class="bsc a">Assumed</small><span class="fy-stakes">€14.2M cut-off saved</span></div>
+                <div class="fy-top-row"><span class="fy-n">02 · INVESTIGATE</span><span class="fy-stakes">€14.2M cut-off saved</span></div>
                 <b>Why did the payment stall? One answer in 1.4 seconds</b>
                 <p>One question across four systems returns one verified cause.</p>
               </div>
@@ -6285,7 +6202,7 @@ html.dark .lad-n{background:#D9272D}
                 <span class="mv-shield">52 unapproved AI changes blocked</span>
                 <em>Pinpoints the expired AS2 certificate · 0 lost files</em>
               </div>
-              <div class="fy-ratio"><span>6 hours</span><i>→</i><b>1.4 sec</b><small class="bsc a" title="1.4 s is machine time. A person confirms the cause.">Assumed baseline</small></div>
+              <div class="fy-ratio"><span>6 hours</span><i>→</i><b>1.4 sec</b></div>
               <ul class="fy-ex">
                 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Correlates API, AI GW, B2Bi, MFT &amp; SAP in one trace</span></li>
                 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Blocks unapproved AI edits to bank account numbers</span></li>
@@ -6298,7 +6215,7 @@ html.dark .lad-n{background:#D9272D}
             <!-- CARD 03: IT ANTICIPATES (VISUAL MICRO-DIAGRAM + HIGH STAKES) -->
             <article class="fy-c rv" data-w="anticipates" style="--wc:#7B3FE4">
               <div class="fy-top">
-                <div class="fy-top-row"><span class="fy-n">03 · ANTICIPATE</span><small class="bsc m">Modeled</small><span class="fy-stakes">€840K/yr reclaimed</span></div>
+                <div class="fy-top-row"><span class="fy-n">03 · ANTICIPATE</span><span class="fy-stakes">€840K/yr reclaimed</span></div>
                 <b>Fixed overnight, not after the outage</b>
                 <p>At 02:14 AM a partner's invoice format changes. By 08:00 the fix is already tested and waiting.</p>
               </div>
@@ -6344,7 +6261,7 @@ html.dark .lad-n{background:#D9272D}
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
-        <div class="pl-strip"><span class="pl-l">Pillars</span><span class="pc cn">Connect</span><span class="pl-w">What sits around Fusion: partners, Axway runtimes and your own stack.</span></div>
+        <div class="pl-strip"><span class="pc cn">Connect</span></div>
         <section class="fig6" id="sits-between">
           <div class="eyebrow">03 · The context</div>
           <h2>What the platform sits between</h2>
@@ -6466,7 +6383,7 @@ html.dark .lad-n{background:#D9272D}
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
-        <div class="pl-strip"><span class="pl-l">Pillars</span><span class="pc cn">Connect</span><span class="pc gv">Govern</span><span class="pl-w">One edge for people, APIs, events, files and agents, under one rule set.</span></div>
+        <div class="pl-strip"><span class="pc cn">Connect</span><span class="pc gv">Govern</span></div>
         <section class="fig6" id="platform">
           <div class="eyebrow">04 · The platform</div>
           <h2>The platform, from entry point to record</h2>
@@ -6646,7 +6563,7 @@ html.dark .lad-n{background:#D9272D}
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
-        <div class="pl-strip"><span class="pl-l">Pillars</span><span class="pc op">Operate</span><span class="pl-w">Healthy traffic stays on the fixed path. AI works only on exceptions.</span></div>
+        <div class="pl-strip"><span class="pc op">Operate</span></div>
         <section class="fig6" id="lifecycle">
           <div class="eyebrow">05 · The lifecycle</div>
           <h2>Trigger in, governed execution out</h2>
@@ -6813,7 +6730,7 @@ html.dark .lad-n{background:#D9272D}
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
-        <div class="pl-strip"><span class="pl-l">Pillars</span><span class="pc pv">Prove</span><span class="pl-w">Nothing goes live that has not been replayed on a safe copy.</span></div>
+        <div class="pl-strip"><span class="pc pv">Prove</span></div>
         <section class="fig6" id="eval-system">
           <div class="eyebrow">06 · The eval system</div>
           <h2>Prove every flow and agent before production</h2>
@@ -7006,126 +6923,63 @@ html.dark .lad-n{background:#D9272D}
     <details class="chap-item" id="sec-07">
       <summary>
         <span class="chap-num">07</span>
-        <span class="chap-title"><small>Strategy and path</small>Why this, why us, and how we would start</span>
-        <span class="chap-desc">First principles, right to win, an adoption path, a 90-day pilot with stop rules, and where every number comes from.</span>
+        <span class="chap-title"><small>Strategy</small>A starting view</span>
+        <span class="chap-desc">What I would bet on, why Axway, where I would start, and what I would check first.</span>
         <span class="chap-tag">Strategy</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
-        <div class="st7-tabs" role="tablist" aria-label="Strategy sections">
-          <button type="button" role="tab" data-st7="canvas">Strategy on a page</button>
-          <button type="button" role="tab" data-st7="first">First principles</button>
-          <button type="button" role="tab" data-st7="win">Right to win</button>
-          <button type="button" role="tab" data-st7="path">Path</button>
-          <button type="button" role="tab" data-st7="pilot">90-day pilot</button>
-          <button type="button" role="tab" data-st7="risks">Risks and stop rules</button>
-          <button type="button" role="tab" data-st7="numbers">Numbers</button>
-        </div>
-
-        <div class="st7-p" data-p="canvas">
-          <h3 class="st7-h">Strategy on a page</h3>
-          <p class="st7-lede">The problem, who feels it, where to start, why Axway, how we will know, and what could stop us. Each box opens the detail.</p>
-          <div class="cv">
-            <article class="cv-c" style="--cc:#B42318"><small>Problem</small><p>Enterprises are letting AI agents near SAP, banks and partner traffic. The routes in between are hand-built and watched in four consoles, and nobody can prove afterwards what an agent did.</p><button type="button" class="cv-l" data-st7="first">Why four jobs</button></article>
-            <article class="cv-c" style="--cc:#2E6DA4"><small>Customer</small><p>Buys: the head of integration or platform, with the security lead signing alongside. Uses: ops, integration engineers, and B2B and file-transfer teams.</p><button type="button" class="cv-l" data-st7="win">Why them, why us</button></article>
-            <article class="cv-c" style="--cc:#C07A1A"><small>Where to start</small><p>Partner orders to SAP. One process with real cut-offs, already running on B2Bi, SecureTransport or Transfer CFT.</p><button type="button" class="cv-l" data-st7="path">The adoption path</button></article>
-            <article class="cv-c" style="--cc:#2F7D5F"><small>Value</small><p>More traffic goes straight through. Recovery takes minutes. Every agent action stays inside a written limit and is on the record.</p><button type="button" class="cv-l" data-st7="numbers">How each number is defined</button></article>
-            <article class="cv-c" style="--cc:#6B4FA0"><small>Right to win</small><p>Axway already sits on the sensitive last mile: files, EDI and APIs, in hybrid setups, with audit habits built in. Each point carries its evidence level.</p><button type="button" class="cv-l" data-st7="win">See the evidence</button></article>
-            <article class="cv-c" style="--cc:#3538CD"><small>How we will know</small><p>Straight-through rate, cost per message with AI included, time to recover, and the share of agent calls under policy. Every figure is tagged Target, Modeled or Assumed.</p><button type="button" class="cv-l" data-st7="numbers">The numbers ledger</button></article>
-            <article class="cv-c" style="--cc:#0F8B8D"><small>Path</small><p>See, then Govern, then Orchestrate, then Prove. Each step stands alone and earns the next.</p><button type="button" class="cv-l" data-st7="path">Four steps</button></article>
-            <article class="cv-c" style="--cc:#B42318"><small>What could stop us</small><p>Agents routed through a cloud vendor's own gateway. More exceptions than modeled. Approvals slowing teams down. Each has a stop rule set in advance.</p><button type="button" class="cv-l" data-st7="risks">Stop rules</button></article>
-            <article class="cv-c" style="--cc:#E4002B"><small>First step</small><p>A 90-day pilot with three design partners on partner orders to SAP. Pass and stop lines are agreed before day one.</p><button type="button" class="cv-l" data-st7="pilot">The pilot design</button></article>
+        <div class="s7">
+          <div>
+            <p class="s7-lbl">The bet</p>
+            <p class="s7-bet">As agents start to act on core systems, enterprises will want one controlled, auditable path for them. Fusion could be that path.</p>
           </div>
-        </div>
-
-        <div class="st7-p" data-p="first" hidden>
-          <h3 class="st7-h">Four jobs, from four facts</h3>
-          <p class="st7-lede">The product is not a feature list. It is what is left when you start from what an agent needs in order to act on core systems.</p>
-          <div class="pl4">
-            <article class="pl4-c cn"><span class="pc cn">Connect</span><small>The fact</small><b>An agent is only as useful as what it can reach.</b><small>In practice</small><p>One fabric over APIs, events, files, EDI and SAP, so reach is not a new integration project every time.</p><div class="pl4-s"><button type="button" data-axopen="trace">Follow One Order</button><button type="button" data-axopen="onboard">Partner Onboarding</button></div></article>
-            <article class="pl4-c gv"><span class="pc gv">Govern</span><small>The fact</small><b>An agent is only safe with what it is allowed to change.</b><small>In practice</small><p>One rule set for people and agents, enforced at the edge, in the flow, at the gateway and at approval.</p><div class="pl4-s"><button type="button" data-axopen="sec">Approvals &amp; AI Rules</button></div></article>
-            <article class="pl4-c pv"><span class="pc pv">Prove</span><small>The fact</small><b>Nothing should go live that has not been replayed under real conditions.</b><small>In practice</small><p>A safe copy of production, golden tests and a release gate. The test decides, not the author.</p><div class="pl4-s"><button type="button" data-axopen="patch">AI Fix &amp; Test</button><button type="button" data-axopen="evals">Safety Checks</button></div></article>
-            <article class="pl4-c op"><span class="pc op">Operate</span><small>The fact</small><b>At volume, a model should not choose the path.</b><small>In practice</small><p>A fixed fast path carries the traffic. AI works when a flow is designed and when something fails.</p><div class="pl4-s"><button type="button" data-axopen="traffic">Live Traffic</button><button type="button" data-axopen="triage">Problem Triage</button></div></article>
+          <div>
+            <p class="s7-lbl">What it has to do</p>
+            <div class="s7-pil">
+              <button type="button" class="s7-pc cn" data-axopen="trace"><b>Connect</b><span>Reach every system an agent needs.</span><i>See it</i></button>
+              <button type="button" class="s7-pc gv" data-axopen="sec"><b>Govern</b><span>One rule set for people and agents.</span><i>See it</i></button>
+              <button type="button" class="s7-pc pv" data-axopen="patch"><b>Prove</b><span>Test on a safe copy before it goes live.</span><i>See it</i></button>
+              <button type="button" class="s7-pc op" data-axopen="traffic"><b>Operate</b><span>A fixed path at volume. AI on exceptions.</span><i>See it</i></button>
+            </div>
           </div>
-          <div class="st7-2">
-            <div class="st7-note"><b>The design test used on every screen.</b> AI at design time, deterministic at run time. Where AI touches a live path, it sits inside a written limit.</div>
-            <div class="st7-note"><b>Why the combination matters.</b> Each job exists in some tool today. Together, under one trace and one rule set, they let an agent act on core systems and still be explained afterwards.</div>
+          <div class="s7-2">
+            <div class="s7-box">
+              <p class="s7-lbl">Where Axway starts from</p>
+              <ul>
+                <li>File transfer, EDI and API traffic already runs through its products.</li>
+                <li>Hybrid and on-premises estates, where core systems still sit.</li>
+                <li>Neutral across clouds and models.</li>
+              </ul>
+              <small>From public information. To check: how many customers already run agent projects.</small>
+            </div>
+            <div class="s7-box">
+              <p class="s7-lbl">Where I would not compete</p>
+              <ul>
+                <li>Models, or a general agent builder.</li>
+                <li>Replacing SAP or partner systems.</li>
+                <li>A SaaS-to-SaaS connector catalog.</li>
+              </ul>
+            </div>
           </div>
-        </div>
-
-        <div class="st7-p" data-p="win" hidden>
-          <h3 class="st7-h">Why this is Axway's to win</h3>
-          <p class="st7-lede">Start from where the traffic already is. The question is where governance belongs, and who is already trusted to sit there. The last column says how sure we are.</p>
-          <div class="st7-tw"><table class="st7-t">
-            <thead><tr><th>What Axway brings</th><th>Why it matters for agents</th><th>How sure we are</th></tr></thead>
-            <tbody>
-              <tr><td>Runs file, EDI and API traffic for large regulated enterprises</td><td>Agents will act on exactly this traffic. Control belongs where it already passes.</td><td><span class="ev p">From public product descriptions</span></td></tr>
-              <tr><td>Built for hybrid and on-premises estates</td><td>The most sensitive systems often cannot move to a public cloud. The control point has to go to them.</td><td><span class="ev p">From public product descriptions</span></td></tr>
-              <tr><td>A long habit of signed, tamper-evident records</td><td>An agent action needs the same standard of proof as a payment file.</td><td><span class="ev v">To validate with customers</span></td></tr>
-              <tr><td>Neutral across clouds, models and agent frameworks</td><td>Buyers do not want governance tied to one model or one cloud vendor.</td><td><span class="ev v">A design choice, to validate</span></td></tr>
-              <tr><td>Existing trust with the people who own the last mile</td><td>A way to expand without a new buying relationship.</td><td><span class="ev v">To validate: how many customers already have agent projects</span></td></tr>
-            </tbody>
-          </table></div>
-          <div class="st7-2">
-            <div class="st7-note"><b>Where we will not compete</b><ul><li>Building models, or a general-purpose agent builder.</li><li>Replacing SAP, banks or partner systems.</li><li>A catalog of SaaS-to-SaaS connectors.</li></ul></div>
-            <div class="st7-note"><b>What would change this view</b><ul><li>Customers whose agents go through a cloud vendor's own gateway with no reason to add Fusion.</li><li>Evidence that governance is bought as part of the cloud platform, not separately.</li></ul></div>
+          <div>
+            <p class="s7-lbl">Where I would start</p>
+            <div class="s7-path">
+              <div class="s7-st"><em>1</em><b>See</b><span>Trace and estate view. Read-only.</span></div>
+              <div class="s7-st"><em>2</em><b>Govern</b><span>One rule set for agent calls.</span></div>
+              <div class="s7-st"><em>3</em><b>Orchestrate</b><span>Fixed flows for one process.</span></div>
+              <div class="s7-st"><em>4</em><b>Prove</b><span>Safe copy, tests, release gate.</span></div>
+            </div>
+            <p class="s7-first"><b>First move.</b> A small pilot with a few design partners on one process, partner orders to SAP. Agree the baseline and the success measure with each partner first. Stop early if there is no gain.</p>
           </div>
-        </div>
-
-        <div class="st7-p" data-p="path" hidden>
-          <h3 class="st7-h">Start small, expand on proof</h3>
-          <p class="st7-lede">Four steps. Each stands alone, asks for little, and has an exit proof that decides whether to go on.</p>
-          <div class="lad">
-            <article class="lad-c"><span class="lad-n">1</span><b>See</b><p>One trace and one estate view. Read-only. Nothing in production changes.</p><dl><dt>Needs</dt><dd>Read access to logs and gateways.</dd><dt>Exit proof</dt><dd>A baseline: straight-through rate, top failure causes, and a list of every agent and tool.</dd></dl></article>
-            <article class="lad-c"><span class="lad-n">2</span><b>Govern</b><p>One rule set for agent calls and sensitive changes: allowlists, data masking, approvals, spend caps.</p><dl><dt>Needs</dt><dd>A policy owner in security.</dd><dt>Exit proof</dt><dd>Most agent calls pass through a written rule, and every change has a name on it.</dd></dl></article>
-            <article class="lad-c"><span class="lad-n">3</span><b>Orchestrate</b><p>Fixed flows and routing rules for one process, with wait, human and undo steps. AI only where it is bounded.</p><dl><dt>Needs</dt><dd>One process chosen.</dd><dt>Exit proof</dt><dd>Straight-through rate up, cost per message flat or down.</dd></dl></article>
-            <article class="lad-c"><span class="lad-n">4</span><b>Prove</b><p>Safe copy, golden tests, release gate and value tracking.</p><dl><dt>Needs</dt><dd>An owner for each test suite.</dd><dt>Exit proof</dt><dd>Changes ship faster with no rise in incidents.</dd></dl></article>
+          <div>
+            <p class="s7-lbl">What I would watch</p>
+            <div class="s7-risk">
+              <div class="s7-rk"><b>Agents go through a cloud vendor's own gateway.</b><span>Be the enforcement point behind any gateway.</span></div>
+              <div class="s7-rk"><b>Exceptions outrun the fixed path.</b><span>Fix the top causes and remeasure.</span></div>
+              <div class="s7-rk"><b>Approvals become the bottleneck.</b><span>Policy for routine cases. People for money.</span></div>
+            </div>
           </div>
-          <div class="st7-note"><b>Why this order.</b> Visibility is cheap and safe. Governance is what security will ask for before agents go further. Orchestration needs a baseline to beat. Proof lets change keep pace.</div>
-        </div>
-
-        <div class="st7-p" data-p="pilot" hidden>
-          <h3 class="st7-h">A 90-day pilot that can prove us wrong</h3>
-          <p class="st7-lede">Three design partners with agent projects already under way, chosen for cut-off pressure rather than size. One process: partner orders to SAP. Baselines are collected in the first 15 days. The lines below are proposed and open to challenge.</p>
-          <div class="tl4">
-            <div style="--tc:#2E6DA4"><small>Days 1 to 15</small><b>Baseline</b><span>Measure the process as it is.</span></div>
-            <div style="--tc:#6B4FA0"><small>Days 16 to 45</small><b>See and Govern</b><span>Trace, estate view, one rule set.</span></div>
-            <div style="--tc:#C07A1A"><small>Days 46 to 75</small><b>Orchestrate</b><span>Fixed flows, routing rules, exception lane.</span></div>
-            <div style="--tc:#2F7D5F"><small>Days 76 to 90</small><b>Prove and decide</b><span>Replay, value ledger, then expand, adjust or stop.</span></div>
-          </div>
-          <div class="st7-tw"><table class="st7-t">
-            <thead><tr><th>We think</th><th>We measure</th><th>Pass line</th><th>Stop line</th></tr></thead>
-            <tbody>
-              <tr><td>Most traffic can run on a fixed path</td><td>Straight-through rate</td><td>99% or more</td><td>Under 97% after tuning</td></tr>
-              <tr><td>One trace shortens recovery</td><td>Median time to recover</td><td>40% faster than baseline</td><td>No gain by day 60</td></tr>
-              <tr><td>Teams will let agents act inside written limits</td><td>Share of agent calls under policy</td><td>90% or more</td><td>More than 20% of calls route around Fusion</td></tr>
-              <tr><td>Governance does not slow people down</td><td>Median approval wait, and share of routine changes passed by policy</td><td>4 hours or less, 60% by policy</td><td>Median wait over one day</td></tr>
-              <tr><td>Model use stays cheap</td><td>Cost per 1,000 messages, model calls included</td><td>€0.30 or less</td><td>More than twice the fixed-path estimate</td></tr>
-              <tr><td>Onboarding gets quicker</td><td>Platform effort per partner, partner waiting excluded</td><td>5 times faster</td><td>Under 2 times</td></tr>
-            </tbody>
-          </table></div>
-          <div class="st7-note"><b>Decision at day 90:</b> expand, adjust, or stop. The stop lines are agreed before the pilot starts, not after.</div>
-        </div>
-
-        <div class="st7-p" data-p="risks" hidden>
-          <h3 class="st7-h">What could go wrong, and when we stop</h3>
-          <p class="st7-lede">Each risk has an early signal we can watch, a response, and a line at which we stop rather than hope.</p>
-          <div class="st7-tw"><table class="st7-t">
-            <thead><tr><th>Risk</th><th>Early signal</th><th>Response</th><th>Stop rule</th></tr></thead>
-            <tbody>
-              <tr><td>Customers send agents through a cloud vendor's own gateway, not Fusion</td><td>Under half of pilot agent calls pass through Fusion by day 45</td><td>Position Fusion as the enforcement point behind any gateway. Ship that connector first.</td><td>Under 20% by day 75</td></tr>
-              <tr><td>More exceptions than modeled</td><td>Straight-through under 98% in weeks 3 and 4</td><td>Fix the top two causes with routing rules, then measure again.</td><td>Under 97% at day 75, after tuning</td></tr>
-              <tr><td>Protocols for agent tools keep changing</td><td>Two or more breaking changes in a quarter</td><td>Keep protocol adapters at the edge and test them on the safe copy.</td><td>Adapter upkeep above one engineer-week a month</td></tr>
-              <tr><td>Approvals become the new bottleneck</td><td>Median wait over 4 hours</td><td>Move routine cases to policy approval. Keep named people for money and partner changes.</td><td>Teams start to bypass approvals</td></tr>
-              <tr><td>The savings model does not hold</td><td>Under half of forecast measured at day 90</td><td>Rebuild the model from measured baselines and publish the error.</td><td>Under 30% of forecast</td></tr>
-            </tbody>
-          </table></div>
-        </div>
-
-        <div class="st7-p" data-p="numbers" hidden id="ledger">
-          <h3 class="st7-h">Where every number comes from</h3>
-          <p class="st7-lede">Every figure in the story and the prototype is tagged with how much weight it can bear. One definition for each, used everywhere.</p>
-          <div id="ax-ledger-mount"></div>
         </div>
       </div>
     </details>
@@ -7359,80 +7213,6 @@ html.dark .lad-n{background:#D9272D}
 <div class="ax-eval-fs" id="ax-eval-fs" hidden role="dialog" aria-modal="true" aria-label="Axway Amplify Fusion Agentic Eval System">
   <iframe id="ax-eval-frame" title="Axway Amplify Fusion Agentic Eval System"></iframe>
 </div>
-
-<script>
-/* Numbers ledger: one source for the story and the prototype */
-window.AX_BASIS = {
-  t: ["Target", "What the design aims for. Measured in a pilot."],
-  m: ["Modeled", "Calculated from stated assumptions."],
-  a: ["Assumed", "A baseline from experience. Confirm with the customer's own data."],
-  d: ["Defined", "A count or a metric definition, not a claim."]
-};
-window.AX_LEDGER = [
-  { label: "Straight-through rate", value: "99.4%", b: "t",
-    def: "Messages committed with no human step and no model choosing the path, across all runtimes, per hour. The exception lane in Studio shows 99.85% because it covers one flow, partner orders to SAP.",
-    chk: "Measure one process for four weeks, before and after.", where: "Live Traffic, Executive Reports, AI estate" },
-  { label: "Cost per message", value: "€0.25 per 1,000", b: "m",
-    def: "Platform run cost plus model calls for assisted steps, divided by committed messages. €0.04 of it is model calls.",
-    chk: "Meter run cost and model spend for one pilot month.", where: "Live Traffic, Executive Reports, AI estate" },
-  { label: "Time to recover", value: "41 min", b: "a",
-    def: "Median time from a failure being detected to the fix being verified and replayed.",
-    chk: "Take the baseline from eight weeks of incident tickets.", where: "Live Traffic, Executive Reports, AI estate" },
-  { label: "Annual savings", value: "€840K a year", b: "m",
-    def: "Six fixes. Each is hours or incidents avoided multiplied by loaded cost. Assumes all six are approved. Range €595K to €995K.",
-    chk: "Track each fix in the value ledger until it is measured.", where: "Executive Reports" },
-  { label: "Partner onboarding", value: "4 weeks to 12 min", b: "a",
-    def: "Platform and engineering effort to build, prove and publish a bundle. The partner's own waiting time is excluded and is shown separately on the wave board.",
-    chk: "Time ten real onboardings, before and after.", where: "Story, Partner Onboarding" },
-  { label: "Time to find a cause", value: "6 hours to 1.4 s", b: "a",
-    def: "1.4 s is machine time to correlate four systems. A person still confirms the cause before anything is changed.",
-    chk: "Compare with alert-to-cause time in recent incidents.", where: "Story, Follow One Order" },
-  { label: "Safe-copy checks", value: "482 of 482", b: "d",
-    def: "Cases in the golden suite. A pass means no contract break, no duplicate write and no personal-data leak.",
-    chk: "Review the cases with the team that owns each suite.", where: "Story, AI Fix & Test, Safety Checks" },
-  { label: "Test cost", value: "About half", b: "m",
-    def: "78% of checks run as plain code instead of a model judge. The saving is the difference against judging every check.",
-    chk: "Compare monthly test spend with an all-judge run.", where: "Story, Safety Checks" },
-  { label: "AI spend", value: "−48%", b: "m",
-    def: "A 60 second cache and a cap of 120 requests a minute on repeat lookups at the AI gateway.",
-    chk: "Switch it on for one tool for two weeks and compare.", where: "Story, Executive Reports" }
-];
-window.axLedgerHTML = function () {
-  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
-  var lg = Object.keys(AX_BASIS).map(function (k) {
-    return '<li><span class="bsc ' + k + '">' + AX_BASIS[k][0] + '</span><span>' + esc(AX_BASIS[k][1]) + '</span></li>';
-  }).join("");
-  var rows = AX_LEDGER.map(function (r) {
-    return '<article class="ldg-r"><div class="ldg-t"><b>' + esc(r.label) + '</b><span class="bsc ' + r.b + '">' + AX_BASIS[r.b][0] + '</span><span class="ldg-v">' + esc(r.value) + '</span></div>' +
-      '<p>' + esc(r.def) + '</p><p class="ldg-c"><em>How we would check</em> ' + esc(r.chk) + '</p><small>Shown in: ' + esc(r.where) + '</small></article>';
-  }).join("");
-  return '<div class="ldg"><ul class="ldg-lg">' + lg + '</ul><div class="ldg-list">' + rows + '</div></div>';
-};
-(function () {
-  var mount = document.getElementById("ax-ledger-mount");
-  if (mount) mount.innerHTML = window.axLedgerHTML();
-  var root = document.getElementById("sec-07");
-  if (!root) return;
-  var tabs = root.querySelectorAll(".st7-tabs button"), panels = root.querySelectorAll(".st7-p");
-  function show(id) {
-    tabs.forEach(function (b) { var on = b.dataset.st7 === id; b.classList.toggle("on", on); b.setAttribute("aria-selected", on ? "true" : "false"); });
-    panels.forEach(function (p) { p.hidden = p.dataset.p !== id; });
-  }
-  root.addEventListener("click", function (e) {
-    var b = e.target.closest("[data-st7]");
-    if (b) show(b.dataset.st7);
-  });
-  show("canvas");
-  document.addEventListener("click", function (e) {
-    var l = e.target.closest("[data-ledger]");
-    if (!l || l.closest("#ax-proto-fs")) return;
-    e.preventDefault();
-    root.open = true;
-    show("numbers");
-    setTimeout(function () { root.scrollIntoView({ behavior: "smooth", block: "start" }); }, 40);
-  });
-})();
-</script>
 
 <script>
 
@@ -8280,7 +8060,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     pres: { on:false, i:0, min:false },
     onboardView: "wave",
     wave: { pre:false, submitted:false, reminded:false, f:"All" },
-    led: { appr:{}, ffd:{} },
+    led: { appr:{} },
     disc: { conn:{ bedrock:true, copilot:true, joule:false, agentforce:false }, adopted:{}, blocked:{}, sel:null, form:{ owner:"Elena Rossi", auto:"Suggest only", cap:"€100" } },
     assess: { src:"estate", ran:false, done:{} },
     st: { tier:{}, vol:1000000, paused:false, compiled:{}, prevTier:{}, release:{}, stage:{}, text:{}, opt:{}, items:{
@@ -8889,8 +8669,8 @@ mirror_assert:
         </div>
         <div class="axp-kpis c3">
           ${outcomeTiles("51.2k committed per hour, all runtimes")}
-          <div class="axp-kpi g"><div class="axp-kpi-top"><span>Annual savings</span><span class="axp-tr g">6 fixes</span></div><b>€840K / yr</b><em>If all approved <i class="bsc s m">Modeled</i></em></div>
-          <div class="axp-kpi b"><div class="axp-kpi-top"><span>Time to insight</span><span class="axp-tr g">Overnight</span></div><b>4w → 1 night</b><em>vs consulting audit <i class="bsc s a">Assumed</i></em></div>
+          <div class="axp-kpi g"><div class="axp-kpi-top"><span>Annual savings</span><span class="axp-tr g">6 fixes</span></div><b>€840K / yr</b><em>If all approved</em></div>
+          <div class="axp-kpi b"><div class="axp-kpi-top"><span>Time to insight</span><span class="axp-tr g">Overnight</span></div><b>4w → 1 night</b><em>vs consulting audit</em></div>
           <div class="axp-kpi a"><div class="axp-kpi-top"><span>Controls tested</span><span class="axp-tr a">3 drifting</span></div><b>118</b><em>0 failing controls</em></div>
         </div>
         <div class="axp-grid2">
@@ -9511,9 +9291,9 @@ mirror_assert:
 
   // ---------- shared outcome numbers (estate view, Live Traffic, Executive Reports) ----------
   function outcomeTiles(sub) {
-    return `<div class="axp-kpi g"><div class="axp-kpi-top"><span>Straight-through</span><span class="axp-tr g">▲ 0.3%</span></div><b>99.4%</b><em>${sub} <i class="bsc s t">Target</i></em></div>
-      <div class="axp-kpi b"><div class="axp-kpi-top"><span>Cost per message</span><span class="axp-tr g">AI included</span></div><b>€0.25<small> per 1,000</small></b><em>Includes €0.04 for model calls <i class="bsc s m">Modeled</i></em></div>
-      <div class="axp-kpi a"><div class="axp-kpi-top"><span>Time to recover</span><span class="axp-tr g">target 60 min</span></div><b>41 min</b><em>median, from failure to fixed <i class="bsc s a">Assumed</i></em></div>`;
+    return `<div class="axp-kpi g"><div class="axp-kpi-top"><span>Straight-through</span><span class="axp-tr g">▲ 0.3%</span></div><b>99.4%</b><em>${sub}</em></div>
+      <div class="axp-kpi b"><div class="axp-kpi-top"><span>Cost per message</span><span class="axp-tr g">AI included</span></div><b>€0.25<small> per 1,000</small></b><em>Includes €0.04 for model calls</em></div>
+      <div class="axp-kpi a"><div class="axp-kpi-top"><span>Time to recover</span><span class="axp-tr g">target 60 min</span></div><b>41 min</b><em>median, from failure to fixed</em></div>`;
   }
 
   // ---------- connected platforms: agents built elsewhere ----------
@@ -9781,44 +9561,28 @@ mirror_assert:
         <div class="axp-tw"><table class="axp-tbl"><thead><tr><th>Tool</th><th>Fingerprint</th><th>Pinned</th><th>Status</th></tr></thead><tbody>${pins}</tbody></table></div>${rev}</div>`;
   }
 
-  // ============ round 4: pillars, numbers, presenter, process view, partner wave, value ledger ============
-  const PIL = { cn: ["Connect", "Reach every system through one fabric"], gv: ["Govern", "One rule set for people and agents"], pv: ["Prove", "Nothing goes live unreplayed"], op: ["Operate", "A fixed path at volume, AI on exceptions"] };
+  // ============ pillars, presenter, process view, partner wave, value tracker ============
+  const PIL = { cn: ["Connect", "Reach every system an agent needs"], gv: ["Govern", "One rule set for people and agents"], pv: ["Prove", "Test on a safe copy before it goes live"], op: ["Operate", "A fixed path at volume, AI on exceptions"] };
   const SCR_PIL = {
-    traffic: [["op", "cn"], "One view of every pattern, with outcomes first."],
-    triage:  [["op"], "Group failures by cause, so one fix clears many."],
-    bulk:    [["op", "pv"], "Replay in bulk only what passed on the safe copy."],
-    queue:   [["op"], "Route work by cut-off and skill, not by arrival order."],
-    trace:   [["cn"], "One trace across four systems ends the search through consoles."],
-    patch:   [["pv"], "AI drafts the fix. The safe copy decides."],
-    onboard: [["cn"], "One validated bundle replaces a chain of manual steps."],
-    sec:     [["gv"], "People keep authority. Routine cases pass by policy."],
-    evals:   [["pv"], "Nothing goes live that has not been replayed."],
-    reports: [["op", "pv"], "Value counts only when it is measured."],
-    studio:  [["cn", "gv", "pv", "op"], "Build, run and govern in one place."]
+    traffic: ["op", "cn"], triage: ["op"], bulk: ["op", "pv"], queue: ["op"], trace: ["cn"], patch: ["pv"],
+    onboard: ["cn"], sec: ["gv"], evals: ["pv"], reports: ["op", "pv"], studio: ["cn", "gv", "pv", "op"]
   };
   function pillarRow(id) {
     const m = SCR_PIL[id];
     if (!m) return "";
-    return `<div class="axp-pl"><span class="axp-pl-l">Pillars</span>${m[0].map(k => `<span class="pc ${k}" title="${esc(PIL[k][1])}">${PIL[k][0]}</span>`).join("")}<span class="axp-pl-w">${esc(m[1])}</span><button type="button" class="axp-lk" data-act="ledger">How these numbers are defined</button></div>`;
-  }
-  function openLedger() {
-    S.chatOpen = false;
-    DRAWER.innerHTML = `<div class="axp-dh"><div><small>Numbers and assumptions</small><b>Where every figure comes from</b></div><button class="axp-btn sm" data-act="close-drawer">✕</button></div>
-      <div class="axp-db">${window.axLedgerHTML ? window.axLedgerHTML() : ""}</div>
-      <div class="axp-df"><span class="sp"></span><button class="axp-btn" data-act="close-drawer">Close</button></div>`;
-    DRAWER.hidden = false;
+    return `<div class="axp-pl">${m.map(k => `<span class="pc ${k}" title="${esc(PIL[k][1])}">${PIL[k][0]}</span>`).join("")}</div>`;
   }
 
-  // ---------- presenter: a guided path with a talk track ----------
+  // ---------- presenter: a guided path with a short talk track ----------
   const PRES = [
-    { s: "traffic", who: "lead", t: "Start with outcomes, not logs", say: "Three numbers say whether integration is working: how much runs straight through, what a message costs with AI included, and how fast we recover. Then the money waiting on a cut-off.", show: "The three outcome tiles, then the business-process band.", out: "Straight-through 99.4% (target). €0.25 per 1,000 messages (modeled)." },
-    { s: "triage", who: "ops", t: "318 exceptions are four causes", say: "Fix a cause once and hundreds of messages clear. The owner is suggested by fit, not by who happens to be on shift.", show: "Group G1 and its suggested owner.", out: "One approval clears 140 invoices." },
-    { s: "trace", who: "ops", t: "One trace across four systems", say: "The cause is an expired certificate. One trace finds it, and a person confirms it before anything changes.", show: "The quarantined B2Bi step, then the three questions.", out: "Cause found in 1.4 s of machine time (assumed baseline: 6 hours)." },
-    { s: "patch", who: "eng", t: "AI drafts, the safe copy decides", say: "AI works at design time. Nothing it drafts reaches production until it has been replayed on a copy of real traffic.", show: "The map change, then Run Sandbox Replay.", out: "482 of 482 checks pass (defined by the golden suite)." },
-    { s: "sec", who: "sec", t: "People keep authority", say: "Named people approve money and partner changes. Routine cases pass by policy, so approvals do not become the bottleneck.", show: "The pending approvals and the blocked bank-detail writes.", out: "52 unauthorized writes blocked." },
-    { s: "onboard", who: "eng", t: "Scale, with the waits shown honestly", say: "Thirty-five partners in one wave. The platform work takes minutes. The long pole is on the partner side, and the board says so.", show: "The wave board. Run pre-flight, then submit for approval.", out: "€2.4M of launch volume, tracked partner by partner.", pre: () => { S.onboardView = "wave"; } },
-    { s: "reports", who: "lead", t: "Value counts only when it is measured", say: "Each saving has an owner, a range and a way to measure it. Nothing is claimed until it is measured.", show: "The value ledger. Approve a fix, then fast-forward 90 days.", out: "€840K forecast, range €595K to €995K (modeled).", pre: () => { S.repTab = "r360"; } },
-    { s: "studio", who: "lead", t: "Every agent and tool in one view", say: "The estate shows what runs, what it can reach, and what changed since it was approved.", show: "AI estate, then the quarantined tool.", out: "9 agents, 6 tools, 3 found elsewhere.", pre: () => { S.studioTab = "estate"; } }
+    { s: "traffic", who: "lead", t: "Outcomes first", say: "What runs straight through, what it costs, how fast we recover. Then what is waiting on a cut-off.", show: "The outcome tiles, then the process band." },
+    { s: "triage", who: "ops", t: "Causes, not tickets", say: "Fix one cause and many messages clear.", show: "Group G1 and its suggested owner." },
+    { s: "trace", who: "ops", t: "One trace", say: "One trace finds the cause. A person confirms before anything changes.", show: "The quarantined B2Bi step." },
+    { s: "patch", who: "eng", t: "AI drafts, the safe copy decides", say: "Nothing AI drafts reaches production until it has replayed on real traffic.", show: "The map change, then Run Sandbox Replay." },
+    { s: "sec", who: "sec", t: "People keep authority", say: "People approve money and partner changes. Routine cases pass by policy.", show: "Pending approvals and the blocked bank-detail write." },
+    { s: "onboard", who: "eng", t: "Scale, with the waits visible", say: "One wave, partner by partner. The wait is on the partner side, and the board shows who owes what.", show: "Run pre-flight, submit, remind.", pre: () => { S.onboardView = "wave"; } },
+    { s: "reports", who: "lead", t: "Savings count once measured", say: "Every saving has an owner and a way to measure it.", show: "The value tracker. Approve a fix.", pre: () => { S.repTab = "r360"; } },
+    { s: "studio", who: "lead", t: "Every agent and tool in one view", say: "What runs, what it can reach, and what changed since approval.", show: "The AI estate.", pre: () => { S.studioTab = "estate"; } }
   ];
   function resetDemo() {
     clearTimeout(S.playTimer);
@@ -9849,10 +9613,9 @@ mirror_assert:
     if (!S.pres.on) { P.hidden = true; return; }
     const st = PRES[S.pres.i], n = PRES.length;
     const who = (ROLE_SEL.selectedOptions[0] || {}).textContent || "";
-    const m = SCR_PIL[st.s] || [[], ""];
     P.hidden = false; P.classList.toggle("min", !!S.pres.min);
     P.innerHTML = `<div class="axp-pres-h"><span class="axp-pres-n">${S.pres.i + 1} / ${n}</span><b>${esc(st.t)}</b><button type="button" class="axp-pres-x" data-act="pres-min" title="${S.pres.min ? "Expand" : "Minimize"}">${S.pres.min ? "▲" : "▼"}</button></div>
-      <div class="axp-pres-b"><p><em>As</em>${esc(who)} ${m[0].map(k => `<span class="pc ${k}">${PIL[k][0]}</span>`).join(" ")}</p><p><em>Say</em>${esc(st.say)}</p><p><em>Show</em>${esc(st.show)}</p><p><em>Outcome</em>${esc(st.out)}</p></div>
+      <div class="axp-pres-b"><p><em>As</em>${esc(who)}</p><p><em>Say</em>${esc(st.say)}</p><p><em>Show</em>${esc(st.show)}</p></div>
       <div class="axp-pres-f"><button type="button" class="axp-bar-btn" data-act="pres-prev" ${S.pres.i === 0 ? "disabled" : ""}>◀ Back</button><div class="axp-pres-d">${PRES.map((_, k) => `<i class="${k === S.pres.i ? "on" : k < S.pres.i ? "done" : ""}"></i>`).join("")}</div><button type="button" class="axp-bar-btn" data-act="pres-next">${S.pres.i === n - 1 ? "Finish" : "Next ▶"}</button><button type="button" class="axp-bar-btn" data-act="pres-reset" title="Return every screen to its starting state">Reset demo</button><button type="button" class="axp-bar-btn" data-act="pres-exit">Exit</button></div>`;
   }
   document.addEventListener("keydown", e => {
@@ -9863,46 +9626,32 @@ mirror_assert:
     else if (e.key === "ArrowLeft") { e.preventDefault(); presStep(-1); }
   });
 
-  // ---------- business processes: what is waiting on a cut-off, in euros ----------
-  function eurM(v) { return v >= 1e6 ? "€" + (v / 1e6).toFixed(1) + "M" : v > 0 ? "€" + Math.round(v / 1e3) + "K" : "€0"; }
+  // ---------- business processes: the held work, grouped by what it blocks ----------
   function procData() {
     const cert = !!S.approvalsDone["app-cert"], batch = !!S.bulkReplayed;
     return [
-      { n: "Order to cash", sub: "Partner orders into SAP", held: cert ? 0 : 14200000, unit: cert ? "14 orders released" : "14 orders held", min: cert ? 0 : 14, left: cert ? "Cleared" : "14 min to cut-off", why: cert ? "Certificate #992 is live" : "Expired AS2 certificate #991", go: cert ? "trace" : "sec", cta: cert ? "Open the trace" : "Approve the certificate", c: cert ? "g" : "r" },
-      { n: "Procure to pay", sub: "Supplier invoices into SAP", held: batch ? 740000 : 1900000, unit: batch ? "6 invoices held for review" : "140 invoices held", min: batch ? 0 : 28, left: batch ? "Review needed" : "28 min to cut-off", why: batch ? "Held on purpose: over €100K each" : "A partner added a tax field", go: "bulk", cta: batch ? "Review the 6" : "Replay 134 safely", c: batch ? "a" : "r" },
-      { n: "Files and events", sub: "Shipments and transfers", held: 600000, unit: "112 messages retrying", min: 41, left: "41 min to cut-off", why: "SAP is slow to answer. Safe retry is running.", go: "queue", cta: "Open the queue", c: "a" },
-      { n: "Agent actions", sub: "AI calls to core systems", held: 0, unit: "52 writes blocked", min: 0, left: "Nothing waiting", why: "Bank-detail changes need a person", go: "sec", cta: "See the rule", c: "g" }
+      { n: "Order to cash", big: cert ? "Cleared" : "€14.2M", line: cert ? "14 orders released" : "14 orders held, expired certificate", left: cert ? "" : "14 min to cut-off", go: cert ? "trace" : "sec", cta: cert ? "Open the trace" : "Approve the certificate", c: cert ? "g" : "r" },
+      { n: "Procure to pay", big: batch ? "6 invoices" : "140 invoices", line: batch ? "Held for review" : "Held, a partner added a tax field", left: batch ? "" : "28 min to cut-off", go: "bulk", cta: batch ? "Review the 6" : "Replay 134 safely", c: batch ? "a" : "r" },
+      { n: "Files and events", big: "112 messages", line: "Retrying, SAP is slow to answer", left: "41 min to cut-off", go: "queue", cta: "Open the queue", c: "a" },
+      { n: "Agent actions", big: "52 writes", line: "Blocked until a person approves", left: "", go: "sec", cta: "See the rule", c: "g" }
     ];
   }
   function procBand() {
-    const P = procData();
-    const waiting = P.reduce((a, p) => a + p.held, 0);
-    const mins = P.filter(p => p.held > 0 && p.min > 0).map(p => p.min);
-    const close = mins.length ? Math.min.apply(null, mins) + " min" : "None";
     return `<div class="axp-card">
-      <div class="axp-ch"><b>Business processes</b><small>What is waiting on a cut-off, in euros</small></div>
-      <div class="pr-head">
-        <div class="${waiting ? "w" : "z"}"><span>Waiting on a cut-off</span><b>${eurM(waiting)}</b></div>
-        <div><span>Closest cut-off</span><b>${close}</b></div>
-        <div class="z"><span>Lost</span><b>€0</b></div>
-      </div>
-      <div class="pr-grid">${P.map(p => `<button type="button" class="pr-c ${p.c}" data-go="${p.go}"><span class="pr-n">${esc(p.n)}</span><small>${esc(p.sub)}</small><b>${p.held ? eurM(p.held) : "€0 waiting"}</b><em>${esc(p.unit)}</em><span class="pr-t">${esc(p.left)}</span><span class="pr-why">${esc(p.why)}</span><span class="pr-cta">${esc(p.cta)} →</span></button>`).join("")}</div>
+      <div class="axp-ch"><b>By business process</b><small>Held work, grouped by what it blocks</small></div>
+      <div class="pr-grid">${procData().map(p => `<button type="button" class="pr-c ${p.c}" data-go="${p.go}"><span class="pr-n">${esc(p.n)}</span><b>${esc(p.big)}</b><em>${esc(p.line)}</em>${p.left ? `<span class="pr-t">${esc(p.left)}</span>` : ""}<span class="pr-cta">${esc(p.cta)} →</span></button>`).join("")}</div>
     </div>`;
   }
 
   // ---------- partner wave: 35 partners, with the waits shown honestly ----------
   const WAVE_N = ["Nordic Logistics", "Helios Pharma", "Apex Retail", "Brightwater Foods", "Kestrel Packaging", "Lumen Optics", "Marlow Chemicals", "Northgate Steel", "Oakline Textiles", "Pinecrest Paper", "Quill & Anchor Marine", "Redfern Auto Parts", "Saffron Spice Co", "Tidewater Freight", "Umber Ceramics", "Valmont Tools", "Westbrook Dairy", "Xylo Plastics", "Yarrow Medical", "Zephyr Cycles", "Alder Furniture", "Birchfield Farms", "Cobalt Electronics", "Dunmore Glass", "Eastvale Beverages", "Fernhill Cosmetics", "Granite Peak Mining", "Harbourlight Shipping", "Ironbridge Machinery", "Juniper Health", "Kinross Fabrics", "Larkspur Garden Supply", "Meridian Components", "Nimbus Cooling", "Orchard Gate Foods"];
-  const WAVE_W = [9, 7, 11, 5, 6, 3, 6, 8, 4, 3, 3, 7, 2, 6, 4, 5, 6, 5, 5, 3, 4, 3, 6, 4, 5, 4, 7, 3, 5, 3, 4, 2, 5, 3, 3];
   const WAVE = (() => {
     const wait = { 3: "Partner has not sent their certificate", 10: "Partner test file not received", 15: "Partner has not confirmed their AS2 ID", 21: "Partner test file not received", 27: "Partner has not sent their certificate", 32: "Partner has not confirmed their AS2 ID" };
     const review = { 6: "Two fields differ from the template", 18: "A custom code list needs a decision", 29: "Tax ID format not recognised" };
     const test = { 4: 2, 12: 4, 20: 1, 25: 3, 30: 5 };
-    const tot = WAVE_W.reduce((a, b) => a + b, 0);
-    const vals = WAVE_W.map(w => Math.round(w * 2400 / tot));
-    vals[2] += 2400 - vals.reduce((a, b) => a + b, 0);
-    return WAVE_N.map((n, i) => ({ n, v: vals[i], base: wait[i] ? "wait" : review[i] ? "review" : test[i] ? "test" : "ready", note: wait[i] || review[i] || (test[i] ? "Partner test run in progress, day " + test[i] + " of 5" : "") }));
+    return WAVE_N.map((n, i) => ({ n, base: wait[i] ? "wait" : review[i] ? "review" : test[i] ? "test" : "ready", note: wait[i] || review[i] || (test[i] ? "Partner test run in progress, day " + test[i] + " of 5" : "") }));
   })();
-  const WV_LBL = { live: ["Live", "g", "#12B76A"], appr: ["Waiting for approval", "b", "#2E90FA"], ver: ["Passed 12 of 12 checks", "g", "#47CD89"], ready: ["Bundle ready", "d", "#98A2B3"], test: ["In partner test", "v", "#7A5AF8"], wait: ["Waiting on partner", "a", "#F79009"], review: ["Needs a person", "r", "#E4002B"] };
+  const WV_LBL = { live: ["Live", "g"], appr: ["Waiting for approval", "b"], ver: ["Pre-flight passed", "g"], ready: ["Bundle ready", "d"], test: ["In partner test", "v"], wait: ["Waiting on partner", "a"], review: ["Needs a person", "r"] };
   function waveState(p) {
     if (p.base !== "ready") return p.base;
     if (S.approvalsDone["app-wave"]) return "live";
@@ -9912,96 +9661,64 @@ mirror_assert:
   }
   function waveCounts() {
     const c = { live: 0, appr: 0, ver: 0, ready: 0, test: 0, wait: 0, review: 0 };
-    let un = 0;
-    WAVE.forEach(p => { const s = waveState(p); c[s]++; if (s === "live") un += p.v; });
-    return { c, un };
+    WAVE.forEach(p => { c[waveState(p)]++; });
+    return c;
   }
   const obPills = () => `<div class="axp-pills"><button class="axp-pill ${S.onboardView !== "one" ? "on" : ""}" data-act="ob-view" data-v="wave">Wave of 35</button><button class="axp-pill ${S.onboardView === "one" ? "on" : ""}" data-act="ob-view" data-v="one">One partner</button></div>`;
   function waveView() {
-    const { c, un } = waveCounts();
-    const ready = c.ready + c.ver + c.appr + c.live;
+    const c = waveCounts();
     const nReady = WAVE.filter(p => p.base === "ready").length;
     const f = S.wave.f;
     const fl = { "All": () => true, "Ready": s => ["ready", "ver", "appr"].includes(s), "Live": s => s === "live", "In partner test": s => s === "test", "Waiting on partner": s => s === "wait", "Needs a person": s => s === "review" };
     const rows = WAVE.map(p => ({ p, s: waveState(p) })).filter(r => fl[f](r.s));
-    const seg = ["live", "appr", "ver", "ready", "test", "wait", "review"];
     return `<div class="axp-scr">
       <div class="axp-sh">
-        <div><small>7 · Partner Onboarding</small><h2>Onboard a wave of 35 partners</h2><p>The platform builds and proves every bundle in minutes. What is left is on the partner side, and the board shows each wait.</p></div>
+        <div><small>7 · Partner Onboarding</small><h2>Onboard a wave of 35 partners</h2><p>Bundles are built and checked for you. What is left is on the partner side, and the board shows who owes what.</p></div>
       </div>
       ${obPills()}
       <div class="wv-stats">
         <div class="axp-kpi g"><div class="axp-kpi-top"><span>Live</span></div><b>${c.live} of 35</b><em>${c.live ? "Approved and signed" : "Nothing live until approved"}</em></div>
-        <div class="axp-kpi b"><div class="axp-kpi-top"><span>Bundles ready</span></div><b>${ready}</b><em>${S.wave.pre ? "252 of 252 checks passed" : "Pre-flight not run yet"}</em></div>
-        <div class="axp-kpi a"><div class="axp-kpi-top"><span>Waiting on partners</span></div><b>${c.wait + c.test}</b><em>${c.wait} missing items · ${c.test} in test</em></div>
+        <div class="axp-kpi a"><div class="axp-kpi-top"><span>Waiting on partners</span></div><b>${c.wait + c.test}</b><em>${c.wait} owe an item · ${c.test} in test</em></div>
         <div class="axp-kpi r"><div class="axp-kpi-top"><span>Needs a person</span></div><b>${c.review}</b><em>Mapping or code-list decisions</em></div>
-        <div class="axp-kpi g"><div class="axp-kpi-top"><span>Launch volume live</span></div><b>${eurM(un * 1000)}</b><em>of €2.4M in this wave</em></div>
       </div>
-      <div class="wv-bar">${seg.map(k => c[k] ? `<i style="width:${(c[k] / 35 * 100).toFixed(2)}%;background:${WV_LBL[k][2]}" title="${WV_LBL[k][0]}: ${c[k]}"></i>` : "").join("")}</div>
-      <div class="wv-lg">${seg.filter(k => c[k]).map(k => `<span style="--c:${WV_LBL[k][2]}">${WV_LBL[k][0]} ${c[k]}</span>`).join("")}</div>
       <div class="wv-act">
-        <button class="axp-btn ${S.wave.pre ? "ok" : "pri"}" data-act="wv-pre" ${S.wave.pre ? "disabled" : ""}>${S.wave.pre ? "✓ Pre-flight passed for " + nReady : "▶ Run pre-flight for all " + nReady + " ready"}</button>
-        <button class="axp-btn ${S.wave.submitted ? "ok" : "red"}" data-act="wv-submit" ${!S.wave.pre || S.wave.submitted ? "disabled" : ""}>${S.wave.submitted ? "✓ Submitted to Tier 3" : "Submit " + nReady + " for approval"}</button>
+        <button class="axp-btn ${S.wave.pre ? "ok" : "pri"}" data-act="wv-pre" ${S.wave.pre ? "disabled" : ""}>${S.wave.pre ? "✓ Pre-flight passed" : "▶ Run pre-flight for " + nReady + " ready"}</button>
+        <button class="axp-btn ${S.wave.submitted ? "ok" : "red"}" data-act="wv-submit" ${!S.wave.pre || S.wave.submitted ? "disabled" : ""}>${S.wave.submitted ? "✓ Submitted" : "Submit " + nReady + " for approval"}</button>
         <button class="axp-btn ${S.wave.reminded ? "ok" : ""}" data-act="wv-remind" ${S.wave.reminded ? "disabled" : ""}>${S.wave.reminded ? "✓ Reminders sent" : "Remind " + c.wait + " partners"}</button>
         ${S.wave.submitted && !S.approvalsDone["app-wave"] ? `<button class="axp-btn" data-go="sec">Open the approval →</button>` : ""}
       </div>
-      <div class="wv-note"><b>Platform work:</b> about 12 minutes for ${nReady} bundles, once pre-flight has run. <b>Partner side:</b> ${c.wait + c.test} partners still owe something or are testing. That is the long pole, so the board asks them for you and keeps the evidence. ${c.review} more need a decision from your own team. <span class="bsc s a">Assumed</span></div>
       <div class="axp-card">
         <div class="axp-ch"><b>All 35 partners</b><small>Click a row to open its bundle</small></div>
         <div class="axp-pills">${Object.keys(fl).map(k => `<button class="axp-pill ${f === k ? "on" : ""}" data-act="wv-filter" data-v="${k}">${k}</button>`).join("")}</div>
         <div class="wv-tw"><table class="axp-tbl">
-          <thead><tr><th>Partner</th><th>Status</th><th>What is needed</th><th>Launch volume</th></tr></thead>
+          <thead><tr><th>Partner</th><th>Status</th><th>What is needed</th></tr></thead>
           <tbody>${rows.map(r => {
             const L = WV_LBL[r.s];
-            const need = r.s === "wait" ? r.p.note + (S.wave.reminded ? " · Reminder sent today" : "") : r.s === "live" ? "Nothing. Live." : r.s === "appr" ? "A second person signs" : r.s === "ver" ? "Submit for approval" : r.s === "ready" ? "Run pre-flight" : r.p.note;
-            return `<tr class="clk" data-act="wv-open" data-v="${esc(r.p.n)}"><td><b>${esc(r.p.n)}</b></td><td><span class="axp-chip ${L[1]}">${L[0]}</span></td><td>${esc(need)}</td><td><b>€${r.p.v}K</b></td></tr>`;
+            const need = r.s === "wait" ? r.p.note + (S.wave.reminded ? " · Reminder sent" : "") : r.s === "live" ? "Nothing. Live." : r.s === "appr" ? "A second person signs" : r.s === "ver" ? "Submit for approval" : r.s === "ready" ? "Run pre-flight" : r.p.note;
+            return `<tr class="clk" data-act="wv-open" data-v="${esc(r.p.n)}"><td><b>${esc(r.p.n)}</b></td><td><span class="axp-chip ${L[1]}">${L[0]}</span></td><td>${esc(need)}</td></tr>`;
           }).join("")}</tbody>
         </table></div>
       </div>
     </div>`;
   }
 
-  // ---------- value ledger: nothing counts until it is measured ----------
-  const LED = [
-    { id: "fx1", lo: 200, hi: 330, measure: "Engineer-days per partner bundle", ratio: 1.04, why: "More partners than planned in the wave." },
-    { id: "fx2", lo: 140, hi: 230, measure: "Manual replays a month", ratio: 0.88, why: "Two partners still send nonstandard files." },
-    { id: "fx3", lo: 100, hi: 170, measure: "P95 response time and retry volume at peak", ratio: 0.71, why: "Peak was lower than modeled, so there was less to save." },
-    { id: "fx4", lo: 70, hi: 120, measure: "Model spend per 1,000 messages", ratio: 1.12, why: "Repeat lookups were more common than modeled." },
-    { id: "fx5", lo: 50, hi: 85, measure: "Memory peaks and failed large transfers", ratio: 0.64, why: "Fewer large files than expected." },
-    { id: "fx6", lo: 35, hi: 60, measure: "Hours to assemble an audit pack", ratio: 0.92, why: "One audit still needs manual sign-off pages." }
-  ];
+  // ---------- value tracker: a saving counts once it is measured ----------
+  const LED_M = { fx1: "Engineer-days per partner bundle", fx2: "Manual replays a month", fx3: "P95 response time and retries at peak", fx4: "Model spend per 1,000 messages", fx5: "Failed large transfers", fx6: "Hours to assemble an audit pack" };
   function valueLedger(fixes) {
-    const L = id => LED.find(l => l.id === id);
-    const apprIds = fixes.filter(f => S.led.appr[f.id]).map(f => f.id);
-    const apprVal = fixes.filter(f => S.led.appr[f.id]).reduce((a, f) => a + f.val, 0);
-    const meas = fixes.filter(f => S.led.ffd[f.id]);
-    const measVal = meas.reduce((a, f) => a + Math.round(f.val * L(f.id).ratio), 0);
-    const measFc = meas.reduce((a, f) => a + f.val, 0);
-    const pct = measFc ? Math.round(measVal / measFc * 100) : 0;
-    const lo = LED.reduce((a, l) => a + l.lo, 0), hi = LED.reduce((a, l) => a + l.hi, 0);
+    const n = fixes.filter(f => S.led.appr[f.id]).length;
     return `<div class="axp-card">
-      <div class="axp-ch"><b>Value ledger</b><small>Nothing counts until it is measured</small>
-        <span class="vl-act"><button class="axp-btn sm" data-act="led-all" ${apprIds.length === fixes.length ? "disabled" : ""}>Approve all six</button><button class="axp-btn sm pri" data-act="led-ff" ${apprIds.length === 0 || meas.length === apprIds.length ? "disabled" : ""}>Fast-forward 90 days</button></span></div>
-      <div class="vl-sum">
-        <div><span>Forecast, all six</span><b>€840K</b><small>Range €${lo}K to €${hi}K <span class="bsc s m">Modeled</span></small></div>
-        <div><span>Approved</span><b>€${apprVal}K</b><small>${apprIds.length} of 6 fixes</small></div>
-        <div><span>Measured so far</span><b>${meas.length ? "€" + measVal + "K" : "€0"}</b><small>${meas.length ? pct + "% of the forecast for those fixes" : "Starts after release"}</small></div>
-        <div><span>Rule</span><b style="font-size:14px;line-height:1.3">Measured, or it does not count</b><small>The gap feeds the next forecast</small></div>
-      </div>
+      <div class="axp-ch"><b>Value tracker</b><small>A saving counts once it is measured. ${n} of ${fixes.length} approved.</small>
+        <span class="vl-act"><button class="axp-btn sm" data-act="led-all" ${n === fixes.length ? "disabled" : ""}>Approve all</button></span></div>
       <div class="axp-tw"><table class="axp-tbl">
-        <thead><tr><th>Fix</th><th>Forecast</th><th>Status</th><th>How it is measured</th><th>Measured</th><th></th></tr></thead>
+        <thead><tr><th>Fix</th><th>Forecast</th><th>Measured by</th><th></th></tr></thead>
         <tbody>${fixes.map(fx => {
-          const l = L(fx.id), ap = !!S.led.appr[fx.id], ff = !!S.led.ffd[fx.id];
-          const real = Math.round(fx.val * l.ratio), rp = Math.round(l.ratio * 100);
+          const ap = !!S.led.appr[fx.id];
           return `<tr><td><b>${fx.n}. ${esc(fx.dom)}</b><small>${esc(fx.fix)}</small></td>
-            <td><b>€${fx.val}K</b><small>€${l.lo}K to €${l.hi}K</small></td>
-            <td><span class="axp-chip ${ff ? "g" : ap ? "b" : "d"}">${ff ? "Measured" : ap ? "Approved, measuring" : "Proposed"}</span></td>
-            <td>${esc(l.measure)}<small>Owner: ${esc(fx.own)}. Baseline taken before release.</small></td>
-            <td>${ff ? `<b style="color:${rp >= 100 ? "#067647" : "#B54708"}">€${real}K</b><small>${rp}% of forecast. ${esc(l.why)}</small><div class="vl-bar"><i class="${rp < 80 ? "lo" : ""}" style="width:${Math.min(100, rp)}%"></i></div>` : `<small>${ap ? "Collecting" : "Not started"}</small>`}</td>
-            <td>${ap ? `<span style="font-size:12px;color:#067647;font-weight:700">✓</span>` : `<button class="axp-btn sm" data-act="led-appr" data-id="${fx.id}">Approve</button>`}</td></tr>`;
+            <td><b>€${fx.val}K</b></td>
+            <td>${esc(LED_M[fx.id] || "")}<small>Owner: ${esc(fx.own)}</small></td>
+            <td>${ap ? `<span class="axp-chip b">Approved, measuring</span>` : `<button class="axp-btn sm" data-act="led-appr" data-id="${fx.id}">Approve</button>`}</td></tr>`;
         }).join("")}</tbody>
       </table></div>
-      <p class="vl-note">Illustrative simulation. The measured figures show how tracking works, not a result.</p>
     </div>`;
   }
 
@@ -10249,7 +9966,6 @@ mirror_assert:
     else if (act === "install-mkt") { S.marketplaceInstalled[actEl.dataset.id] = true; showToast("Installed to Sandbox"); render(); }
     else if (act === "save-policy") { S.policyVer = (parseFloat(S.policyVer) + 0.1).toFixed(1); pushNotif("Policy", "Policy v" + S.policyVer + " saved", "Audited."); showToast("Saved Policy v" + S.policyVer); render(); }
     else if (act === "open-st") { S.studioTab = actEl.dataset.v; if (actEl.dataset.p) S.studioPolicyTab = actEl.dataset.p; if (actEl.dataset.sel) S.reg.sel = actEl.dataset.sel; if (S.cur !== "studio") { stopAuto(); go("studio"); } else { render(); MAIN.scrollTop = 0; } }
-    else if (act === "ledger") { openLedger(); }
     else if (act === "pres-start") { if (S.pres.on) { S.pres.on = false; render(); } else { resetDemo(); S.pres = { on: true, i: 0, min: false }; presGo(0); showToast("Demo reset to a clean start"); } }
     else if (act === "pres-next") { presStep(1); }
     else if (act === "pres-prev") { presStep(-1); }
@@ -10258,13 +9974,12 @@ mirror_assert:
     else if (act === "pres-reset") { const i = S.pres.i; resetDemo(); S.pres = { on: true, i, min: false }; presGo(i); showToast("Demo reset"); }
     else if (act === "ob-view") { S.onboardView = actEl.dataset.v; render(); MAIN.scrollTop = 0; }
     else if (act === "wv-filter") { S.wave.f = actEl.dataset.v; render(); }
-    else if (act === "wv-pre") { const n = WAVE.filter(p => p.base === "ready").length; S.wave.pre = true; showToast(n * 12 + " checks passed for " + n + " partners"); render(); }
+    else if (act === "wv-pre") { const n = WAVE.filter(p => p.base === "ready").length; S.wave.pre = true; showToast("Pre-flight passed for " + n + " partners"); render(); }
     else if (act === "wv-submit") { const n = WAVE.filter(p => p.base === "ready").length; S.wave.submitted = true; pushNotif("Approvals", "Onboarding wave 1 submitted", n + " partners queued for Tier 3 sign-off."); showToast("Submitted " + n + " partners to Tier 3"); render(); }
     else if (act === "wv-remind") { const n = WAVE.filter(p => p.base === "wait").length; S.wave.reminded = true; pushNotif("Email", "Reminders sent to " + n + " partners", "Each one names the exact item still missing."); showToast("Reminded " + n + " partners, each with the exact missing item"); render(); }
     else if (act === "wv-open") { S.onboardPartner = actEl.dataset.v; S.onboardChecked = false; S.onboardSubmitted = false; S.onboardView = "one"; render(); MAIN.scrollTop = 0; }
-    else if (act === "led-appr") { const id = actEl.dataset.id; S.led.appr[id] = true; pushNotif("Value ledger", "Fix " + id.slice(2) + " approved", "Measured against a baseline taken before release."); showToast("Approved. Measurement starts at release."); render(); }
-    else if (act === "led-all") { LED.forEach(l => { S.led.appr[l.id] = true; }); pushNotif("Value ledger", "All six fixes approved", "Each one is measured against a baseline."); showToast("All six approved"); render(); }
-    else if (act === "led-ff") { Object.keys(S.led.appr).forEach(id => { S.led.ffd[id] = true; }); showToast("90 days later. Measured figures are in, and the gap feeds the next forecast."); render(); }
+    else if (act === "led-appr") { const id = actEl.dataset.id; S.led.appr[id] = true; pushNotif("Value tracker", "Fix " + id.slice(2) + " approved", "Measured against a baseline taken before release."); showToast("Approved. Measurement starts at release."); render(); }
+    else if (act === "led-all") { Object.keys(LED_M).forEach(id => { S.led.appr[id] = true; }); pushNotif("Value tracker", "All six fixes approved", "Each one is measured against a baseline."); showToast("All six approved"); render(); }
     else if (act === "or-run") { S.orch.ran = true; render(); }
     else if (act === "or-reset") { S.orch = { undo:{ s2:true, s4:true, s5:true }, fail:"none", ran:false }; render(); }
     else if (act === "pn-keep") { S.pin.resolved = "kept"; pushNotif("AI Gateway", "fx_rate_lookup: pinned version kept", "The changed description was rejected."); showToast("Pinned version kept. The change was rejected."); render(); }
