@@ -5326,6 +5326,56 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
 .st-chain span{padding:6px 10px;border-radius:8px;background:#EFF5FD;border:1px solid #BFD6F5;font-size:12px;font-weight:700;color:#0C2340}
 .st-chain span.gate{background:#FFF4E5;border-color:#F2C27A}.st-chain i{font-style:normal;color:#98A2B3}
 .st-act{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.tier{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:999px;border:1px solid transparent;white-space:nowrap}
+.tier::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.tier.t-Fixed{background:#DFF5EA;color:#146C43;border-color:#B7E4CB}
+.tier.t-Assisted{background:#FFF4E5;color:#9A5B00;border-color:#F2C27A}
+.tier.t-Open{background:#EEE7FB;color:#5B34B0;border-color:#D2C3F2}
+.st-dial{margin:10px 0 4px}.st-dial>b{display:block;font-size:11.5px;color:#667085;margin-bottom:5px;font-weight:700}
+.st-seg{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid #D0D7E0;border-radius:10px;overflow:hidden;background:#fff}
+.st-seg button{border:0;border-right:1px solid #E3E8EE;background:#fff;padding:8px 10px;text-align:left;cursor:pointer;font:inherit;transition:background .2s,box-shadow .2s}
+.st-seg button:last-child{border-right:0}
+.st-seg button b{display:block;font-size:12.5px;color:#101828}.st-seg button small{display:block;font-size:11px;color:#667085;line-height:1.35;margin-top:2px}
+.st-seg button:hover{background:#F6F8FB}
+.st-seg button.on.t-Fixed{background:#E8F7EF;box-shadow:inset 0 -3px #1E9E63}
+.st-seg button.on.t-Assisted{background:#FFF7EA;box-shadow:inset 0 -3px #E39A1B}
+.st-seg button.on.t-Open{background:#F2ECFC;box-shadow:inset 0 -3px #7A4BD6}
+.st-meter{margin-top:12px;border:1px solid #E3E8EE;border-radius:10px;background:#FAFBFD;padding:11px 12px}
+.st-meter h5{margin:0 0 8px;font-size:12.5px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.st-vol{display:flex;gap:4px}.st-vol button{border:1px solid #D0D7E0;background:#fff;border-radius:999px;padding:2px 9px;font-size:11.5px;cursor:pointer}
+.st-vol button.on{background:#0C2340;color:#fff;border-color:#0C2340}
+.st-mrow{display:grid;grid-template-columns:150px 1fr 120px;gap:10px;align-items:center;font-size:12px;margin:5px 0}
+.st-mrow span:first-child{color:#667085;font-weight:700}.st-mrow b{text-align:right;font-variant-numeric:tabular-nums}
+.st-bar{height:7px;border-radius:99px;background:#E7ECF2;overflow:hidden}.st-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#1E9E63,#E39A1B);transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.st-warn{margin:8px 0 0;font-size:12px;color:#9A5B00;background:#FFF4E5;border:1px solid #F2C27A;border-radius:8px;padding:6px 9px}
+.st-contract{margin-top:12px;border:1px solid #D2C3F2;border-radius:10px;background:#FBF9FF;padding:12px}
+.st-contract h5{margin:0 0 8px;font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.st-contract dl{display:grid;grid-template-columns:130px 1fr;gap:5px 12px;margin:0;font-size:12.5px}
+.st-contract dt{color:#667085;font-weight:700}.st-contract dd{margin:0;color:#101828}
+.st-contract .no{color:#B4233C}
+.axp-card .ctn{display:block;margin-top:6px;font-size:11.5px;color:#5B34B0;font-weight:700}
+.rn-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.rn-kpis div{border:1px solid #E3E8EE;border-radius:10px;padding:9px 11px;background:#fff}.rn-kpis small{display:block;font-size:11px;color:#667085;font-weight:700}.rn-kpis b{font-size:19px;font-variant-numeric:tabular-nums}
+.rn-flow{display:flex;align-items:stretch;gap:0;overflow-x:auto;padding:4px 2px 10px}
+.rn-step{flex:1 0 142px;border:1px solid #D0D7E0;border-radius:11px;background:#fff;padding:9px 10px;cursor:pointer;text-align:left;font:inherit;transition:transform .2s,box-shadow .2s,border-color .2s}
+.rn-step:hover{transform:translateY(-2px);box-shadow:0 8px 18px -12px rgba(16,24,40,.4)}
+.rn-step.on{border-color:#0C2340;box-shadow:0 0 0 2px rgba(12,35,64,.15)}
+.rn-step.bad{border-color:#F2A4B1;background:#FFF8F9}
+.rn-step b{display:block;font-size:12.5px;margin:6px 0 4px}.rn-step .n{font-size:15px;font-weight:800;font-variant-numeric:tabular-nums}.rn-step small{display:block;font-size:11px;color:#667085;margin-top:2px}
+.rn-step .f{display:inline-block;margin-top:5px;font-size:11px;font-weight:800;color:#B4233C;background:#FDE8EC;border-radius:999px;padding:1px 8px}
+.rn-step .f.ok{color:#146C43;background:#DFF5EA}
+.rn-arrow{flex:0 0 26px;position:relative;align-self:center;height:2px;background:repeating-linear-gradient(90deg,#98A2B3 0 4px,transparent 4px 8px);background-size:16px 2px;animation:rnflow 1s linear infinite}
+@keyframes rnflow{to{background-position:16px 0}}
+.rn-detail{border:1px dashed #98A2B3;border-radius:10px;background:#fff;padding:10px 12px;font-size:12.5px;margin-top:4px}
+.rn-detail p{margin:3px 0 0;color:#344054}
+.rp{margin-top:16px;border:1px solid #F2A4B1;border-radius:12px;background:#FFF8F9;padding:13px}
+.rp.done{border-color:#B7E4CB;background:#F4FBF7}
+.rp h5{margin:0 0 6px;font-size:14px}.rp p{margin:0 0 8px;font-size:12.5px;color:#344054}
+.rp .df{font-family:ui-monospace,Menlo,monospace;font-size:12px;border-radius:8px;background:#101828;color:#E4E7EC;padding:8px 10px;margin:8px 0}
+.rp .df .m{color:#FDA29B}.rp .df .a{color:#6CE9A6}
+.rp-prog{height:9px;border-radius:99px;background:#E7ECF2;overflow:hidden;margin:8px 0}.rp-prog i{display:block;height:100%;background:linear-gradient(90deg,#1E9E63,#6CE9A6);transition:width .3s}
+@media(max-width:760px){.st-seg{grid-template-columns:1fr}.st-mrow{grid-template-columns:1fr}.st-mrow b{text-align:left}.rn-kpis{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.rn-arrow{animation:none}.st-bar i,.rp-prog i{transition:none}}
 
 .disc::before{content:"i";display:inline-grid;place-items:center;width:14px;height:14px;margin-right:8px;border-radius:50%;border:1px solid currentColor;font:italic 700 10px/1 Georgia,serif;vertical-align:1px;opacity:.7}
 .disc{background:var(--surface2);border-bottom:1px solid var(--line);color:var(--faint);font-size:12px;line-height:1.4;text-align:center;padding:5px 14px}
@@ -7596,8 +7646,8 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     trendMode: "all",
     finopsCacheTtl: 60,
     finopsRateCap: 120,
-    studioTab: "integrations", studioPolicyTab: "mcp", policyVer: "4.2",
-    st: { stage:{}, text:{}, opt:{}, items:{
+    studioTab: "integrations", studioPolicyTab: "mcp", policyVer: "4.2", rp: { stage:0, n:0, sel:1 },
+    st: { tier:{}, vol:1000000, paused:false, stage:{}, text:{}, opt:{}, items:{
       integrations:[["SAP S/4HANA RFC","Live","Orders and invoices to and from SAP."],["B2Bi AS2 gateway","Live","Partner EDI over AS2 with certificate checks."],["Kafka + OpenTelemetry","Live","Event streams with one trace per message."],["SFTP partner drop","Draft","Nightly file exchange, not yet tested."]],
       skills:[["Validate IBAN","Live","Checks bank account numbers before a payment."],["Summarize failed transfers","Live","Turns error logs into a short, readable brief."],["Mask personal data","Live","Hides names and bank details before any AI call."]],
       agents:[["Schema & Mapping","Act with approval","Drafts and compares EDI, JSON and SAP mappings."],["Partner Onboarding","Act with approval","Builds the full set of partner connections."],["Exception Triage","Suggest only","Finds the cause across four systems."],["Drift & Cert Watch","Suggest only","Flags format changes and expiring certificates."],["AI Policy Guard","Fixed rules","Enforces tool allowlists and data masking."],["Replay & Recovery","Act with approval","Resends failed batches after sign-off."],["Multi-Pattern Orchestrator","Fixed rules","Runs APIs, Kafka, files and EDI at volume."],["SLA & FinOps","Suggest only","Models rate caps and AI token budgets."]],
@@ -8292,7 +8342,57 @@ mirror_assert:
       opts:[["Starts when",["A transfer fails","A file arrives","A certificate nears expiry","Every night at 02:00"]],["Final step",["Ask a person to approve","Run automatically"]]],
       parts:o=>[["Starts when",o[0]],["Steps","Check, agent proposes, test on safe copy"],["Final step",o[1]],["Records","Every step written to the audit log"]] }
   };
-  const ST_NAV = [["h","Build"],["integrations","⇄","Integrations"],["skills","✦","Skills"],["agents","◎","Agents"],["workflows","⇢","Workflows"],["h","Manage"],["market","▦","Marketplace"],["guard","🛡","Guardrails"]];
+  const ST_NAV = [["h","Build"],["integrations","⇄","Integrations"],["skills","✦","Skills"],["agents","◎","Agents"],["workflows","⇢","Workflows"],["h","Run"],["runs","◉","Live runs"],["h","Manage"],["market","▦","Marketplace"],["guard","🛡","Guardrails"]];
+
+
+  const TIERS = [["Fixed","Compiled flow. No model at run time."],["Assisted","Fixed path. A model handles one bounded step."],["Open","Agent picks tools inside its contract."]];
+  const TIER_DEF = { integrations:"Fixed", skills:"Fixed", agents:"Open", workflows:"Fixed" };
+  const tierOf = (tab) => S.st.tier[tab] || TIER_DEF[tab];
+  const fmtN = n => n >= 1e6 ? (n/1e6)+"M" : (n/1e3)+"K";
+  const eur = n => n < 1 ? "€0" : "€" + Math.round(n).toLocaleString("en-US");
+  function stMeter(tab) {
+    const t = tierOf(tab), v = S.st.vol;
+    const M = { Fixed:{share:0,lat:"4 ms",per:0,w:2}, Assisted:{share:2,lat:"4 ms · 180 ms with a model",per:38,w:22}, Open:{share:100,lat:"6 to 20 seconds",per:1800,w:100} }[t];
+    const day = v/1e6*M.per;
+    const warn = t==="Open" && v>=1e6 ? `<p class="st-warn">At ${fmtN(v)} a day, an agent choosing every path is slow and costly. Let it draft the flow once, then compile it to Fixed or Assisted.</p>` : t==="Assisted" && v>=1e7 ? `<p class="st-warn">Keep the model step behind a confidence threshold so most messages stay on the fast path.</p>` : "";
+    return `<div class="st-meter"><h5><span>Run cost and speed <span class="tier t-${t}">${t}</span></span><span class="st-vol">${[1e4,1e6,1e7].map(x=>`<button type="button" class="${v===x?"on":""}" data-act="st-vol" data-v="${x}">${fmtN(x)}/day</button>`).join("")}</span></h5>
+      <div class="st-mrow"><span>Messages that call a model</span><div class="st-bar"><i style="width:${M.share}%"></i></div><b>${M.share===0?"0":M.share===100?"All":"~"+M.share+"%"}</b></div>
+      <div class="st-mrow"><span>Typical speed (p95)</span><div class="st-bar"><i style="width:${M.w}%"></i></div><b>${M.lat}</b></div>
+      <div class="st-mrow"><span>Model cost per day</span><div class="st-bar"><i style="width:${Math.min(100,Math.max(2,day/180))}%"></i></div><b>${eur(day)}</b></div>${warn}
+      <small style="display:block;margin-top:6px;color:#98A2B3;font-size:11px">Illustrative figures.</small></div>`;
+  }
+  function stContract(o) {
+    const tools = o[1]==="Read and replay tools" ? "Get transfer status · Read partner profile · Search audit log · Replay a failed message" : "Get transfer status · Read partner profile · Search audit log";
+    const appr = o[0]==="Suggest only" ? "Every action is a suggestion a person applies" : o[0]==="Act with approval" ? "Changes wait for a named approver" : "Acts alone only inside the limits below";
+    return `<div class="st-contract"><h5><span>Agent contract <span class="tier t-Open">Open</span></span><button type="button" class="axp-btn sm" data-act="st-pause">${S.st.paused?"▶ Resume agent":"⏸ Pause agent"}</button></h5>
+      ${S.st.paused?`<p class="st-warn" style="margin:0 0 8px">Paused. This agent cannot call any tool until resumed.</p>`:""}
+      <dl><dt>Can use</dt><dd>${tools}</dd><dt>Can read</dt><dd>Message details with personal data masked</dd><dt class="no">Cannot</dt><dd>Change bank details · Delete data · Call any tool outside this list</dd>
+      <dt>Limits</dt><dd>$200 a month · 10 steps a run · 60 second timeout</dd><dt>Approval</dt><dd>${appr}</dd><dt>If it goes wrong</dt><dd>At most 50 records and 3 systems touched per run</dd><dt>Identity</dt><dd>Its own short-lived credential, renewed every 15 minutes</dd></dl></div>`;
+  }
+  function stRuns() {
+    const rp = S.rp, failed = rp.stage===3 ? 0 : 1820 - (rp.stage===2 ? rp.n : 0);
+    const steps = [
+      ["Receive","Fixed",1240000,"3 ms",0,"Files and API calls arrive over AS2, SFTP and REST. Each gets one trace ID."],
+      ["Validate format","Fixed",1240000,"5 ms",failed,"Checked against the partner's contract. "+(rp.stage===3?"The invoice format fix is now live.":"1,820 invoices fail because a partner renamed a field.")],
+      ["Route by rules","Fixed",1238180+(rp.stage===3?1820:0),"2 ms",0,"A rules table decides the destination. No model involved, so it holds up at any volume."],
+      ["Map unusual fields","Assisted",26400,"190 ms",0,"Only messages with unknown fields (2.1%) go to a model, and only above a confidence threshold. Everything else skips this step."],
+      ["Send to SAP","Fixed",1238180+(rp.stage===3?1820:0),"11 ms",0,"Delivered with a retry policy and an idempotency key, so a replay never creates a duplicate."]
+    ];
+    const sel = steps[rp.sel] || steps[1];
+    const flow = steps.map((x,i)=>`<button type="button" class="rn-step ${rp.sel===i?"on":""} ${x[4]?"bad":""}" data-act="rn-sel" data-i="${i}"><span class="tier t-${x[1]}">${x[1]}</span><b>${x[0]}</b><span class="n">${x[2].toLocaleString("en-US")}</span><small>p95 ${x[3]}</small>${x[4]?`<span class="f">${x[4].toLocaleString("en-US")} failed</span>`:`<span class="f ok">0 failed</span>`}</button>${i<steps.length-1?'<span class="rn-arrow" aria-hidden="true"></span>':""}`).join("");
+    const kp = [["Messages today","1.24M"],["Speed (p95)","38 ms"],["Messages that called a model","2.1%"],["Failed, waiting for a fix",failed.toLocaleString("en-US")]];
+    const pct = Math.round((rp.stage===3?1820:rp.n)/1820*100);
+    const panel = rp.stage===0 ? `<div class="rp"><h5>1,820 invoices failed at “Validate format”</h5><p>Same cause for all of them: a partner changed the invoice format overnight. They are held safely in the exception lane, and an agent has drafted a fix.</p><div class="df"><span class="m">- Tax</span><br><span class="a">+ VAT</span>  <span style="opacity:.6">(invoice format v3)</span></div><div class="st-act"><button class="axp-btn pri" data-act="rp-patch">Review the fix</button></div></div>`
+      : rp.stage===1 ? `<div class="rp"><h5>Fix ready · tested on 50 of the failed invoices</h5><p><b style="color:#146C43">✓ 50 of 50 passed</b> on a read-only copy. Only the 1,820 failed messages will be replayed. The 1.24M that succeeded stay untouched.</p><div class="df"><span class="m">- Tax</span><br><span class="a">+ VAT</span></div><div class="st-act"><button class="axp-btn pri" data-act="rp-run">Replay 1,820 messages</button><button class="axp-btn" data-act="rp-reset">Cancel</button></div></div>`
+      : rp.stage===2 ? `<div class="rp"><h5>Replaying…</h5><div class="rp-prog"><i style="width:${pct}%"></i></div><p>${rp.n.toLocaleString("en-US")} of 1,820 replayed</p></div>`
+      : `<div class="rp done"><h5>✓ 1,820 of 1,820 replayed</h5><p>0 duplicates (idempotency keys) · 0 still failing · written to the audit log with the approver and the version change.</p><div class="st-act"><button class="axp-btn" data-act="rp-reset">Reset demo</button></div></div>`;
+    return `<div class="axp-ch"><b>Partner orders to SAP</b><small>Live run view · one flow, step by step</small></div>
+      <div class="rn-kpis">${kp.map(k=>`<div><small>${k[0]}</small><b>${k[1]}</b></div>`).join("")}</div>
+      <div class="rn-flow">${flow}</div>
+      <div class="rn-detail"><b>${sel[0]}</b> <span class="tier t-${sel[1]}">${sel[1]}</span><p>${sel[5]}</p></div>
+      ${panel}
+      <small style="display:block;margin-top:8px;color:#98A2B3;font-size:11px">Illustrative figures.</small>`;
+  }
 
   function stBuilder(tab) {
     const c = ST_CFG[tab], st = S.st, stage = st.stage[tab] || 0;
@@ -8307,7 +8407,8 @@ mirror_assert:
       <textarea class="st-ta" data-act="st-text" placeholder="${c.ph}">${text}</textarea>
       <div class="st-chips">${c.chips.map(x=>`<button type="button" data-act="st-chip" data-v="${x}">${x}</button>`).join("")}</div>
       <div class="st-opts">${c.opts.map((x,i)=>`<label>${x[0]}<select data-act="st-opt" data-k="${tab+i}">${x[1].map(v=>`<option ${v===o[i]?"selected":""}>${v}</option>`).join("")}</select></label>`).join("")}</div>
-      ${stage>=1 ? `<div class="st-draft"><h5>Draft: ${name}</h5>${chain}<dl>${c.parts(o).map(p=>`<dt>${p[0]}</dt><dd>${p[1]}</dd>`).join("")}</dl>${stage>=2?`<p style="margin:10px 0 0;font-size:12.5px;color:#146C43"><b>✓ 24 of 24 checks passed</b> on a read-only copy of production traffic.</p>`:""}</div>` : ""}
+      <div class="st-dial"><b>How it runs</b><div class="st-seg" role="group" aria-label="How it runs">${TIERS.map(t=>`<button type="button" class="t-${t[0]} ${tierOf(tab)===t[0]?"on":""}" aria-pressed="${tierOf(tab)===t[0]}" data-act="st-tier" data-v="${t[0]}"><b>${t[0]}</b><small>${t[1]}</small></button>`).join("")}</div></div>
+      ${stage>=1 ? `<div class="st-draft"><h5>Draft: ${name} <span class="tier t-${tierOf(tab)}">${tierOf(tab)}</span></h5>${chain}<dl>${c.parts(o).map(p=>`<dt>${p[0]}</dt><dd>${p[1]}</dd>`).join("")}</dl>${stage>=2?`<p style="margin:10px 0 0;font-size:12.5px;color:#146C43"><b>✓ 24 of 24 checks passed</b> on a read-only copy of production traffic.</p>`:""}</div>${stMeter(tab)}${tab==="agents"?stContract(o):""}` : ""}
       <div class="st-act">
         ${stage===0?`<button class="axp-btn pri" data-act="st-draft">Generate draft</button>`:""}
         ${stage===1?`<button class="axp-btn pri" data-act="st-test">Test on safe copy</button>`:""}
@@ -8328,7 +8429,9 @@ mirror_assert:
     if (ST_CFG[tab]) {
       const items = S.st.items[tab];
       body = stBuilder(tab) + `<div class="axp-ch"><b>Your ${tab}</b><small>${items.length}</small></div>
-        <div class="axp-grid2 eq">${items.map(a=>`<div class="axp-card"><div style="display:flex;justify-content:space-between;gap:8px"><b>${a[0]}</b><span class="axp-chip ${a[1]==="Draft"?"a":a[1]==="Live"?"g":"v"}">${a[1]}</span></div><p style="font-size:12.5px;color:#475467;margin:5px 0 0">${a[2]}</p></div>`).join("")}</div>`;
+        <div class="axp-grid2 eq">${items.map(a=>`<div class="axp-card"><div style="display:flex;justify-content:space-between;gap:8px"><b>${a[0]}</b><span class="axp-chip ${a[1]==="Draft"?"a":a[1]==="Live"?"g":"v"}">${a[1]}</span></div><p style="font-size:12.5px;color:#475467;margin:5px 0 0">${a[2]}</p><div style="margin-top:7px"><span class="tier t-${a[3]||TIER_DEF[tab]}">${a[3]||TIER_DEF[tab]}</span></div>${tab==="agents"?`<span class="ctn">Contained: 3 tools · $200 a month · 10 steps</span>`:""}</div>`).join("")}</div>`;
+    } else if (tab === "runs") {
+      body = stRuns();
     } else if (tab === "market") {
       body = `<div class="axp-ch"><b>Marketplace</b><small>Install ready-made integrations, skills and MCP servers</small></div><div class="axp-grid2 eq">${mkt.map(m=>{const inst=!!S.marketplaceInstalled[m.id]; return `<div class="axp-card" style="display:flex;flex-direction:column;gap:5px">
         <span class="axp-chip b" style="align-self:start">${m.cat}</span><b>${m.n}</b><small style="color:#475467">${m.d}</small>
@@ -8511,7 +8614,14 @@ mirror_assert:
     else if (act === "st-chip") { S.st.text[S.studioTab] = actEl.dataset.v; render(); }
     else if (act === "st-draft") { if (!(S.st.text[S.studioTab]||"").trim()) { showToast("Describe it first, or pick a suggestion"); return; } S.st.stage[S.studioTab] = 1; showToast("Draft ready to review"); render(); }
     else if (act === "st-test") { S.st.stage[S.studioTab] = 2; showToast("24/24 checks passed on a safe copy"); render(); }
-    else if (act === "st-publish") { const t = S.studioTab, c = ST_CFG[t], x = (S.st.text[t]||"").trim().replace(/[.]+$/,""); S.st.items[t].unshift([x.split(/\s+/).slice(0,6).join(" ")||("New "+c.one), t==="agents"?(S.st.opt[t+"0"]||c.opts[0][1][0]):"Live", x.length>60?x.slice(0,57)+"...":x]); S.st.stage[t]=0; S.st.text[t]=""; pushNotif("Studio", "Published a new "+c.one, "Under policy v"+S.policyVer+"."); showToast("Published to your "+t); render(); }
+    else if (act === "st-publish") { const t = S.studioTab, c = ST_CFG[t], x = (S.st.text[t]||"").trim().replace(/[.]+$/,""); S.st.items[t].unshift([x.split(/\s+/).slice(0,6).join(" ")||("New "+c.one), t==="agents"?(S.st.opt[t+"0"]||c.opts[0][1][0]):"Live", x.length>60?x.slice(0,57)+"...":x, tierOf(t)]); S.st.stage[t]=0; S.st.text[t]=""; pushNotif("Studio", "Published a new "+c.one, "Under policy v"+S.policyVer+"."); showToast("Published to your "+t); render(); }
+    else if (act === "st-tier") { S.st.tier[S.studioTab] = actEl.dataset.v; render(); }
+    else if (act === "st-vol") { S.st.vol = +actEl.dataset.v; render(); }
+    else if (act === "st-pause") { S.st.paused = !S.st.paused; showToast(S.st.paused ? "Agent paused" : "Agent resumed"); render(); }
+    else if (act === "rn-sel") { S.rp.sel = +actEl.dataset.i; render(); }
+    else if (act === "rp-patch") { S.rp.stage = 1; render(); }
+    else if (act === "rp-reset") { S.rp.stage = 0; S.rp.n = 0; render(); }
+    else if (act === "rp-run") { S.rp.stage = 2; S.rp.n = 0; render(); const iv = setInterval(() => { S.rp.n = Math.min(1820, S.rp.n + 260); if (S.rp.n >= 1820) { clearInterval(iv); S.rp.stage = 3; showToast("1,820 messages replayed · 0 duplicates"); } if (S.cur === "studio" && S.studioTab === "runs") render(); }, 330); }
     else if (act === "st-reset") { S.st.stage[S.studioTab] = 0; render(); }
     else if (act === "poltab") { S.studioPolicyTab = actEl.dataset.v; render(); }
     else if (act === "install-mkt") { S.marketplaceInstalled[actEl.dataset.id] = true; showToast("Installed to Sandbox"); render(); }
