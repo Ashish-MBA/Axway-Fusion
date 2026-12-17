@@ -5791,6 +5791,88 @@ html.dark .mr-col.with h3,html.dark .mr-col.with .mr-end{color:#6FD1A4}
   .pr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .wv-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+/* ===== reports: savings finder ===== */
+.sv{margin-bottom:12px;padding:14px 16px;border:1px solid #D9D6F5;border-radius:14px;background:linear-gradient(180deg,#FAF9FF,#fff)}
+.sv-h{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.sv-h>div:first-child{flex:1;min-width:240px}
+.sv-h b{font-size:15px;color:#0C2340}
+.sv-h small{display:block;margin-top:2px;font-size:12.5px;line-height:1.45;color:#475467}
+.sv-hr{display:flex;align-items:center;gap:10px}
+.sv-recs{font-size:12px;color:#667085}
+.sv-recs b{font-size:14px;color:#0C2340;font-variant-numeric:tabular-nums}
+.sv-phs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.sv-ph{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px 0 6px;border-radius:999px;border:1px solid #E3E8EE;background:#fff;color:#98A2B3;font-size:12px;font-weight:700;transition:all .25s}
+.sv-ph i{width:16px;height:16px;display:grid;place-items:center;border-radius:50%;background:#EEF1F4;color:#667085;font-style:normal;font-size:10px}
+.sv-ph.cur{color:#fff;background:#0C2340;border-color:#0C2340}
+.sv-ph.cur i{background:#F2C94C;color:#0C2340}
+.sv-ph.done{color:#067647;background:#ECFDF3;border-color:#ABEFC6}
+.sv-ph.done i{background:#12B76A;color:#fff}
+.sv-bar{height:4px;border-radius:2px;background:#EEF1F4;overflow:hidden;margin-bottom:10px}
+.sv-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#3538CD,#6941C6);transition:width .12s linear}
+.sv-src{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:8px}
+.sv-s{position:relative;padding:9px 10px 10px;border:1px solid #E3E8EE;border-radius:10px;background:#fff;overflow:hidden;transition:border-color .25s,background .25s,box-shadow .25s}
+.sv-s b{display:block;font-size:11.5px;color:#475467}
+.sv-n{display:block;margin-top:2px;font-size:16px;font-weight:800;color:#101828;font-variant-numeric:tabular-nums}
+.sv-s small{font-size:10.5px;color:#98A2B3}
+.sv-eq{position:absolute;top:9px;right:9px;display:flex;align-items:flex-end;gap:2px;height:12px}
+.sv-eq i{width:2px;height:3px;border-radius:1px;background:#12B76A;animation:svEq 1.1s ease-in-out infinite}
+.sv-eq i:nth-child(2){animation-delay:.18s}.sv-eq i:nth-child(3){animation-delay:.36s}.sv-eq i:nth-child(4){animation-delay:.54s}
+.sv-s.scan{border-color:#6941C6;background:#F9F5FF;box-shadow:0 0 0 3px rgba(105,65,198,.12)}
+.sv-s.scan::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:3px;background:linear-gradient(90deg,transparent,#6941C6,transparent) no-repeat;background-size:50% 100%;animation:svScan 1s linear infinite}
+.sv-s.done{border-color:#ABEFC6;background:#F6FEF9}
+.sv-s.done::before{content:"✓";position:absolute;top:7px;right:9px;font-size:12px;font-weight:800;color:#067647}
+@keyframes svScan{from{background-position:-60% 0}to{background-position:160% 0}}
+@keyframes svEq{0%,100%{height:3px}50%{height:12px}}
+.sv-main{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:12px;margin-top:12px;align-items:start}
+.sv-chk{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.sv-c{display:inline-flex;gap:5px;align-items:center;height:26px;padding:0 9px;border-radius:999px;border:1px solid #E3E8EE;background:#fff;font-size:12px;font-weight:650;color:#98A2B3;opacity:.45;transition:all .3s}
+.sv-c i{font-style:normal;font-size:10px}
+.sv-c b{font-variant-numeric:tabular-nums}
+.sv-c.show{opacity:1;color:#344054}
+.sv-c.done{background:#ECFDF3;border-color:#ABEFC6;color:#067647}
+.sv-f{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:start;max-height:0;padding:0 12px;margin:0;opacity:0;overflow:hidden;transform:translateY(8px);border:1px solid transparent;border-radius:10px;background:#fff;transition:max-height .45s ease,opacity .4s ease,transform .4s ease,padding .4s ease,margin .4s ease,border-color .4s}
+.sv-f.show{max-height:120px;padding:9px 12px;margin-bottom:6px;opacity:1;transform:none;border-color:#E3E8EE}
+.sv-f b{display:block;font-size:13px;color:#0C2340}
+.sv-f small{display:block;margin-top:1px;font-size:12px;line-height:1.4;color:#475467}
+.sv-f em{display:block;margin-top:2px;font-style:normal;font-size:11px;color:#98A2B3}
+.sv-f strong{font-size:16px;font-weight:800;color:#067647;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sv-ovl{max-height:0;opacity:0;overflow:hidden;font-size:12.5px;color:#475467;transition:all .4s}
+.sv-ovl.show{max-height:70px;opacity:1;padding:8px 12px;border:1px dashed #D0D5DD;border-radius:10px;background:#FCFCFD}
+.sv-tt{padding:12px;border:1px solid #D9D6F5;border-radius:12px;background:#fff}
+.sv-tt>small{display:block;font-size:11.5px;font-weight:700;color:#667085}
+.sv-tt>b{display:block;margin:2px 0 8px;font-size:28px;line-height:1.1;font-weight:800;color:#0C2340;font-variant-numeric:tabular-nums}
+.sv-tt>span,.sv-leg span{display:flex;align-items:center;gap:6px;font-size:12px;color:#475467}
+.sv-tt>span b,.sv-leg span b{margin-left:auto;color:#101828;font-variant-numeric:tabular-nums}
+.sv-sp{display:flex;height:8px;margin-bottom:8px;border-radius:4px;background:#EEF1F4;overflow:hidden}
+.sv-sp i{display:block;height:100%;width:0;transition:width .3s}
+.sv-sp i.a,.sv-tt span i.a,.sv-leg i.a{background:#3538CD}
+.sv-sp i.n,.sv-tt span i.n,.sv-leg i.n{background:#F2B01E}
+.sv-tt span i,.sv-leg span i{display:inline-block;width:8px;height:8px;border-radius:50%}
+.sv.res.svin{animation:svPop .45s ease both}
+.sv.res.svin .sv-sp i{animation:svGrow .9s .1s ease both;transform-origin:left}
+@keyframes svPop{from{opacity:0;transform:translateY(6px)}}
+@keyframes svGrow{from{transform:scaleX(0)}}
+.sv-top{display:grid;grid-template-columns:minmax(190px,.6fr) minmax(0,1.4fr);gap:18px;align-items:center;margin-bottom:12px}
+.sv-big small{display:block;font-size:12px;font-weight:700;color:#667085}
+.sv-big b{display:block;font-size:38px;line-height:1.1;font-weight:800;color:#067647;font-variant-numeric:tabular-nums}
+.sv-big em{font-style:normal;font-size:12px;color:#667085}
+.sv-leg{display:flex;flex-wrap:wrap;gap:6px 18px}
+.sv-leg span{flex:1;min-width:190px}
+.sv-ov{margin:6px 0 0;font-size:12px;line-height:1.45;color:#667085}
+.sv-asm{margin-bottom:12px;padding:10px 12px;border:1px solid #E3E8EE;border-radius:10px;background:#fff}
+.sv-asm h6{margin:0 0 8px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#98A2B3}
+.sv-asm-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.sv-asm label{display:block;font-size:12px;color:#475467}
+.sv-asm label span{display:flex;justify-content:space-between;gap:6px;margin-bottom:3px;font-weight:650}
+.sv-asm label b{color:#0C2340;font-variant-numeric:tabular-nums}
+.sv-asm input{width:100%;accent-color:#6941C6}
+.sv-tbl small{display:block;margin-top:2px;font-size:11.5px;line-height:1.4;color:#667085}
+.sv-val{font-size:14px;color:#067647;font-variant-numeric:tabular-nums}
+.sv-plan{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:10px;padding:9px 12px;border:1px solid #E9D7FE;border-radius:10px;background:#F9F5FF;font-size:13px;color:#344054}
+.sv-pa{display:flex;gap:8px;flex-wrap:wrap}
+.sv-note{margin:8px 0 0;font-size:11.5px;color:#98A2B3}
+@media(max-width:1000px){.sv-main,.sv-top{grid-template-columns:1fr}.sv-asm-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.sv *{animation:none!important;transition:none!important}}
 </style>
 </head><body>
 
@@ -8001,6 +8083,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     ask360Q: "savings",
     fixesRevealed: true,
     fixesSent: false,
+    sav: { st: "idle", t: 0, rid: 0, asm: { eng: 500, ops: 38, cmp: 110, share: 100 }, plan: {}, sent: false, just: false, ex: false },
     fdState: {}, // id -> 'sim' | 'ask' | 'done'
     trendMode: "all",
     finopsCacheTtl: 60,
@@ -8556,18 +8639,249 @@ mirror_assert:
   }
 
   // ---------------- 10 · 360° ANALYSIS & REPORTS (3 WOW SCENARIOS) ----------------
+  // ============ Reports: the savings finder ============
+  // Sample telemetry for the last 90 days. Every figure the finder shows is worked out from these inputs and the
+  // assumptions on screen, so no total on this card is a stored number.
+  const SD = {
+    onbPerQtr: 14, daysManual: 14, daysBundle: 4,
+    replaysMo: 1550, replayMin: 18, replayCut: 0.92,
+    overruns: 62, overrunCost: 2340,
+    aiSpendYr: 204000, repeatShare: 0.64, hitRate: 0.75, simpleShare: 0.71, smallPrice: 0.12, modelCallsMo: "1.9M",
+    nodes: 2, nodeCost: 36000,
+    audits: 12, auditHrs: 38,
+    idleFlows: 37, flowsTotal: 412, flowCostMo: 120,
+    retriesDay: 1140, netFee: 0.11,
+    certStalls: 9, stallCost: 6800,
+    dupMo: 38, dupHrs: 2.5
+  };
+  const SV_SRC = [
+    { n: "B2Bi", rec: 5520000, u: "messages" },
+    { n: "SecureTransport", rec: 412000, u: "transfers" },
+    { n: "API & AI Gateway", rec: 9800000, u: "calls" },
+    { n: "SAP RFC", rec: 3100000, u: "calls" },
+    { n: "Fusion runtime", rec: 18400000, u: "flow runs" },
+    { n: "Approvals & audit", rec: 61000, u: "events" }
+  ];
+  const SV_REC = SV_SRC.reduce((s, x) => s + x.rec, 0);
+  const SV_PH = ["Read the sources", "Re-cost your 6 fixes", "Look for new savings", "Remove overlaps"];
+  const SV_SUB = ["Reading six sources of sample telemetry.", "Re-costing the six fixes already on your list from today's data.", "Looking for savings that are not on the list.", "Removing anything counted twice."];
+  const SV_T = 105;
+  const svPhase = t => t < 30 ? 0 : t < 42 ? 1 : t < 97 ? 2 : t < SV_T ? 3 : 4;
+  const svClamp = x => Math.max(0, Math.min(1, x));
+  const svE = v => v >= 1e6 ? "€" + (v / 1e6).toFixed(2) + "M" : "€" + Math.round(v / 1000) + "K";
+  const svPct = v => Math.round(v * 100) + "%";
+
+  function savCalc(a) {
+    const D = SD, k = a.share / 100;
+    const resid = D.aiSpendYr * (1 - D.repeatShare * D.hitRate);
+    const fx = {
+      fx1: D.onbPerQtr * (D.daysManual - D.daysBundle) * 4 * a.eng * k,
+      fx2: D.replaysMo * 12 * D.replayMin / 60 * D.replayCut * a.ops * k,
+      fx3: D.overruns * D.overrunCost * k,
+      fx4: D.aiSpendYr * D.repeatShare * D.hitRate * k,
+      fx5: D.nodes * D.nodeCost * k,
+      fx6: D.audits * D.auditHrs * a.cmp * k
+    };
+    const small = D.simpleShare * (1 - D.smallPrice);
+    const nw = {
+      ai: resid * small * k,
+      cert: D.certStalls * D.stallCost * k,
+      idle: D.idleFlows * D.flowCostMo * 12 * k,
+      retry: D.retriesDay * 365 * D.netFee * k,
+      dup: D.dupMo * 12 * D.dupHrs * a.ops * k
+    };
+    const sum = o => Object.keys(o).reduce((s, x) => s + o[x], 0);
+    const base = sum(fx), add = sum(nw);
+    return { fx, nw, resid, overlap: (D.aiSpendYr - resid) * small * k, base, add, total: base + add };
+  }
+
+  const SV_FX = [
+    { id: "fx1", n: "Onboarding", how: a => `${SD.onbPerQtr} partners a quarter × ${SD.daysManual - SD.daysBundle} days saved × 4 quarters × ${eur(a.eng)} a day` },
+    { id: "fx2", n: "B2Bi / EDI", how: a => `${num(SD.replaysMo)} manual replays a month × 12 × ${SD.replayMin} min × ${svPct(SD.replayCut)} avoided × ${eur(a.ops)} an hour` },
+    { id: "fx3", n: "SAP runtime", how: () => `${SD.overruns} batch overruns a year × ${eur(SD.overrunCost)} late-delivery cost` },
+    { id: "fx4", n: "AI FinOps", how: () => `${eur(SD.aiSpendYr)} yearly model spend × ${svPct(SD.repeatShare)} repeat lookups × ${svPct(SD.hitRate)} cache hits` },
+    { id: "fx5", n: "MFT ops", how: () => `${SD.nodes} nodes no longer upsized × ${eur(SD.nodeCost)} a year` },
+    { id: "fx6", n: "Assurance", how: a => `${SD.audits} audits a year × ${SD.auditHrs} hours × ${eur(a.cmp)} an hour` }
+  ];
+  const SV_NEW = [
+    { id: "ai", t: "Send simple AI calls to a smaller model", src: 2, own: "Security Arch",
+      ev: () => `${svPct(SD.simpleShare)} of ${SD.modelCallsMo} monthly model calls only classify or extract, yet run on the large model.`,
+      how: (a, c) => `${eur(c.resid)} left after the cache fix × ${svPct(SD.simpleShare)} simple calls × ${svPct(1 - SD.smallPrice)} cheaper` },
+    { id: "cert", t: "Rotate certificates before they expire", src: 1, own: "Security Arch",
+      ev: () => `${SD.certStalls} partner certificates expired before rotation in 12 months. Each one stalled orders, like #991 this morning.`,
+      how: () => `${SD.certStalls} stalls × ${eur(SD.stallCost)} late delivery and rework` },
+    { id: "idle", t: "Retire flows that nobody runs", src: 4, own: "Platform Lead",
+      ev: () => `${SD.idleFlows} of ${SD.flowsTotal} flows had no runs in 90 days. Each one still reserves a worker.`,
+      how: () => `${SD.idleFlows} flows × ${eur(SD.flowCostMo)} a month × 12` },
+    { id: "retry", t: "Stop paying for retried messages", src: 0, own: "B2B Ops",
+      ev: () => `${num(SD.retriesDay)} partner retries a day, and the network bills each one.`,
+      how: () => `${num(SD.retriesDay)} × 365 days × €${SD.netFee.toFixed(2)} a message` },
+    { id: "dup", t: "Catch duplicate invoices before SAP", src: 3, own: "B2B Ops",
+      ev: () => `${SD.dupMo} duplicate invoices a month reached SAP after a partner re-sent. Each takes ${SD.dupHrs} hours to reverse.`,
+      how: a => `${SD.dupMo} × 12 months × ${SD.dupHrs} hours × ${eur(a.ops)} an hour` }
+  ];
+  const SV_ASM = [
+    { k: "eng", l: "Cost of an engineer-day", min: 350, max: 700, step: 10, f: v => eur(v) },
+    { k: "ops", l: "Cost of an ops hour", min: 25, max: 60, step: 1, f: v => eur(v) },
+    { k: "cmp", l: "Cost of a compliance hour", min: 80, max: 160, step: 5, f: v => eur(v) },
+    { k: "share", l: "Share of each saving counted", min: 50, max: 100, step: 5, f: v => v + "%" }
+  ];
+
+  function savAns(c) {
+    const sv = S.sav;
+    if (sv.st === "run") return "Working. The total moves as each source is read and each saving is costed.";
+    if (sv.st === "done") return `Found ${svE(c.total)} a year: ${svE(c.base)} on your list, re-costed from today's data, and ${svE(c.add)} that was not on it. Change an assumption and the totals recalculate.`;
+    return "Press Find me savings. The agent reads six sources of sample telemetry, costs what it finds and shows its working. Totals are calculated, not stored.";
+  }
+
+  function savSources(idle) {
+    return `<div class="sv-src">${SV_SRC.map((s, i) => `<div class="sv-s" data-s="${i}">${idle ? `<span class="sv-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>` : ""}<b>${esc(s.n)}</b><span class="sv-n">${idle ? num(s.rec) : "0"}</span><small>${esc(s.u)}, last 90 days</small></div>`).join("")}</div>`;
+  }
+  function savIdle() {
+    return `<div class="sv" id="sv-card">
+      <div class="sv-h"><div><b>✦ Savings finder</b><small>Reads six sources of sample telemetry (${(SV_REC / 1e6).toFixed(1)}M records), costs what it finds and shows its working. It also looks for savings that are not on your list yet.</small></div>
+        <button class="axp-btn pri" data-act="sav-run">▶ Find me savings</button></div>
+      ${savSources(true)}
+    </div>`;
+  }
+  function savRunning() {
+    return `<div class="sv run" id="sv-card">
+      <div class="sv-h"><div><b>✦ Savings finder</b><small id="sv-sub">${SV_SUB[0]}</small></div>
+        <div class="sv-hr"><span class="sv-recs"><b id="sv-recs">0</b> records read</span><button class="axp-btn sm" data-act="sav-skip">Skip to results</button></div></div>
+      <div class="sv-phs">${SV_PH.map((p, i) => `<span class="sv-ph" data-ph="${i}"><i>${i + 1}</i>${p}</span>`).join("")}</div>
+      <div class="sv-bar"><i id="sv-bar"></i></div>
+      ${savSources(false)}
+      <div class="sv-main">
+        <div class="sv-feed">
+          <div class="sv-chk">${SV_FX.map((f, i) => `<span class="sv-c" data-fx="${i}"><i>✓</i>${esc(f.n)} <b>€0K</b></span>`).join("")}</div>
+          ${SV_NEW.map((n, j) => `<div class="sv-f" data-nf="${j}"><span class="axp-chip v">New</span><div><b>${esc(n.t)}</b><small>${esc(n.ev())}</small><em>Found in ${esc(SV_SRC[n.src].n)}</em></div><strong>€0K</strong></div>`).join("")}
+          <div class="sv-ovl" data-ov>Overlap removed: <b>€0K</b>. The model saving is counted after the cache fix, so nothing is counted twice.</div>
+        </div>
+        <div class="sv-tt"><small>Running total</small><b id="sv-tot">€0K</b>
+          <div class="sv-sp"><i class="a" id="sv-ta"></i><i class="n" id="sv-tn"></i></div>
+          <span><i class="a"></i>On your list <b id="sv-tb">€0K</b></span><span><i class="n"></i>New <b id="sv-tc">€0K</b></span></div>
+      </div>
+    </div>`;
+  }
+  function savResult(c) {
+    const sv = S.sav, a = sv.asm, ids = Object.keys(sv.plan).filter(k => sv.plan[k]);
+    const planV = ids.reduce((s, k) => s + c.nw[k], 0);
+    const rows = SV_NEW.slice().sort((x, y) => c.nw[y.id] - c.nw[x.id]);
+    return `<div class="sv res ${sv.just ? "svin" : ""}" id="sv-card">
+      <div class="sv-h"><div><b>✦ Savings finder</b><small>Read 6 sources and ${num(SV_REC)} records of sample telemetry. Each line shows the count and the sum behind it.</small></div>
+        <div class="sv-hr"><button class="axp-btn sm" data-act="sav-run">↻ Run again</button></div></div>
+      <div class="sv-top">
+        <div class="sv-big"><small>Found this run</small><b id="sv-r-total" data-v="${c.total}">${svE(c.total)}</b><em>a year, at the assumptions below</em></div>
+        <div><div class="sv-sp"><i class="a" id="sv-ra" style="width:${(c.base / c.total * 100).toFixed(1)}%"></i><i class="n" id="sv-rn" style="width:${(c.add / c.total * 100).toFixed(1)}%"></i></div>
+          <div class="sv-leg"><span><i class="a"></i>On your list, re-costed <b id="sv-r-base">${svE(c.base)}</b></span><span><i class="n"></i>New, not on the list <b id="sv-r-add">${svE(c.add)}</b></span></div>
+          <p class="sv-ov">Overlap removed: <b data-rv="ov">${svE(c.overlap)}</b>. The model saving is counted after the cache fix, so nothing is counted twice.</p></div>
+      </div>
+      <div class="sv-asm"><h6>Assumptions. Change one and everything recalculates.</h6>
+        <div class="sv-asm-g">${SV_ASM.map(x => `<label><span>${x.l}<b data-av="${x.k}">${x.f(a[x.k])}</b></span><input type="range" min="${x.min}" max="${x.max}" step="${x.step}" value="${a[x.k]}" data-sav="${x.k}" aria-label="${x.l}"></label>`).join("")}</div></div>
+      <div class="axp-tw"><table class="axp-tbl sv-tbl">
+        <thead><tr><th>New finding</th><th>Evidence and how it is costed</th><th>A year</th><th></th></tr></thead>
+        <tbody>${rows.map(n => { const inP = !!sv.plan[n.id]; return `<tr>
+          <td><span class="axp-chip v">New</span> <b>${esc(n.t)}</b><small>Found in ${esc(SV_SRC[n.src].n)}. Owner: ${esc(n.own)}</small></td>
+          <td>${esc(n.ev())}<small data-how="${n.id}">${esc(n.how(a, c))}</small></td>
+          <td><b class="sv-val" data-rv="${n.id}">${svE(c.nw[n.id])}</b></td>
+          <td><button class="axp-btn sm ${inP ? "ok" : ""}" data-act="sav-plan" data-id="${n.id}">${inP ? "✓ In plan" : "Add to plan"}</button></td></tr>`; }).join("")}</tbody>
+      </table></div>
+      <div class="sv-plan"><span>${ids.length ? `In the plan: <b>${ids.length} new ${ids.length === 1 ? "saving" : "savings"}</b>, <b id="sv-plan-v">${svE(planV)}</b> a year` : `Add findings to a plan to send them to their owners.`}</span>
+        <span class="sv-pa"><button class="axp-btn sm" data-act="sav-ex">${sv.ex ? "Hide" : "Show"} how your 6 were re-costed</button>
+        <button class="axp-btn sm ${sv.sent ? "ok" : "pri"}" data-act="sav-send" ${!ids.length || sv.sent ? "disabled" : ""}>${sv.sent ? "✓ Sent to owners" : "Send to owners"}</button></span></div>
+      ${sv.ex ? `<div class="axp-tw" style="margin-top:8px"><table class="axp-tbl sv-tbl">
+        <thead><tr><th>On your list</th><th>Re-costed from today's data</th><th>A year</th></tr></thead>
+        <tbody>${SV_FX.map(f => `<tr><td><span class="axp-chip b">On your list</span> <b>${esc(f.n)}</b></td><td><small data-how="${f.id}">${esc(f.how(a, c))}</small></td><td><b class="sv-val" data-rv="${f.id}">${svE(c.fx[f.id])}</b></td></tr>`).join("")}</tbody>
+      </table></div>` : ""}
+      <p class="sv-note">Sample telemetry. In a live estate the inputs come from the platform and the cost rates from your finance team.</p>
+    </div>`;
+  }
+  const savCard = c => S.sav.st === "run" ? savRunning() : S.sav.st === "done" ? savResult(c) : savIdle();
+
+  // ---------- run, paint and finish ----------
+  let savIv = 0, savSeq = 0;
+  function savRun() {
+    const sv = S.sav; clearInterval(savIv);
+    sv.st = "run"; sv.t = 0; sv.plan = {}; sv.sent = false; sv.just = false;
+    const rid = sv.rid = ++savSeq;
+    S.ask360Q = "savings"; render();
+    savIv = setInterval(() => {
+      if (!S.sav || S.sav.rid !== rid || S.sav.st !== "run") { clearInterval(savIv); return; }
+      S.sav.t += 1;
+      if (S.sav.t >= SV_T) savFinish(); else savPaint();
+    }, 100);
+  }
+  function savFinish() {
+    const sv = S.sav; clearInterval(savIv);
+    if (sv.st !== "run") return;
+    sv.st = "done"; sv.t = SV_T; sv.just = true;
+    const c = savCalc(sv.asm);
+    pushNotif("Savings finder", "Found " + svE(c.total) + " a year", svE(c.base) + " on your list, re-costed. " + svE(c.add) + " that was not on it.");
+    if (S.cur === "reports" && S.repTab === "r360") { render(); setTimeout(() => { if (S.sav) S.sav.just = false; }, 1000); }
+  }
+  function savPaint() {
+    const root = document.getElementById("sv-card");
+    if (!root || S.sav.st !== "run") return;
+    const t = S.sav.t, c = savCalc(S.sav.asm), ph = svPhase(t), $ = s => root.querySelector(s);
+    let recs = 0, base = 0, add = 0;
+    root.querySelectorAll("[data-ph]").forEach(el => { const i = +el.dataset.ph; el.classList.toggle("cur", i === ph); el.classList.toggle("done", i < ph); });
+    $("#sv-bar").style.width = (Math.min(1, t / SV_T) * 100).toFixed(1) + "%";
+    $("#sv-sub").textContent = SV_SUB[Math.min(ph, 3)];
+    root.querySelectorAll("[data-s]").forEach(el => {
+      const i = +el.dataset.s, p = svClamp((t - i * 5) / 5); recs += SV_SRC[i].rec * p;
+      el.classList.toggle("scan", p > 0 && p < 1); el.classList.toggle("done", p >= 1);
+      el.querySelector(".sv-n").textContent = num(Math.round(SV_SRC[i].rec * p));
+    });
+    $("#sv-recs").textContent = num(Math.round(recs));
+    root.querySelectorAll("[data-fx]").forEach(el => {
+      const i = +el.dataset.fx, p = svClamp((t - (30 + i * 2)) / 2), v = c.fx[SV_FX[i].id] * p; base += v;
+      el.classList.toggle("show", p > 0); el.classList.toggle("done", p >= 1); el.querySelector("b").textContent = svE(v);
+    });
+    root.querySelectorAll("[data-nf]").forEach(el => {
+      const j = +el.dataset.nf, p = svClamp((t - (42 + j * 11)) / 8), v = c.nw[SV_NEW[j].id] * (1 - Math.pow(1 - p, 3)); add += v;
+      el.classList.toggle("show", t >= 42 + j * 11); el.querySelector("strong").textContent = svE(v);
+    });
+    const ov = $("[data-ov]"); ov.classList.toggle("show", t >= 97); ov.querySelector("b").textContent = svE(c.overlap * svClamp((t - 97) / 6));
+    $("#sv-tot").textContent = svE(base + add);
+    $("#sv-tb").textContent = svE(base); $("#sv-tc").textContent = svE(add);
+    $("#sv-ta").style.width = (base / c.total * 100).toFixed(1) + "%"; $("#sv-tn").style.width = (add / c.total * 100).toFixed(1) + "%";
+  }
+  function svTween(el, to) {
+    if (!el) return;
+    const from = el._v != null ? el._v : +el.dataset.v; el._v = to; el.dataset.v = to; cancelAnimationFrame(el._r); clearTimeout(el._f);
+    const t0 = performance.now();
+    const step = now => { const p = Math.min(1, (now - t0) / 350); el.textContent = svE(from + (to - from) * (1 - Math.pow(1 - p, 3))); if (p < 1) el._r = requestAnimationFrame(step); };
+    el._r = requestAnimationFrame(step);
+    el._f = setTimeout(() => { cancelAnimationFrame(el._r); el.textContent = svE(to); }, 380);
+  }
+  function savLive() {
+    const root = document.getElementById("sv-card");
+    if (!root || S.sav.st !== "done") return;
+    const a = S.sav.asm, c = savCalc(a), $ = s => root.querySelector(s);
+    SV_ASM.forEach(x => { const el = $('[data-av="' + x.k + '"]'); if (el) el.textContent = x.f(a[x.k]); });
+    root.querySelectorAll("[data-rv]").forEach(el => { const id = el.dataset.rv; el.textContent = svE(id === "ov" ? c.overlap : c.nw[id] != null ? c.nw[id] : c.fx[id]); });
+    root.querySelectorAll("[data-how]").forEach(el => { const id = el.dataset.how, m = SV_NEW.find(x => x.id === id) || SV_FX.find(x => x.id === id); if (m) el.textContent = m.how(a, c); });
+    svTween($("#sv-r-total"), c.total);
+    $("#sv-r-base").textContent = svE(c.base); $("#sv-r-add").textContent = svE(c.add);
+    $("#sv-ra").style.width = (c.base / c.total * 100).toFixed(1) + "%"; $("#sv-rn").style.width = (c.add / c.total * 100).toFixed(1) + "%";
+    const pv = $("#sv-plan-v"); if (pv) pv.textContent = svE(Object.keys(S.sav.plan).filter(k => S.sav.plan[k]).reduce((s, k) => s + c.nw[k], 0));
+  }
+  FS.addEventListener("input", e => { const t = e.target; if (t && t.dataset && t.dataset.sav) { S.sav.asm[t.dataset.sav] = +t.value; savLive(); } });
+  FS.addEventListener("change", e => { const t = e.target; if (t && t.dataset && t.dataset.sav) render(); });
+
   function renderReports() {
+    const sc = savCalc(S.sav.asm);
     // WOW 1: 360° Value & Costed Fixes
     const fixes = [
-      { id:"fx1", n:1, dom:"Onboarding", fix:"1-action partner bundles (B2Bi + MFT + API)", eff:"−140 eng-days/qtr", val:280, own:"Integration Eng", go:"onboard" },
-      { id:"fx2", n:2, dom:"B2Bi / EDI", fix:"Auto-detect X12 drift + mirror patch v2.4", eff:"−92% manual replay", val:195, own:"B2B Ops", go:"patch" },
-      { id:"fx3", n:3, dom:"SAP Runtime",fix:"Async Kafka buffer + SAP RFC pool warm-up", eff:"P95 890ms → 210ms", val:145, own:"Platform Lead", go:"reports" },
-      { id:"fx4", n:4, dom:"AI FinOps",  fix:"60s MCP response cache + 120 rpm ceiling", eff:"−48% LLM spend", val:98, own:"Security Arch", go:"reports" },
-      { id:"fx5", n:5, dom:"MFT Ops",    fix:"SecureTransport S3 zero-copy stream MPut", eff:"−62% memory spikes", val:72, own:"MFT Ops", go:"studio" },
-      { id:"fx6", n:6, dom:"Assurance",  fix:"Live OTel audit packs replacing manual assembly", eff:"−38 hrs/audit", val:50, own:"Compliance", go:"sec" }
+      { id:"fx1", n:1, dom:"Onboarding", fix:"1-action partner bundles (B2Bi + MFT + API)", eff:"−140 eng-days/qtr", val:Math.round(sc.fx.fx1/1000), own:"Integration Eng", go:"onboard" },
+      { id:"fx2", n:2, dom:"B2Bi / EDI", fix:"Auto-detect X12 drift + mirror patch v2.4", eff:"−92% manual replay", val:Math.round(sc.fx.fx2/1000), own:"B2B Ops", go:"patch" },
+      { id:"fx3", n:3, dom:"SAP Runtime",fix:"Async Kafka buffer + SAP RFC pool warm-up", eff:"P95 890ms → 210ms", val:Math.round(sc.fx.fx3/1000), own:"Platform Lead", go:"reports" },
+      { id:"fx4", n:4, dom:"AI FinOps",  fix:"60s MCP response cache + 120 rpm ceiling", eff:"−48% LLM spend", val:Math.round(sc.fx.fx4/1000), own:"Security Arch", go:"reports" },
+      { id:"fx5", n:5, dom:"MFT Ops",    fix:"SecureTransport S3 zero-copy stream MPut", eff:"−62% memory spikes", val:Math.round(sc.fx.fx5/1000), own:"MFT Ops", go:"studio" },
+      { id:"fx6", n:6, dom:"Assurance",  fix:"Live OTel audit packs replacing manual assembly", eff:"−38 hrs/audit", val:Math.round(sc.fx.fx6/1000), own:"Compliance", go:"sec" }
     ];
     const ask360Ans = {
-      savings: "Deep-work agents read B2Bi, MFT, API, and AI Gateway telemetry together and identified 6 costed fixes worth €840K/year if approved — delivered overnight instead of a 4-week consulting study.",
+      savings: savAns(sc),
       sla: "Two partner cut-offs are at risk before 16:00: Nordic Freight AS2 cert #991 (14m left, 14 orders queued) and Helios Pharma X12 810 batch (28m left, 140 invoices ready for v2.4 replay).",
       drift: "3 of 118 integration & AI controls are drifting (0 failing): ERP Copilot MCP call volume (+38%), uncached status lookups on SAP, and 3 partner AS2 certs expiring inside 72 hours."
     };
@@ -8605,6 +8919,7 @@ mirror_assert:
       ? "12,92 48,88 84,96 120,90 156,84 192,89 228,82 264,78 300,48 336,34 372,26 408,22"
       : "12,102 48,100 84,104 120,98 156,99 192,95 228,96 264,92 300,32 336,24 372,18 408,16";
 
+    if (S.sav.st === "run") queueMicrotask(savPaint);
     return `<div class="axp-scr">
       <div class="axp-sh">
         <div><small>10 · Executive Reports</small><h2>Three analyses for leaders</h2><p>Headline findings first, costed fixes, simulators and one-click approvals.</p></div>
@@ -8615,7 +8930,7 @@ mirror_assert:
       </div>
 
       <div class="axp-tabs">
-        <button class="${S.repTab==="r360"?"on":""}" data-act="reptab" data-v="r360">1 · 360° Value &amp; €840K Costed Fixes</button>
+        <button class="${S.repTab==="r360"?"on":""}" data-act="reptab" data-v="r360">1 · 360° Value &amp; Costed Fixes</button>
         <button class="${S.repTab==="sys"?"on":""}" data-act="reptab" data-v="sys">2 · Hybrid Latency &amp; Bottlenecks</button>
         <button class="${S.repTab==="fin"?"on":""}" data-act="reptab" data-v="fin">3 · Partner Drift &amp; AI FinOps Simulator</button>
       </div>
@@ -8623,20 +8938,21 @@ mirror_assert:
       ${S.repTab==="r360" ? `
         <div class="axw-ask">
           <span class="axw-ask-lbl">✦ Ask 360°</span>
-          <button class="axw-qbtn ${S.ask360Q==="savings"?"on":""}" data-act="ask360" data-v="savings">Find me €840K in savings</button>
+          <button class="axw-qbtn ${S.ask360Q==="savings"?"on":""}" data-act="sav-run">Find me savings</button>
           <button class="axw-qbtn ${S.ask360Q==="sla"?"on":""}" data-act="ask360" data-v="sla">Where will we breach SLA before 16:00?</button>
           <button class="axw-qbtn ${S.ask360Q==="drift"?"on":""}" data-act="ask360" data-v="drift">Which AI &amp; gateway controls are drifting?</button>
           <div class="axw-ans">${esc(ask360Ans[S.ask360Q])}</div>
         </div>
+        ${savCard(sc)}
         <div class="axp-kpis c3">
           ${outcomeTiles("51.2k committed per hour, all runtimes")}
-          <div class="axp-kpi g"><div class="axp-kpi-top"><span>Annual savings</span><span class="axp-tr g">6 fixes</span></div><b>€840K / yr</b><em>If all approved</em></div>
+          ${S.sav.st==="done" ? `<div class="axp-kpi g"><div class="axp-kpi-top"><span>Annual savings</span><span class="axp-tr g">+5 new</span></div><b>${svE(sc.total)} / yr</b><em>${svE(sc.base)} on the list + ${svE(sc.add)} new</em></div>` : `<div class="axp-kpi g"><div class="axp-kpi-top"><span>Annual savings</span><span class="axp-tr g">6 fixes</span></div><b>${svE(sc.base)} / yr</b><em>If all approved</em></div>`}
           <div class="axp-kpi b"><div class="axp-kpi-top"><span>Time to insight</span><span class="axp-tr g">Overnight</span></div><b>4w → 1 night</b><em>vs consulting audit</em></div>
           <div class="axp-kpi a"><div class="axp-kpi-top"><span>Controls tested</span><span class="axp-tr a">3 drifting</span></div><b>118</b><em>0 failing controls</em></div>
         </div>
         <div class="axp-grid2">
           <div class="axp-card">
-            <div class="axp-ch"><b>Six Costed Fixes · Worth €840K / yr if Approved</b>
+            <div class="axp-ch"><b>Six Costed Fixes · Worth ${svE(sc.base)} / yr if Approved</b>
               <button class="axp-btn sm ${S.fixesSent?"ok":"pri"}" data-act="send-fixes" ${S.fixesSent?"disabled":""}>${S.fixesSent?"✓ Sent to All Owners":"Send all to owners"}</button>
             </div>
             <div class="axp-tw"><table class="axp-tbl">
@@ -8651,11 +8967,8 @@ mirror_assert:
           </div>
           <div class="axp-col">
             <div class="axp-card">
-              <div class="axp-ch"><b>Savings by Domain (€840K Total)</b></div>
-              <div class="axw-dom"><span>Onboarding</span><div><i style="--w:100%;--c:#3538CD"></i></div><b>€280K</b></div>
-              <div class="axw-dom"><span>B2Bi / EDI Drift</span><div><i style="--w:70%;--c:#E4002B"></i></div><b>€195K</b></div>
-              <div class="axw-dom"><span>SAP &amp; MFT Ops</span><div><i style="--w:77%;--c:#0F8B8D"></i></div><b>€217K</b></div>
-              <div class="axw-dom"><span>AI FinOps &amp; Audit</span><div><i style="--w:53%;--c:#6941C6"></i></div><b>€148K</b></div>
+              <div class="axp-ch"><b>Savings by Domain (${svE(sc.base)} Total)</b></div>
+              ${[["Onboarding",sc.fx.fx1,"#3538CD"],["B2Bi / EDI Drift",sc.fx.fx2,"#E4002B"],["SAP &amp; MFT Ops",sc.fx.fx3+sc.fx.fx5,"#0F8B8D"],["AI FinOps &amp; Audit",sc.fx.fx4+sc.fx.fx6,"#6941C6"]].map((d,_,all)=>`<div class="axw-dom"><span>${d[0]}</span><div><i style="--w:${Math.round(d[1]/Math.max(...all.map(x=>x[1]))*100)}%;--c:${d[2]}"></i></div><b>${svE(d[1])}</b></div>`).join("")}
               <div class="axw-vs">
                 <div><span>Traditional study</span><b>4 weeks</b><i style="width:100%;background:#98A2B3"></i></div>
                 <div><span>Fusion deep-work</span><b>Overnight</b><i style="width:12%;background:#6941C6"></i></div>
@@ -9588,7 +9901,7 @@ mirror_assert:
     { s: "traffic", who: "ops", t: "The orders go through", say: "The process band clears, and every step is on the record.", show: "Order to cash: cleared." },
     { s: "sec", who: "sec", t: "Same morning: an AI call blocked", say: "An unapproved assistant tried to change a bank account. Fusion blocked it. Agents get speed. People keep authority.", show: "The blocked write and its rule." },
     { s: "onboard", who: "eng", t: "The same idea at scale", say: "One wave, partner by partner. The wait is on the partner side, and the board shows who owes what.", show: "Run pre-flight, submit, remind.", pre: () => { S.onboardView = "wave"; } },
-    { s: "reports", who: "lead", t: "Savings count once measured", say: "Every saving has an owner and a way to measure it.", show: "The value tracker.", pre: () => { S.repTab = "r360"; } }
+    { s: "reports", who: "lead", t: "Savings are worked out, not stored", say: "The finder reads six sources, costs what it finds and shows its working. Change an assumption and the total moves.", show: "Find me savings, then the sliders.", pre: () => { S.repTab = "r360"; } }
   ];
   function resetDemo() {
     clearTimeout(S.playTimer);
@@ -9905,6 +10218,11 @@ mirror_assert:
     else if (act === "sign-approval") { const id = actEl.dataset.id; S.approvalsDone[id] = true; pushNotif("Audit", "Approved: " + actEl.dataset.title, "Signed by " + me() + "."); if (id === "app-cert") pushNotif("Payments", "14 orders released", "€14.2M went out before the cut-off."); showToast(id === "app-cert" ? "Approved. 14 orders released." : "Approved & audited", () => { delete S.approvalsDone[id]; }); render(); }
     else if (act === "add-eval") { S.evalCaseAdded = true; showToast("Added G1 case to YAML suite (483)"); render(); }
     else if (act === "reptab") { S.repTab = actEl.dataset.v; render(); }
+    else if (act === "sav-run") { savRun(); }
+    else if (act === "sav-skip") { savFinish(); }
+    else if (act === "sav-plan") { const id = actEl.dataset.id; if (S.sav.plan[id]) delete S.sav.plan[id]; else S.sav.plan[id] = true; S.sav.sent = false; render(); }
+    else if (act === "sav-send") { const n = Object.keys(S.sav.plan).filter(k => S.sav.plan[k]).length; S.sav.sent = true; pushNotif("Savings finder", n + " new " + (n === 1 ? "saving" : "savings") + " sent to owners", "Each owner agrees how it will be measured."); showToast("Sent " + n + " to owners", () => { S.sav.sent = false; render(); }); render(); }
+    else if (act === "sav-ex") { S.sav.ex = !S.sav.ex; render(); }
     else if (act === "ask360") { S.ask360Q = actEl.dataset.v; render(); }
     else if (act === "send-fixes") { S.fixesSent = true; pushNotif("360° Reports", "6 costed fixes (€840K/yr) sent", "Dispatched to Integration, B2B, MFT, and Security owners."); showToast("Sent all 6 costed fixes to owners", () => { S.fixesSent = false; }); render(); }
     else if (act === "tmode") { S.trendMode = actEl.dataset.v; render(); }
