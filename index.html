@@ -5294,18 +5294,6 @@ html.dark .exec-col.is-prob .exec-list li svg{stroke:#FF6B81}
 
 
 /* story: Maria */
-.maria{padding:68px 0 24px}
-.maria-grid{display:grid;grid-template-columns:minmax(280px,.8fr) 1.2fr;gap:44px;align-items:center;margin-top:26px}
-.maria-ph{position:relative;border-radius:22px;overflow:hidden;min-height:520px;background:#1c2733;box-shadow:0 22px 50px rgba(12,35,64,.22)}
-.maria-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%}
-.maria-ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,17,22,0) 45%,rgba(6,17,22,.82) 100%)}
-.maria-cap{position:absolute;left:18px;right:18px;bottom:16px;z-index:2;color:#fff}
-.maria-cap b{display:block;font-size:19px}.maria-cap span{font-size:13.5px;opacity:.88}
-.maria-chip{position:absolute;top:16px;left:16px;z-index:2;background:rgba(255,255,255,.94);color:#B4233C;font-weight:800;font-size:13px;padding:7px 12px;border-radius:999px;box-shadow:0 6px 16px rgba(0,0,0,.2)}
-.maria-credit{position:absolute;top:18px;right:14px;z-index:2;font-size:10.5px;color:#fff;opacity:.72;writing-mode:vertical-rl}
-.maria-txt p{font-size:18px;line-height:1.7;color:var(--ink);margin:0 0 16px}
-.maria-txt p b{color:var(--accent)}
-@media(max-width:860px){.maria-grid{grid-template-columns:1fr;gap:24px}.maria-ph{min-height:420px}}
 /* studio builder */
 .axp-st-nav h6{margin:10px 6px 3px;font-size:10.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#98A2B3}
 .axp-st-nav h6:first-child{margin-top:2px}
@@ -5700,44 +5688,68 @@ html.js-rv .intro-benefits>li:nth-child(2){animation-delay:.1s}html.js-rv .intro
 .tabs{gap:16px}.tabs a{white-space:nowrap}
 @media(max-width:1560px){.appbar .brand small{display:none}}
 @media(max-width:1380px){.tabs a .tn{display:none}.tabs{gap:14px}}
-/* ===== strategy chapter, pillars, presenter, process band, wave board, value tracker ===== */
-.pc{--pc:#2E6DA4;display:inline-flex;align-items:center;gap:5px;height:22px;padding:0 9px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.02em;white-space:nowrap;background:color-mix(in srgb,var(--pc) 13%,transparent);color:var(--pc);border:1px solid color-mix(in srgb,var(--pc) 32%,transparent)}
-.pc::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--pc)}
-.pc.cn{--pc:#2E6DA4}.pc.gv{--pc:#6B4FA0}.pc.pv{--pc:#2F7D5F}.pc.op{--pc:#B36B0B}
-html.dark #story-main .pc.cn{--pc:#7DB3E6}html.dark #story-main .pc.gv{--pc:#B7A3E8}html.dark #story-main .pc.pv{--pc:#6FD1A4}html.dark #story-main .pc.op{--pc:#F0B561}
-.pl-strip{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+/* ===== story: day in the life, strategy in the summary. prototype: incident guide, presenter, process band, wave board, value tracker ===== */
+.maria{padding:68px 0 24px}
+.mr-grid{display:grid;grid-template-columns:minmax(260px,.75fr) 1.25fr;gap:16px;margin-top:26px;align-items:stretch}
+.mr-who{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.mr-id{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.mr-id img{width:64px;height:64px;flex:none;border-radius:50%;object-fit:cover;object-position:50% 14%;border:2px solid var(--line);transform-origin:50% 14%}
+.mr-id b{display:block;font-size:18px;color:var(--ink)}
+.mr-id span{display:block;font-size:13.5px;line-height:1.4;color:var(--mute)}
+.mr-who p{margin:0 0 12px;font-size:16px;line-height:1.6;color:var(--ink)}
+.mr-who p b{color:var(--accent)}
+.mr-credit{display:block;margin-top:6px;font-size:11.5px;color:var(--faint)}
+.mr-cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mr-col{display:flex;flex-direction:column;padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.mr-col h3{margin:0 0 12px;font-size:12.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
+.mr-col.today{border-top:4px solid #98A2B3}.mr-col.today h3{color:var(--mute)}
+.mr-col.with{border-top:4px solid #23815C}.mr-col.with h3{color:#23815C}
+html.dark .mr-col.with h3,html.dark .mr-col.with .mr-end{color:#6FD1A4}
+.mr-col ol{margin:0;padding-left:20px;display:grid;gap:9px;font-size:15.5px;line-height:1.5;color:var(--ink)}
+.mr-end{margin:auto 0 0;padding-top:14px;font-size:14px;font-weight:700;color:var(--mute)}
+.mr-col.with .mr-end{color:#23815C}
+.mr-also{margin:16px 0 18px;padding:14px 18px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;background:var(--surface);font-size:16px;line-height:1.55;color:var(--ink)}
+@media(max-width:900px){.mr-grid,.mr-cmp{grid-template-columns:1fr}}
 
-.s7{display:grid;gap:22px}
-.s7-lbl{margin:0 0 8px;font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--faint)}
-.s7-bet{margin:0;padding:16px 20px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;background:var(--surface);font-size:19px;line-height:1.45;font-weight:650;letter-spacing:-.01em;color:var(--ink)}
-.s7-pil{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.s7-pc{--pc:#2E6DA4;display:flex;flex-direction:column;gap:6px;text-align:left;padding:14px;border:1px solid var(--line);border-top:3px solid var(--pc);border-radius:12px;background:var(--surface);cursor:pointer;font:inherit;transition:transform .15s,box-shadow .15s}
-.s7-pc:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(12,35,64,.1)}
-.s7-pc.cn{--pc:#2E6DA4}.s7-pc.gv{--pc:#6B4FA0}.s7-pc.pv{--pc:#2F7D5F}.s7-pc.op{--pc:#B36B0B}
-html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-pc.pv{--pc:#6FD1A4}html.dark .s7-pc.op{--pc:#F0B561}
-.s7-pc b{font-size:15.5px;color:var(--pc)}
-.s7-pc span{font-size:14.5px;line-height:1.45;color:var(--ink)}
-.s7-pc i{margin-top:auto;padding-top:4px;font-style:normal;font-size:12.5px;font-weight:700;color:var(--accent)}
-.s7-pc i::after{content:" \2192"}
-.s7-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.s7-box{padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
-.s7-box ul{margin:0;padding-left:18px}
-.s7-box li{margin:5px 0;font-size:14.5px;line-height:1.45;color:var(--ink)}
-.s7-box small{display:block;margin-top:10px;font-size:12.5px;line-height:1.45;color:var(--mute)}
-.s7-path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.s7-st{display:grid;grid-template-columns:auto 1fr;column-gap:10px;row-gap:2px;align-items:baseline;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
-.s7-st em{grid-row:1/3;align-self:start;width:24px;height:24px;display:grid;place-items:center;border-radius:7px;background:var(--surface2);color:var(--mute);font-style:normal;font-size:12px;font-weight:800}
-.s7-st b{font-size:15px;color:var(--ink)}
-.s7-st span{font-size:13.5px;line-height:1.4;color:var(--mute)}
-.s7-first{margin:10px 0 0;padding:12px 16px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;background:var(--surface);font-size:14.5px;line-height:1.5;color:var(--mute)}
-.s7-first b{color:var(--ink)}
-.s7-risk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.s7-rk{display:flex;flex-direction:column;gap:5px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
-.s7-rk b{font-size:14.5px;line-height:1.4;color:var(--ink)}
-.s7-rk span{font-size:13.5px;line-height:1.45;color:var(--mute)}
+.exec-strat{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.es-h{margin:0 0 12px;font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--faint)}
+.es-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.es-grid b{display:block;margin-bottom:4px;font-size:15px;color:var(--ink)}
+.es-grid p{margin:0;font-size:14px;line-height:1.55;color:var(--mute)}
+@media(max-width:1000px){.es-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.es-grid{grid-template-columns:1fr}}
 
-/* prototype: pillars, presenter, process band, wave board, value tracker */
-.axp-pl{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:8px}
+/* prototype: who this screen helps, incident guide */
+.axp-who{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 10px;margin-top:8px;font-size:12.5px;line-height:1.4}
+.axp-who b{font-size:10.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#98A2B3}
+.axp-who q{font-style:italic;color:#475467;quotes:"\201C" "\201D"}
+.axp-who i{font-style:normal;color:#667085}
+.axp-who i::before{content:"\00B7  "}
+.inc{margin:0 0 12px;padding:14px 16px;border:1px solid #F5C6CB;border-left:4px solid #E4002B;border-radius:12px;background:#FFF8F8}
+.inc.ok{border-color:#ABEFC6;border-left-color:#12B76A;background:#F6FEF9}
+.inc-top{display:flex;align-items:center;gap:12px}
+.inc-av{width:38px;height:38px;flex:none;border-radius:50%;overflow:hidden;border:2px solid #fff;box-shadow:0 0 0 1px #E3E8EE;background:#E3E8EE}
+.inc-av img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 14%;transform:scale(1.15);transform-origin:50% 14%}
+.inc-t{flex:1;min-width:0}
+.inc-t b{display:block;font-size:13.5px;color:#0C2340}
+.inc-t span{display:block;font-size:12.5px;font-weight:650;color:#B42318;line-height:1.35}
+.inc.ok .inc-t span{color:#067647}
+.inc-steps{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:10px 0 8px;padding:0}
+.inc-steps li{display:flex;align-items:center;gap:6px;height:26px;padding:0 10px 0 6px;border-radius:999px;border:1px solid #E3E8EE;background:#fff;color:#667085;font-size:12px;font-weight:700;white-space:nowrap}
+.inc-steps li i{width:16px;height:16px;display:grid;place-items:center;border-radius:50%;background:#EEF1F4;color:#475467;font-style:normal;font-size:10px}
+.inc-steps li.done{color:#067647;border-color:#ABEFC6;background:#ECFDF3}
+.inc-steps li.done i{background:#12B76A;color:#fff}
+.inc-steps li.cur{color:#fff;border-color:#0C2340;background:#0C2340}
+.inc-steps li.cur i{background:#F2C94C;color:#0C2340}
+.inc-body{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.inc-body p{flex:1;min-width:240px;margin:0;font-size:13px;line-height:1.5;color:#344054}
+.inc-also{margin:8px 0 0;font-size:12.5px;line-height:1.45;color:#475467}
+.inc-also button{padding:0;border:0;background:none;color:#3538CD;font:inherit;font-weight:700;cursor:pointer;text-decoration:underline}
+.fixc p{margin:0 0 8px;font-size:13px;line-height:1.5;color:#475467}
+.fixc-l{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:4px;font-size:12.5px;color:#067647}
+.fixc-a{display:flex;gap:8px;flex-wrap:wrap}
+.fixc.ok{border-left:4px solid #12B76A}
+
 .axp-hbtn.pres{background:rgba(242,201,76,.18);border-color:rgba(242,201,76,.5)}
 .axp-hbtn.pres.on{background:#F2C94C;border-color:#F2C94C;color:#0C2340}
 @media(max-width:900px){.axp-hbtn.pres .pt{display:none}}
@@ -5776,13 +5788,8 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
 .vl-act{display:flex;gap:6px;flex-wrap:wrap}
 
 @media(max-width:1000px){
-  .s7-pil,.s7-path{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .s7-2,.s7-risk{grid-template-columns:1fr}
   .pr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .wv-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media(max-width:640px){
-  .s7-pil,.s7-path{grid-template-columns:1fr}
 }
 </style>
 </head><body>
@@ -5800,7 +5807,6 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
     <a href="#sec-04" data-jump="sec-04"><span class="tn">04 </span>Platform</a>
     <a href="#sec-05" data-jump="sec-05"><span class="tn">05 </span>Lifecycle</a>
     <a href="#sec-06" data-jump="sec-06"><span class="tn">06 </span>Evals</a>
-    <a href="#sec-07" data-jump="sec-07"><span class="tn">07 </span>Strategy</a>
   </nav>
   <span class="sp"></span>
   <button class="iconbtn" data-act="theme" aria-label="Dark presentation mode" aria-pressed="false" title="Toggle theme">
@@ -5829,20 +5835,19 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
       </ul>
     </div>
 
-    <aside class="alert-story rv in" aria-label="Live incident preview">
+    <aside class="alert-story rv in" aria-label="Incident preview">
       <div class="alert-heading">
-        <div><span class="alert-id">A DAY IN THE LIFE · €14.2M PAYMENT AT RISK</span><h2>One stuck order. Six steps to fix it.</h2></div>
+        <div><span class="alert-id">EXAMPLE · A €14.2M PAYMENT AT RISK</span><h2>One stuck payment. Four steps to fix it.</h2></div>
         <span class="priority-score">14 min left</span>
       </div>
       <ol class="alert-events">
-        <li style="--i:0"><b>A big order and 13 files get stuck at a partner gateway</b><small>An expired security certificate</small></li>
-        <li style="--i:1"><b>An unapproved AI tool tries to change a supplier's bank account</b><small>Blocked instantly</small></li>
-        <li style="--i:2"><b>Fusion finds the cause across 4 systems in 1.4 seconds</b><small>One tracking number</small></li>
-        <li style="--i:3"><b>The fix is tested on a safe copy: 482 checks</b><small>Nothing breaks</small></li>
-        <li class="human-decision" style="--i:4"><b>An engineer approves the fix with one click</b><small>A person decides</small></li>
-        <li style="--i:5"><b>The payment goes through, €14.2M on time</b><small>Fully recorded</small></li>
+        <li style="--i:0"><b>14 orders stop at a partner gateway</b><small>Cause unknown</small></li>
+        <li style="--i:1"><b>One trace shows the cause</b><small>An expired certificate</small></li>
+        <li style="--i:2"><b>The fix is tested on a safe copy first</b><small>Production untouched</small></li>
+        <li class="human-decision" style="--i:3"><b>A person approves the fix</b><small>Named and recorded</small></li>
+        <li style="--i:4"><b>The orders go through before the cut-off</b><small>€14.2M on time</small></li>
       </ol>
-      <div class="alert-footer"><span><strong>1.4s</strong> to find the cause</span><span><strong>0</strong> euros lost</span><span><strong>Every</strong> step recorded</span></div>
+      <div class="alert-footer"><span><strong>One</strong> trace</span><span><strong>One</strong> approval</span><span><strong>Every</strong> step recorded</span></div>
     </aside>
   </div>
 </div></section>
@@ -5850,21 +5855,38 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
 <!-- ==================== MARIA ==================== -->
 <section id="maria" class="maria"><div class="wrap">
   <div class="eyebrow">A day in the life</div>
-  <h2>Meet Maria. It's 9:46 and a €14.2M payment is stuck.</h2>
-  <div class="maria-grid">
-    <figure class="maria-ph" style="margin:0">
-      <img src="assets/maria.jpg" alt="Maria, integration operations lead, smiling at her desk in a bright office" loading="lazy" width="1000" height="1777">
-      <span class="maria-chip">14 min to bank cut-off</span>
-      <span class="maria-credit">Photo: Rodrigo Rodrigues / Unsplash</span>
-      <figcaption class="maria-cap"><b>Maria</b><span>Integration operations lead · illustrative persona</span></figcaption>
-    </figure>
-    <div class="maria-txt">
-      <p>Maria runs integration operations at a global manufacturer. Orders, invoices, and payments move between partners, SAP, banks, and a growing number of AI agents. This morning an expired certificate froze 14 queued orders.</p>
-      <p><b>Without an orchestration layer,</b> she opens four consoles, one at a time, and reads logs.</p>
-      <p><b>With one,</b> a single trace shows the cause in 1.4 seconds. An agent drafts the fix as a reviewable change, it is proven on a read-only copy of production, and Maria approves it with one click.</p>
-      <p>The same layer blocked an unapproved copilot from editing a supplier's IBAN. Agents get speed. People keep authority.</p>
+  <h2>9:46. A €14.2M payment is stuck, and the bank cuts off at 10:00.</h2>
+  <div class="mr-grid">
+    <div class="mr-who">
+      <div class="mr-id"><img src="assets/maria.jpg" alt="Maria, an illustrative persona" width="64" height="64" loading="lazy"><div><b>Maria</b><span>Integration operations lead at a global manufacturer</span></div></div>
+      <p>Her job is to get every order, invoice and payment out before the bank cut-off.</p>
+      <p><b>What happened:</b> a partner's security certificate expired overnight. 14 orders are waiting at the gateway. Nothing is lost, but nothing moves.</p>
+      <small class="mr-credit">Illustrative persona. Photo: Rodrigo Rodrigues / Unsplash</small>
+    </div>
+    <div class="mr-cmp">
+      <div class="mr-col today">
+        <h3>Today</h3>
+        <ol>
+          <li>Open four consoles: API gateway, B2B, file transfer and SAP.</li>
+          <li>Search each log and match the IDs by hand.</li>
+          <li>Find the expired certificate, then wait for a new one.</li>
+        </ol>
+        <p class="mr-end">The cut-off may pass first.</p>
+      </div>
+      <div class="mr-col with">
+        <h3>With Fusion</h3>
+        <ol>
+          <li>One trace across the four systems shows the cause.</li>
+          <li>The fix is tested on a safe copy of production.</li>
+          <li>A person approves it, and the name is recorded.</li>
+          <li>The 14 orders go through before 10:00.</li>
+        </ol>
+        <p class="mr-end">Every step is on the record.</p>
+      </div>
     </div>
   </div>
+  <p class="mr-also"><b>Same morning:</b> an unapproved AI assistant tried to change a supplier's bank account. Fusion blocked it and asked a person. Agents get speed. People keep authority.</p>
+  <button type="button" class="jbtn pri" data-axopen="traffic">Follow this incident in the prototype</button>
 </div></section>
 
 <!-- ==================== EXECUTIVE SUMMARY ==================== -->
@@ -5914,6 +5936,16 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
       </div>
     </div>
 
+    <div class="exec-strat">
+      <div class="es-h">Strategy at a glance</div>
+      <div class="es-grid">
+        <div><b>The bet</b><p>As agents start to act on core systems, enterprises will want one controlled, auditable path for them. Fusion can be that path.</p></div>
+        <div><b>Why Axway</b><p>File, EDI and API traffic already runs through its products, in hybrid estates, and it stays neutral across clouds and models. From public information.</p></div>
+        <div><b>Where to start</b><p>One process, partner orders to SAP, with a few design partners. Agree the baseline first. Stop early if there is no gain.</p></div>
+        <div><b>What to watch</b><p>Agents routed through a cloud vendor's own gateway. Exceptions outrunning the fixed path. Approvals becoming the bottleneck.</p></div>
+      </div>
+    </div>
+
     <div class="exec-foot">
       <div class="exec-fitem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg><div><b>Hybrid Backbone</b><span>APIs, Kafka, SecureTransport, Transfer CFT, B2Bi, and SAP</span></div></div>
       <div class="exec-fitem"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg><div><b>Human Authority</b><span>Named engineers approve every promotion, cert rotation, and policy change</span></div></div>
@@ -5946,7 +5978,6 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
-        <div class="pl-strip"><span class="pc cn">Connect</span><span class="pc op">Operate</span></div>
         <section class="ppl" id="people"><div class="wrap">
   <div class="eyebrow">The people</div>
   <h2>One enterprise flow, five stages, where work breaks</h2>
@@ -6124,7 +6155,6 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
-        <div class="pl-strip"><span class="pc op">Operate</span><span class="pc pv">Prove</span></div>
         <section class="fy" id="shift"><div class="wrap">
           <div class="eyebrow">02 · The evolution &amp; scenarios</div>
           <h2>Twenty years of tools that only connected pipes</h2>
@@ -6151,7 +6181,7 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
                 <div class="mv mv-row">
                   <span class="mv-av"><svg class="pi" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
                   <span class="mv-chip">B2Bi</span><i class="mv-ar">›</i><span class="mv-chip">MFT</span><i class="mv-ar">›</i><span class="mv-chip">API GW</span>
-                  <span class="mv-clock" title="4 weeks per partner"><svg class="pi" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                  <span class="mv-clock" title="Weeks per partner"><svg class="pi" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
                 </div>
                 <em>35 peak partners · 140 eng-days · 3 consoles</em>
               </div>
@@ -6163,7 +6193,7 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
                 <span class="mv-shield">12 safe-copy checks · published to Engage</span>
                 <em>1 architect approval · tamper-proof audit trail</em>
               </div>
-              <div class="fy-ratio"><span>4 weeks</span><i>→</i><b>12 min</b></div>
+              <div class="fy-ratio"><span>Weeks</span><i>→</i><b>Minutes</b></div>
               <ul class="fy-ex">
                 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Generates B2Bi, SecureTransport &amp; SAP IDoc flows</span></li>
                 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Publishes read-only MCP tools via AI Gateway</span></li>
@@ -6177,7 +6207,7 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
             <article class="fy-c rv" data-w="connects" style="--wc:#1F8A5B">
               <div class="fy-top">
                 <div class="fy-top-row"><span class="fy-n">02 · INVESTIGATE</span><span class="fy-stakes">€14.2M cut-off saved</span></div>
-                <b>Why did the payment stall? One answer in 1.4 seconds</b>
+                <b>Why did the payment stall? One answer, in seconds</b>
                 <p>One question across four systems returns one verified cause.</p>
               </div>
               <div class="fy-sec">
@@ -6202,7 +6232,7 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
                 <span class="mv-shield">52 unapproved AI changes blocked</span>
                 <em>Pinpoints the expired AS2 certificate · 0 lost files</em>
               </div>
-              <div class="fy-ratio"><span>6 hours</span><i>→</i><b>1.4 sec</b></div>
+              <div class="fy-ratio"><span>Hours</span><i>→</i><b>Seconds</b></div>
               <ul class="fy-ex">
                 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Correlates API, AI GW, B2Bi, MFT &amp; SAP in one trace</span></li>
                 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Blocks unapproved AI edits to bank account numbers</span></li>
@@ -6261,7 +6291,6 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
-        <div class="pl-strip"><span class="pc cn">Connect</span></div>
         <section class="fig6" id="sits-between">
           <div class="eyebrow">03 · The context</div>
           <h2>What the platform sits between</h2>
@@ -6383,7 +6412,6 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
-        <div class="pl-strip"><span class="pc cn">Connect</span><span class="pc gv">Govern</span></div>
         <section class="fig6" id="platform">
           <div class="eyebrow">04 · The platform</div>
           <h2>The platform, from entry point to record</h2>
@@ -6563,7 +6591,6 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
-        <div class="pl-strip"><span class="pc op">Operate</span></div>
         <section class="fig6" id="lifecycle">
           <div class="eyebrow">05 · The lifecycle</div>
           <h2>Trigger in, governed execution out</h2>
@@ -6730,7 +6757,6 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
       <div class="chap-body">
-        <div class="pl-strip"><span class="pc pv">Prove</span></div>
         <section class="fig6" id="eval-system">
           <div class="eyebrow">06 · The eval system</div>
           <h2>Prove every flow and agent before production</h2>
@@ -6919,72 +6945,7 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
       </div>
     </details>
 
-    <!-- 07 · STRATEGY AND PATH -->
-    <details class="chap-item" id="sec-07">
-      <summary>
-        <span class="chap-num">07</span>
-        <span class="chap-title"><small>Strategy</small>A starting view</span>
-        <span class="chap-desc">What I would bet on, why Axway, where I would start, and what I would check first.</span>
-        <span class="chap-tag">Strategy</span>
-        <span class="chap-chev" aria-hidden="true"></span>
-      </summary>
-      <div class="chap-body">
-        <div class="s7">
-          <div>
-            <p class="s7-lbl">The bet</p>
-            <p class="s7-bet">As agents start to act on core systems, enterprises will want one controlled, auditable path for them. Fusion could be that path.</p>
-          </div>
-          <div>
-            <p class="s7-lbl">What it has to do</p>
-            <div class="s7-pil">
-              <button type="button" class="s7-pc cn" data-axopen="trace"><b>Connect</b><span>Reach every system an agent needs.</span><i>See it</i></button>
-              <button type="button" class="s7-pc gv" data-axopen="sec"><b>Govern</b><span>One rule set for people and agents.</span><i>See it</i></button>
-              <button type="button" class="s7-pc pv" data-axopen="patch"><b>Prove</b><span>Test on a safe copy before it goes live.</span><i>See it</i></button>
-              <button type="button" class="s7-pc op" data-axopen="traffic"><b>Operate</b><span>A fixed path at volume. AI on exceptions.</span><i>See it</i></button>
-            </div>
-          </div>
-          <div class="s7-2">
-            <div class="s7-box">
-              <p class="s7-lbl">Where Axway starts from</p>
-              <ul>
-                <li>File transfer, EDI and API traffic already runs through its products.</li>
-                <li>Hybrid and on-premises estates, where core systems still sit.</li>
-                <li>Neutral across clouds and models.</li>
-              </ul>
-              <small>From public information. To check: how many customers already run agent projects.</small>
-            </div>
-            <div class="s7-box">
-              <p class="s7-lbl">Where I would not compete</p>
-              <ul>
-                <li>Models, or a general agent builder.</li>
-                <li>Replacing SAP or partner systems.</li>
-                <li>A SaaS-to-SaaS connector catalog.</li>
-              </ul>
-            </div>
-          </div>
-          <div>
-            <p class="s7-lbl">Where I would start</p>
-            <div class="s7-path">
-              <div class="s7-st"><em>1</em><b>See</b><span>Trace and estate view. Read-only.</span></div>
-              <div class="s7-st"><em>2</em><b>Govern</b><span>One rule set for agent calls.</span></div>
-              <div class="s7-st"><em>3</em><b>Orchestrate</b><span>Fixed flows for one process.</span></div>
-              <div class="s7-st"><em>4</em><b>Prove</b><span>Safe copy, tests, release gate.</span></div>
-            </div>
-            <p class="s7-first"><b>First move.</b> A small pilot with a few design partners on one process, partner orders to SAP. Agree the baseline and the success measure with each partner first. Stop early if there is no gain.</p>
-          </div>
-          <div>
-            <p class="s7-lbl">What I would watch</p>
-            <div class="s7-risk">
-              <div class="s7-rk"><b>Agents go through a cloud vendor's own gateway.</b><span>Be the enforcement point behind any gateway.</span></div>
-              <div class="s7-rk"><b>Exceptions outrun the fixed path.</b><span>Fix the top causes and remeasure.</span></div>
-              <div class="s7-rk"><b>Approvals become the bottleneck.</b><span>Policy for routine cases. People for money.</span></div>
-            </div>
-          </div>
-        </div>
       </div>
-    </details>
-
-  </div>
 </div></section>
 <section id="about" class="about"><div class="wrap">
   <div class="eyebrow">About the author</div>
@@ -7086,11 +7047,11 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
   <div class="a-done"><b>✓ 35 Partners Live · €2.4M Unblocked</b><small>12 minutes · 0 contract breaks · published to Amplify Engage</small></div>
 </div>
 <div class="sc-tag tt">Legacy Glue</div><div class="sc-tag ta">Amplify Fusion</div>
-<div class="sc-big"><span class="f">4 weeks</span><span class="ar">→</span><span class="t">12 min</span></div>
+<div class="sc-big"><span class="f">Weeks</span><span class="ar">→</span><span class="t">Minutes</span></div>
 <div class="sc-own"><b>Still yours</b><span>Production promotion gates and MCP security ceilings.</span><div class="sc-ex"><i>35 partners live</i><i>EDI-to-SAP compiled</i><i>Zero shadow APIs</i></div></div>
 </div>
 <div class="sc-say">
-  <p data-s="1"><b>Peak crunch</b> Traditional partner setup takes 4 weeks across B2Bi, SecureTransport, and API Manager.</p>
+  <p data-s="1"><b>Peak crunch</b> Traditional partner setup takes weeks across B2Bi, SecureTransport, and API Manager.</p>
   <p data-s="2"><b>Revenue stalled</b> 35 M&amp;A and peak-season partners lock up 140 engineering days and €2.4M in launch volume.</p>
   <p data-s="3"><b>Ask once</b> Fusion compiles the B2Bi profiles, MFT routes, SAP maps, and read-only MCP scopes and proves them in mirror.</p>
   <p data-s="4"><b>12 minutes</b> One human promotion sign-off ships the verified bundle with full cryptographic audit lineage.</p>
@@ -7101,25 +7062,25 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
   <div class="c-silos">
     <div class="c-s" style="--i:0"><span class="c-ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><b>API &amp; AI GW</b><small>200 OK · 52 MCP blocked</small><i class="x">×</i><i class="ok">✓</i></div>
     <div class="c-s" style="--i:1"><span class="c-ic"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span><b>Axway B2Bi</b><small>AS2 cert #991 expired</small><i class="x">×</i><i class="ok">✓</i></div>
-    <div class="c-s" style="--i:2"><span class="c-ic"><svg viewBox="0 0 24 24"><path d="M4 19h16M12 3v12m0 0-4-4m4 4 4-4"/></svg></span><b>SecureTransport</b><small>14 files safely queued</small><i class="x">×</i><i class="ok">✓</i></div>
+    <div class="c-s" style="--i:2"><span class="c-ic"><svg viewBox="0 0 24 24"><path d="M4 19h16M12 3v12m0 0-4-4m4 4 4-4"/></svg></span><b>SecureTransport</b><small>14 orders safely queued</small><i class="x">×</i><i class="ok">✓</i></div>
     <div class="c-s" style="--i:3"><span class="c-ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h10M7 14h6"/></svg></span><b>SAP S/4HANA</b><small>0 partial writes</small><i class="x">×</i><i class="ok">✓</i></div>
   </div>
   <svg class="c-chase" viewBox="0 0 960 520" aria-hidden="true"><path d="M145 285 C 230 360, 300 360, 375 285"/><path d="M375 285 C 460 360, 530 360, 605 285"/><path d="M605 285 C 690 360, 760 360, 835 285"/><path d="M145 285 C 320 440, 660 440, 835 285"/></svg>
   <div class="c-lab" style="left:238px">war room</div><div class="c-lab" style="left:468px">grep logs</div><div class="c-lab" style="left:698px">cut-off missed</div>
-  <div class="c-clock">6 hours · penalty fees triggered</div>
+  <div class="c-clock">Hours · penalty fees triggered</div>
   <div class="c-links"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i></div>
   <div class="c-spine"><b>Unified OTel Correlation Spine</b><span>1 trace ID · API · AI GW · B2Bi · MFT · SAP</span></div>
-  <div class="c-ans"><b>Root cause in 1.4s: Cert #991 paused 14 files cleanly at B2Bi while AI Gateway blocked a Shadow AI IBAN write.</b><div class="c-prov"><small>verified across</small><span style="--i:0">AI Gateway</span><span style="--i:1">B2Bi</span><span style="--i:2">SecureTransport</span><span style="--i:3">SAP S/4HANA</span></div></div>
+  <div class="c-ans"><b>Root cause in seconds: Cert #991 paused 14 orders cleanly at B2Bi while AI Gateway blocked a Shadow AI IBAN write.</b><div class="c-prov"><small>verified across</small><span style="--i:0">AI Gateway</span><span style="--i:1">B2Bi</span><span style="--i:2">SecureTransport</span><span style="--i:3">SAP S/4HANA</span></div></div>
 </div>
 <div class="sc-tag tt">Siloed War Room</div><div class="sc-tag ta">Amplify Fusion</div>
-<div class="sc-big"><span class="f">6 hours</span><span class="ar">→</span><span class="t">1.4 sec</span></div>
+<div class="sc-big"><span class="f">Hours</span><span class="ar">→</span><span class="t">Seconds</span></div>
 <div class="sc-own"><b>Still yours</b><span>Zero-blindspot forensics and final approval before replay.</span><div class="sc-ex"><i>€14.2M clears cut-off</i><i>Shadow AI stopped</i><i>1-click audit pack</i></div></div>
 </div>
 <div class="sc-say">
   <p data-s="1"><b>Crisis at 15:46</b> €14.2M in settlement and supply orders vanish between API Gateway, B2Bi, MFT, and SAP.</p>
-  <p data-s="2"><b>The war-room trap</b> Three ops teams export logs and grep correlation IDs for 6 hours while the bank cut-off passes.</p>
+  <p data-s="2"><b>The war-room trap</b> Three ops teams export logs and grep correlation IDs for hours while the bank cut-off passes.</p>
   <p data-s="3"><b>One sovereign spine</b> Fusion links every API, MCP call, EDI envelope, and MFT transfer under one OpenTelemetry trace.</p>
-  <p data-s="4"><b>1.4 seconds</b> Exposes expired AS2 cert #991, holds 14 files safely, and proves AI Gateway blocked a rogue IBAN edit.</p>
+  <p data-s="4"><b>Seconds</b> Exposes expired AS2 cert #991, holds 14 orders safely, and proves AI Gateway blocked a rogue IBAN edit.</p>
   <p data-s="5"><b>Still yours</b> Your security lead signs cert #992 and replays all 14 orders before 16:00.</p>
 </div></div></template>
 <template id="scene-anticipates"><div class="sc sc-ant" data-n="5" data-d="5400,4800,6000,4800,5200" data-w="anticipates"><div class="sc-cv"><div class="n-sky"><i class="moon"></i><i class="sun"></i></div><div class="sc-z">
@@ -7168,7 +7129,7 @@ html.dark .s7-pc.cn{--pc:#7DB3E6}html.dark .s7-pc.gv{--pc:#B7A3E8}html.dark .s7-
       <div class="axp-role" id="axp-role-wrap">
         <select id="axp-role-sel" aria-label="Persona">
           <option value="lead">Elena Rossi · Platform Lead</option>
-          <option value="ops">Priya Nair · Ops (Tier 1)</option>
+          <option value="ops">Maria Duarte · Ops (Tier 1)</option>
           <option value="eng">Marcus Lind · Engineer (Tier 2)</option>
           <option value="sec">Daniel Moreau · Security (Tier 3)</option>
         </select>
@@ -7643,8 +7604,8 @@ if(RM)document.querySelectorAll(".v10 svg").forEach(s=>{try{s.pauseAnimations();
   const SCO = $(".sco"), FIT = SCO && $(".sco-fit", SCO), CAPTION = SCO && $(".sco-narration", SCO), VIS = SCO && $("#sco-steps-vis", SCO);
   const WS = ["acts", "connects", "anticipates"];
   const WT = {
-    acts: ["01", "It acts · Peak-Season Partner Surge", "4 weeks → 12 min"],
-    connects: ["02", "It connects · SEPA Freeze & Shadow AI", "6 hours → 1.4 sec"],
+    acts: ["01", "It acts · Peak-Season Partner Surge", "Weeks → minutes"],
+    connects: ["02", "It connects · SEPA Freeze & Shadow AI", "Hours → seconds"],
     anticipates: ["03", "It anticipates · 02:14 AM Drift Shield", "Outage → Pre-healed"]
   };
   let ctl = null, cw = null, back = null, sceneFit = 0;
@@ -8012,7 +7973,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
   const SCREENS = [
-    { id: "traffic",  grp: "Runtime & Triage",     ic: "⚡", lbl: "Live Traffic",           role: "lead", cap: "Live APIs, Kafka, B2Bi EDI, MFT, and MCP calls. Click any row to inspect OTel payload." },
+    { id: "traffic",  grp: "Runtime & Triage",     ic: "⚡", lbl: "Live Traffic",           role: "ops", cap: "Live APIs, Kafka, B2Bi EDI, MFT, and MCP calls. Click any row to inspect OTel payload." },
     { id: "triage",   grp: "Runtime & Triage",     ic: "▤",  lbl: "Problem Triage",         role: "lead", cap: "318 exceptions grouped into 4 root causes. See why, reassign, or approve the plan." },
     { id: "bulk",     grp: "Runtime & Triage",     ic: "❐",  lbl: "Batch Recovery",         role: "ops",  cap: "140 drifted EDI 810 invoices. 6 high-value held; replay 134 safely in one click." },
     { id: "queue",    grp: "Ops & Engineering",    ic: "⌂",  lbl: "Work Queue",              role: "ops",  cap: "Tier 1 Ops (pull & retry) and Tier 2 Engineering escalations." },
@@ -8026,12 +7987,12 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
   ];
 
   const S = {
-    cur: "traffic", role: "lead", hist: [], playing: false, playTimer: 0,
+    cur: "traffic", role: "ops", hist: [], playing: false, playTimer: 0,
     trafficPat: "ALL", trafficSt: "ALL", selectedFlow: "FLOW-8842",
     triageApproved: false, triageWhyOpen: { G1: true },
-    groupOwners: { G1: "Marcus Lind (T2)", G2: "Priya Nair (T1)", G3: "Priya Nair (T1)", G4: "Daniel Moreau (T3)" },
+    groupOwners: { G1: "Marcus Lind (T2)", G2: "Maria Duarte (T1)", G3: "Maria Duarte (T1)", G4: "Daniel Moreau (T3)" },
     bulkReplayed: false, queueTab: "ops", pulledIds: [], retriedIds: [],
-    traceTab: "topo", traceNode: "b2bi", traceQA: null,
+    traceTab: "topo", traceNode: "b2bi", traceQA: null, incTraced: false, certTested: false,
     sandboxRan: false, patchSubmitted: false,
     onboardPartner: "Nordic Logistics", onboardChecked: false, onboardSubmitted: false,
     approvalsDone: {}, evalCaseAdded: false,
@@ -8091,11 +8052,11 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     chatOpen: false,
     chatMsgs: [{ who: "a", text: "Ask me about FLOW-8842, the €840K savings plan, SAP RFC latency, or MCP policies." }],
     notifs: [
-      { id: "n1", time: "13:42", ch: "Slack · #b2b-ops", title: "AS2 Cert #991 expired (B2Bi)", body: "14 files safely queued. Cert #992 ready for Tier 3 approval.", unread: true },
+      { id: "n1", time: "13:42", ch: "Slack · #b2b-ops", title: "AS2 Cert #991 expired (B2Bi)", body: "14 orders safely queued. Cert #992 ready for Tier 3 approval.", unread: true },
       { id: "n2", time: "13:36", ch: "Teams · #eng", title: "X12 810 drift (140 invoices)", body: "Mapping v2.4 passed 140/140 in mirror sandbox.", unread: true }
     ],
     flows: [
-      { id: "FLOW-8842", partner: "Nordic Freight", pat: "B2Bi EDI", runtime: "B2Bi → Fusion → SAP", payload: "X12 850 Order", amount: "€284.5k", status: "Quarantined", sla: "14m", hot: 1, ms: "stalled", cause: "Expired AS2 cert #991", trace: "otel-9f8842" },
+      { id: "FLOW-8842", partner: "Nordic Freight", pat: "B2Bi EDI", runtime: "B2Bi → Fusion → SAP", payload: "X12 850 Order", amount: "€1.3M", status: "Quarantined", sla: "14m", hot: 1, ms: "stalled", cause: "Expired AS2 cert #991", trace: "otel-9f8842" },
       { id: "FLOW-8841", partner: "Helios Pharma", pat: "B2Bi EDI", runtime: "B2Bi → Fusion → SAP", payload: "X12 810 Invoice", amount: "€92.1k", status: "Quarantined", sla: "28m", hot: 1, ms: "drift", cause: "New TXI tax field (140)", trace: "otel-9f8841" },
       { id: "FLOW-8840", partner: "ERP Copilot", pat: "MCP Agent", runtime: "AI GW → Fusion → SAP", payload: "sap_vendor_bank_update", amount: "—", status: "Policy Block", sla: "Blocked", hot: 1, ms: "19 ms", cause: "Write tool blocked · PII masked", trace: "otel-9f8840" },
       { id: "FLOW-8839", partner: "Apex Retail", pat: "MFT", runtime: "SecureTransport → S3", payload: "SFTP Batch (48 MB)", amount: "€1.42M", status: "Committed", sla: "Met", hot: 0, ms: "310 ms", cause: "Straight-through commit", trace: "otel-9f8839" },
@@ -8192,6 +8153,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     if (!sc) return;
     if (pushHist && S.cur && S.cur !== id) S.hist.push(S.cur);
     S.cur = id; S.role = sc.role;
+    if (id === "trace") S.incTraced = true;
     if (!S.chatOpen) DRAWER.hidden = true;
     NOTIF_POP.hidden = true;
     render();
@@ -8276,7 +8238,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
       { id:"G3", name:"SAP RFC transient timeout", n:112, pat:"Kafka → CFT", sla:"41m", fit:93, why:"18s ERP batch lock. Idempotent retry verified for Tier 1 Ops.", go:"queue", lbl:"Ops Queue" },
       { id:"G4", name:"Blocked MCP write calls", n:52, pat:"MCP Agent", sla:"Blocked", fit:99, why:"External copilot called sap_vendor_bank_update. Blocked & PII masked by AI Gateway.", go:"sec", lbl:"Review Policy" }
     ];
-    const owners = ["Priya Nair (T1)", "Marcus Lind (T2)", "Daniel Moreau (T3)"];
+    const owners = ["Maria Duarte (T1)", "Marcus Lind (T2)", "Daniel Moreau (T3)"];
     return `<div class="axp-scr">
       <div class="axp-sh">
         <div><small>2 · Problem Triage</small><h2>Why things broke, grouped by cause</h2><p>318 exceptions clustered into 4 root causes, each with a suggested owner.</p></div>
@@ -8287,15 +8249,14 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
       </div>
       ${S.triageApproved?`<div class="axp-banner g"><b>✓ Dispatched.</b><span>Owners notified with correlated root-cause briefs. Audit EV-9041 written.</span></div>`:""}
       <div class="axp-card"><div class="axp-tw"><table class="axp-tbl">
-        <thead><tr><th>Group &amp; Root Cause</th><th>Count</th><th>Cut-off</th><th>Owner</th><th>Fit</th><th>Action</th></tr></thead>
+        <thead><tr><th>Group &amp; Root Cause</th><th>Count</th><th>Cut-off</th><th>Owner</th><th>Action</th></tr></thead>
         <tbody>${groups.map(g => `<tr class="${g.id==="G1"?"hot":""}">
           <td><span class="axp-chip d">${g.id}</span> <b>${esc(g.name)}</b><small>${esc(g.pat)}</small></td>
           <td><b style="font-size:16px">${g.n}</b></td>
           <td><span class="axp-chip ${g.id==="G1"||g.id==="G2"?"r":"a"}">${g.sla}</span></td>
           <td><select data-act="reassign" data-g="${g.id}" style="height:28px;border-radius:6px;border:1px solid #D0D7E0;padding:0 6px;font-size:12px">${owners.map(o=>`<option ${S.groupOwners[g.id]===o?"selected":""}>${o}</option>`).join("")}</select></td>
-          <td><span class="axp-chip g">${g.fit}%</span></td>
           <td><button class="axp-btn sm" data-act="toggle-why" data-g="${g.id}">${S.triageWhyOpen[g.id]?"Hide":"Why"}</button> <button class="axp-btn sm pri" data-go="${g.go}">${g.lbl}</button></td>
-        </tr>${S.triageWhyOpen[g.id]?`<tr><td colspan="6" style="background:#F5F8FF;padding:7px 12px;color:#1D3A8A"><b>Why ${g.id}:</b> ${esc(g.why)}</td></tr>`:""}`).join("")}</tbody>
+        </tr>${S.triageWhyOpen[g.id]?`<tr><td colspan="5" style="background:#F5F8FF;padding:7px 12px;color:#1D3A8A"><b>Why ${g.id}:</b> ${esc(g.why)}</td></tr>`:""}`).join("")}</tbody>
       </table></div></div>
     </div>`;
   }
@@ -8335,7 +8296,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
       { id:"FLOW-8854", partner:"Apex Retail", issue:"SFTP 429 transient retry", sla:"49m" }
     ];
     const opsMine = [
-      { id:"FLOW-8842", partner:"Nordic Freight", issue:"B2Bi AS2 cert #991 expired (14 files)", sla:"14m", hot:true },
+      { id:"FLOW-8842", partner:"Nordic Freight", issue:"B2Bi AS2 cert #991 expired (14 orders)", sla:"14m", hot:true },
       { id:"FLOW-8837", partner:"Vanguard Log.", issue:"SAP RFC pool timeout (G3)", sla:"41m", hot:false }
     ].concat(common.filter(c=>S.pulledIds.includes(c.id)));
     return `<div class="axp-scr">
@@ -8345,7 +8306,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
       </div>
       <div class="axp-card">
         <div class="axp-tabs">
-          <button class="${S.queueTab==="ops"?"on":""}" data-act="qtab" data-v="ops">Tier 1 Ops · Priya (${opsMine.length})</button>
+          <button class="${S.queueTab==="ops"?"on":""}" data-act="qtab" data-v="ops">Tier 1 Ops · Maria (${opsMine.length})</button>
           <button class="${S.queueTab==="common"?"on":""}" data-act="qtab" data-v="common">Common Queue (${common.filter(c=>!S.pulledIds.includes(c.id)).length})</button>
           <button class="${S.queueTab==="eng"?"on":""}" data-act="qtab" data-v="eng">Tier 2 Eng · Marcus (3)</button>
         </div>
@@ -8376,18 +8337,18 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
 
   function renderTrace() {
     const nodes = {
-      partner: { t:"Nordic Freight", st:"Sent", ms:"0 ms", d:"EDI X12 850 Order #8842 (€284.5k) sent via AS2." },
+      partner: { t:"Nordic Freight", st:"Sent", ms:"0 ms", d:"EDI X12 850 Order #8842 (€1.3M) sent via AS2." },
       gw:      { t:"API & AI Gateway", st:"200 OK", ms:"42 ms", d:"mTLS valid. OTel ID otel-9f8842 stamped at edge." },
       fusion:  { t:"Amplify Fusion", st:"Mapped", ms:"31 ms", d:"Converted X12 850 to canonical JSON + B2Bi envelope." },
-      b2bi:    { t:"Axway B2Bi", st:"QUARANTINED", ms:"Stopped", d:"Partner AS2 cert #991 expired 02:00 UTC. 14 files safely queued." },
+      b2bi:    { t:"Axway B2Bi", st:"QUARANTINED", ms:"Stopped", d:"Partner AS2 cert #991 expired 02:00 UTC. 14 orders safely queued." },
       st:      { t:"SecureTransport", st:"Waiting", ms:"—", d:"Waiting on B2Bi completion to send ASN receipt." },
       sap:     { t:"SAP S/4HANA", st:"Protected", ms:"—", d:"Idempotency key reserved; 0 partial writes." }
     };
     const cur = nodes[S.traceNode] || nodes.b2bi;
     const qa = {
       q1: "Cleared Gateway (42 ms) & Fusion (31 ms), then quarantined at B2Bi due to expired AS2 cert #991.",
-      q2: "14 files from Nordic Freight (€1.12M) are queued in the same B2Bi bin with zero data loss.",
-      q3: "Yes. Cert #992 renewal is staged in Tier 3 AI Governance for 1-click sign-off and replay."
+      q2: "All 14 Nordic Freight orders (€14.2M) are queued in the same B2Bi bin. None are lost.",
+      q3: "Yes. Fusion drafted it: rotate to #992 and replay the 14 orders. Test it on a safe copy, then a person approves."
     };
     const cols = [
       { n:"1 · API Gateway", sub:"200 OK · 42 ms", c:"#067647", ev:[["13:41:02.11","mTLS & OAuth OK"],["13:41:02.14","OTel ID stamped"]] },
@@ -8399,10 +8360,10 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
       <div class="axp-sh">
         <div><small>5 · Follow One Order</small><h2>FLOW-8842 across four systems</h2><p>Click any step, or switch to the timeline, to see the single verified root cause.</p></div>
         <div class="axp-sh-r">
-          <button class="axp-btn red" data-go="sec">Approve Cert #992</button>
-          <button class="axp-btn pri" data-go="patch">Next: AI Mapping Diff →</button>
+          <button class="axp-btn" data-go="patch">Next cause: tax-field drift →</button>
         </div>
       </div>
+      ${certFixCard()}
       <div class="axp-tabs">
         <button class="${S.traceTab==="topo"?"on":""}" data-act="trtab" data-v="topo">Interactive Topology Map</button>
         <button class="${S.traceTab==="four"?"on":""}" data-act="trtab" data-v="four">4 Runtimes, 1 Answer</button>
@@ -8439,7 +8400,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
           <p style="font-size:13px;background:#F8FAFC;padding:10px;border-radius:8px;border:1px solid #EEF1F4;margin:10px 0 0">${cur.d}</p>
         </div>
       </div>` : `
-        <div class="axp-banner g"><b>Root cause in 1.4s:</b><span>Cleared API Gateway (42 ms), paused cleanly at B2Bi on expired AS2 cert #991.</span><span class="sp"></span><button class="axp-btn sm" data-act="export-pack">⬇ JSON Proof</button></div>
+        <div class="axp-banner g"><b>Root cause found:</b><span>Cleared API Gateway (42 ms), paused cleanly at B2Bi on expired AS2 cert #991.</span><span class="sp"></span><button class="axp-btn sm" data-act="export-pack">⬇ JSON Proof</button></div>
         <div class="axp-grid4">${cols.map(c=>`<div class="axp-card" style="border-top:4px solid ${c.c}">
           <b style="display:block;font-size:13.5px">${c.n}</b><small style="display:block;color:#667085;margin-bottom:8px">${c.sub}</small>
           ${c.ev.map(e=>`<div style="padding:6px 8px;border-radius:7px;margin-bottom:6px;background:${e[2]?"#FEF3F2":"#F8FAFC"};border:1px solid ${e[2]?"#FECDCA":"#EEF1F4"};font-size:12px"><small style="color:#667085">${e[0]}</small><b style="display:block;color:${e[2]?"#B42318":"#101828"}">${e[1]}</b></div>`).join("")}
@@ -8517,7 +8478,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
 
   function renderSec() {
     const items = [
-      { id:"app-cert", t:"Rotate Nordic Freight AS2 Cert (#991 → #992)", tag:"Critical · B2Bi", d:"Unblocks FLOW-8842 + 13 files immediately." },
+      { id:"app-cert", t:"Rotate Nordic Freight AS2 certificate (#991 → #992)", tag:"Critical · B2Bi", d: S.certTested ? "Tested on a safe copy. Releases all 14 orders (€14.2M) before the cut-off." : "Not tested yet. Test it on a safe copy first, then approve." },
       { id:"app-map",  t:"Promote Helios Pharma Map v2.4 to Prod", tag:"Elevated · Fusion", d:"140/140 mirror + 482/482 YAML tests pass." },
       { id:"app-onb",  t:"Promote " + S.onboardPartner + " Onboarding Bundle", tag:"Standard · Hybrid", d:"B2Bi + MFT + SAP + read-only MCP." },
       { id:"app-mcp",  t:"Keep sap_vendor_bank_update Blocked on AI GW", tag:"Critical · AI GW", d:"52 unauthorized write attempts blocked." }
@@ -8539,7 +8500,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
           <div class="axp-ch"><b>${esc(it.t)}</b><span class="axp-chip ${ok?"g":"r"}">${ok?"✓ Signed":it.tag}</span></div>
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
             <small style="color:#475467;font-size:12.5px">${esc(it.d)}</small>
-            ${ok?`<span style="font-size:12px;color:#067647;font-weight:700">✓ Audited</span>`:`<button class="axp-btn sm ok" data-act="sign-approval" data-id="${it.id}" data-title="${esc(it.t)}">✓ Approve</button>`}
+            ${ok?`<span style="font-size:12px;color:#067647;font-weight:700">✓ Audited</span>`:(it.id==="app-cert" && !S.certTested)?`<button class="axp-btn sm pri" data-go="trace">Test the fix first →</button>`:`<button class="axp-btn sm ok" data-act="sign-approval" data-id="${it.id}" data-title="${esc(it.t)}">✓ Approve</button>`}
           </div>
         </div>`;}).join("")}</div>
         <div class="axp-card">
@@ -8632,7 +8593,7 @@ mirror_assert:
     const finCards = [
       { id:"fn1", tag:"AI FinOps", chipCls:"v", title:"ERP Copilot MCP calls surged +38% on repeat lookups", fix:"Enable " + S.finopsCacheTtl + "s semantic cache + " + S.finopsRateCap + " rpm rate cap on AI Gateway.", impact:"Spend €1,850 → €" + estCost + "/mo", sim:"P95 " + estP95 + " ms · 0 dropped critical ERP calls", owner:"Security Arch" },
       { id:"fn2", tag:"Schema Drift", chipCls:"r", title:"Helios Pharma X12 810 TXI field raised 140 breaks", fix:"Promote sandbox-verified Mapping v2.4 & replay 134 cleanly.", impact:"−140 exceptions / run", sim:"140/140 passed · 482/482 YAML regression green", owner:"Integration Eng" },
-      { id:"fn3", tag:"Cert Watch", chipCls:"a", title:"3 trading partner AS2 certs expire within 72 hours", fix:"Approve staged cert rotations (#992, #994, #998) pre-cut-off.", impact:"0 transfer outages", sim:"14 queued Nordic Freight files drain in 8 seconds", owner:"Security Arch" }
+      { id:"fn3", tag:"Cert Watch", chipCls:"a", title:"3 trading partner AS2 certs expire within 72 hours", fix:"Approve staged cert rotations (#992, #994, #998) pre-cut-off.", impact:"0 transfer outages", sim:"14 queued Nordic Freight orders drain in 8 seconds", owner:"Security Arch" }
     ];
     const noisy = [
       ["Helios Pharma (X12 810 TXI)", 140, 100, "#E4002B", "Map v2.4 ready"],
@@ -9133,10 +9094,10 @@ mirror_assert:
     const rp = S.rp, V = S.ver;
     const list = [
       { v:14, when:"Today 09:41", who:"Exception Triage agent", appr: rp.stage>=3 ? "Approved by Elena Rossi" : "Waiting for approval", sum:"Rename invoice field Tax to VAT", d:["- field: Tax","+ field: VAT"], pending: rp.stage < 3 },
-      { v:13, when:"2 Dec", who:"Priya Nair", appr:"Approved by Elena Rossi", sum:"Add a routing rule for Nordic Retail purchase orders", d:["+ rule 3: Nordic Retail · Purchase order (850) → SAP sales orders"] },
+      { v:13, when:"2 Dec", who:"Maria Duarte", appr:"Approved by Elena Rossi", sum:"Add a routing rule for Nordic Retail purchase orders", d:["+ rule 3: Nordic Retail · Purchase order (850) → SAP sales orders"] },
       { v:12, when:"21 Nov", who:"Marcus Lind", appr:"Approved by Elena Rossi", sum:"Raise SFTP retries from 3 to 5", d:["- retries: 3","+ retries: 5"] },
       { v:11, when:"8 Nov", who:"Drift & Cert Watch agent", appr:"Approved by Daniel Moreau", sum:"Renew expiring certificates automatically", d:["- certificate renewal: manual ticket","+ certificate renewal: rule, renew then retry then notify"] },
-      { v:10, when:"29 Oct", who:"Priya Nair", appr:"Approved by Elena Rossi", sum:"Add idempotency keys to the SAP send step", d:["+ send step: idempotency key = message ID + version"] }
+      { v:10, when:"29 Oct", who:"Maria Duarte", appr:"Approved by Elena Rossi", sum:"Add idempotency keys to the SAP send step", d:["+ send step: idempotency key = message ID + version"] }
     ];
     if (V.rolled) list.unshift({ v:V.rolled.as, when:"Just now", who:me(), appr:"Approved by "+me(), sum:"Rolled back to version "+V.rolled.to, d:["= same as version "+V.rolled.to], rb:true });
     return list;
@@ -9250,7 +9211,7 @@ mirror_assert:
   // Studio round 3: AI estate, orchestration blocks, connected platforms,
   // estate assessment, tool pinning, delegation chains, one-step offers
   // ======================================================================
-  const PEOPLE = ["Elena Rossi","Priya Nair","Marcus Lind","Daniel Moreau"];
+  const PEOPLE = ["Elena Rossi","Maria Duarte","Marcus Lind","Daniel Moreau"];
   const APPR_N = 4; // the four items on the Approvals screen
   const SNAKE_SKIP = new Set(["a","an","the","that","to","of","and","for","from","with","is","are","be","it","its","before","after","any","in","on","by","as","when","then","this","these","those","over","into"]);
   const snake = s => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().split(" ").filter(w => w && !SNAKE_SKIP.has(w)).slice(0, 4).join("_") || "new_tool";
@@ -9267,10 +9228,10 @@ mirror_assert:
   }
   function exChain(i) {
     const d = S.rp.stage === 3;
-    if (i === 0) return chain({ user:"Priya Nair", via:["Exception Triage","Replay & Recovery"], tool:"fusion_replay_batch", by: d ? "Approved by Elena Rossi" : "Needs Elena Rossi", tone: d ? "g" : "w" });
-    if (i === 1) return chain({ user:"Priya Nair", via:["Exception Triage"], tool:"Routing rule draft", by: S.route.approved ? "Approved by " + me() : "Needs a person", tone: S.route.approved ? "g" : "w" });
+    if (i === 0) return chain({ user:"Maria Duarte", via:["Exception Triage","Replay & Recovery"], tool:"fusion_replay_batch", by: d ? "Approved by Elena Rossi" : "Needs Elena Rossi", tone: d ? "g" : "w" });
+    if (i === 1) return chain({ user:"Maria Duarte", via:["Exception Triage"], tool:"Routing rule draft", by: S.route.approved ? "Approved by " + me() : "Needs a person", tone: S.route.approved ? "g" : "w" });
     if (i === 2) return chain({ user:"The system", via:[], tool:"Renew and retry rule, v11", by:"Approved by Daniel Moreau", tone:"g" });
-    return chain({ user:"Priya Nair", via:["Duplicate payment guard"], tool:"Hold and review", by:"Finance ops decides", tone:"w" });
+    return chain({ user:"Maria Duarte", via:["Duplicate payment guard"], tool:"Hold and review", by:"Finance ops decides", tone:"w" });
   }
   const ACT_TOOL = { "Change supplier bank details":"sap_vendor_bank_update", "Refund or credit note":"Credit note flow", "Replay failed messages":"fusion_replay_batch", "Publish a new flow":"Flow publish step", "Read a transfer status":"cft_transfer_status" };
   const ACT_APPR = { "Change supplier bank details":"a controller and a second person", "Refund or credit note":"Finance ops", "Replay failed messages":"the Integration lead", "Publish a new flow":"an architect", "Read a transfer status":"nobody" };
@@ -9280,7 +9241,7 @@ mirror_assert:
   function stDecisions() {
     const done = S.rp.stage >= 3, cert = !!S.approvalsDone["app-cert"];
     const rows = [
-      { t:"Today 09:41", a:"Replay 1,820 invoices", c: chain({ user:"Priya Nair", via:["Exception Triage","Replay & Recovery"], tool:"fusion_replay_batch", by: done ? "Approved by Elena Rossi" : "Waiting for Elena Rossi", tone: done ? "g" : "w" }), r: done ? ["g","Approved"] : ["a","Waiting"] },
+      { t:"Today 09:41", a:"Replay 1,820 invoices", c: chain({ user:"Maria Duarte", via:["Exception Triage","Replay & Recovery"], tool:"fusion_replay_batch", by: done ? "Approved by Elena Rossi" : "Waiting for Elena Rossi", tone: done ? "g" : "w" }), r: done ? ["g","Approved"] : ["a","Waiting"] },
       { t:"Today 08:12", a:"Rotate partner certificate #991", c: chain({ user:"Marcus Lind", via:["Drift & Cert Watch"], tool:"Certificate renewal flow", by: cert ? "Approved by Daniel Moreau" : "Waiting for Daniel Moreau", tone: cert ? "g" : "w" }), r: cert ? ["g","Approved"] : ["a","Waiting"] },
       { t:"12:50", a:"Change supplier bank details", c: chain({ user:"No named person", via:["ERP Copilot (external)"], tool:"sap_vendor_bank_update", by:"Blocked by policy", tone:"r" }), r:["r","Blocked, 52 times"] },
       { t:"11:20", a:"Read purchase order status", c: chain({ user:"Procurement IT", via:["Procurement assistant"], tool:"sap_order_status", by:"Read-only, no approval", tone:"g" }), r:["g","Allowed"] }
@@ -9562,27 +9523,72 @@ mirror_assert:
   }
 
   // ============ pillars, presenter, process view, partner wave, value tracker ============
-  const PIL = { cn: ["Connect", "Reach every system an agent needs"], gv: ["Govern", "One rule set for people and agents"], pv: ["Prove", "Test on a safe copy before it goes live"], op: ["Operate", "A fixed path at volume, AI on exceptions"] };
-  const SCR_PIL = {
-    traffic: ["op", "cn"], triage: ["op"], bulk: ["op", "pv"], queue: ["op"], trace: ["cn"], patch: ["pv"],
-    onboard: ["cn"], sec: ["gv"], evals: ["pv"], reports: ["op", "pv"], studio: ["cn", "gv", "pv", "op"]
+  // ---------- who this screen helps: the stages and people from the story ----------
+  const WHO = {
+    traffic: ["3 · Orchestrate", "API returned 200 OK, why did SAP miss it?", "Integration Eng."],
+    triage:  ["4 · Operate", "One extra field broke 1,400 invoices.", "SRE"],
+    bulk:    ["4 · Operate", "One extra field broke 1,400 invoices.", "SRE"],
+    queue:   ["3 · Orchestrate", "Partner file spikes choked our queue.", "Platform Operator"],
+    trace:   ["4 · Operate", "Four dashboards open and still no root cause.", "B2B / MFT Ops"],
+    patch:   ["1 · Design and onboard", "We rebuilt this SAP map four times.", "Integration Architect"],
+    onboard: ["1 · Design and onboard", "One supplier takes tickets across three teams.", "Onboarding Lead"],
+    sec:     ["2 · Govern and expose", "Which AI agents are calling our ERP?", "Security Architect"],
+    evals:   ["5 · Assure and FinOps", "Prove what data that AI agent accessed.", "Compliance"],
+    reports: ["5 · Assure and FinOps", "We spot AI cost spikes at month-end.", "Enterprise Architect"],
+    studio:  ["2 · Govern and expose", "Each cloud gateway enforces different rules.", "API Product Mgr"]
   };
-  function pillarRow(id) {
-    const m = SCR_PIL[id];
+  function whoLine(id) {
+    const m = WHO[id];
     if (!m) return "";
-    return `<div class="axp-pl">${m.map(k => `<span class="pc ${k}" title="${esc(PIL[k][1])}">${PIL[k][0]}</span>`).join("")}</div>`;
+    return `<div class="axp-who"><b>Stage ${esc(m[0])}</b><q>${esc(m[1])}</q><i>${esc(m[2])}</i></div>`;
+  }
+
+  // ---------- the incident from the story, followed through the prototype ----------
+  const INC_SCR = ["traffic", "triage", "trace", "sec"];
+  const INC_STEPS = ["Find the cause", "Test the fix", "A person approves", "Orders released"];
+  const incStage = () => S.approvalsDone["app-cert"] ? 3 : S.certTested ? 2 : S.incTraced ? 1 : 0;
+  function incidentCard() {
+    const st = incStage(), done = st === 3, cur = S.cur;
+    const txt = [
+      "Held work is grouped by what it blocks. Order to cash is closest to its cut-off. Follow the order to see where it stopped.",
+      "Cause: partner certificate #991 expired at 02:00 UTC. Fusion drafted the fix. It is tested on a copy of production before anyone approves it.",
+      "Tested, and production is untouched. Now a named person approves the rotation. Their name goes on the audit trail.",
+      "Certificate #992 is live. All 14 orders went through before the cut-off, and every step is on the audit trail."
+    ][st];
+    const cta = st === 0 ? `<button type="button" class="axp-btn pri" data-go="trace">Follow the order →</button>`
+      : st === 1 && cur !== "trace" ? `<button type="button" class="axp-btn pri" data-go="trace">Open the trace →</button>`
+      : st === 2 && cur !== "sec" && cur !== "trace" ? `<button type="button" class="axp-btn red" data-go="sec">Open the approval →</button>`
+      : st === 3 && cur !== "sec" ? `<button type="button" class="axp-btn" data-go="sec">Open the audit trail →</button>` : "";
+    const also = (cur === "traffic" || cur === "triage") ? `<p class="inc-also"><b>Same morning:</b> an unapproved AI assistant tried to change a supplier's bank account. Fusion blocked it. <button type="button" data-go="sec">See the rule</button></p>` : "";
+    return `<div class="inc ${done ? "ok" : ""}">
+      <div class="inc-top"><span class="inc-av"><img src="assets/maria.jpg" alt=""></span>
+        <div class="inc-t"><b>Maria's morning</b><span>${done ? "Resolved. 14 orders (€14.2M) went through before the cut-off." : "9:46. 14 orders (€14.2M) are held at a partner gateway. Bank cut-off in 14 minutes."}</span></div>
+        ${st > 0 ? `<button type="button" class="axp-btn sm" data-act="inc-reset">Start over</button>` : ""}</div>
+      <ol class="inc-steps">${INC_STEPS.map((n, i) => `<li class="${i < st || done ? "done" : i === st ? "cur" : ""}"><i>${i < st || done ? "✓" : i + 1}</i>${n}</li>`).join("")}</ol>
+      <div class="inc-body"><p>${esc(txt)}</p>${cta}</div>${also}
+    </div>`;
+  }
+  function certFixCard() {
+    const t = !!S.certTested, a = !!S.approvalsDone["app-cert"];
+    return `<div class="axp-card fixc ${a ? "ok" : ""}">
+      <div class="axp-ch"><b>Proposed fix</b><span class="axp-chip ${a ? "g" : t ? "b" : "a"}">${a ? "Approved and live" : t ? "Tested, waiting for approval" : "Not tested yet"}</span></div>
+      <p>Rotate the partner certificate to #992 and replay the 14 held orders, once each. Drafted by Fusion. A person decides.</p>
+      ${t ? `<ul class="fixc-l"><li>✓ 14 of 14 orders replayed on a copy of production</li><li>✓ No duplicate writes to SAP</li><li>✓ Production unchanged</li></ul>` : ""}
+      <div class="fixc-a">${a ? `<span class="axp-chip g">✓ 14 orders released</span>` : t ? `<button type="button" class="axp-btn red" data-go="sec">Send for approval →</button>` : `<button type="button" class="axp-btn pri" data-act="cert-test">▶ Test on a safe copy</button>`}</div>
+    </div>`;
   }
 
   // ---------- presenter: a guided path with a short talk track ----------
   const PRES = [
-    { s: "traffic", who: "lead", t: "Outcomes first", say: "What runs straight through, what it costs, how fast we recover. Then what is waiting on a cut-off.", show: "The outcome tiles, then the process band." },
-    { s: "triage", who: "ops", t: "Causes, not tickets", say: "Fix one cause and many messages clear.", show: "Group G1 and its suggested owner." },
-    { s: "trace", who: "ops", t: "One trace", say: "One trace finds the cause. A person confirms before anything changes.", show: "The quarantined B2Bi step." },
-    { s: "patch", who: "eng", t: "AI drafts, the safe copy decides", say: "Nothing AI drafts reaches production until it has replayed on real traffic.", show: "The map change, then Run Sandbox Replay." },
-    { s: "sec", who: "sec", t: "People keep authority", say: "People approve money and partner changes. Routine cases pass by policy.", show: "Pending approvals and the blocked bank-detail write." },
-    { s: "onboard", who: "eng", t: "Scale, with the waits visible", say: "One wave, partner by partner. The wait is on the partner side, and the board shows who owes what.", show: "Run pre-flight, submit, remind.", pre: () => { S.onboardView = "wave"; } },
-    { s: "reports", who: "lead", t: "Savings count once measured", say: "Every saving has an owner and a way to measure it.", show: "The value tracker. Approve a fix.", pre: () => { S.repTab = "r360"; } },
-    { s: "studio", who: "lead", t: "Every agent and tool in one view", say: "What runs, what it can reach, and what changed since approval.", show: "The AI estate.", pre: () => { S.studioTab = "estate"; } }
+    { s: "traffic", who: "ops", t: "9:46. A €14.2M payment is stuck", say: "Held work is grouped by what it blocks, with the cut-off first. Order to cash is the one at risk.", show: "The guide and the process band." },
+    { s: "triage", who: "lead", t: "Causes, not tickets", say: "Fix one cause and many messages clear. This one is an expired certificate.", show: "Group G2." },
+    { s: "trace", who: "ops", t: "One trace shows the cause", say: "One trace across four systems, instead of four consoles. A person confirms the cause before anything changes.", show: "The quarantined B2Bi step." },
+    { s: "trace", who: "ops", t: "The fix is tested first", say: "Fusion drafted the fix. It replays the 14 orders on a copy of production before anyone approves it.", show: "Test on a safe copy." },
+    { s: "sec", who: "sec", t: "A person approves", say: "A named person approves. The name goes on the audit trail.", show: "Approve the certificate." },
+    { s: "traffic", who: "ops", t: "The orders go through", say: "The process band clears, and every step is on the record.", show: "Order to cash: cleared." },
+    { s: "sec", who: "sec", t: "Same morning: an AI call blocked", say: "An unapproved assistant tried to change a bank account. Fusion blocked it. Agents get speed. People keep authority.", show: "The blocked write and its rule." },
+    { s: "onboard", who: "eng", t: "The same idea at scale", say: "One wave, partner by partner. The wait is on the partner side, and the board shows who owes what.", show: "Run pre-flight, submit, remind.", pre: () => { S.onboardView = "wave"; } },
+    { s: "reports", who: "lead", t: "Savings count once measured", say: "Every saving has an owner and a way to measure it.", show: "The value tracker.", pre: () => { S.repTab = "r360"; } }
   ];
   function resetDemo() {
     clearTimeout(S.playTimer);
@@ -9630,7 +9636,7 @@ mirror_assert:
   function procData() {
     const cert = !!S.approvalsDone["app-cert"], batch = !!S.bulkReplayed;
     return [
-      { n: "Order to cash", big: cert ? "Cleared" : "€14.2M", line: cert ? "14 orders released" : "14 orders held, expired certificate", left: cert ? "" : "14 min to cut-off", go: cert ? "trace" : "sec", cta: cert ? "Open the trace" : "Approve the certificate", c: cert ? "g" : "r" },
+      { n: "Order to cash", big: cert ? "Cleared" : "€14.2M", line: cert ? "14 orders released" : "14 orders held, expired certificate", left: cert ? "" : "14 min to cut-off", go: "sec", cta: cert ? "Open the audit trail" : "Approve the certificate", c: cert ? "g" : "r" },
       { n: "Procure to pay", big: batch ? "6 invoices" : "140 invoices", line: batch ? "Held for review" : "Held, a partner added a tax field", left: batch ? "" : "28 min to cut-off", go: "bulk", cta: batch ? "Review the 6" : "Replay 134 safely", c: batch ? "a" : "r" },
       { n: "Files and events", big: "112 messages", line: "Retrying, SAP is slow to answer", left: "41 min to cut-off", go: "queue", cta: "Open the queue", c: "a" },
       { n: "Agent actions", big: "52 writes", line: "Blocked until a person approves", left: "", go: "sec", cta: "See the rule", c: "g" }
@@ -9754,7 +9760,9 @@ mirror_assert:
     const map = { traffic:renderTraffic, triage:renderTriage, bulk:renderBulk, queue:renderQueue, trace:renderTrace, patch:renderPatch, onboard:renderOnboard, sec:renderSec, evals:renderEvals, reports:renderReports, studio:renderStudio };
     MAIN.innerHTML = (map[S.cur] || renderTraffic)();
     const shd = MAIN.querySelector(".axp-sh > div");
-    if (shd) shd.insertAdjacentHTML("beforeend", pillarRow(S.cur));
+    if (shd) shd.insertAdjacentHTML("beforeend", whoLine(S.cur));
+    const sh = MAIN.querySelector(".axp-sh");
+    if (sh && !S.pres.on && INC_SCR.includes(S.cur)) sh.insertAdjacentHTML("afterend", incidentCard());
     renderPres();
     if (S.chatOpen) renderChatDrawer();
   }
@@ -9894,7 +9902,7 @@ mirror_assert:
     else if (act === "pick-partner") { S.onboardPartner = actEl.dataset.v; S.onboardChecked = false; S.onboardSubmitted = false; render(); }
     else if (act === "check-onboard") { S.onboardChecked = true; showToast("12/12 pre-flight checks passed"); render(); }
     else if (act === "submit-onboard") { S.onboardSubmitted = true; pushNotif("Slack", S.onboardPartner + " bundle submitted", "Queued for Tier 3."); showToast("Submitted bundle to Tier 3"); render(); }
-    else if (act === "sign-approval") { const id = actEl.dataset.id; S.approvalsDone[id] = true; pushNotif("Audit", "Approved: " + actEl.dataset.title, "Signed by Daniel Moreau."); showToast("Approved & audited", () => { delete S.approvalsDone[id]; }); render(); }
+    else if (act === "sign-approval") { const id = actEl.dataset.id; S.approvalsDone[id] = true; pushNotif("Audit", "Approved: " + actEl.dataset.title, "Signed by " + me() + "."); if (id === "app-cert") pushNotif("Payments", "14 orders released", "€14.2M went out before the cut-off."); showToast(id === "app-cert" ? "Approved. 14 orders released." : "Approved & audited", () => { delete S.approvalsDone[id]; }); render(); }
     else if (act === "add-eval") { S.evalCaseAdded = true; showToast("Added G1 case to YAML suite (483)"); render(); }
     else if (act === "reptab") { S.repTab = actEl.dataset.v; render(); }
     else if (act === "ask360") { S.ask360Q = actEl.dataset.v; render(); }
@@ -9972,6 +9980,8 @@ mirror_assert:
     else if (act === "pres-min") { S.pres.min = !S.pres.min; renderPres(); }
     else if (act === "pres-exit") { S.pres.on = false; render(); }
     else if (act === "pres-reset") { const i = S.pres.i; resetDemo(); S.pres = { on: true, i, min: false }; presGo(i); showToast("Demo reset"); }
+    else if (act === "cert-test") { S.certTested = true; pushNotif("Safe copy", "Certificate fix tested", "14 of 14 orders replayed. Production unchanged."); showToast("Tested on a safe copy: 14 of 14 orders passed"); render(); }
+    else if (act === "inc-reset") { resetDemo(); go("traffic", false); showToast("Back to 9:46"); }
     else if (act === "ob-view") { S.onboardView = actEl.dataset.v; render(); MAIN.scrollTop = 0; }
     else if (act === "wv-filter") { S.wave.f = actEl.dataset.v; render(); }
     else if (act === "wv-pre") { const n = WAVE.filter(p => p.base === "ready").length; S.wave.pre = true; showToast("Pre-flight passed for " + n + " partners"); render(); }
@@ -10000,7 +10010,7 @@ mirror_assert:
   FS.addEventListener("keydown", e => { const r = e.target; if ((e.key === "Enter" || e.key === " ") && r && r.matches && r.matches("tr[data-act]")) { e.preventDefault(); r.click(); } });
   FS.addEventListener("change", e => {
     const t = e.target;
-    if (t === ROLE_SEL) { S.role = t.value; go({ lead:"reports", ops:"queue", eng:"patch", sec:"sec" }[S.role] || "traffic"); return; }
+    if (t === ROLE_SEL) { S.role = t.value; go({ lead:"reports", ops:"traffic", eng:"patch", sec:"sec" }[S.role] || "traffic"); return; }
     if (t === JUMP_SEL) { stopAuto(); go(t.value); return; }
     if (t.dataset.act === "reassign") { S.groupOwners[t.dataset.g] = t.value; showToast("Reassigned " + t.dataset.g); return; }
     if (t.dataset.act === "st-opt") { S.st.opt[t.dataset.k] = t.value; render(); return; }
