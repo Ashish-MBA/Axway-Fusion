@@ -8214,8 +8214,8 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     chatOpen: false,
     chatMsgs: [{ who: "a", text: "Ask me about FLOW-8842, the €840K savings plan, SAP RFC latency, or MCP policies." }],
     notifs: [
-      { id: "n1", time: "13:42", ch: "Slack · #b2b-ops", title: "AS2 Cert #991 expired (B2Bi)", body: "14 orders safely queued. Cert #992 ready for Tier 3 approval.", unread: true },
-      { id: "n2", time: "13:36", ch: "Teams · #eng", title: "X12 810 drift (140 invoices)", body: "Mapping v2.4 passed 140/140 in mirror sandbox.", unread: true }
+      { id: "n1", go: "trace", time: "09:44", ch: "Slack · #b2b-ops", title: "AS2 Cert #991 expired (B2Bi)", body: "14 orders safely queued. Cert #992 ready for Tier 3 approval.", unread: true },
+      { id: "n2", go: "bulk", time: "09:31", ch: "Teams · #eng", title: "X12 810 drift (140 invoices)", body: "Mapping v2.4 passed 140/140 in mirror sandbox.", unread: true }
     ],
     flows: [
       { id: "FLOW-8842", partner: "Nordic Freight", pat: "B2Bi EDI", runtime: "B2Bi → Fusion → SAP", payload: "X12 850 Order", amount: "€1.3M", status: "Quarantined", sla: "14m", hot: 1, ms: "stalled", cause: "Expired AS2 cert #991", trace: "otel-9f8842" },
@@ -8272,10 +8272,21 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     const m = 9 * 60 + 46 + Math.floor(el / 60);
     return String(Math.floor(m / 60)).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0");
   }
+  // the Nordic Freight flow once its orders are released
+  function flowView(f) { return f && S.approvalsDone["app-cert"] && f.partner === "Nordic Freight" ? Object.assign({}, f, { status: "Committed", hot: 0, sla: "Met", ms: "480 ms", cause: "Released after approval" }) : f; }
+  // plain answers about the live incident, for Ask Fusion
+  function incAnswer(lq) {
+    const st = incStage(), min = leftMin();
+    if (/audit|who approved|who signed|signed/.test(lq)) return ["Latest on the record: " + S.auditLog.slice(0, 3).map(a => a.t + " " + a.who + ": " + a.act).join(" · "), ["sec", "Open the audit trail"]];
+    if (st === 3) return ["Released. All 14 orders (€14.2M) went through with " + clkFmt(S.incLeft || clockLeft()) + " to spare. Signed by " + (S.certSigner || "Daniel Moreau") + " and on the record.", ["sec", "Open the audit trail"]];
+    if (st === 2) return S.reqd ? ["Tested on a safe copy: 14 of 14 passed. Waiting for Daniel Moreau to approve. About " + min + " min to the cut-off.", ["sec", "Open approvals"]] : ["Tested on a safe copy: 14 of 14 passed, nothing duplicated. Next, ask Daniel Moreau to approve. About " + min + " min to the cut-off.", ["trace", "Request approval"]];
+    if (st === 1) return ["The cause is confirmed: AS2 certificate #991 expired. Certificate #992 is ready. Test it on a safe copy before anyone approves it.", ["trace", "Test the fix"]];
+    return ["14 Nordic Freight orders (€14.2M) are held at B2Bi because AS2 certificate #991 expired. About " + min + " min to the bank cut-off. Start with the trace.", ["trace", "Open the trace"]];
+  }
   function excN() { return (S.bulkReplayed ? 184 : 318) - (S.approvalsDone["app-cert"] ? 14 : 0); }
-  function pushNotif(ch, title, body) {
+  function pushNotif(ch, title, body, to) {
     const hm = incTime();
-    S.notifs.unshift({ id: "n" + Date.now(), time: hm, ch, title, body, unread: true });
+    S.notifs.unshift({ id: "n" + Date.now(), time: hm, ch, title, body, go: to, unread: true });
     S.auditLog.unshift({ t: hm, who: ROLE_SEL.selectedOptions[0].textContent.split(" · ")[0], act: title });
     syncNotifBadge();
   }
@@ -8321,6 +8332,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
   }
 
   function go(id, pushHist = true) {
+    NOTIF_POP.hidden = true;
     const sc = SCREENS.find(x => x.id === id);
     if (!sc) return;
     if (pushHist && S.cur && S.cur !== id) S.hist.push(S.cur);
@@ -8415,7 +8427,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
       { id:"G4", name:"Blocked MCP write calls", n:52, pat:"MCP Agent", sla:"Blocked", fit:99, why:"External copilot called sap_vendor_bank_update. Blocked & PII masked by AI Gateway.", go:"sec", lbl:"Review Policy" }
     ];
     const relG = !!S.approvalsDone["app-cert"];
-    if (relG) Object.assign(groups[1], { n: 0, sla: "Cleared", go: "sec", lbl: "View audit" }); else groups[1].sla = leftMin() + "m";
+    if (relG) Object.assign(groups[1], { n: 0, sla: "Cleared", go: "sec", lbl: "View audit", why: "Certificate #992 is live. The 14 orders were replayed once each and the release is in the audit trail." }); else groups[1].sla = leftMin() + "m";
     const owners = ["Maria Duarte (T1)", "Marcus Lind (T2)", "Daniel Moreau (T3)"];
     return `<div class="axp-scr">
       <div class="axp-sh">
@@ -10084,7 +10096,7 @@ mirror_assert:
       S.certTest.n++;
       if (S.certTest.n >= INC_N) {
         clearInterval(certIv); S.certTest.st = "done"; S.certTested = true;
-        pushNotif("Safe copy", "Certificate fix tested", "14 of 14 orders replayed. Production unchanged.");
+        pushNotif("Safe copy", "Certificate fix tested", "14 of 14 orders replayed. Production unchanged.", "trace");
         if (S.cur === "trace") render();
         return;
       }
@@ -10297,7 +10309,7 @@ mirror_assert:
   }
 
   function openFlowInspector(id) {
-    const f = S.flows.find(x => x.id === id);
+    const f = flowView(S.flows.find(x => x.id === id));
     if (!f) return;
     S.selectedFlow = id; S.chatOpen = false;
     DRAWER.innerHTML = `<div class="axp-dh"><div><small>OTel Payload Inspector</small><b>${esc(f.id)} · ${esc(f.partner)}</b></div><button class="axp-btn sm" data-act="close-drawer">✕</button></div>
@@ -10312,7 +10324,7 @@ mirror_assert:
   }
 
   function renderChatDrawer() {
-    const sugs = ["Find €840K in savings", "Why is SAP RFC 890 ms?", "Why did FLOW-8842 stall?", "Blocked MCP calls"];
+    const sugs = [incStage() === 3 ? "Who approved the release?" : "What should I do next?", "Why did FLOW-8842 stall?", "Find €840K in savings", "Why is SAP RFC 890 ms?", "Blocked MCP calls"];
     DRAWER.innerHTML = `<div class="axp-dh"><div><small>Copilot · ${esc(S.cur)}</small><b>✦ Ask Fusion</b></div><button class="axp-btn sm" data-act="close-drawer">✕</button></div>
       <div class="axp-db" id="axp-chat-scroll"><div class="axp-cmsgs">${S.chatMsgs.map(m=>m.who==="u"?`<div class="axp-cm-u">${esc(m.text)}</div>`:`<div class="axp-cm-a">${esc(m.text)}${m.btn?`<div class="axp-cm-acts"><button class="axp-btn sm pri" data-go="${m.btn[0]}">${esc(m.btn[1])}</button></div>`:""}</div>`).join("")}</div></div>
       <div class="axp-csugs">${sugs.map(q=>`<button type="button" data-act="ask-q" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>
@@ -10327,7 +10339,9 @@ mirror_assert:
     S.chatMsgs.push({ who: "u", text: q });
     const lq = q.toLowerCase();
     let r = "99.4% straight-through across runtimes; 6 costed fixes worth €840K/yr are ready in 360° Analysis.", btn = ["reports", "Open 360° Reports"];
-    if (lq.includes("840") || lq.includes("saving")) { S.repTab = "r360"; r = "6 costed fixes total €840K/yr across Partner Onboarding (€280K), B2Bi Drift (€195K), SAP/MFT Ops (€217K), and AI FinOps/Audit (€148K)."; btn = ["reports", "View €840K Plan"]; }
+    const ia = !lq.includes("saving") && /8842|stall|nordic|cert|order|cut-?off|next step|what next|what should|stuck|held|audit|who approved|who signed/.test(lq) ? incAnswer(lq) : null;
+    if (ia) { r = ia[0]; btn = ia[1]; }
+    else if (lq.includes("840") || lq.includes("saving")) { S.repTab = "r360"; r = "6 costed fixes total €840K/yr across Partner Onboarding (€280K), B2Bi Drift (€195K), SAP/MFT Ops (€217K), and AI FinOps/Audit (€148K)."; btn = ["reports", "View €840K Plan"]; }
     else if (lq.includes("sap") || lq.includes("890") || lq.includes("latenc")) { S.repTab = "sys"; r = "SAP S/4HANA RFC is the single bottleneck at 890 ms P95. Buffering via Kafka + warming 16 RFC connections drops P95 to 210 ms."; btn = ["reports", "Open Latency Anatomy"]; }
     else if (lq.includes("8842") || lq.includes("stall")) { r = "FLOW-8842 cleared Gateway (42 ms), then quarantined at B2Bi on expired AS2 cert #991."; btn = ["trace", "Open Trace"]; }
     else if (lq.includes("mcp") || lq.includes("block")) { r = "AI Gateway blocked 52 write attempts to sap_vendor_bank_update and masked 1,294 PII fields."; btn = ["sec", "Open Tier 3"]; }
@@ -10338,15 +10352,17 @@ mirror_assert:
   function renderNotifs() {
     S.notifs.forEach(n => { n.unread = false; }); syncNotifBadge();
     NOTIF_POP.innerHTML = `<div class="axp-ch"><b>Alerts</b><button class="axp-btn sm" id="axp-nclose">✕</button></div>`
-      + S.notifs.map(n => `<div class="axp-nitem"><b>${esc(n.title)}</b><div>${esc(n.body)}</div><small>${esc(n.time)} · ${esc(n.ch)}</small></div>`).join("");
+      + S.notifs.map(n => `<div class="axp-nitem"${n.go ? ` data-go="${n.go}" role="button" tabindex="0" style="cursor:pointer"` : ""}><b>${esc(n.title)}</b><div>${esc(n.body)}</div><small>${esc(n.time)} · ${esc(n.ch)}</small></div>`).join("");
     NOTIF_POP.hidden = false;
   }
 
   function renderCmdList(q = "") {
     const lq = q.trim().toLowerCase();
     const items = [
+      { label: "▶ Next step of the incident", sub: "Nordic Freight · 14 orders", act: () => go(S.approvalsDone["app-cert"] ? "traffic" : S.reqd ? "sec" : "trace") },
+      { label: "↺ Replay the morning", sub: "Back to 09:46", act: () => { resetDemo(); go("traffic", false); showToast("Back to 9:46"); } },
       ...SCREENS.map(s => ({ label: s.ic + " " + s.lbl, sub: s.grp, act: () => go(s.id) })),
-      ...S.flows.slice(0,4).map(f => ({ label: f.id + " · " + f.partner, sub: f.status, act: () => { go("traffic"); openFlowInspector(f.id); } }))
+      ...S.flows.slice(0,4).map(flowView).map(f => ({ label: f.id + " · " + f.partner, sub: f.status, act: () => { go("traffic"); openFlowInspector(f.id); } }))
     ].filter(x => !lq || x.label.toLowerCase().includes(lq) || x.sub.toLowerCase().includes(lq));
     CMD_LIST.innerHTML = items.slice(0,10).map((it, i) => `<button class="axp-mitem" data-cmd-idx="${i}"><b>${esc(it.label)}</b><small>${esc(it.sub)}</small></button>`).join("");
     CMD_LIST._items = items.slice(0,10);
@@ -10438,7 +10454,7 @@ mirror_assert:
     else if (act === "pick-partner") { S.onboardPartner = actEl.dataset.v; S.onboardChecked = false; S.onboardSubmitted = false; render(); }
     else if (act === "check-onboard") { S.onboardChecked = true; showToast("12/12 pre-flight checks passed"); render(); }
     else if (act === "submit-onboard") { S.onboardSubmitted = true; pushNotif("Slack", S.onboardPartner + " bundle submitted", "Queued for Tier 3."); showToast("Submitted bundle to Tier 3"); render(); }
-    else if (act === "sign-approval") { const id = actEl.dataset.id; S.approvalsDone[id] = true; pushNotif("Audit", "Approved: " + actEl.dataset.title, "Signed by " + me() + "."); if (id === "app-cert") { S.certSigner = me(); S.justRel = true; pushNotif("Payments", "14 orders released", "€14.2M went out before the cut-off."); if (!S.pres.on) setTimeout(() => { if (S.cur === "sec" && S.approvalsDone["app-cert"]) go("traffic"); }, 1700); } showToast(id === "app-cert" ? "Approved. Releasing 14 orders." : "Approved & audited", () => { delete S.approvalsDone[id]; if (id === "app-cert") { S.justRel = false; S.incLeft = 0; } render(); }); render(); }
+    else if (act === "sign-approval") { const id = actEl.dataset.id; S.approvalsDone[id] = true; pushNotif("Audit", "Approved: " + actEl.dataset.title, "Signed by " + me() + "."); if (id === "app-cert") { S.certSigner = me(); S.justRel = true; pushNotif("Payments", "14 orders released", "€14.2M went out before the cut-off.", "traffic"); if (!S.pres.on) setTimeout(() => { if (S.cur === "sec" && S.approvalsDone["app-cert"]) go("traffic"); }, 1700); } showToast(id === "app-cert" ? "Approved. Releasing 14 orders." : "Approved & audited", () => { delete S.approvalsDone[id]; if (id === "app-cert") { S.justRel = false; S.incLeft = 0; } render(); }); render(); }
     else if (act === "add-eval") { S.evalCaseAdded = true; showToast("Added G1 case to YAML suite (483)"); render(); }
     else if (act === "reptab") { S.repTab = actEl.dataset.v; render(); }
     else if (act === "sav-run") { savRun(); }
@@ -10530,7 +10546,7 @@ mirror_assert:
     else if (act === "pres-exit") { S.pres.on = false; render(); }
     else if (act === "pres-reset") { const i = S.pres.i; resetDemo(); S.pres = { on: true, i, min: false }; presGo(i); showToast("Demo reset"); }
     else if (act === "cert-test") { certTest(); }
-    else if (act === "inc-request") { S.reqd = true; pushNotif("Approvals", "Maria Duarte asks for a sign-off", "Rotate the Nordic Freight certificate. Tested on a safe copy."); showToast("Request sent to Daniel Moreau"); render(); if (!S.pres.on) setTimeout(() => { if (S.cur === "trace" && S.reqd) { go("sec"); ROLE_SEL.classList.add("flash"); setTimeout(() => ROLE_SEL.classList.remove("flash"), 1500); } }, 800); }
+    else if (act === "inc-request") { S.reqd = true; pushNotif("Approvals", "Maria Duarte asks for a sign-off", "Rotate the Nordic Freight certificate. Tested on a safe copy.", "sec"); showToast("Request sent to Daniel Moreau"); render(); if (!S.pres.on) setTimeout(() => { if (S.cur === "trace" && S.reqd) { go("sec"); ROLE_SEL.classList.add("flash"); setTimeout(() => ROLE_SEL.classList.remove("flash"), 1500); } }, 800); }
     else if (act === "inc-next") { go(S.approvalsDone["app-cert"] ? "traffic" : S.reqd ? "sec" : "trace"); }
     else if (act === "inc-reset") { resetDemo(); go("traffic", false); showToast("Back to 9:46"); }
     else if (act === "ob-view") { S.onboardView = actEl.dataset.v; render(); MAIN.scrollTop = 0; }
