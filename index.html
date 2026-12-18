@@ -5942,6 +5942,8 @@ html.dark .mr-col.with h3,html.dark .mr-col.with .mr-end{color:#6FD1A4}
 .apc-av img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 14%;transform:scale(1.15);transform-origin:50% 14%}
 @media(prefers-reduced-motion:reduce){.held *,.axp-clock *,.svt,.axp-tbl tr.lv td{animation:none!important}}
 .axp-grid2.tr1{grid-template-columns:minmax(0,1fr)}
+.axp-clock{cursor:pointer}.axp-clock:focus-visible{outline:2px solid #F2C94C;outline-offset:2px}
+.held:not(.ok) .held-next{display:none}.held .held-next{background:#fff;border-color:#ABEFC6;color:#067647}
 </style>
 </head><body>
 
@@ -7277,7 +7279,7 @@ html.dark .mr-col.with h3,html.dark .mr-col.with .mr-end{color:#6FD1A4}
       <div class="axp-brand"><svg class="ax-logo" viewBox="0 0 132 32" height="23" aria-label="Axway" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0,2) scale(0.28)"><path d="M0 2 L0 15.4 L90.2 58.4 L90.4 38.5 L99.8 42.6 L99.8 28.9 L79.5 18.9 L79.1 39.6 Z" fill="#D9272D"/><path d="M10.9 27.5 L11.1 41.2 L74.0 71.5 L90.2 65.6 Z" fill="#D9272D"/><path d="M54.3 68.8 L20.3 52.7 L20.3 66.2 L35.0 73.2 L11.5 97.9 L26.8 97.9 Z" fill="#D9272D"/></g><text x="35" y="23.5" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.03em" fill="#FFFFFF">axway</text></svg><div><b>Amplify Fusion</b><span>Interactive Prototype</span></div></div>
       <button class="axp-back" id="axp-back" title="Back" disabled>←</button>
       <div class="axp-crumb" id="axp-crumb">1 / 11 · Live Traffic</div>
-      <div class="axp-clock" id="axp-clock" aria-label="Time to bank cut-off"></div>
+      <div class="axp-clock" id="axp-clock" data-act="inc-next" role="button" tabindex="0" aria-label="Time to bank cut-off. Go to the next step"></div>
       <div class="axp-role" id="axp-role-wrap">
         <select id="axp-role-sel" aria-label="Persona">
           <option value="lead">Elena Rossi · Platform Lead</option>
@@ -8236,9 +8238,9 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     ],
     marketplaceInstalled: { "m-x12": true, "m-cft-mcp": true, "m-otel": true },
     auditLog: [
-      { t: "13:45", who: "Triage Agent", act: "Correlated FLOW-8842 across 4 runtimes (AS2 cert #991)." },
-      { t: "13:38", who: "Mapping Agent", act: "Drafted X12 810 map v2.4 for Helios Pharma." },
-      { t: "12:50", who: "AI Gateway", act: "Blocked 52 write calls to sap_vendor_bank_update." }
+      { t: "09:44", who: "Triage Agent", act: "Correlated FLOW-8842 across 4 runtimes (AS2 cert #991)." },
+      { t: "09:31", who: "Mapping Agent", act: "Drafted X12 810 map v2.4 for Helios Pharma." },
+      { t: "08:50", who: "AI Gateway", act: "Blocked 52 write calls to sap_vendor_bank_update." }
     ]
   };
 
@@ -8256,9 +8258,16 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     toastTimer = setTimeout(() => TOAST.classList.remove("on"), 3800);
   }
 
+  // story time: the incident starts at 09:46 and the clock runs from there
+  function incTime() {
+    const done = !!(S.approvalsDone && S.approvalsDone["app-cert"]);
+    const el = !S.incT0 ? 0 : done && S.incLeft ? 840 - S.incLeft : Math.min(750, Math.floor((Date.now() - S.incT0) / 1000));
+    const m = 9 * 60 + 46 + Math.floor(el / 60);
+    return String(Math.floor(m / 60)).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0");
+  }
+  function excN() { return (S.bulkReplayed ? 184 : 318) - (S.approvalsDone["app-cert"] ? 14 : 0); }
   function pushNotif(ch, title, body) {
-    const d = new Date();
-    const hm = String(d.getHours()).padStart(2,"0") + ":" + String(d.getMinutes()).padStart(2,"0");
+    const hm = incTime();
     S.notifs.unshift({ id: "n" + Date.now(), time: hm, ch, title, body, unread: true });
     S.auditLog.unshift({ t: hm, who: ROLE_SEL.selectedOptions[0].textContent.split(" · ")[0], act: title });
     syncNotifBadge();
@@ -8273,13 +8282,14 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
   function buildRail() {
     let html = "", lastGrp = "";
     const pendingApp = 4 + (S.wave && S.wave.submitted ? 1 : 0) - Object.keys(S.approvalsDone).length;
-    const excCount = S.bulkReplayed ? 184 : 318;
+    const excCount = excN();
     SCREENS.forEach(sc => {
       if (sc.grp !== lastGrp) { html += '<div class="axp-rgrp">' + esc(sc.grp) + '</div>'; lastGrp = sc.grp; }
       let b = "";
       if (sc.id === "triage") b = '<span class="axp-rcnt">' + excCount + '</span>';
       if (sc.id === "bulk" && !S.bulkReplayed) b = '<span class="axp-rcnt red">140</span>';
       if (sc.id === "sec" && pendingApp > 0) b = '<span class="axp-rcnt red">' + pendingApp + '</span>';
+      if (sc.id === "trace" && !S.approvalsDone["app-cert"]) b = '<span class="axp-rcnt red">14</span>';
       if (sc.id === "reports") b = '<span class="axp-rcnt">€840K</span>';
       html += '<button type="button" data-go="' + sc.id + '" class="' + (sc.id === S.cur ? "on" : "") + '" title="' + esc(sc.lbl) + '"><i class="axp-ri">' + sc.ic + '</i><span>' + esc(sc.lbl) + '</span>' + b + '</button>';
     });
@@ -8354,7 +8364,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
         <div><small>1 · Live Traffic</small><h2>Everything flowing through your systems</h2><p>APIs, events, file transfers, EDI and AI agent calls, each with its own trace ID.</p></div>
         <div class="axp-sh-r">
           <button class="axp-btn" data-go="reports">360° Reports (€840K) →</button>
-          <button class="axp-btn pri" data-go="triage">Exception Triage (${S.bulkReplayed?184:318}) →</button>
+          <button class="axp-btn pri" data-go="triage">Exception Triage (${excN()}) →</button>
         </div>
       </div>
       ${heldBanner()}
@@ -8381,7 +8391,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
       ${estateStrip()}
       <div class="axp-kpis c3">
         ${outcomeTiles("51,240 committed this hour")}
-        <div class="axp-kpi r"><div class="axp-kpi-top"><span>Quarantined</span><span class="axp-tr r">4 groups</span></div><b>${S.bulkReplayed?184:318}</b><em>0 lost payloads</em></div>
+        <div class="axp-kpi r"><div class="axp-kpi-top"><span>Quarantined</span><span class="axp-tr r">${S.approvalsDone["app-cert"]?3:4} groups</span></div><b>${excN()}</b><em>0 lost payloads</em></div>
         <div class="axp-kpi b"><div class="axp-kpi-top"><span>MCP calls (24h)</span><span class="axp-tr a">52 blocked</span></div><b>5,870</b><em>AI Gateway active</em></div>
         <div class="axp-kpi a"><div class="axp-kpi-top"><span>Median latency</span><span class="axp-tr g">−6 ms</span></div><b>44 ms</b><em>0 LLM lag</em></div>
       </div>
@@ -8396,10 +8406,12 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
       { id:"G3", name:"SAP RFC transient timeout", n:112, pat:"Kafka → CFT", sla:"41m", fit:93, why:"18s ERP batch lock. Idempotent retry verified for Tier 1 Ops.", go:"queue", lbl:"Ops Queue" },
       { id:"G4", name:"Blocked MCP write calls", n:52, pat:"MCP Agent", sla:"Blocked", fit:99, why:"External copilot called sap_vendor_bank_update. Blocked & PII masked by AI Gateway.", go:"sec", lbl:"Review Policy" }
     ];
+    const relG = !!S.approvalsDone["app-cert"];
+    if (relG) Object.assign(groups[1], { n: 0, sla: "Cleared", go: "sec", lbl: "View audit" }); else groups[1].sla = leftMin() + "m";
     const owners = ["Maria Duarte (T1)", "Marcus Lind (T2)", "Daniel Moreau (T3)"];
     return `<div class="axp-scr">
       <div class="axp-sh">
-        <div><small>2 · Problem Triage</small><h2>Why things broke, grouped by cause</h2><p>318 exceptions clustered into 4 root causes, each with a suggested owner.</p></div>
+        <div><small>2 · Problem Triage</small><h2>Why things broke, grouped by cause</h2><p>${excN()} exceptions clustered into ${S.approvalsDone["app-cert"]?3:4} root causes, each with a suggested owner.</p></div>
         <div class="axp-sh-r">
           <button class="axp-btn ${S.triageApproved?"ok":"pri"}" data-act="approve-triage">${S.triageApproved?"✓ Plan Dispatched":"✓ Approve Plan"}</button>
           <button class="axp-btn" data-go="bulk">Batch Recovery →</button>
@@ -8408,10 +8420,10 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
       ${S.triageApproved?`<div class="axp-banner g"><b>✓ Dispatched.</b><span>Owners notified with correlated root-cause briefs. Audit EV-9041 written.</span></div>`:""}
       <div class="axp-card"><div class="axp-tw"><table class="axp-tbl">
         <thead><tr><th>Group &amp; Root Cause</th><th>Count</th><th>Cut-off</th><th>Owner</th><th>Action</th></tr></thead>
-        <tbody>${groups.map(g => `<tr class="${g.id==="G1"?"hot":""}">
+        <tbody>${groups.map(g => `<tr class="${(g.id==="G2"&&!relG)||(g.id==="G1"&&relG)?"hot":""}">
           <td><span class="axp-chip d">${g.id}</span> <b>${esc(g.name)}</b><small>${esc(g.pat)}</small></td>
           <td><b style="font-size:16px">${g.n}</b></td>
-          <td><span class="axp-chip ${g.id==="G1"||g.id==="G2"?"r":"a"}">${g.sla}</span></td>
+          <td><span class="axp-chip ${g.id==="G2"&&relG?"g":g.id==="G1"||g.id==="G2"?"r":"a"}">${g.sla}</span></td>
           <td><select data-act="reassign" data-g="${g.id}" style="height:28px;border-radius:6px;border:1px solid #D0D7E0;padding:0 6px;font-size:12px">${owners.map(o=>`<option ${S.groupOwners[g.id]===o?"selected":""}>${o}</option>`).join("")}</select></td>
           <td><button class="axp-btn sm" data-act="toggle-why" data-g="${g.id}">${S.triageWhyOpen[g.id]?"Hide":"Why"}</button> <button class="axp-btn sm pri" data-go="${g.go}">${g.lbl}</button></td>
         </tr>${S.triageWhyOpen[g.id]?`<tr><td colspan="5" style="background:#F5F8FF;padding:7px 12px;color:#1D3A8A"><b>Why ${g.id}:</b> ${esc(g.why)}</td></tr>`:""}`).join("")}</tbody>
@@ -8505,9 +8517,9 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     };
     const cur = nodes[S.traceNode] || nodes.b2bi;
     const qa = {
-      q1: "Cleared Gateway (42 ms) & Fusion (31 ms), then quarantined at B2Bi due to expired AS2 cert #991.",
-      q2: "All 14 Nordic Freight orders (€14.2M) are queued in the same B2Bi bin. None are lost.",
-      q3: "Yes. Fusion drafted it: rotate to #992 and replay the 14 orders. Test it on a safe copy, then a person approves."
+      q1: rel ? "An expired AS2 certificate (#991) stopped the orders at B2Bi. Certificate #992 is now live." : "Cleared Gateway (42 ms) & Fusion (31 ms), then quarantined at B2Bi due to expired AS2 cert #991.",
+      q2: rel ? "All 14 orders (€14.2M) were replayed once each. None lost, none duplicated." : "All 14 Nordic Freight orders (€14.2M) are queued in the same B2Bi bin. None are lost.",
+      q3: rel ? "Done. Tested on a safe copy, then approved by " + (S.certSigner || "Daniel Moreau") + "." : "Yes. Fusion drafted it: rotate to #992 and replay the 14 orders. Test it on a safe copy, then a person approves."
     };
     const cols = [
       { n:"1 · API Gateway", sub:"200 OK · 42 ms", c:"#067647", ev:[["13:41:02.11","mTLS & OAuth OK"],["13:41:02.14","OTel ID stamped"]] },
@@ -9956,8 +9968,12 @@ mirror_assert:
         + (st > 0 ? `<button type="button" data-act="inc-reset" title="Replay the morning">↺</button>` : "");
     }
     el.querySelector("b").textContent = clkFmt(left);
+    const hs = document.getElementById("held-s");
+    if (hs && !done && !S.justRel) hs.textContent = (left < 300 ? "Under 5 min to cut-off. " : "Handshake failing. ") + "14 orders held";
   }
   setInterval(() => { if (!FS.hidden) syncClock(); }, 1000);
+  document.getElementById("axp-clock").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.id === "axp-clock") { e.preventDefault(); e.target.click(); } });
+  const leftMin = () => Math.max(2, Math.ceil((S.incT0 ? clockLeft() : 840) / 60));
 
   // Live Traffic: the alert is a normal product alert, and it turns green when the orders go through
   function heldBanner() {
@@ -9967,7 +9983,7 @@ mirror_assert:
       <div class="held-t"><b>Nordic Freight · AS2</b><span id="held-s">${show ? "Released. All 14 orders went through" : "Handshake failing. 14 orders held"}</span></div>
       <div class="held-tok">${tokens(INC_N)}</div>
       <div class="held-amt"><b id="held-a">${show ? "€0" : "€14.2M"}</b><small>still held</small></div>
-      ${ok ? "" : `<button type="button" class="axp-btn red" data-go="trace">Investigate →</button>`}
+      ${ok ? `<button type="button" class="axp-btn held-next" data-go="reports">3 more certificates expire within 30 days →</button>` : `<button type="button" class="axp-btn red" data-go="trace">Investigate →</button>`}
     </div>`;
   }
   function relAnimate() {
@@ -10137,7 +10153,7 @@ mirror_assert:
   function procData() {
     const cert = !!S.approvalsDone["app-cert"], batch = !!S.bulkReplayed;
     return [
-      { n: "Order to cash", big: cert ? "Cleared" : "€14.2M", line: cert ? "14 orders released" : "14 orders held, expired certificate", left: cert ? "" : "14 min to cut-off", go: "sec", cta: cert ? "Open the audit trail" : "Approve the certificate", c: cert ? "g" : "r" },
+      { n: "Order to cash", big: cert ? "Cleared" : "€14.2M", line: cert ? "14 orders released" : "14 orders held, expired certificate", left: cert ? "" : leftMin() + " min to cut-off", go: "sec", cta: cert ? "Open the audit trail" : "Approve the certificate", c: cert ? "g" : "r" },
       { n: "Procure to pay", big: batch ? "6 invoices" : "140 invoices", line: batch ? "Held for review" : "Held, a partner added a tax field", left: batch ? "" : "28 min to cut-off", go: "bulk", cta: batch ? "Review the 6" : "Replay 134 safely", c: batch ? "a" : "r" },
       { n: "Files and events", big: "112 messages", line: "Retrying, SAP is slow to answer", left: "41 min to cut-off", go: "queue", cta: "Open the queue", c: "a" },
       { n: "Agent actions", big: "52 writes", line: "Blocked until a person approves", left: "", go: "sec", cta: "See the rule", c: "g" }
@@ -10326,6 +10342,7 @@ mirror_assert:
   function openPrototype(startId = "traffic", auto = false) {
     prevFocus = document.activeElement;
     FS.hidden = false;
+    if (!S.approvalsDone["app-cert"] && !S.certTested && !S.incTraced) S.incT0 = 0;
     document.documentElement.classList.add("noscroll");
     S.cur = SCREENS.some(x => x.id === startId) ? startId : "traffic";
     render();
@@ -10486,6 +10503,7 @@ mirror_assert:
     else if (act === "pres-reset") { const i = S.pres.i; resetDemo(); S.pres = { on: true, i, min: false }; presGo(i); showToast("Demo reset"); }
     else if (act === "cert-test") { certTest(); }
     else if (act === "inc-request") { S.reqd = true; pushNotif("Approvals", "Maria Duarte asks for a sign-off", "Rotate the Nordic Freight certificate. Tested on a safe copy."); showToast("Request sent to Daniel Moreau"); render(); if (!S.pres.on) setTimeout(() => { if (S.cur === "trace" && S.reqd) { go("sec"); ROLE_SEL.classList.add("flash"); setTimeout(() => ROLE_SEL.classList.remove("flash"), 1500); } }, 800); }
+    else if (act === "inc-next") { go(S.approvalsDone["app-cert"] ? "traffic" : S.reqd ? "sec" : "trace"); }
     else if (act === "inc-reset") { resetDemo(); go("traffic", false); showToast("Back to 9:46"); }
     else if (act === "ob-view") { S.onboardView = actEl.dataset.v; render(); MAIN.scrollTop = 0; }
     else if (act === "wv-filter") { S.wave.f = actEl.dataset.v; render(); }
