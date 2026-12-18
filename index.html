@@ -1,7 +1,11 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0C2340">
 <title>Axway Amplify Fusion · Orchestration &amp; Integration</title>
-<meta name="description" content="Axway Amplify Fusion sovereign hybrid orchestration, integration, interactive prototype, and Agentic Eval System.">
+<meta name="description" content="A €14.2M payment is stuck 14 minutes before the bank cut-off. An interactive product story and clickable prototype for Axway Amplify Fusion: find the cause, test the fix, get a person to approve, release the orders. Independent concept, illustrative figures.">
+<meta property="og:type" content="website"><meta property="og:title" content="Axway Amplify Fusion: one stuck payment, four steps to fix it">
+<meta property="og:description" content="A product story and clickable prototype. Follow one incident from alert to release. Independent concept, illustrative figures.">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Axway Amplify Fusion: one stuck payment, four steps to fix it">
+<meta name="twitter:description" content="A product story and clickable prototype. Independent concept, illustrative figures.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><path d=%22M0 2 L0 15.4 L90.2 58.4 L90.4 38.5 L99.8 42.6 L99.8 28.9 L79.5 18.9 L79.1 39.6 Z%22 fill=%22%23D9272D%22/><path d=%22M10.9 27.5 L11.1 41.2 L74.0 71.5 L90.2 65.6 Z%22 fill=%22%23D9272D%22/><path d=%22M54.3 68.8 L20.3 52.7 L20.3 66.2 L35.0 73.2 L11.5 97.9 L26.8 97.9 Z%22 fill=%22%23D9272D%22/></svg>">
 <script>try{if(localStorage.getItem("axway.fusion.theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}</script>
 <style>
@@ -5944,6 +5948,8 @@ html.dark .mr-col.with h3,html.dark .mr-col.with .mr-end{color:#6FD1A4}
 .axp-grid2.tr1{grid-template-columns:minmax(0,1fr)}
 .axp-clock{cursor:pointer}.axp-clock:focus-visible{outline:2px solid #F2C94C;outline-offset:2px}
 .held:not(.ok) .held-next{display:none}.held .held-next{background:#fff;border-color:#ABEFC6;color:#067647}
+#ax-proto-fs button:focus-visible,#ax-proto-fs [data-act]:focus-visible,#ax-proto-fs [data-go]:focus-visible{outline:2px solid #3D63DD;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.tk,.rp-bar i,.axp-clock,.held{transition:none!important}}
 </style>
 </head><body>
 
@@ -5980,6 +5986,7 @@ html.dark .mr-col.with h3,html.dark .mr-col.with .mr-end{color:#6FD1A4}
       <p class="lede">AI agents are only as useful as what they can safely reach. Amplify Fusion is the orchestration layer that connects agents, APIs, files, and B2B traffic to your core systems, under one set of rules, with proof before anything goes live.</p>
       <div class="entry-actions">
         <button type="button" class="jbtn pri" data-axopen="traffic">Open interactive prototype</button>
+        <button type="button" class="jbtn" data-axopen="traffic" data-axtour>Take the guided tour</button>
       </div>
       <ul class="intro-benefits">
         <li><b>Connected to your core systems</b><span>APIs, Kafka, SecureTransport, B2Bi, Transfer CFT, and SAP, all in one place.</span></li>
@@ -7139,7 +7146,7 @@ html.dark .mr-col.with h3,html.dark .mr-col.with .mr-end{color:#6FD1A4}
 <footer><div class="wrap">
   <span class="brand"><svg class="ax-logo" viewBox="0 0 132 32" height="23" aria-label="Axway" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0,2) scale(0.28)"><path d="M0 2 L0 15.4 L90.2 58.4 L90.4 38.5 L99.8 42.6 L99.8 28.9 L79.5 18.9 L79.1 39.6 Z" fill="#D9272D"/><path d="M10.9 27.5 L11.1 41.2 L74.0 71.5 L90.2 65.6 Z" fill="#D9272D"/><path d="M54.3 68.8 L20.3 52.7 L20.3 66.2 L35.0 73.2 L11.5 97.9 L26.8 97.9 Z" fill="#D9272D"/></g><text x="35" y="23.5" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.03em" fill="#FFFFFF">axway</text></svg><span style="opacity:.4">|</span><span>Amplify Fusion</span></span>
   <span class="sp"></span>
-  <span><b>Illustrative product story, interactive prototype &amp; Agentic Eval System.</b></span>
+  <span><b>Illustrative product story, interactive prototype &amp; Agentic Eval System.</b> Every figure is made up to show the idea. Savings are costed from sample data, not from any customer.</span>
 </div></footer>
 
 <!-- ==================== GUIDED DIAGRAM WALKTHROUGH & EXPLORE ==================== -->
@@ -8302,6 +8309,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     CRUMB.textContent = (idx + 1) + " / " + SCREENS.length + " · " + sc.lbl;
     BACK.disabled = S.hist.length === 0;
     JUMP_SEL.value = S.cur;
+    if (!FS.hidden) { document.title = sc.lbl + " · Amplify Fusion prototype"; try { history.replaceState(null, "", "#proto=" + sc.id); } catch (e) {} }
     CAP.innerHTML = '<b>' + esc(sc.lbl) + '</b> ' + esc(sc.cap);
     if (PLAY_BTN) PLAY_BTN.textContent = S.playing ? "❚❚ Pause" : "▶ Auto";
     if (PLAY_BTN) PLAY_BTN.classList.toggle("on", S.playing);
@@ -9973,6 +9981,11 @@ mirror_assert:
   }
   setInterval(() => { if (!FS.hidden) syncClock(); }, 1000);
   document.getElementById("axp-clock").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.id === "axp-clock") { e.preventDefault(); e.target.click(); } });
+  let hiddenAt = 0;
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) hiddenAt = Date.now();
+    else if (hiddenAt) { if (S.incT0 && !S.approvalsDone["app-cert"]) S.incT0 += Date.now() - hiddenAt; hiddenAt = 0; }
+  });
   const leftMin = () => Math.max(2, Math.ceil((S.incT0 ? clockLeft() : 840) / 60));
 
   // Live Traffic: the alert is a normal product alert, and it turns green when the orders go through
@@ -10121,6 +10134,7 @@ mirror_assert:
     S.role = st.who; render();
     MAIN.scrollTop = 0;
   }
+  let presTimer = 0;
   function presStep(d) {
     if (!S.pres.on) return;
     const n = S.pres.i + d;
@@ -10139,7 +10153,7 @@ mirror_assert:
     P.hidden = false; P.classList.toggle("min", !!S.pres.min);
     P.innerHTML = `<div class="axp-pres-h"><span class="axp-pres-n">${S.pres.i + 1} / ${n}</span><b>${esc(st.t)}</b><button type="button" class="axp-pres-x" data-act="pres-min" title="${S.pres.min ? "Expand" : "Minimize"}">${S.pres.min ? "▲" : "▼"}</button></div>
       <div class="axp-pres-b"><p><em>As</em>${esc(who)}</p><p><em>Say</em>${esc(st.say)}</p><p><em>Show</em>${esc(st.show)}</p></div>
-      <div class="axp-pres-f"><button type="button" class="axp-bar-btn" data-act="pres-prev" ${S.pres.i === 0 ? "disabled" : ""}>◀ Back</button><div class="axp-pres-d">${PRES.map((_, k) => `<i class="${k === S.pres.i ? "on" : k < S.pres.i ? "done" : ""}"></i>`).join("")}</div><button type="button" class="axp-bar-btn" data-act="pres-next">${S.pres.i === n - 1 ? "Finish" : "Next ▶"}</button><button type="button" class="axp-bar-btn" data-act="pres-reset" title="Return every screen to its starting state">Reset demo</button><button type="button" class="axp-bar-btn" data-act="pres-exit">Exit</button></div>`;
+      <div class="axp-pres-f"><button type="button" class="axp-bar-btn" data-act="pres-prev" ${S.pres.i === 0 ? "disabled" : ""}>◀ Back</button><div class="axp-pres-d">${PRES.map((_, k) => `<i class="${k === S.pres.i ? "on" : k < S.pres.i ? "done" : ""}"></i>`).join("")}</div><button type="button" class="axp-bar-btn" data-act="pres-next">${S.pres.i === n - 1 ? "Finish" : "Next ▶"}</button><button type="button" class="axp-bar-btn" data-act="pres-auto" title="Advance every 9 seconds">${S.pres.auto ? "❚❚ Auto" : "▶ Auto"}</button><button type="button" class="axp-bar-btn" data-act="pres-reset" title="Return every screen to its starting state">Reset demo</button><button type="button" class="axp-bar-btn" data-act="pres-exit">Exit</button></div>`;
   }
   document.addEventListener("keydown", e => {
     if (FS.hidden || !S.pres.on) return;
@@ -10339,7 +10353,9 @@ mirror_assert:
   }
 
   let prevFocus = null;
+  const STORY_TITLE = document.title;
   function openPrototype(startId = "traffic", auto = false) {
+    if (window.innerWidth < 700) setTimeout(() => showToast("Best on a larger screen"), 600);
     prevFocus = document.activeElement;
     FS.hidden = false;
     if (!S.approvalsDone["app-cert"] && !S.certTested && !S.incTraced) S.incT0 = 0;
@@ -10350,7 +10366,7 @@ mirror_assert:
     MAIN.focus({ preventScroll: true });
   }
   function closePrototype() {
-    stopAuto(); FS.hidden = true; DRAWER.hidden = true; S.chatOpen = false; CMD_MODAL.hidden = true; NOTIF_POP.hidden = true;
+    stopAuto(); FS.hidden = true; document.title = STORY_TITLE; try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} DRAWER.hidden = true; S.chatOpen = false; CMD_MODAL.hidden = true; NOTIF_POP.hidden = true;
     document.documentElement.classList.remove("noscroll");
     if (prevFocus && prevFocus.isConnected) prevFocus.focus({ preventScroll: true });
   }
@@ -10361,7 +10377,11 @@ mirror_assert:
     const el = e.target instanceof Element ? e.target : null;
     if (!el) return;
     const launcher = el.closest("[data-axopen]");
-    if (launcher) { e.preventDefault(); openPrototype(launcher.dataset.axopen || "traffic", launcher.hasAttribute("data-axplay")); return; }
+    if (launcher) {
+      e.preventDefault(); openPrototype(launcher.dataset.axopen || "traffic", launcher.hasAttribute("data-axplay"));
+      if (launcher.hasAttribute("data-axtour")) { resetDemo(); S.pres = { on: true, i: 0, min: false }; presGo(0); }
+      return;
+    }
     if (FS.hidden) return;
 
     if (el.closest("#axp-close-btn")) { closePrototype(); return; }
@@ -10498,6 +10518,14 @@ mirror_assert:
     else if (act === "pres-start") { if (S.pres.on) { S.pres.on = false; render(); } else { resetDemo(); S.pres = { on: true, i: 0, min: false }; presGo(0); showToast("Demo reset to a clean start"); } }
     else if (act === "pres-next") { presStep(1); }
     else if (act === "pres-prev") { presStep(-1); }
+    else if (act === "pres-auto") {
+      clearInterval(presTimer); S.pres.auto = !S.pres.auto; renderPres();
+      if (S.pres.auto) presTimer = setInterval(() => {
+        if (!S.pres.on || !S.pres.auto || FS.hidden) { clearInterval(presTimer); return; }
+        if (S.pres.i >= PRES.length - 1) { S.pres.auto = false; clearInterval(presTimer); renderPres(); return; }
+        presStep(1);
+      }, 9000);
+    }
     else if (act === "pres-min") { S.pres.min = !S.pres.min; renderPres(); }
     else if (act === "pres-exit") { S.pres.on = false; render(); }
     else if (act === "pres-reset") { const i = S.pres.i; resetDemo(); S.pres = { on: true, i, min: false }; presGo(i); showToast("Demo reset"); }
@@ -10580,6 +10608,7 @@ mirror_assert:
   });
 
   window.__axProto = { open: openPrototype, close: closePrototype, go, sync: syncTopAndBar };
+  { const m = /^#proto=([a-z]+)$/.exec(location.hash); if (m && SCREENS.some(x => x.id === m[1])) openPrototype(m[1]); }
 })();
 
 
