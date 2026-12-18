@@ -5873,6 +5873,75 @@ html.dark .mr-col.with h3,html.dark .mr-col.with .mr-end{color:#6FD1A4}
 .sv-note{margin:8px 0 0;font-size:11.5px;color:#98A2B3}
 @media(max-width:1000px){.sv-main,.sv-top{grid-template-columns:1fr}.sv-asm-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.sv *{animation:none!important;transition:none!important}}
+/* ===== incident, shown in the product ===== */
+.axp-clock{display:flex;align-items:center;gap:9px;height:34px;padding:0 11px;border-radius:8px;background:rgba(228,0,43,.2);border:1px solid rgba(255,77,106,.6);color:#fff;font-size:12.5px;font-weight:650;white-space:nowrap;flex:none;transition:background .4s,border-color .4s}
+.axp-clock b{font-size:15px;font-variant-numeric:tabular-nums}
+.axp-clock .dot{width:8px;height:8px;border-radius:50%;background:#FF4D6A;animation:clkPulse 1.2s infinite}
+.axp-clock.hot{animation:clkHot 1s infinite}
+.axp-clock.ok{background:rgba(18,183,106,.2);border-color:rgba(18,183,106,.65)}
+.axp-clock .ck{font-style:normal;color:#12B76A;font-weight:800}
+.axp-clock .st{display:flex;gap:3px}
+.axp-clock .st i{width:14px;height:4px;border-radius:2px;background:rgba(255,255,255,.28);transition:background .4s}
+.axp-clock .st i.on{background:#12B76A}
+.axp-clock button{width:22px;height:22px;border-radius:6px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;cursor:pointer;font-size:12px;line-height:1}
+.axp-clock button:hover{background:rgba(255,255,255,.22)}
+@keyframes clkPulse{0%{box-shadow:0 0 0 0 rgba(255,77,106,.6)}70%,100%{box-shadow:0 0 0 7px rgba(255,77,106,0)}}
+@keyframes clkHot{50%{background:rgba(228,0,43,.5)}}
+.axp-role select.flash{animation:roleFlash 1.4s ease}
+@keyframes roleFlash{0%,60%{box-shadow:0 0 0 3px #F2C94C;border-color:#F2C94C}100%{box-shadow:none}}
+@media(max-width:1100px){.axp-clock .st{display:none}}
+@media(max-width:1000px){.axp-clock{padding:0 8px;gap:6px}.axp-clock>span:not(.st){font-size:0}.axp-clock>span:not(.st) b{font-size:14px}.axp-clock .ck{font-size:14px}.axp-clock>span:not(.st) b::after{content:""}}
+@media(max-width:900px){.axp-crumb{display:none}.axp-top .axp-clock{margin-left:auto}#axp-cmd-btn{display:none}#axp-role-wrap select{max-width:150px}.axp-clock button{display:none}}
+
+.held{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:12px;padding:12px 16px;border-radius:12px;background:#FEF3F2;border:1px solid #FDA29B;border-left:5px solid #E4002B;transition:background .6s,border-color .6s}
+.held-dot{width:10px;height:10px;flex:none;border-radius:50%;background:#E4002B;animation:clkPulse 1.2s infinite}
+.held-t{min-width:170px}
+.held-t b{display:block;font-size:14px;color:#0C2340}
+.held-t span{font-size:12.5px;font-weight:650;color:#B42318}
+.held-tok{display:flex;flex:1;flex-wrap:wrap;gap:4px;min-width:150px}
+.held-amt{text-align:right}
+.held-amt b{display:block;font-size:24px;line-height:1;color:#B42318;font-variant-numeric:tabular-nums}
+.held-amt small{font-size:11px;color:#667085}
+.tk{display:inline-block;width:12px;height:16px;border-radius:3px;background:#E4002B;box-shadow:inset 0 3px 0 rgba(255,255,255,.35);transition:background .3s ease;transition-delay:calc(var(--i)*90ms)}
+.held.ok{background:#ECFDF3;border-color:#ABEFC6;border-left-color:#12B76A}
+.held.ok .tk{background:#12B76A}
+.held.ok .held-dot{background:#12B76A;animation:none}
+.held.ok .held-t span,.held.ok .held-amt b{color:#067647}
+.axp-tbl tr.lv td{animation:lvFlash 1.4s ease-out}
+@keyframes lvFlash{from{background:#DDF5E8}to{background:transparent}}
+.svt{fill:#E4002B;animation:svtp 1.6s ease-in-out infinite;animation-delay:calc(var(--i)*70ms)}
+.svt.g{fill:#12B76A;animation:none}
+@keyframes svtp{50%{opacity:.4}}
+
+.fixw-certs{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;margin-bottom:12px}
+.cert{display:flex;flex-direction:column;gap:3px;padding:10px 12px;border:1px solid;border-radius:10px}
+.cert .axp-chip{align-self:flex-start}
+.cert b{font-size:13.5px;color:#0C2340}
+.cert small{font-size:11.5px;color:#667085}
+.cert.old{background:#FEF3F2;border-color:#FDA29B}
+.cert.new{background:#ECFDF3;border-color:#ABEFC6}
+.fixw-arrow{font-size:20px;color:#98A2B3}
+.rp{display:grid;grid-template-columns:auto auto minmax(60px,1fr) auto;gap:10px;align-items:center}
+.rp-l{font-size:12px;font-weight:700;color:#475467}
+.rp-tok{display:flex;gap:3px}
+.rp-tok .tk{background:#D0D5DD;transition-delay:0s}
+.rp-tok .tk.on{background:#12B76A}
+.rp-bar{height:6px;border-radius:3px;background:#EEF1F4;overflow:hidden}
+.rp-bar i{display:block;height:100%;width:0;background:#12B76A;transition:width .2s linear}
+.rp b{font-size:12.5px;color:#0C2340;font-variant-numeric:tabular-nums}
+.rp-res{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.fixw-a{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.fixw.ok,.apc.ok{border-left:4px solid #12B76A}
+.apc{border-left:4px solid #E4002B}
+.apc.idle{border-left-color:#98A2B3}
+.apc-h{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.apc-h>div{flex:1;min-width:0}
+.apc-h b{display:block;font-size:14px;color:#0C2340}
+.apc-h small{font-size:12px;color:#667085}
+.apc-av{width:38px;height:38px;flex:none;border-radius:50%;overflow:hidden;border:2px solid #fff;box-shadow:0 0 0 1px #E3E8EE}
+.apc-av img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 14%;transform:scale(1.15);transform-origin:50% 14%}
+@media(prefers-reduced-motion:reduce){.held *,.axp-clock *,.svt,.axp-tbl tr.lv td{animation:none!important}}
+.axp-grid2.tr1{grid-template-columns:minmax(0,1fr)}
 </style>
 </head><body>
 
@@ -7208,6 +7277,7 @@ html.dark .mr-col.with h3,html.dark .mr-col.with .mr-end{color:#6FD1A4}
       <div class="axp-brand"><svg class="ax-logo" viewBox="0 0 132 32" height="23" aria-label="Axway" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0,2) scale(0.28)"><path d="M0 2 L0 15.4 L90.2 58.4 L90.4 38.5 L99.8 42.6 L99.8 28.9 L79.5 18.9 L79.1 39.6 Z" fill="#D9272D"/><path d="M10.9 27.5 L11.1 41.2 L74.0 71.5 L90.2 65.6 Z" fill="#D9272D"/><path d="M54.3 68.8 L20.3 52.7 L20.3 66.2 L35.0 73.2 L11.5 97.9 L26.8 97.9 Z" fill="#D9272D"/></g><text x="35" y="23.5" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.03em" fill="#FFFFFF">axway</text></svg><div><b>Amplify Fusion</b><span>Interactive Prototype</span></div></div>
       <button class="axp-back" id="axp-back" title="Back" disabled>←</button>
       <div class="axp-crumb" id="axp-crumb">1 / 11 · Live Traffic</div>
+      <div class="axp-clock" id="axp-clock" aria-label="Time to bank cut-off"></div>
       <div class="axp-role" id="axp-role-wrap">
         <select id="axp-role-sel" aria-label="Persona">
           <option value="lead">Elena Rossi · Platform Lead</option>
@@ -8074,7 +8144,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     triageApproved: false, triageWhyOpen: { G1: true },
     groupOwners: { G1: "Marcus Lind (T2)", G2: "Maria Duarte (T1)", G3: "Maria Duarte (T1)", G4: "Daniel Moreau (T3)" },
     bulkReplayed: false, queueTab: "ops", pulledIds: [], retriedIds: [],
-    traceTab: "topo", traceNode: "b2bi", traceQA: null, incTraced: false, certTested: false,
+    traceTab: "topo", traceNode: "b2bi", traceQA: null, incTraced: false, certTested: false, reqd: false, incT0: 0, incLeft: 0, justRel: false, certSigner: "", certTest: { st: "idle", n: 0, rid: 0 },
     sandboxRan: false, patchSubmitted: false,
     onboardPartner: "Nordic Logistics", onboardChecked: false, onboardSubmitted: false,
     approvalsDone: {}, evalCaseAdded: false,
@@ -8227,6 +8297,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     if (PLAY_BTN) PLAY_BTN.classList.toggle("on", S.playing);
     if (MAN_BTN) MAN_BTN.classList.toggle("on", !S.playing);
     ROLE_SEL.value = S.role;
+    syncClock();
     syncNotifBadge();
     buildRail();
   }
@@ -8273,8 +8344,11 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
   function renderTraffic() {
     const pats = ["ALL", "API", "B2Bi EDI", "MFT", "Events", "MCP Agent"];
     const sts = ["ALL", "Quarantined", "Policy Block", "Retrying", "Committed"];
-    const rows = S.flows.filter(f => (S.trafficPat==="ALL" || f.pat===S.trafficPat) && (S.trafficSt==="ALL" || f.status===S.trafficSt));
+    const rel = !!S.approvalsDone["app-cert"];
+    const rows = S.flows.map(f => rel && f.partner === "Nordic Freight" ? Object.assign({}, f, { status: "Committed", hot: 0, sla: "Met", ms: "480 ms", cause: "Released after approval" }) : f)
+      .filter(f => (S.trafficPat==="ALL" || f.pat===S.trafficPat) && (S.trafficSt==="ALL" || f.status===S.trafficSt));
     const chip = st => st==="Committed"?"g":st==="Retrying"?"a":"r";
+    if (S.justRel) queueMicrotask(relAnimate);
     return `<div class="axp-scr">
       <div class="axp-sh">
         <div><small>1 · Live Traffic</small><h2>Everything flowing through your systems</h2><p>APIs, events, file transfers, EDI and AI agent calls, each with its own trace ID.</p></div>
@@ -8283,14 +8357,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
           <button class="axp-btn pri" data-go="triage">Exception Triage (${S.bulkReplayed?184:318}) →</button>
         </div>
       </div>
-      ${estateStrip()}
-      <div class="axp-kpis c3">
-        ${outcomeTiles("51,240 committed this hour")}
-        <div class="axp-kpi r"><div class="axp-kpi-top"><span>Quarantined</span><span class="axp-tr r">4 groups</span></div><b>${S.bulkReplayed?184:318}</b><em>0 lost payloads</em></div>
-        <div class="axp-kpi b"><div class="axp-kpi-top"><span>MCP calls (24h)</span><span class="axp-tr a">52 blocked</span></div><b>5,870</b><em>AI Gateway active</em></div>
-        <div class="axp-kpi a"><div class="axp-kpi-top"><span>Median latency</span><span class="axp-tr g">−6 ms</span></div><b>44 ms</b><em>0 LLM lag</em></div>
-      </div>
-      ${procBand()}
+      ${heldBanner()}
       <div class="axp-card">
         <div class="axp-ch"><b>Execution Stream</b><small>Click a row to inspect payload</small></div>
         <div class="axp-pills">
@@ -8300,7 +8367,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
         </div>
         <div class="axp-tw"><table class="axp-tbl">
           <thead><tr><th>Flow</th><th>Partner</th><th>Pattern</th><th>Path</th><th>Payload &amp; Detail</th><th>Status</th><th>SLA</th></tr></thead>
-          <tbody>${rows.map(f => `<tr class="clk ${f.hot?"hot":""} ${S.selectedFlow===f.id?"sel":""}" data-act="inspect-flow" data-id="${f.id}">
+          <tbody id="axp-live">${rows.map(f => `<tr class="clk ${f.hot?"hot":""} ${S.selectedFlow===f.id?"sel":""}" data-act="inspect-flow" data-id="${f.id}">
             <td><b>${f.id}</b><small>${f.trace}</small></td>
             <td><b>${esc(f.partner)}</b><small>${esc(f.amount)}</small></td>
             <td><span class="axp-chip b">${esc(f.pat)}</span></td>
@@ -8311,6 +8378,14 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
           </tr>`).join("")}</tbody>
         </table></div>
       </div>
+      ${estateStrip()}
+      <div class="axp-kpis c3">
+        ${outcomeTiles("51,240 committed this hour")}
+        <div class="axp-kpi r"><div class="axp-kpi-top"><span>Quarantined</span><span class="axp-tr r">4 groups</span></div><b>${S.bulkReplayed?184:318}</b><em>0 lost payloads</em></div>
+        <div class="axp-kpi b"><div class="axp-kpi-top"><span>MCP calls (24h)</span><span class="axp-tr a">52 blocked</span></div><b>5,870</b><em>AI Gateway active</em></div>
+        <div class="axp-kpi a"><div class="axp-kpi-top"><span>Median latency</span><span class="axp-tr g">−6 ms</span></div><b>44 ms</b><em>0 LLM lag</em></div>
+      </div>
+      ${procBand()}
     </div>`;
   }
 
@@ -8419,11 +8494,12 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
   }
 
   function renderTrace() {
+    const rel = !!S.approvalsDone["app-cert"];
     const nodes = {
       partner: { t:"Nordic Freight", st:"Sent", ms:"0 ms", d:"EDI X12 850 Order #8842 (€1.3M) sent via AS2." },
       gw:      { t:"API & AI Gateway", st:"200 OK", ms:"42 ms", d:"mTLS valid. OTel ID otel-9f8842 stamped at edge." },
       fusion:  { t:"Amplify Fusion", st:"Mapped", ms:"31 ms", d:"Converted X12 850 to canonical JSON + B2Bi envelope." },
-      b2bi:    { t:"Axway B2Bi", st:"QUARANTINED", ms:"Stopped", d:"Partner AS2 cert #991 expired 02:00 UTC. 14 orders safely queued." },
+      b2bi:    { t:"Axway B2Bi", st:rel?"RELEASED":"QUARANTINED", ms:rel?"Replayed":"Stopped", d:rel?"Certificate #992 is live. The 14 orders were replayed once each.":"Partner AS2 cert #991 expired 02:00 UTC. 14 orders safely queued." },
       st:      { t:"SecureTransport", st:"Waiting", ms:"—", d:"Waiting on B2Bi completion to send ASN receipt." },
       sap:     { t:"SAP S/4HANA", st:"Protected", ms:"—", d:"Idempotency key reserved; 0 partial writes." }
     };
@@ -8446,27 +8522,27 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
           <button class="axp-btn" data-go="patch">Next cause: tax-field drift →</button>
         </div>
       </div>
-      ${certFixCard()}
       <div class="axp-tabs">
         <button class="${S.traceTab==="topo"?"on":""}" data-act="trtab" data-v="topo">Interactive Topology Map</button>
         <button class="${S.traceTab==="four"?"on":""}" data-act="trtab" data-v="four">4 Runtimes, 1 Answer</button>
       </div>
-      ${S.traceTab==="topo" ? `<div class="axp-grid2">
+      ${S.traceTab==="topo" ? `<div class="axp-grid2 tr1">
         <div class="axp-col">
           <div class="axp-card">
             <div class="axp-topo"><svg viewBox="0 0 900 185" xmlns="http://www.w3.org/2000/svg">
               <defs><marker id="ta3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8C9AA8"/></marker></defs>
               <path d="M140 86 H174 M314 86 H348 M488 86 H522" stroke="#12B76A" stroke-width="3" fill="none" marker-end="url(#ta3)"/>
-              <path d="M662 86 H696 M696 86 C722 86 722 140 752 140" stroke="#E4002B" stroke-width="2.4" stroke-dasharray="6 4" fill="none" marker-end="url(#ta3)"/>
-              <path d="M662 86 C710 86 710 42 752 42" stroke="#98A2B3" stroke-width="2" stroke-dasharray="5 4" fill="none" marker-end="url(#ta3)"/>
+              <path d="M662 86 H696 M696 86 C722 86 722 140 752 140" stroke="${rel?"#12B76A":"#E4002B"}" stroke-width="2.4" stroke-dasharray="${rel?"0":"6 4"}" fill="none" marker-end="url(#ta3)"/>
+              <path d="M662 86 C710 86 710 42 752 42" stroke="${rel?"#12B76A":"#98A2B3"}" stroke-width="2" stroke-dasharray="${rel?"0":"5 4"}" fill="none" marker-end="url(#ta3)"/>
               <g class="tn ${S.traceNode==="partner"?"sel":""}" data-act="tnode" data-v="partner"><rect x="10" y="52" width="130" height="68" rx="11" fill="#EEF4FF" stroke="#3538CD" stroke-width="2"/><text x="75" y="80" font-size="12.5" font-weight="800" fill="#0C2340" text-anchor="middle">Nordic Freight</text><text x="75" y="100" font-size="11" fill="#067647" text-anchor="middle">✓ X12 850</text></g>
               <g class="tn ${S.traceNode==="gw"?"sel":""}" data-act="tnode" data-v="gw"><rect x="180" y="52" width="134" height="68" rx="11" fill="#ECFDF3" stroke="#12B76A" stroke-width="2"/><text x="247" y="80" font-size="12.5" font-weight="800" fill="#0C2340" text-anchor="middle">API &amp; AI GW</text><text x="247" y="100" font-size="11" fill="#067647" text-anchor="middle">✓ 200 OK · 42ms</text></g>
               <g class="tn ${S.traceNode==="fusion"?"sel":""}" data-act="tnode" data-v="fusion"><rect x="354" y="52" width="134" height="68" rx="11" fill="#F4EBFF" stroke="#6941C6" stroke-width="2"/><text x="421" y="80" font-size="12.5" font-weight="800" fill="#0C2340" text-anchor="middle">Amplify Fusion</text><text x="421" y="100" font-size="11" fill="#067647" text-anchor="middle">✓ Mapped · 31ms</text></g>
-              <g class="tn ${S.traceNode==="b2bi"?"sel":""}" data-act="tnode" data-v="b2bi"><rect x="528" y="46" width="134" height="80" rx="11" fill="#FEF3F2" stroke="#E4002B" stroke-width="2.6"/><text x="595" y="75" font-size="13" font-weight="800" fill="#B42318" text-anchor="middle">Axway B2Bi</text><text x="595" y="94" font-size="11" fill="#7A271A" text-anchor="middle">Cert #991</text><text x="595" y="113" font-size="11" font-weight="800" fill="#E4002B" text-anchor="middle">✕ QUARANTINED</text></g>
-              <g class="tn ${S.traceNode==="st"?"sel":""}" data-act="tnode" data-v="st"><rect x="758" y="12" width="130" height="60" rx="10" fill="#F8FAFC" stroke="#98A2B3" stroke-width="1.8" stroke-dasharray="5 4"/><text x="823" y="39" font-size="12" font-weight="800" fill="#475467" text-anchor="middle">SecureTransport</text><text x="823" y="56" font-size="10.5" fill="#667085" text-anchor="middle">Waiting</text></g>
-              <g class="tn ${S.traceNode==="sap"?"sel":""}" data-act="tnode" data-v="sap"><rect x="758" y="110" width="130" height="60" rx="10" fill="#F8FAFC" stroke="#98A2B3" stroke-width="1.8" stroke-dasharray="5 4"/><text x="823" y="137" font-size="12" font-weight="800" fill="#475467" text-anchor="middle">SAP S/4HANA</text><text x="823" y="154" font-size="10.5" fill="#667085" text-anchor="middle">Protected</text></g>
-            </svg></div>
+              ${b2biNode(rel)}
+              <g class="tn ${S.traceNode==="st"?"sel":""}" data-act="tnode" data-v="st"><rect x="758" y="12" width="130" height="60" rx="10" fill="#F8FAFC" stroke="#98A2B3" stroke-width="1.8" stroke-dasharray="5 4"/><text x="823" y="39" font-size="12" font-weight="800" fill="#475467" text-anchor="middle">SecureTransport</text><text x="823" y="56" font-size="10.5" fill="#667085" text-anchor="middle">${rel?"Receipt sent":"Waiting"}</text></g>
+              <g class="tn ${S.traceNode==="sap"?"sel":""}" data-act="tnode" data-v="sap"><rect x="758" y="110" width="130" height="60" rx="10" fill="#F8FAFC" stroke="#98A2B3" stroke-width="1.8" stroke-dasharray="5 4"/><text x="823" y="137" font-size="12" font-weight="800" fill="#475467" text-anchor="middle">SAP S/4HANA</text><text x="823" y="154" font-size="10.5" fill="#667085" text-anchor="middle">${rel?"Posted":"Protected"}</text></g>
+            ${flowDots(rel)}</svg></div>
           </div>
+          ${certFixCard()}
           <div class="axp-card" style="background:#0C2340;color:#fff">
             <div class="axp-pills" style="margin:0">
               <button class="axp-pill ${S.traceQA==="q1"?"on":""}" data-act="tqa" data-v="q1">Why stalled?</button>
@@ -8484,6 +8560,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
         </div>
       </div>` : `
         <div class="axp-banner g"><b>Root cause found:</b><span>Cleared API Gateway (42 ms), paused cleanly at B2Bi on expired AS2 cert #991.</span><span class="sp"></span><button class="axp-btn sm" data-act="export-pack">⬇ JSON Proof</button></div>
+        ${certFixCard()}
         <div class="axp-grid4">${cols.map(c=>`<div class="axp-card" style="border-top:4px solid ${c.c}">
           <b style="display:block;font-size:13.5px">${c.n}</b><small style="display:block;color:#667085;margin-bottom:8px">${c.sub}</small>
           ${c.ev.map(e=>`<div style="padding:6px 8px;border-radius:7px;margin-bottom:6px;background:${e[2]?"#FEF3F2":"#F8FAFC"};border:1px solid ${e[2]?"#FECDCA":"#EEF1F4"};font-size:12px"><small style="color:#667085">${e[0]}</small><b style="display:block;color:${e[2]?"#B42318":"#101828"}">${e[1]}</b></div>`).join("")}
@@ -8579,7 +8656,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
         <div class="axp-kpi a"><span>Token budget</span><b>62%</b><em>€1,420 / €2,300</em></div>
       </div>
       <div class="axp-grid2">
-        <div class="axp-col">${items.map(it=>{const ok=!!S.approvalsDone[it.id]; return `<div class="axp-card" style="border-left:4px solid ${ok?"#12B76A":"#E4002B"}">
+        <div class="axp-col">${items.map(it=>{const ok=!!S.approvalsDone[it.id]; if(it.id==="app-cert") return certApprovalCard(); return `<div class="axp-card" style="border-left:4px solid ${ok?"#12B76A":"#E4002B"}">
           <div class="axp-ch"><b>${esc(it.t)}</b><span class="axp-chip ${ok?"g":"r"}">${ok?"✓ Signed":it.tag}</span></div>
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
             <small style="color:#475467;font-size:12.5px">${esc(it.d)}</small>
@@ -9856,49 +9933,160 @@ mirror_assert:
     return `<div class="axp-who"><b>Stage ${esc(m[0])}</b><q>${esc(m[1])}</q><i>${esc(m[2])}</i></div>`;
   }
 
-  // ---------- the incident from the story, followed through the prototype ----------
-  const INC_SCR = ["traffic", "triage", "trace", "sec"];
-  const INC_STEPS = ["Find the cause", "Test the fix", "A person approves", "Orders released"];
+  // ---------- the incident, shown by the product itself ----------
+  const INC_N = 14;
   const incStage = () => S.approvalsDone["app-cert"] ? 3 : S.certTested ? 2 : S.incTraced ? 1 : 0;
-  function incidentCard() {
-    const st = incStage(), done = st === 3, cur = S.cur;
-    const txt = [
-      "Held work is grouped by what it blocks. Order to cash is closest to its cut-off. Follow the order to see where it stopped.",
-      "Cause: partner certificate #991 expired at 02:00 UTC. Fusion drafted the fix. It is tested on a copy of production before anyone approves it.",
-      "Tested, and production is untouched. Now a named person approves the rotation. Their name goes on the audit trail.",
-      "Certificate #992 is live. All 14 orders went through before the cut-off, and every step is on the audit trail."
-    ][st];
-    const cta = st === 0 ? `<button type="button" class="axp-btn pri" data-go="trace">Follow the order →</button>`
-      : st === 1 && cur !== "trace" ? `<button type="button" class="axp-btn pri" data-go="trace">Open the trace →</button>`
-      : st === 2 && cur !== "sec" && cur !== "trace" ? `<button type="button" class="axp-btn red" data-go="sec">Open the approval →</button>`
-      : st === 3 && cur !== "sec" ? `<button type="button" class="axp-btn" data-go="sec">Open the audit trail →</button>` : "";
-    const also = (cur === "traffic" || cur === "triage") ? `<p class="inc-also"><b>Same morning:</b> an unapproved AI assistant tried to change a supplier's bank account. Fusion blocked it. <button type="button" data-go="sec">See the rule</button></p>` : "";
-    return `<div class="inc ${done ? "ok" : ""}">
-      <div class="inc-top"><span class="inc-av"><img src="assets/maria.jpg" alt=""></span>
-        <div class="inc-t"><b>Maria's morning</b><span>${done ? "Resolved. 14 orders (€14.2M) went through before the cut-off." : "9:46. 14 orders (€14.2M) are held at a partner gateway. Bank cut-off in 14 minutes."}</span></div>
-        ${st > 0 ? `<button type="button" class="axp-btn sm" data-act="inc-reset">Start over</button>` : ""}</div>
-      <ol class="inc-steps">${INC_STEPS.map((n, i) => `<li class="${i < st || done ? "done" : i === st ? "cur" : ""}"><i>${i < st || done ? "✓" : i + 1}</i>${n}</li>`).join("")}</ol>
-      <div class="inc-body"><p>${esc(txt)}</p>${cta}</div>${also}
+  const clockLeft = () => Math.max(90, 840 - Math.floor((Date.now() - S.incT0) / 1000));
+  const clkFmt = s => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+  const tokens = (n, on) => Array.from({ length: n }, (_, i) => `<i class="tk ${on && i < on ? "on" : ""}" style="--i:${i}"></i>`).join("");
+
+  // the cut-off clock in the top bar: runs on every screen, turns green when the orders are released
+  function syncClock() {
+    const el = document.getElementById("axp-clock"); if (!el) return;
+    if (!S.incT0) S.incT0 = Date.now();
+    const st = incStage(), done = st === 3;
+    if (done && !S.incLeft) S.incLeft = clockLeft();
+    const left = done ? S.incLeft : clockLeft();
+    const key = st + (left < 300 && !done ? "h" : "");
+    if (el.dataset.k !== key) {
+      el.dataset.k = key;
+      el.className = "axp-clock " + (done ? "ok" : left < 300 ? "hot" : "");
+      el.innerHTML = (done ? `<i class="ck">✓</i><span>Released, <b></b> to spare</span>` : `<i class="dot"></i><span><b></b> to bank cut-off</span>`)
+        + `<span class="st" title="Cause found, fix tested, approved and released">${[1, 2, 3].map(n => `<i class="${st >= n ? "on" : ""}"></i>`).join("")}</span>`
+        + (st > 0 ? `<button type="button" data-act="inc-reset" title="Replay the morning">↺</button>` : "");
+    }
+    el.querySelector("b").textContent = clkFmt(left);
+  }
+  setInterval(() => { if (!FS.hidden) syncClock(); }, 1000);
+
+  // Live Traffic: the alert is a normal product alert, and it turns green when the orders go through
+  function heldBanner() {
+    const ok = !!S.approvalsDone["app-cert"], show = ok && !S.justRel;
+    return `<div class="held ${show ? "ok" : ""}" id="held" role="status">
+      <span class="held-dot"></span>
+      <div class="held-t"><b>Nordic Freight · AS2</b><span id="held-s">${show ? "Released. All 14 orders went through" : "Handshake failing. 14 orders held"}</span></div>
+      <div class="held-tok">${tokens(INC_N)}</div>
+      <div class="held-amt"><b id="held-a">${show ? "€0" : "€14.2M"}</b><small>still held</small></div>
+      ${ok ? "" : `<button type="button" class="axp-btn red" data-go="trace">Investigate →</button>`}
     </div>`;
   }
+  function relAnimate() {
+    if (!S.justRel) return; S.justRel = false;
+    const b = document.getElementById("held"); if (!b) return;
+    setTimeout(() => {
+      b.classList.add("ok");
+      const s = document.getElementById("held-s"), a = document.getElementById("held-a"); if (!s || !a) return;
+      s.textContent = "Released. All 14 orders went through";
+      const t0 = performance.now();
+      const step = now => { const p = Math.min(1, (now - t0) / 1500); a.textContent = p >= 1 ? "€0" : "€" + (14.2 * (1 - p)).toFixed(1) + "M"; if (p < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step); setTimeout(() => { a.textContent = "€0"; }, 1650);
+    }, 450);
+  }
+
+  // Live Traffic: new messages arrive, and now and then one retries and then commits
+  const LV = [
+    ["Acme GmbH", "B2Bi EDI", "B2Bi → Fusion → SAP", "X12 850 Order"],
+    ["Ciena Supply", "API", "APIM → Fusion → SFDC", "POST /v2/orders"],
+    ["Kestrel Packaging", "B2Bi EDI", "B2Bi → Fusion → SAP", "X12 810 Invoice"],
+    ["Apex Retail", "MFT", "SecureTransport → S3", "SFTP Batch"],
+    ["Metro Bank", "MFT", "CFT → Fusion → AFAH", "SEPA camt.053"],
+    ["Vanguard Log.", "Events", "Kafka → Fusion → CFT", "ShipmentDispatched"],
+    ["Support Bot", "MCP Agent", "AI GW → CFT MCP", "cft_transfer_status"]
+  ];
+  let lvN = 8900;
+  function liveTick() {
+    if (FS.hidden || S.cur !== "traffic") return;
+    const tb = document.getElementById("axp-live"); if (!tb) return;
+    if (S.trafficSt !== "ALL" && S.trafficSt !== "Committed") return;
+    const p = LV[lvN % LV.length]; lvN++;
+    if (S.trafficPat !== "ALL" && S.trafficPat !== p[1]) return;
+    const retry = lvN % 8 === 0, ms = 20 + (lvN * 37) % 280;
+    const amt = p[1] === "MCP Agent" ? "—" : "€" + (8 + (lvN * 53) % 190) + "." + (lvN % 10) + "k";
+    const tr = document.createElement("tr"); tr.className = "clk lv";
+    tr.innerHTML = `<td><b>FLOW-${lvN}</b><small>otel-9f${lvN}</small></td><td><b>${p[0]}</b><small>${amt}</small></td><td><span class="axp-chip b">${p[1]}</span></td><td>${p[2]}</td><td><b>${p[3]}</b><small>${retry ? "Partner slow to answer" : "Straight-through commit"}</small></td><td><span class="axp-chip ${retry ? "a" : "g"}">${retry ? "Retrying" : "Committed"}</span></td><td><b>${retry ? "Retry 1" : "Met"}</b><small>${retry ? "1.8 s" : ms + " ms"}</small></td>`;
+    tb.insertBefore(tr, tb.querySelector("tr:not(.hot)"));
+    const lv = tb.querySelectorAll("tr.lv"); if (lv.length > 6) lv[lv.length - 1].remove();
+    if (retry) setTimeout(() => {
+      const c = tr.children; if (c.length < 7) return;
+      c[4].querySelector("small").textContent = "Retried once, then committed";
+      c[5].innerHTML = '<span class="axp-chip g">Committed</span>'; c[6].innerHTML = "<b>Met</b><small>" + ms + " ms</small>";
+    }, 1800);
+  }
+  setInterval(liveTick, 1400);
+
+  // Trace: packets flow through the healthy hops, then pile up at B2Bi, then move on once released
+  function flowDots(rel) {
+    const dot = (path, begin) => `<circle r="3.8" fill="#12B76A"><animateMotion dur="1.3s" begin="${begin}" repeatCount="indefinite" path="${path}"/></circle>`;
+    const g = ["M140 86 H174", "M314 86 H348", "M488 86 H522"].map(p => dot(p, "0s") + dot(p, ".65s")).join("");
+    const o1 = "M662 86 C710 86 710 42 752 42", o2 = "M662 86 H696 C722 86 722 140 752 140";
+    const out = rel ? dot(o1, "0s") + dot(o1, ".65s") + dot(o2, ".3s") + dot(o2, ".95s") : "";
+    const pile = Array.from({ length: INC_N }, (_, i) => `<rect class="svt ${rel ? "g" : ""}" x="${533 + (i % 7) * 18.5}" y="${i < 7 ? 134 : 154}" width="14" height="16" rx="3" style="--i:${i}"/>`).join("");
+    return g + out + pile + `<text x="595" y="182" font-size="10.5" font-weight="800" fill="${rel ? "#067647" : "#B42318"}" text-anchor="middle">${rel ? "14 released" : "14 orders waiting"}</text>`;
+  }
+  function b2biNode(rel) {
+    const c = rel ? ["#ECFDF3", "#12B76A", "#067647", "#054F31", "✓ RELEASED", "Cert #992"] : ["#FEF3F2", "#E4002B", "#B42318", "#7A271A", "✕ QUARANTINED", "Cert #991"];
+    return `<g class="tn ${S.traceNode === "b2bi" ? "sel" : ""}" data-act="tnode" data-v="b2bi"><rect x="528" y="46" width="134" height="80" rx="11" fill="${c[0]}" stroke="${c[1]}" stroke-width="2.6"/><text x="595" y="75" font-size="13" font-weight="800" fill="${c[2]}" text-anchor="middle">Axway B2Bi</text><text x="595" y="94" font-size="11" fill="${c[3]}" text-anchor="middle">${c[5]}</text><text x="595" y="113" font-size="11" font-weight="800" fill="${c[1]}" text-anchor="middle">${c[4]}</text></g>`;
+  }
+
+  // Trace: the fix, with a visible replay on a safe copy, then a request that goes to a second person
+  const certPair = () => `<div class="fixw-certs"><div class="cert old"><span class="axp-chip r">Expired</span><b>Certificate #991</b><small>Ended 02:00 UTC</small></div><span class="fixw-arrow">→</span><div class="cert new"><span class="axp-chip g">Ready</span><b>Certificate #992</b><small>Valid for 12 months</small></div></div>`;
   function certFixCard() {
-    const t = !!S.certTested, a = !!S.approvalsDone["app-cert"];
-    return `<div class="axp-card fixc ${a ? "ok" : ""}">
-      <div class="axp-ch"><b>Proposed fix</b><span class="axp-chip ${a ? "g" : t ? "b" : "a"}">${a ? "Approved and live" : t ? "Tested, waiting for approval" : "Not tested yet"}</span></div>
-      <p>Rotate the partner certificate to #992 and replay the 14 held orders, once each. Drafted by Fusion. A person decides.</p>
-      ${t ? `<ul class="fixc-l"><li>✓ 14 of 14 orders replayed on a copy of production</li><li>✓ No duplicate writes to SAP</li><li>✓ Production unchanged</li></ul>` : ""}
-      <div class="fixc-a">${a ? `<span class="axp-chip g">✓ 14 orders released</span>` : t ? `<button type="button" class="axp-btn red" data-go="sec">Send for approval →</button>` : `<button type="button" class="axp-btn pri" data-act="cert-test">▶ Test on a safe copy</button>`}</div>
+    const ct = S.certTest, t = !!S.certTested, run = ct.st === "run", a = !!S.approvalsDone["app-cert"], rq = !!S.reqd;
+    const n = t ? INC_N : ct.n;
+    const chip = a ? ["g", "Approved and live"] : rq ? ["b", "Waiting for Daniel"] : t ? ["b", "Tested"] : run ? ["a", "Testing"] : ["a", "Not tested yet"];
+    return `<div class="axp-card fixw" id="fixw">
+      <div class="axp-ch"><b>Proposed fix</b><span class="axp-chip ${chip[0]}">${chip[1]}</span></div>
+      ${certPair()}
+      <div class="rp"><span class="rp-l">Safe copy</span><div class="rp-tok">${tokens(INC_N, n)}</div><div class="rp-bar"><i id="rp-bar" style="width:${(n / INC_N * 100).toFixed(0)}%"></i></div><b id="rp-n">${n} / ${INC_N}</b></div>
+      ${t ? `<div class="rp-res"><span class="axp-chip g">✓ No duplicates</span><span class="axp-chip g">✓ Production untouched</span></div>` : ""}
+      <div class="fixw-a">${a ? `<span class="axp-chip g">✓ 14 orders released</span>`
+        : rq ? `<button type="button" class="axp-btn" data-go="sec">Open approvals →</button>`
+        : t ? `<button type="button" class="axp-btn red" data-act="inc-request">Request approval from Daniel →</button>`
+        : run ? `<button type="button" class="axp-btn" disabled>Testing</button>`
+        : `<button type="button" class="axp-btn pri" data-act="cert-test">▶ Test on a safe copy</button>`}</div>
+    </div>`;
+  }
+  let certIv = 0, certSeq = 0;
+  function certTest() {
+    const ct = S.certTest; clearInterval(certIv);
+    ct.st = "run"; ct.n = 0; const rid = ct.rid = ++certSeq; render();
+    certIv = setInterval(() => {
+      if (!S.certTest || S.certTest.rid !== rid || S.certTest.st !== "run") { clearInterval(certIv); return; }
+      S.certTest.n++;
+      if (S.certTest.n >= INC_N) {
+        clearInterval(certIv); S.certTest.st = "done"; S.certTested = true;
+        pushNotif("Safe copy", "Certificate fix tested", "14 of 14 orders replayed. Production unchanged.");
+        if (S.cur === "trace") render();
+        return;
+      }
+      const f = document.getElementById("fixw"); if (!f) return;
+      f.querySelectorAll(".rp-tok .tk").forEach((e, i) => e.classList.toggle("on", i < S.certTest.n));
+      document.getElementById("rp-bar").style.width = (S.certTest.n / INC_N * 100).toFixed(0) + "%";
+      document.getElementById("rp-n").textContent = S.certTest.n + " / " + INC_N;
+    }, 200);
+  }
+
+  // Approvals: Daniel sees Maria's request with the evidence, and approves
+  function certApprovalCard() {
+    const t = !!S.certTested, rq = !!S.reqd, a = !!S.approvalsDone["app-cert"];
+    if (!rq && !a) return `<div class="axp-card apc idle"><div class="axp-ch"><b>Rotate Nordic Freight certificate (#991 → #992)</b><span class="axp-chip a">Not requested yet</span></div>${certPair()}<div class="fixw-a"><button type="button" class="axp-btn pri" data-go="trace">${t ? "Request it from the trace →" : "Test the fix first →"}</button></div></div>`;
+    return `<div class="axp-card apc ${a ? "ok" : "req"}">
+      <div class="apc-h"><span class="apc-av"><img src="assets/maria.jpg" alt=""></span><div><b>Maria Duarte asks to rotate a certificate</b><small>Nordic Freight · AS2 · Critical · 14 orders held, €14.2M</small></div><span class="axp-chip ${a ? "g" : "r"}">${a ? "✓ Signed" : "Waiting for you"}</span></div>
+      ${certPair()}
+      <div class="rp-res"><span class="axp-chip g">✓ 14 of 14 replayed on a safe copy</span><span class="axp-chip g">✓ No duplicates</span><span class="axp-chip g">✓ Production untouched</span></div>
+      <div class="fixw-a">${a ? `<span class="axp-chip g">✓ Signed by ${esc(S.certSigner || "Daniel Moreau")}. In the audit trail.</span>`
+        : `<button type="button" class="axp-btn ok" data-act="sign-approval" data-id="app-cert" data-title="Rotate Nordic Freight AS2 certificate (#991 → #992)">Approve and release 14 orders</button><button type="button" class="axp-btn" data-go="trace">Review the trace</button>`}</div>
     </div>`;
   }
 
   // ---------- presenter: a guided path with a short talk track ----------
   const PRES = [
-    { s: "traffic", who: "ops", t: "9:46. A €14.2M payment is stuck", say: "Held work is grouped by what it blocks, with the cut-off first. Order to cash is the one at risk.", show: "The guide and the process band." },
+    { s: "traffic", who: "ops", t: "9:46. A €14.2M payment is stuck", say: "The clock is running. The alert shows what is held and what it is worth.", show: "The cut-off clock and the held orders." },
     { s: "triage", who: "lead", t: "Causes, not tickets", say: "Fix one cause and many messages clear. This one is an expired certificate.", show: "Group G2." },
     { s: "trace", who: "ops", t: "One trace shows the cause", say: "One trace across four systems, instead of four consoles. A person confirms the cause before anything changes.", show: "The quarantined B2Bi step." },
     { s: "trace", who: "ops", t: "The fix is tested first", say: "Fusion drafted the fix. It replays the 14 orders on a copy of production before anyone approves it.", show: "Test on a safe copy." },
-    { s: "sec", who: "sec", t: "A person approves", say: "A named person approves. The name goes on the audit trail.", show: "Approve the certificate." },
-    { s: "traffic", who: "ops", t: "The orders go through", say: "The process band clears, and every step is on the record.", show: "Order to cash: cleared." },
+    { s: "sec", who: "sec", t: "A person approves", say: "Maria asked. A second person, Daniel, approves. The name goes on the audit trail.", show: "Approve and release.", pre: () => { S.certTested = true; S.reqd = true; S.certTest.st = "done"; S.certTest.n = 14; } },
+    { s: "traffic", who: "ops", t: "The orders go through", say: "The orders turn green, the amount held falls to zero, and every step is on the record.", show: "The alert and the process band.", pre: () => { S.certTested = true; S.reqd = true; if (!S.approvalsDone["app-cert"]) { S.approvalsDone["app-cert"] = true; S.justRel = true; S.certSigner = "Daniel Moreau"; } } },
     { s: "sec", who: "sec", t: "Same morning: an AI call blocked", say: "An unapproved assistant tried to change a bank account. Fusion blocked it. Agents get speed. People keep authority.", show: "The blocked write and its rule." },
     { s: "onboard", who: "eng", t: "The same idea at scale", say: "One wave, partner by partner. The wait is on the partner side, and the board shows who owes what.", show: "Run pre-flight, submit, remind.", pre: () => { S.onboardView = "wave"; } },
     { s: "reports", who: "lead", t: "Savings are worked out, not stored", say: "The finder reads six sources, costs what it finds and shows its working. Change an assumption and the total moves.", show: "Find me savings, then the sliders.", pre: () => { S.repTab = "r360"; } }
@@ -10074,8 +10262,6 @@ mirror_assert:
     MAIN.innerHTML = (map[S.cur] || renderTraffic)();
     const shd = MAIN.querySelector(".axp-sh > div");
     if (shd) shd.insertAdjacentHTML("beforeend", whoLine(S.cur));
-    const sh = MAIN.querySelector(".axp-sh");
-    if (sh && !S.pres.on && INC_SCR.includes(S.cur)) sh.insertAdjacentHTML("afterend", incidentCard());
     renderPres();
     if (S.chatOpen) renderChatDrawer();
   }
@@ -10215,7 +10401,7 @@ mirror_assert:
     else if (act === "pick-partner") { S.onboardPartner = actEl.dataset.v; S.onboardChecked = false; S.onboardSubmitted = false; render(); }
     else if (act === "check-onboard") { S.onboardChecked = true; showToast("12/12 pre-flight checks passed"); render(); }
     else if (act === "submit-onboard") { S.onboardSubmitted = true; pushNotif("Slack", S.onboardPartner + " bundle submitted", "Queued for Tier 3."); showToast("Submitted bundle to Tier 3"); render(); }
-    else if (act === "sign-approval") { const id = actEl.dataset.id; S.approvalsDone[id] = true; pushNotif("Audit", "Approved: " + actEl.dataset.title, "Signed by " + me() + "."); if (id === "app-cert") pushNotif("Payments", "14 orders released", "€14.2M went out before the cut-off."); showToast(id === "app-cert" ? "Approved. 14 orders released." : "Approved & audited", () => { delete S.approvalsDone[id]; }); render(); }
+    else if (act === "sign-approval") { const id = actEl.dataset.id; S.approvalsDone[id] = true; pushNotif("Audit", "Approved: " + actEl.dataset.title, "Signed by " + me() + "."); if (id === "app-cert") { S.certSigner = me(); S.justRel = true; pushNotif("Payments", "14 orders released", "€14.2M went out before the cut-off."); if (!S.pres.on) setTimeout(() => { if (S.cur === "sec" && S.approvalsDone["app-cert"]) go("traffic"); }, 1700); } showToast(id === "app-cert" ? "Approved. Releasing 14 orders." : "Approved & audited", () => { delete S.approvalsDone[id]; if (id === "app-cert") { S.justRel = false; S.incLeft = 0; } render(); }); render(); }
     else if (act === "add-eval") { S.evalCaseAdded = true; showToast("Added G1 case to YAML suite (483)"); render(); }
     else if (act === "reptab") { S.repTab = actEl.dataset.v; render(); }
     else if (act === "sav-run") { savRun(); }
@@ -10298,7 +10484,8 @@ mirror_assert:
     else if (act === "pres-min") { S.pres.min = !S.pres.min; renderPres(); }
     else if (act === "pres-exit") { S.pres.on = false; render(); }
     else if (act === "pres-reset") { const i = S.pres.i; resetDemo(); S.pres = { on: true, i, min: false }; presGo(i); showToast("Demo reset"); }
-    else if (act === "cert-test") { S.certTested = true; pushNotif("Safe copy", "Certificate fix tested", "14 of 14 orders replayed. Production unchanged."); showToast("Tested on a safe copy: 14 of 14 orders passed"); render(); }
+    else if (act === "cert-test") { certTest(); }
+    else if (act === "inc-request") { S.reqd = true; pushNotif("Approvals", "Maria Duarte asks for a sign-off", "Rotate the Nordic Freight certificate. Tested on a safe copy."); showToast("Request sent to Daniel Moreau"); render(); if (!S.pres.on) setTimeout(() => { if (S.cur === "trace" && S.reqd) { go("sec"); ROLE_SEL.classList.add("flash"); setTimeout(() => ROLE_SEL.classList.remove("flash"), 1500); } }, 800); }
     else if (act === "inc-reset") { resetDemo(); go("traffic", false); showToast("Back to 9:46"); }
     else if (act === "ob-view") { S.onboardView = actEl.dataset.v; render(); MAIN.scrollTop = 0; }
     else if (act === "wv-filter") { S.wave.f = actEl.dataset.v; render(); }
