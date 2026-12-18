@@ -8421,9 +8421,9 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
 
   function renderTriage() {
     const groups = [
-      { id:"G1", name:"EDI X12 810 tax-field drift", n:S.bulkReplayed?6:140, pat:"B2Bi EDI", sla:"28m", fit:97, why:"Helios Pharma added TXI VAT field. Map v2.4 passed 134/140 in sandbox; 6 >€100k held.", go:"bulk", lbl:S.bulkReplayed?"View 6 Held":"Batch Replay (140)" },
+      { id:"G1", name:"EDI X12 810 tax-field drift", n:S.bulkReplayed?6:140, pat:"B2Bi EDI", sla:(leftMin()+14)+"m", fit:97, why:"Helios Pharma added TXI VAT field. Map v2.4 passed 134/140 in sandbox; 6 >€100k held.", go:"bulk", lbl:S.bulkReplayed?"View 6 Held":"Batch Replay (140)" },
       { id:"G2", name:"Expired AS2 cert #991", n:14, pat:"B2Bi → MFT", sla:"14m", fit:95, why:"Nordic Freight AS2 cert expired 02:00 UTC. 14 orders queued safely; cert #992 ready.", go:"trace", lbl:"Trace FLOW-8842" },
-      { id:"G3", name:"SAP RFC transient timeout", n:112, pat:"Kafka → CFT", sla:"41m", fit:93, why:"18s ERP batch lock. Idempotent retry verified for Tier 1 Ops.", go:"queue", lbl:"Ops Queue" },
+      { id:"G3", name:"SAP RFC transient timeout", n:112, pat:"Kafka → CFT", sla:(leftMin()+27)+"m", fit:93, why:"18s ERP batch lock. Idempotent retry verified for Tier 1 Ops.", go:"queue", lbl:"Ops Queue" },
       { id:"G4", name:"Blocked MCP write calls", n:52, pat:"MCP Agent", sla:"Blocked", fit:99, why:"External copilot called sap_vendor_bank_update. Blocked & PII masked by AI Gateway.", go:"sec", lbl:"Review Policy" }
     ];
     const relG = !!S.approvalsDone["app-cert"];
@@ -8485,18 +8485,19 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
       { id:"FLOW-8851", partner:"Vanguard Log.", issue:"Kafka → CFT socket reset (18 files)", sla:"34m" },
       { id:"FLOW-8854", partner:"Apex Retail", issue:"SFTP 429 transient retry", sla:"49m" }
     ];
+    const relQ = !!S.approvalsDone["app-cert"];
     const opsMine = [
-      { id:"FLOW-8842", partner:"Nordic Freight", issue:"B2Bi AS2 cert #991 expired (14 orders)", sla:"14m", hot:true },
+      { id:"FLOW-8842", partner:"Nordic Freight", issue: relQ ? "Released after approval (14 orders)" : "B2Bi AS2 cert #991 expired (14 orders)", sla: relQ ? "Done" : leftMin() + "m", hot: !relQ, done: relQ },
       { id:"FLOW-8837", partner:"Vanguard Log.", issue:"SAP RFC pool timeout (G3)", sla:"41m", hot:false }
     ].concat(common.filter(c=>S.pulledIds.includes(c.id)));
     return `<div class="axp-scr">
       <div class="axp-sh">
         <div><small>4 · Work Queue</small><h2>Operations and engineering queue</h2><p>Operations handles live retries and shared incidents; engineers review escalated fixes.</p></div>
-        <div class="axp-sh-r"><button class="axp-btn pri" data-go="trace">Trace FLOW-8842 →</button></div>
+        <div class="axp-sh-r">${relQ ? `<button class="axp-btn pri" data-go="sec">Open the audit trail →</button>` : `<button class="axp-btn pri" data-go="trace">Trace FLOW-8842 →</button>`}</div>
       </div>
       <div class="axp-card">
         <div class="axp-tabs">
-          <button class="${S.queueTab==="ops"?"on":""}" data-act="qtab" data-v="ops">Tier 1 Ops · Maria (${opsMine.length})</button>
+          <button class="${S.queueTab==="ops"?"on":""}" data-act="qtab" data-v="ops">Tier 1 Ops · Maria (${opsMine.length - (relQ ? 1 : 0)})</button>
           <button class="${S.queueTab==="common"?"on":""}" data-act="qtab" data-v="common">Common Queue (${common.filter(c=>!S.pulledIds.includes(c.id)).length})</button>
           <button class="${S.queueTab==="eng"?"on":""}" data-act="qtab" data-v="eng">Tier 2 Eng · Marcus (3)</button>
         </div>
@@ -8504,8 +8505,8 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
           <thead><tr><th>Flow</th><th>Partner &amp; Issue</th><th>SLA</th><th>Action</th></tr></thead>
           <tbody>${opsMine.map(m=>`<tr class="${m.hot?"hot":""}">
             <td><b>${m.id}</b></td><td><b>${esc(m.partner)}</b><small>${esc(m.issue)}</small></td>
-            <td><span class="axp-chip ${m.hot?"r":"a"}">${m.sla}</span></td>
-            <td>${m.id==="FLOW-8842"?`<button class="axp-btn sm pri" data-go="trace">Open Trace</button>`:(S.retriedIds.includes(m.id)?`<span class="axp-chip g">✓ Retried</span>`:`<button class="axp-btn sm ok" data-act="retry-flow" data-id="${m.id}">Safe Retry</button>`)}</td>
+            <td><span class="axp-chip ${m.done?"g":m.hot?"r":"a"}">${m.sla}</span></td>
+            <td>${m.done?`<span class="axp-chip g">✓ Released</span>`:m.id==="FLOW-8842"?`<button class="axp-btn sm pri" data-go="trace">Open Trace</button>`:(S.retriedIds.includes(m.id)?`<span class="axp-chip g">✓ Retried</span>`:`<button class="axp-btn sm ok" data-act="retry-flow" data-id="${m.id}">Safe Retry</button>`)}</td>
           </tr>`).join("")}</tbody></table></div>`
         : S.queueTab==="common" ? `<div class="axp-tw"><table class="axp-tbl">
           <thead><tr><th>Flow</th><th>Partner &amp; Issue</th><th>SLA</th><th>Pull</th></tr></thead>
@@ -9037,6 +9038,7 @@ mirror_assert:
           <button class="axp-btn pri" data-go="studio">Studio →</button>
         </div>
       </div>
+      ${S.approvalsDone["app-cert"] ? `<div class="axp-banner g"><b>Today:</b><span>€14.2M of held orders were released with ${clkFmt(S.incLeft || 0)} to spare. The certificate finding below is the follow-up.</span></div>` : ""}
 
       <div class="axp-tabs">
         <button class="${S.repTab==="r360"?"on":""}" data-act="reptab" data-v="r360">1 · 360° Value &amp; Costed Fixes</button>
@@ -10008,7 +10010,7 @@ mirror_assert:
       <div class="held-t"><b>Nordic Freight · AS2</b><span id="held-s">${show ? "Released. All 14 orders went through" : "Handshake failing. 14 orders held"}</span></div>
       <div class="held-tok">${tokens(INC_N)}</div>
       <div class="held-amt"><b id="held-a">${show ? "€0" : "€14.2M"}</b><small>still held</small></div>
-      ${ok ? `<button type="button" class="axp-btn held-next" data-go="reports">3 more certificates expire within 30 days →</button>` : `<button type="button" class="axp-btn red" data-go="trace">Investigate →</button>`}
+      ${ok ? `<button type="button" class="axp-btn held-next" data-go="reports">Cert Watch sees 3 more partner certificates expiring within 72 hours →</button>` : `<button type="button" class="axp-btn red" data-go="trace">Investigate →</button>`}
     </div>`;
   }
   function relAnimate() {
@@ -10180,8 +10182,8 @@ mirror_assert:
     const cert = !!S.approvalsDone["app-cert"], batch = !!S.bulkReplayed;
     return [
       { n: "Order to cash", big: cert ? "Cleared" : "€14.2M", line: cert ? "14 orders released" : "14 orders held, expired certificate", left: cert ? "" : leftMin() + " min to cut-off", go: "sec", cta: cert ? "Open the audit trail" : "Approve the certificate", c: cert ? "g" : "r" },
-      { n: "Procure to pay", big: batch ? "6 invoices" : "140 invoices", line: batch ? "Held for review" : "Held, a partner added a tax field", left: batch ? "" : "28 min to cut-off", go: "bulk", cta: batch ? "Review the 6" : "Replay 134 safely", c: batch ? "a" : "r" },
-      { n: "Files and events", big: "112 messages", line: "Retrying, SAP is slow to answer", left: "41 min to cut-off", go: "queue", cta: "Open the queue", c: "a" },
+      { n: "Procure to pay", big: batch ? "6 invoices" : "140 invoices", line: batch ? "Held for review" : "Held, a partner added a tax field", left: batch ? "" : (leftMin() + 14) + " min to cut-off", go: "bulk", cta: batch ? "Review the 6" : "Replay 134 safely", c: batch ? "a" : "r" },
+      { n: "Files and events", big: "112 messages", line: "Retrying, SAP is slow to answer", left: (leftMin() + 27) + " min to cut-off", go: "queue", cta: "Open the queue", c: "a" },
       { n: "Agent actions", big: "52 writes", line: "Blocked until a person approves", left: "", go: "sec", cta: "See the rule", c: "g" }
     ];
   }
@@ -10445,7 +10447,7 @@ mirror_assert:
     else if (act === "tqa") { S.traceQA = actEl.dataset.v; render(); }
     else if (act === "export-pack") {
       const a = document.createElement("a");
-      a.href = URL.createObjectURL(new Blob([JSON.stringify({ platform:"Axway Amplify Fusion", savings_identified_eur:840000, straight_through:"99.4%", contract_breaks:0, mcp_writes_blocked:52 }, null, 2)], { type:"application/json" }));
+      a.href = URL.createObjectURL(new Blob([JSON.stringify({ platform:"Axway Amplify Fusion", note:"Illustrative sample data", savings_identified_eur:840000, straight_through:"99.4%", contract_breaks:0, mcp_writes_blocked:52, incident: { flow:"FLOW-8842", partner:"Nordic Freight", orders:14, value_eur:14200000, cause:"AS2 certificate #991 expired", fix_tested_on_safe_copy: !!S.certTested, approval_requested: !!S.reqd, released: !!S.approvalsDone["app-cert"], signed_by: S.certSigner || null }, approvals: Object.keys(S.approvalsDone), audit_log: S.auditLog }, null, 2)], { type:"application/json" }));
       a.download = "axway-fusion-audit-pack.json"; document.body.appendChild(a); a.click(); a.remove();
       showToast("Downloaded axway-fusion-audit-pack.json");
     }
