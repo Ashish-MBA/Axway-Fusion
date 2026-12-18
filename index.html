@@ -7,6 +7,7 @@
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="Axway Amplify Fusion: one stuck payment, four steps to fix it">
 <meta name="twitter:description" content="A product story and clickable prototype. Independent concept, illustrative figures.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><path d=%22M0 2 L0 15.4 L90.2 58.4 L90.4 38.5 L99.8 42.6 L99.8 28.9 L79.5 18.9 L79.1 39.6 Z%22 fill=%22%23D9272D%22/><path d=%22M10.9 27.5 L11.1 41.2 L74.0 71.5 L90.2 65.6 Z%22 fill=%22%23D9272D%22/><path d=%22M54.3 68.8 L20.3 52.7 L20.3 66.2 L35.0 73.2 L11.5 97.9 L26.8 97.9 Z%22 fill=%22%23D9272D%22/></svg>">
+<noscript><style>.noscript-note{display:block!important}</style></noscript>
 <script>try{if(localStorage.getItem("axway.fusion.theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}</script>
 <style>
 
@@ -5950,8 +5951,21 @@ html.dark .mr-col.with h3,html.dark .mr-col.with .mr-end{color:#6FD1A4}
 .held:not(.ok) .held-next{display:none}.held .held-next{background:#fff;border-color:#ABEFC6;color:#067647}
 #ax-proto-fs button:focus-visible,#ax-proto-fs [data-act]:focus-visible,#ax-proto-fs [data-go]:focus-visible{outline:2px solid #3D63DD;outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.tk,.rp-bar i,.axp-clock,.held{transition:none!important}}
+
+/* story page extras */
+.alert-events li[data-axopen],.mr-col.with li[data-axopen]{cursor:pointer;border-radius:8px;transition:background .15s}
+.alert-events li[data-axopen]:hover,.mr-col.with li[data-axopen]:hover{background:rgba(61,99,221,.08)}
+.alert-events li[data-axopen]:focus-visible,.mr-col.with li[data-axopen]:focus-visible,#to-top:focus-visible,.ft-links a:focus-visible{outline:2px solid var(--accent,#3D63DD);outline-offset:2px}
+.mr-hint{display:block;margin-top:4px;color:var(--mute);font-size:12px;font-weight:500}
+.ft-links{display:flex;gap:16px;flex-wrap:wrap}.ft-links a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35)}.ft-links a:hover{border-bottom-color:#fff}
+section[id],details[id]{scroll-margin-top:72px}
+#to-top{position:fixed;right:18px;bottom:18px;z-index:120;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);box-shadow:0 6px 18px rgba(12,35,64,.18);cursor:pointer;font-size:18px;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}
+#to-top.on{opacity:1;pointer-events:auto;transform:none}
+.noscript-note{display:none;padding:12px 18px;background:#FFF4D6;color:#5A4300;font-size:14px;text-align:center}
+@media print{.tabs,.ax-launch-btn,#to-top,#sp-bar,.progress,.entry-actions,.mr-hint{display:none!important}.alert-events li[data-axopen]{cursor:auto}}
 </style>
 </head><body>
+<div class="noscript-note">This page needs JavaScript for the prototype and the diagrams.</div>
 
 <a class="skip-link" href="#overview">Skip to content</a>
 <div class="disc" role="note">Independent concept by Ashish Anand, built from public information. Illustrative figures. Not affiliated with or endorsed by Axway.</div>
@@ -5959,6 +5973,7 @@ html.dark .mr-col.with h3,html.dark .mr-col.with .mr-end{color:#6FD1A4}
 <header class="appbar"><div class="wrap">
   <a class="brand" href="#overview"><svg class="ax-logo" viewBox="0 0 132 32" height="26" aria-label="Axway" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0,2) scale(0.28)"><path d="M0 2 L0 15.4 L90.2 58.4 L90.4 38.5 L99.8 42.6 L99.8 28.9 L79.5 18.9 L79.1 39.6 Z" fill="#D9272D"/><path d="M10.9 27.5 L11.1 41.2 L74.0 71.5 L90.2 65.6 Z" fill="#D9272D"/><path d="M54.3 68.8 L20.3 52.7 L20.3 66.2 L35.0 73.2 L11.5 97.9 L26.8 97.9 Z" fill="#D9272D"/></g><text x="35" y="23.5" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.03em" fill="currentColor">axway</text></svg><span class="ax-brand-sep" aria-hidden="true"></span><span>Amplify Fusion</span><small>Orchestration &amp; Integration</small></a>
   <nav class="tabs" aria-label="Sections">
+    <a href="#maria">Incident</a>
     <a href="#exec-summary">Summary</a>
     <a href="#sec-01" data-jump="sec-01"><span class="tn">01 </span>People</a>
     <a href="#sec-02" data-jump="sec-02"><span class="tn">02 </span>The Shift</a>
@@ -5966,6 +5981,7 @@ html.dark .mr-col.with h3,html.dark .mr-col.with .mr-end{color:#6FD1A4}
     <a href="#sec-04" data-jump="sec-04"><span class="tn">04 </span>Platform</a>
     <a href="#sec-05" data-jump="sec-05"><span class="tn">05 </span>Lifecycle</a>
     <a href="#sec-06" data-jump="sec-06"><span class="tn">06 </span>Evals</a>
+    <a href="#about">About</a>
   </nav>
   <span class="sp"></span>
   <button class="iconbtn" data-act="theme" aria-label="Dark presentation mode" aria-pressed="false" title="Toggle theme">
@@ -6001,11 +6017,11 @@ html.dark .mr-col.with h3,html.dark .mr-col.with .mr-end{color:#6FD1A4}
         <span class="priority-score">14 min left</span>
       </div>
       <ol class="alert-events">
-        <li style="--i:0"><b>14 orders stop at a partner gateway</b><small>Cause unknown</small></li>
-        <li style="--i:1"><b>One trace shows the cause</b><small>An expired certificate</small></li>
-        <li style="--i:2"><b>The fix is tested on a safe copy first</b><small>Production untouched</small></li>
-        <li class="human-decision" style="--i:3"><b>A person approves the fix</b><small>Named and recorded</small></li>
-        <li style="--i:4"><b>The orders go through before the cut-off</b><small>€14.2M on time</small></li>
+        <li style="--i:0" data-axopen="traffic" role="button" tabindex="0" title="Open this step in the prototype"><b>14 orders stop at a partner gateway</b><small>Cause unknown</small></li>
+        <li style="--i:1" data-axopen="trace" role="button" tabindex="0" title="Open this step in the prototype"><b>One trace shows the cause</b><small>An expired certificate</small></li>
+        <li style="--i:2" data-axopen="trace" role="button" tabindex="0" title="Open this step in the prototype"><b>The fix is tested on a safe copy first</b><small>Production untouched</small></li>
+        <li class="human-decision" style="--i:3" data-axopen="trace" role="button" tabindex="0" title="Open this step in the prototype"><b>A person approves the fix</b><small>Named and recorded</small></li>
+        <li style="--i:4" data-axopen="traffic" role="button" tabindex="0" title="Open this step in the prototype"><b>The orders go through before the cut-off</b><small>€14.2M on time</small></li>
       </ol>
       <div class="alert-footer"><span><strong>One</strong> trace</span><span><strong>One</strong> approval</span><span><strong>Every</strong> step recorded</span></div>
     </aside>
@@ -6036,12 +6052,12 @@ html.dark .mr-col.with h3,html.dark .mr-col.with .mr-end{color:#6FD1A4}
       <div class="mr-col with">
         <h3>With Fusion</h3>
         <ol>
-          <li>One trace across the four systems shows the cause.</li>
-          <li>The fix is tested on a safe copy of production.</li>
-          <li>A person approves it, and the name is recorded.</li>
-          <li>The 14 orders go through before 10:00.</li>
+          <li data-axopen="trace" role="button" tabindex="0">One trace across the four systems shows the cause.</li>
+          <li data-axopen="trace" role="button" tabindex="0">The fix is tested on a safe copy of production.</li>
+          <li data-axopen="trace" role="button" tabindex="0">A person approves it, and the name is recorded.</li>
+          <li data-axopen="traffic" role="button" tabindex="0">The 14 orders go through before 10:00.</li>
         </ol>
-        <p class="mr-end">Every step is on the record.</p>
+        <p class="mr-end">Every step is on the record. <small class="mr-hint">Click a step to open it in the prototype.</small></p>
       </div>
     </div>
   </div>
@@ -7146,6 +7162,7 @@ html.dark .mr-col.with h3,html.dark .mr-col.with .mr-end{color:#6FD1A4}
 <footer><div class="wrap">
   <span class="brand"><svg class="ax-logo" viewBox="0 0 132 32" height="23" aria-label="Axway" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0,2) scale(0.28)"><path d="M0 2 L0 15.4 L90.2 58.4 L90.4 38.5 L99.8 42.6 L99.8 28.9 L79.5 18.9 L79.1 39.6 Z" fill="#D9272D"/><path d="M10.9 27.5 L11.1 41.2 L74.0 71.5 L90.2 65.6 Z" fill="#D9272D"/><path d="M54.3 68.8 L20.3 52.7 L20.3 66.2 L35.0 73.2 L11.5 97.9 L26.8 97.9 Z" fill="#D9272D"/></g><text x="35" y="23.5" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.03em" fill="#FFFFFF">axway</text></svg><span style="opacity:.4">|</span><span>Amplify Fusion</span></span>
   <span class="sp"></span>
+  <span class="ft-links"><a href="#overview">Top</a><a href="#about">About the author</a><a href="https://github.com/Ashish-MBA/Axway-Fusion" target="_blank" rel="noopener noreferrer">Source on GitHub</a></span>
   <span><b>Illustrative product story, interactive prototype &amp; Agentic Eval System.</b> Every figure is made up to show the idea. Savings are costed from sample data, not from any customer.</span>
 </div></footer>
 
@@ -10702,4 +10719,7 @@ mirror_assert:
 <button id="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg></button>
 <script>(function(){var b=document.getElementById("to-top"),m=matchMedia("(prefers-reduced-motion: reduce)").matches,h=document.querySelector(".hero-bg"),t=0;b.addEventListener("click",function(){scrollTo({top:0,behavior:m?"auto":"smooth"})});function u(){t=0;b.classList.toggle("show",scrollY>900);if(h&&!m&&scrollY<1200)h.style.transform="translateY("+(scrollY*.12)+"px)"}addEventListener("scroll",function(){t||(t=requestAnimationFrame(u))},{passive:true});u()})();</script>
 <script>(function(){var b=document.getElementById("sp-bar"),t=0;function u(){t=0;var h=document.documentElement,m=h.scrollHeight-innerHeight;b.style.transform="scaleX("+(m>0?Math.min(1,scrollY/m):0)+")"}addEventListener("scroll",function(){t||(t=requestAnimationFrame(u))},{passive:true});u()})();</script>
+<button type="button" id="to-top" aria-label="Back to top" title="Back to top">↑</button>
+<script>(function(){var b=document.getElementById("to-top");if(!b)return;var t=0;function u(){t=0;b.classList.toggle("on",scrollY>900)}addEventListener("scroll",function(){t||(t=requestAnimationFrame(u))},{passive:true});b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
+document.addEventListener("keydown",function(e){var el=e.target;if((e.key==="Enter"||e.key===" ")&&el&&el.matches&&el.matches('[data-axopen][role="button"]')){e.preventDefault();el.click()}});})();</script>
 </body></html>
