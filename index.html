@@ -5963,6 +5963,45 @@ section[id],details[id]{scroll-margin-top:72px}
 #to-top.on{opacity:1;pointer-events:auto;transform:none}
 .noscript-note{display:none;padding:12px 18px;background:#FFF4D6;color:#5A4300;font-size:14px;text-align:center}
 @media print{.tabs,.ax-launch-btn,#to-top,#sp-bar,.progress,.entry-actions,.mr-hint{display:none!important}.alert-events li[data-axopen]{cursor:auto}}
+
+/* presentation polish */
+.mr-tl{--cut:78%;margin:6px 0 22px;padding:16px 18px 12px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.mr-lane{display:grid;grid-template-columns:112px 1fr;align-items:center;gap:12px;margin:6px 0}
+.mr-lane>b{font-size:13px;color:var(--ink)}
+.mr-lane .bar{position:relative;height:46px;border-radius:10px;background:var(--surface2);border:1px solid var(--line)}
+.mr-lane .bar::after{content:"";position:absolute;left:var(--cut);top:-6px;bottom:-6px;width:2px;background:#E4002B;border-radius:2px}
+.mr-lane .fill{position:absolute;left:0;top:0;bottom:0;border-radius:10px 0 0 10px;transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.mr-lane .fill.bad{width:94%;background:repeating-linear-gradient(135deg,rgba(228,0,43,.22) 0 8px,rgba(228,0,43,.1) 8px 16px);border-right:3px dashed #E4002B;border-radius:10px}
+.mr-lane .fill.good{width:56%;background:linear-gradient(90deg,rgba(18,183,106,.25),rgba(18,183,106,.55))}
+.mr-tl.arm .fill{width:0!important}
+.mr-lane .bar em{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-style:normal;font-size:12.5px;color:var(--ink);font-weight:600}
+.mr-dots{list-style:none;margin:0;padding:0}
+.mr-dots li{position:absolute;left:var(--x);top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;color:var(--ink);white-space:nowrap;background:var(--surface);border:1px solid #12B76A;border-radius:999px;padding:3px 8px 3px 6px}
+.mr-dots li::before{content:"";width:8px;height:8px;border-radius:50%;background:#12B76A}
+.mr-lane.axis{margin:0 0 4px}.bar-axis{position:relative;height:18px;font-size:11.5px;font-weight:700;color:var(--mute)}
+.bar-axis span{position:absolute;top:0;white-space:nowrap}.bar-axis .cut{color:#E4002B;transform:translateX(-50%)}
+.mr-tl-note{margin:8px 0 0;font-size:11.5px;color:var(--mute)}
+.mr-moments{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:18px}
+.mr-mh{grid-column:1/-1;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.mr-moments button{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;align-items:center;text-align:left;padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;cursor:pointer;color:var(--ink);font:inherit;transition:transform .15s,box-shadow .15s,border-color .15s}
+.mr-moments button:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(12,35,64,.12);border-color:var(--accent,#3D63DD)}
+.mr-moments button:focus-visible{outline:2px solid var(--accent,#3D63DD);outline-offset:2px}
+.mr-moments i{grid-row:1/3;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--surface);font-style:normal;font-size:12px;font-weight:800}
+.mr-moments b{font-size:13.5px}.mr-moments span{font-size:12px;color:var(--mute)}
+.bridge{padding:8px 0 28px}.br-in{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:18px 22px;border-radius:14px;background:linear-gradient(120deg,#0C2340,#1B3F6B);color:#fff}
+.br-in b{display:block;font-size:18px}.br-in span{font-size:14px;color:#C9D8E8}.br-a{display:flex;gap:10px;flex-wrap:wrap}
+.br-in .jbtn:not(.pri){background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.roadmap-sub{margin:8px 0 0;font-size:15px;color:var(--mute)}
+.entry-hint{margin:12px 0 0;font-size:13px;color:#AFC3D6}
+.alert-hint{margin:8px 0 0;font-size:11.5px;color:var(--mute);text-align:right}
+.m-jump{display:none;height:36px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:13px;padding:0 8px;max-width:150px}
+@media(max-width:1120px){.m-jump{display:block}}
+#pager{position:fixed;right:70px;bottom:18px;z-index:119;display:flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--ink);color:var(--surface);font:inherit;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(12,35,64,.22);opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}
+#pager.on{opacity:1;pointer-events:auto;transform:none}#pager small{font-weight:500;opacity:.7}
+#pager:focus-visible{outline:2px solid var(--accent,#3D63DD);outline-offset:2px}
+html.noscroll #pager,html.noscroll #to-top{display:none}
+@media(max-width:900px){.mr-moments{grid-template-columns:1fr 1fr}.mr-lane{grid-template-columns:1fr;gap:4px}.mr-dots li{font-size:10.5px;padding:2px 6px 2px 5px}#pager small{display:none}}
+@media print{#pager,.bridge,.mr-moments,.m-jump{display:none!important}}
 </style>
 </head><body>
 <div class="noscript-note">This page needs JavaScript for the prototype and the diagrams.</div>
@@ -5984,6 +6023,7 @@ section[id],details[id]{scroll-margin-top:72px}
     <a href="#about">About</a>
   </nav>
   <span class="sp"></span>
+  <select class="m-jump" id="m-jump" aria-label="Jump to a section"><option value="">Jump to…</option><option value="#maria">Incident</option><option value="#exec-summary">Summary</option><option value="#sec-01">01 People</option><option value="#sec-02">02 The Shift</option><option value="#sec-03">03 Context</option><option value="#sec-04">04 Platform</option><option value="#sec-05">05 Lifecycle</option><option value="#sec-06">06 Evals</option><option value="#about">About</option></select>
   <button class="iconbtn" data-act="theme" aria-label="Dark presentation mode" aria-pressed="false" title="Toggle theme">
     <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor"/></svg>
   </button>
@@ -6004,6 +6044,7 @@ section[id],details[id]{scroll-margin-top:72px}
         <button type="button" class="jbtn pri" data-axopen="traffic">Open interactive prototype</button>
         <button type="button" class="jbtn" data-axopen="traffic" data-axtour>Take the guided tour</button>
       </div>
+      <p class="entry-hint">New here? Start with the incident just below, or go straight to the prototype.</p>
       <ul class="intro-benefits">
         <li><b>Connected to your core systems</b><span>APIs, Kafka, SecureTransport, B2Bi, Transfer CFT, and SAP, all in one place.</span></li>
         <li><b>Governed AI &amp; MCP edge</b><span>Granular tool allowlists, PII redaction, and live LLM token caps.</span></li>
@@ -6023,6 +6064,7 @@ section[id],details[id]{scroll-margin-top:72px}
         <li class="human-decision" style="--i:3" data-axopen="trace" role="button" tabindex="0" title="Open this step in the prototype"><b>A person approves the fix</b><small>Named and recorded</small></li>
         <li style="--i:4" data-axopen="traffic" role="button" tabindex="0" title="Open this step in the prototype"><b>The orders go through before the cut-off</b><small>€14.2M on time</small></li>
       </ol>
+      <p class="alert-hint">Click a step to open it in the prototype.</p>
       <div class="alert-footer"><span><strong>One</strong> trace</span><span><strong>One</strong> approval</span><span><strong>Every</strong> step recorded</span></div>
     </aside>
   </div>
@@ -6032,6 +6074,12 @@ section[id],details[id]{scroll-margin-top:72px}
 <section id="maria" class="maria"><div class="wrap">
   <div class="eyebrow">A day in the life</div>
   <h2>9:46. A €14.2M payment is stuck, and the bank cuts off at 10:00.</h2>
+  <div class="mr-tl" role="img" aria-label="Timeline from the 9:46 alert to the 10:00 bank cut-off. Today the hunt may run past the cut-off. With Fusion the orders are released before it.">
+    <div class="mr-lane axis"><span></span><div class="bar-axis"><span style="left:0">9:46 · Alert</span><span class="cut" style="left:var(--cut)">10:00 · Bank cut-off</span></div></div>
+    <div class="mr-lane"><b>Today</b><div class="bar"><i class="fill bad"></i><em>Four consoles, logs matched by hand</em></div></div>
+    <div class="mr-lane"><b>With Fusion</b><div class="bar"><i class="fill good"></i><ol class="mr-dots"><li style="--x:12%">Trace</li><li style="--x:26%">Test</li><li style="--x:40%">Approve</li><li style="--x:54%">Release</li></ol></div></div>
+    <p class="mr-tl-note">Illustrative. The point is the order of events, not the exact minutes.</p>
+  </div>
   <div class="mr-grid">
     <div class="mr-who">
       <div class="mr-id"><img src="assets/maria.jpg" alt="Maria, an illustrative persona" width="64" height="64" loading="lazy"><div><b>Maria</b><span>Integration operations lead at a global manufacturer</span></div></div>
@@ -6063,6 +6111,13 @@ section[id],details[id]{scroll-margin-top:72px}
   </div>
   <p class="mr-also"><b>Same morning:</b> an unapproved AI assistant tried to change a supplier's bank account. Fusion blocked it and asked a person. Agents get speed. People keep authority.</p>
   <button type="button" class="jbtn pri" data-axopen="traffic">Follow this incident in the prototype</button>
+  <div class="mr-moments" role="group" aria-label="Or jump to a moment in the prototype">
+    <span class="mr-mh">Or jump to a moment</span>
+    <button type="button" data-axopen="traffic"><i>1</i><b>The alert</b><span>Live Traffic</span></button>
+    <button type="button" data-axopen="trace"><i>2</i><b>The cause and the fix</b><span>Follow One Order</span></button>
+    <button type="button" data-axopen="sec"><i>3</i><b>The blocked AI call</b><span>Approvals &amp; AI Rules</span></button>
+    <button type="button" data-axopen="reports"><i>4</i><b>What it saves</b><span>Executive Reports</span></button>
+  </div>
 </div></section>
 
 <!-- ==================== EXECUTIVE SUMMARY ==================== -->
@@ -6130,12 +6185,18 @@ section[id],details[id]{scroll-margin-top:72px}
   </div>
 </div></section>
 
+<section class="bridge" aria-label="Try it"><div class="wrap"><div class="br-in">
+  <div><b>That is the idea. Now see it work.</b><span>Follow one incident through the prototype, or take the 9-step tour.</span></div>
+  <div class="br-a"><button type="button" class="jbtn pri" data-axopen="traffic">Open the prototype</button><button type="button" class="jbtn" data-axopen="traffic" data-axtour>Take the guided tour</button></div>
+</div></div></section>
+
 <!-- ==================== 6 NUMBERED SECTIONS ==================== -->
-<section class="story-roadmap" aria-labelledby="roadmap-title"><div class="wrap">
+<section class="story-roadmap" id="roadmap" aria-labelledby="roadmap-title"><div class="wrap">
   <div class="roadmap-head">
     <div>
       <div class="eyebrow">Product Architecture &amp; Story</div>
       <h2 id="roadmap-title">From fragmented runtimes to governed execution</h2>
+      <p class="roadmap-sub">Optional detail behind the idea. Open any chapter, or skip straight to the prototype.</p>
     </div>
     <div class="roadmap-ctl">
       <button type="button" class="roadmap-btn" id="ax-toggle-all" aria-expanded="false">Expand all</button>
@@ -8107,7 +8168,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     const p = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight);
     if (bar) bar.style.transform = `scaleX(${p})`;
     let cur = null;
-    $$("#exec-summary, details.chap-item[id]").forEach(s => { if (s.getBoundingClientRect().top < 180) cur = s.id; });
+    $$("#maria, #exec-summary, details.chap-item[id], #about").forEach(s => { if (s.getBoundingClientRect().top < 180) cur = s.id; });
     links.forEach(l => l.classList.toggle("on", l.getAttribute("href") === "#" + cur));
   }
   addEventListener("scroll", onScroll, { passive: true });
@@ -10722,4 +10783,21 @@ mirror_assert:
 <button type="button" id="to-top" aria-label="Back to top" title="Back to top">↑</button>
 <script>(function(){var b=document.getElementById("to-top");if(!b)return;var t=0;function u(){t=0;b.classList.toggle("on",scrollY>900)}addEventListener("scroll",function(){t||(t=requestAnimationFrame(u))},{passive:true});b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
 document.addEventListener("keydown",function(e){var el=e.target;if((e.key==="Enter"||e.key===" ")&&el&&el.matches&&el.matches('[data-axopen][role="button"]')){e.preventDefault();el.click()}});})();</script>
+<script>(function(){
+var tl=document.querySelector(".mr-tl");
+if(tl&&"IntersectionObserver"in window&&!matchMedia("(prefers-reduced-motion:reduce)").matches){tl.classList.add("arm");var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){setTimeout(function(){tl.classList.remove("arm")},250);io.disconnect()}})},{threshold:.5});io.observe(tl)}
+var mj=document.getElementById("m-jump");
+if(mj)mj.addEventListener("change",function(){var v=mj.value;mj.value="";if(!v)return;var a=document.querySelector('.tabs a[href="'+v+'"]');if(a)a.click();else{var t=document.querySelector(v);if(t)t.scrollIntoView({behavior:"smooth"})}});
+var lastClick=0;document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".chap-item>summary"))lastClick=Date.now()},true);
+document.addEventListener("toggle",function(e){var d=e.target;if(d&&d.classList&&d.classList.contains("chap-item")&&d.open&&Date.now()-lastClick<500){setTimeout(function(){d.scrollIntoView({behavior:"smooth",block:"start"})},60)}},true);
+var P=[["overview","Top"],["maria","The incident"],["exec-summary","Summary"],["roadmap","The detail"],["about","About"]];
+var pg=document.createElement("button");pg.type="button";pg.id="pager";document.body.appendChild(pg);
+var idx=0;
+function cur(){var c=0;P.forEach(function(p,i){var el=document.getElementById(p[0]);if(el&&el.getBoundingClientRect().top<140)c=i});return c}
+function upd(){if(tl&&tl.classList.contains("arm")){var r=tl.getBoundingClientRect();if(r.top<innerHeight*.8&&r.bottom>0)setTimeout(function(){tl.classList.remove("arm")},250)}var i=cur();idx=i;var last=i>=P.length-1;pg.innerHTML=last?"<small>End</small> Back to top ↑":"<small>Next</small> "+P[i+1][1]+" ↓";pg.classList.toggle("on",scrollY>200);pg.setAttribute("aria-label",last?"Back to top":"Next section: "+P[i+1][1])}
+function go(d){var i=cur()+d;if(i<0)i=0;if(i>=P.length){window.scrollTo({top:0,behavior:"smooth"});return}var el=document.getElementById(P[i][0]);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})}
+var tt=0;addEventListener("scroll",function(){tt||(tt=requestAnimationFrame(function(){tt=0;upd()}))},{passive:true});upd();
+pg.addEventListener("click",function(){go(1)});
+document.addEventListener("keydown",function(e){if(e.metaKey||e.ctrlKey||e.altKey)return;var t=e.target;if(t&&/^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName)||(t&&t.isContentEditable))return;if(document.documentElement.classList.contains("noscroll"))return;if(document.querySelector(".jy:not([hidden]),.sco:not([hidden])"))return;if(e.key==="n"||e.key==="N"){e.preventDefault();go(1)}else if(e.key==="p"||e.key==="P"){e.preventDefault();go(-1)}});
+})();</script>
 </body></html>
