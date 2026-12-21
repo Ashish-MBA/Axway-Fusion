@@ -6443,6 +6443,17 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 .prf-note{margin:12px 0 0;font-size:13px;color:var(--mute)}
 @media(max-width:1000px){.prf-steps,.prf-metrics{grid-template-columns:1fr 1fr}.prf-steps li::after{display:none}.fy-eras{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.prf-steps,.prf-metrics{grid-template-columns:1fr}.chap-nx{justify-content:stretch}.chap-see,.chap-next{width:100%;justify-content:center}}
+
+/* round 24: calmer hero */
+.hero2 .intro-grid{align-items:center}
+.hero2 .lede{max-width:46ch;font-size:19px}
+.hero2 .entry-actions{margin-top:26px}
+.hero2 .entry-actions a.jbtn{text-decoration:none}
+.intro-benefits{display:flex!important;flex-wrap:wrap;gap:10px!important;margin:30px 0 0!important;padding:0;list-style:none}
+.intro-benefits li{display:inline-flex!important;align-items:center;gap:10px;padding:7px 16px 7px 8px!important;border:1px solid rgba(255,255,255,.2)!important;border-radius:999px;background:rgba(255,255,255,.06);min-height:0}
+.intro-benefits li{gap:8px!important;padding:5px 13px 5px 5px!important;align-items:center!important;white-space:nowrap}
+.intro-benefits li b{font-size:13.5px!important;font-weight:650;margin:0!important;line-height:26px!important;display:block!important;align-self:center}
+.intro-benefits .ib{width:26px!important;height:26px!important;margin:0!important;flex:none;align-self:center}
 </style>
 </head><body>
 <a class="skip-l" href="#story-main">Skip to content</a>
@@ -6484,23 +6495,22 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
     <div class="intro-copy">
       <div class="hero-thesis"><i></i>The orchestration layer for enterprise AI</div>
       <h1>Every flow connected.<br><em>Every execution governed.</em></h1>
-      <p class="lede">AI agents are only as useful as what they can safely reach. Amplify Fusion is the orchestration layer that connects agents, APIs, files, and B2B traffic to your core systems, under one set of rules, with proof before anything goes live.</p>
+      <p class="lede">Amplify Fusion connects AI agents, APIs, files and B2B traffic to your core systems, under one set of rules.</p>
       <div class="entry-actions">
-        <button type="button" class="jbtn pri" data-axopen="traffic">Open interactive prototype</button>
-        <button type="button" class="jbtn" data-axopen="traffic" data-axtour>Take the guided tour</button>
+        <a class="jbtn pri" href="#maria">See the story <span aria-hidden="true">↓</span></a>
+        <button type="button" class="jbtn" data-axopen="traffic">Open the prototype</button>
       </div>
-      <p class="entry-hint">New here? Start with the incident just below, or go straight to the prototype.</p>
       <ul class="intro-benefits">
-        <li><i class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.8 15.8 7.2M8.2 13.2l7.6 3.6"/></svg></i><b>Connected to your core systems</b><span>APIs, Kafka, SecureTransport, B2Bi, Transfer CFT, and SAP, all in one place.</span></li>
-        <li><i class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></i><b>Governed AI &amp; MCP edge</b><span>Granular tool allowlists, PII redaction, and live LLM token caps.</span></li>
-        <li><i class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg></i><b>Proven before it goes live</b><span>Every flow, mapping, and agent is tested on a read-only copy of production first.</span></li>
+        <li title="APIs, Kafka, SecureTransport, B2Bi, Transfer CFT, and SAP, all in one place."><i class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.8 15.8 7.2M8.2 13.2l7.6 3.6"/></svg></i><b>Connected to your core systems</b></li>
+        <li title="Granular tool allowlists, PII redaction, and live LLM token caps."><i class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></i><b>Governed AI &amp; MCP edge</b></li>
+        <li title="Every flow, mapping, and agent is tested on a read-only copy of production first."><i class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg></i><b>Proven before it goes live</b></li>
       </ul>
     </div>
 
     <div class="intro-side">
     <aside class="alert-story rv in" aria-label="Incident preview">
       <div class="alert-heading">
-        <div><span class="alert-id">EXAMPLE · A €14.2M PAYMENT AT RISK</span><h2>One stuck payment. Four steps to fix it.</h2></div>
+        <div><span class="alert-id">EXAMPLE · A €14.2M PAYMENT AT RISK</span><h2>One stuck payment, and how it gets fixed</h2></div>
         <span class="priority-score">14 min left</span>
       </div>
       <ol class="alert-events">
@@ -6510,15 +6520,8 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
         <li class="human-decision" style="--i:3"><b>A person approves the fix</b><small>Named and recorded</small></li>
         <li style="--i:4"><b>The orders go through before the cut-off</b><small>€14.2M on time</small></li>
       </ol>
-      <div class="alert-footer"><span><strong>One</strong> trace</span><span><strong>One</strong> approval</span><span><strong>Every</strong> step recorded</span></div>
     </aside>
-      <div class="lt-mock" data-axopen="traffic" role="button" tabindex="0" title="Open Live Traffic in the prototype">
-        <div class="lt-bar"><i></i><i></i><i></i><span>Live Traffic</span><em><b class="lt-dot"></b>1 alert</em></div>
-        <div class="lt-alert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17h.01"/></svg><span><b>14 orders held</b> at a partner gateway · certificate expired</span></div>
-        <div class="lt-kpis"><div><span>Held</span><b>14</b></div><div class="hot"><span>At risk</span><b>€14.2M</b></div><div><span>Cut-off</span><b>10:00</b></div></div>
-        <ul class="lt-rows"><li><i class="ok"></i>Order to SAP<em>Committed</em></li><li><i class="ok"></i>Invoice to partner<em>Committed</em></li><li class="bad"><i></i>Payment file<em>Held</em></li></ul>
-        <span class="lt-go">Open Live Traffic →</span>
-      </div>
+
     </div>
   </div>
 </div></section>
