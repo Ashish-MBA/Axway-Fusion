@@ -6002,6 +6002,19 @@ section[id],details[id]{scroll-margin-top:72px}
 html.noscroll #pager,html.noscroll #to-top{display:none}
 @media(max-width:900px){.mr-moments{grid-template-columns:1fr 1fr}.mr-lane{grid-template-columns:1fr;gap:4px}.mr-dots li{font-size:10.5px;padding:2px 6px 2px 5px}#pager small{display:none}}
 @media print{#pager,.bridge,.mr-moments,.m-jump{display:none!important}}
+
+/* round 15 */
+#pager{position:static;opacity:1;pointer-events:auto;transform:none;height:36px;padding:0 13px;margin-right:6px;z-index:auto;box-shadow:none;flex:none}
+#pager .t{margin:0 2px}
+@media(max-width:700px){#pager small,#pager .t{display:none}#pager{padding:0 11px}}
+.chap-item>summary{grid-template-columns:46px minmax(220px,.95fr) minmax(0,1.6fr) 128px 26px}
+.chap-tag{justify-self:end}
+#to-top{width:38px;height:38px;right:14px;bottom:14px;font-size:16px;opacity:0}
+#to-top.on{opacity:.92}
+.exec-fitem[data-axopen]{cursor:pointer;border-radius:10px;transition:background .15s}
+.exec-fitem[data-axopen]:hover{background:rgba(61,99,221,.07)}
+.exec-fitem[data-axopen]:focus-visible{outline:2px solid var(--accent,#3D63DD);outline-offset:2px}
+.ft-keys{font-size:12px;color:#AFC3D6}.ft-keys kbd{font:inherit;font-weight:700;border:1px solid rgba(255,255,255,.35);border-radius:4px;padding:0 5px;color:#fff}
 </style>
 </head><body>
 <div class="noscript-note">This page needs JavaScript for the prototype and the diagrams.</div>
@@ -6180,7 +6193,7 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
     <div class="exec-foot">
       <div class="exec-fitem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg><div><b>Hybrid Backbone</b><span>APIs, Kafka, SecureTransport, Transfer CFT, B2Bi, and SAP</span></div></div>
       <div class="exec-fitem"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg><div><b>Human Authority</b><span>Named engineers approve every promotion, cert rotation, and policy change</span></div></div>
-      <div class="exec-fitem"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3V9Z"/></svg><div><b>Interactive Proof</b><span>11-screen operational prototype and full-screen Agentic Eval Canvas</span></div></div>
+      <div class="exec-fitem" data-axopen="traffic" role="button" tabindex="0" title="Open the prototype"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3V9Z"/></svg><div><b>Interactive Proof</b><span>Follow one incident through the 11-screen prototype, plus the full-screen Agentic Eval Canvas</span></div></div>
     </div>
   </div>
 </div></section>
@@ -7223,6 +7236,7 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
 <footer><div class="wrap">
   <span class="brand"><svg class="ax-logo" viewBox="0 0 132 32" height="23" aria-label="Axway" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0,2) scale(0.28)"><path d="M0 2 L0 15.4 L90.2 58.4 L90.4 38.5 L99.8 42.6 L99.8 28.9 L79.5 18.9 L79.1 39.6 Z" fill="#D9272D"/><path d="M10.9 27.5 L11.1 41.2 L74.0 71.5 L90.2 65.6 Z" fill="#D9272D"/><path d="M54.3 68.8 L20.3 52.7 L20.3 66.2 L35.0 73.2 L11.5 97.9 L26.8 97.9 Z" fill="#D9272D"/></g><text x="35" y="23.5" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.03em" fill="#FFFFFF">axway</text></svg><span style="opacity:.4">|</span><span>Amplify Fusion</span></span>
   <span class="sp"></span>
+  <span class="ft-keys">Shortcuts: <kbd>N</kbd> next section · <kbd>P</kbd> previous</span>
   <span class="ft-links"><a href="#overview">Top</a><a href="#about">About the author</a><a href="https://github.com/Ashish-MBA/Axway-Fusion" target="_blank" rel="noopener noreferrer">Source on GitHub</a></span>
   <span><b>Illustrative product story, interactive prototype &amp; Agentic Eval System.</b> Every figure is made up to show the idea. Savings are costed from sample data, not from any customer.</span>
 </div></footer>
@@ -10791,13 +10805,19 @@ if(mj)mj.addEventListener("change",function(){var v=mj.value;mj.value="";if(!v)r
 var lastClick=0;document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".chap-item>summary"))lastClick=Date.now()},true);
 document.addEventListener("toggle",function(e){var d=e.target;if(d&&d.classList&&d.classList.contains("chap-item")&&d.open&&Date.now()-lastClick<500){setTimeout(function(){d.scrollIntoView({behavior:"smooth",block:"start"})},60)}},true);
 var P=[["overview","Top"],["maria","The incident"],["exec-summary","Summary"],["roadmap","The detail"],["about","About"]];
-var pg=document.createElement("button");pg.type="button";pg.id="pager";document.body.appendChild(pg);
+var pg=document.createElement("button");pg.type="button";pg.id="pager";pg.title="Next section (press N)";var sp0=document.querySelector(".appbar .sp");if(sp0)sp0.after(pg);else document.body.appendChild(pg);
 var idx=0;
 function cur(){var c=0;P.forEach(function(p,i){var el=document.getElementById(p[0]);if(el&&el.getBoundingClientRect().top<140)c=i});return c}
-function upd(){if(tl&&tl.classList.contains("arm")){var r=tl.getBoundingClientRect();if(r.top<innerHeight*.8&&r.bottom>0)setTimeout(function(){tl.classList.remove("arm")},250)}var i=cur();idx=i;var last=i>=P.length-1;pg.innerHTML=last?"<small>End</small> Back to top ↑":"<small>Next</small> "+P[i+1][1]+" ↓";pg.classList.toggle("on",scrollY>200);pg.setAttribute("aria-label",last?"Back to top":"Next section: "+P[i+1][1])}
+function upd(){if(tl&&tl.classList.contains("arm")){var r=tl.getBoundingClientRect();if(r.top<innerHeight*.8&&r.bottom>0)setTimeout(function(){tl.classList.remove("arm")},250)}var i=cur();idx=i;var last=i>=P.length-1;pg.innerHTML=last?"<small>End</small><span class=\"t\">Back to top</span> ↑":"<small>Next</small><span class=\"t\">"+P[i+1][1]+"</span> ↓";pg.classList.add("on");pg.setAttribute("aria-label",last?"Back to top":"Next section: "+P[i+1][1])}
 function go(d){var i=cur()+d;if(i<0)i=0;if(i>=P.length){window.scrollTo({top:0,behavior:"smooth"});return}var el=document.getElementById(P[i][0]);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})}
 var tt=0;addEventListener("scroll",function(){tt||(tt=requestAnimationFrame(function(){tt=0;upd()}))},{passive:true});upd();
 pg.addEventListener("click",function(){go(1)});
 document.addEventListener("keydown",function(e){if(e.metaKey||e.ctrlKey||e.altKey)return;var t=e.target;if(t&&/^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName)||(t&&t.isContentEditable))return;if(document.documentElement.classList.contains("noscroll"))return;if(document.querySelector(".jy:not([hidden]),.sco:not([hidden])"))return;if(e.key==="n"||e.key==="N"){e.preventDefault();go(1)}else if(e.key==="p"||e.key==="P"){e.preventDefault();go(-1)}});
+// deep links to chapters, print opens everything, shortcut hint
+var chs=Array.prototype.slice.call(document.querySelectorAll("details.chap-item[id]"));
+function openFromHash(){var id=(location.hash||"").slice(1);var d=id&&document.getElementById(id);if(d&&d.classList&&d.classList.contains("chap-item")){d.open=true;setTimeout(function(){d.scrollIntoView({behavior:"smooth",block:"start"})},120)}}
+openFromHash();addEventListener("hashchange",openFromHash);
+document.addEventListener("toggle",function(e){var d=e.target;if(d&&d.classList&&d.classList.contains("chap-item")&&d.open&&Date.now()-lastClick<500){try{history.replaceState(null,"","#"+d.id)}catch(x){}}},true);
+var was=[];addEventListener("beforeprint",function(){was=chs.map(function(d){return d.open});chs.forEach(function(d){d.open=true})});addEventListener("afterprint",function(){chs.forEach(function(d,i){d.open=!!was[i]})});
 })();</script>
 </body></html>
