@@ -6409,6 +6409,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 .chap-see:hover{border-color:#3D63DD;color:var(--ink)}
 .chap-next{text-decoration:none}
 .fy-n{white-space:nowrap}
+.chap-desc{padding-right:14px}
 .fy-proto{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;padding:3px 11px;border-radius:999px;background:rgba(255,255,255,.18);color:#fff}
 .fy-eras{grid-template-columns:repeat(6,minmax(0,1fr))}
 .fy-eras::before{background:linear-gradient(90deg,#C3CDD8,#C3CDD8 80%,#E4002B)}
@@ -7332,7 +7333,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 <g class="n" data-k="s5" tabindex="0" role="button" aria-label="5 · Any-to-any transformation">
   <rect class="bx" x="32" y="302" width="568" height="106" rx="14" fill="#E3F4F4" stroke="#0F8B8D" stroke-width="2.2"/>
   <text x="316" y="332" font-size="16.5" font-weight="800" fill="#13263A" text-anchor="middle">5 · Map any format to any format</text>
-  <text x="316" y="357" font-size="13.5" fill="#56687B" text-anchor="middle">versioned EDI-to-JSON, XML, flat-file &amp; canonical mapping · AI-assisted mapping diffs</text>
+  <text x="316" y="357" font-size="13.5" fill="#56687B" text-anchor="middle">versioned EDI-to-JSON, XML and flat-file mapping · AI-assisted diffs</text>
   <text x="316" y="379" font-size="13.5" fill="#56687B" text-anchor="middle">an agent drafts the map once · tested code runs it every time</text>
 </g>
 <path class="edge" data-f="s5" data-t="s6" d="M600 355 H636" stroke="#8C9AA8" stroke-width="2.2" fill="none" marker-end="url(#l7a)"/>
@@ -7586,7 +7587,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 <g class="n" data-k="mh" tabindex="0" role="button" aria-label="Auto-heal mirror first and verify">
   <rect class="bx" x="310" y="484" width="255" height="58" rx="10" fill="#ECFDF3" stroke="#12B76A" stroke-width="1.8"/>
   <text x="437" y="508" font-size="13" font-weight="800" fill="#067647" text-anchor="middle">Yes · Auto-heal (mirror first)</text>
-  <text x="437" y="528" font-size="12" fill="#475467" text-anchor="middle">Re-pin map/pool · re-run YAML · 1-step undo</text>
+  <text x="437" y="528" font-size="12" fill="#475467" text-anchor="middle">Re-pin map · re-run tests · 1-step undo</text>
 </g>
 
 <g class="n" data-k="mi" tabindex="0" role="button" aria-label="No or Critical: inform an engineer">
@@ -11285,7 +11286,7 @@ var ev=document.querySelector(".exec-viz svg");if(ev&&ev.pauseAnimations){var vz
 var RM=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 var nn=document.querySelector(".ab-n [data-to]");if(nn){var to=+nn.dataset.to;if(RM||!("IntersectionObserver" in window)){nn.textContent=to}else{nn.textContent="0";var io=new IntersectionObserver(function(en){if(!en[0].isIntersecting)return;io.disconnect();var t0=performance.now();(function f(t){var p=Math.min(1,(t-t0)/900);nn.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)},{threshold:.6});io.observe(nn)}}
 document.addEventListener("visibilitychange",function(){document.documentElement.classList.toggle("tab-hidden",document.hidden)});
-var mc=document.getElementById("m-cta");if(mc){var tk=0;window.addEventListener("scroll",function(){if(tk)return;tk=1;requestAnimationFrame(function(){tk=0;mc.classList.toggle("on",window.scrollY>520)})},{passive:true})}
+var up=function(){var mc=document.getElementById("m-cta");if(mc)mc.classList.toggle("on",window.scrollY>520)};window.addEventListener("scroll",up,{passive:true});window.addEventListener("load",up)
 })();</script>
 <script>(function(){
 var svg=document.getElementById("svg-fig5"),tg=document.getElementById("focus-tg");
