@@ -6048,6 +6048,52 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
 .mr3-steps span{font-size:15px;color:var(--ink);opacity:.8}
 @media(max-width:1000px){.mr3-steps{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.mr3-steps{grid-template-columns:1fr}.mr2-who{grid-template-columns:1fr}.mr-flag{display:none}}
+
+/* round 18: About redesign */
+.ab2{margin-top:22px;border-radius:24px;overflow:hidden;background:var(--surface);border:1px solid var(--line);box-shadow:0 1px 2px rgba(19,38,58,.05),0 24px 56px -28px rgba(19,38,58,.28)}
+.ab2-hero{position:relative;display:flex;align-items:center;gap:26px;flex-wrap:wrap;padding:34px 40px;color:#fff;background:radial-gradient(520px 220px at 8% 0%,rgba(228,0,43,.38),transparent 70%),radial-gradient(480px 260px at 100% 100%,rgba(61,99,221,.34),transparent 70%),linear-gradient(135deg,#0C2340,#13304F);isolation:isolate}
+.ab2-hero::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;background-image:radial-gradient(rgba(255,255,255,.22) 1px,transparent 1.4px);background-size:22px 22px;mask-image:linear-gradient(100deg,#000,transparent 70%);-webkit-mask-image:linear-gradient(100deg,#000,transparent 70%)}
+.ab2-photo{flex:none;position:relative;width:132px;height:132px;border-radius:50%;padding:4px;background:conic-gradient(from 0deg,#E4002B,#E8A317,#3D63DD,#E4002B);animation:abSpin 9s linear infinite}
+.ab2-photo::after{content:"";position:absolute;inset:4px;border-radius:50%;background:#0C2340}
+.ab2-photo img{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);border-radius:50%;object-fit:cover;object-position:50% 20%;z-index:1;animation:abSpin 9s linear infinite reverse}
+.ab2-id{flex:1 1 240px;min-width:0}
+.ab2-id h3{margin:0;font-size:32px;line-height:1.1;letter-spacing:-.02em;color:#fff}
+.ab2-role{margin:6px 0 10px;font-size:16px;color:#C9D8E8}
+.ab2-loc{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:5px 12px 5px 9px}
+.ab2-loc svg{width:15px;height:15px;color:#FF6B7F}
+.ab2-cta{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.ab2-fb{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#AFC3D6}
+.ab2-btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ab2-btn{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border-radius:12px;font-size:14.5px;font-weight:650;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s}
+.ab2-btn svg{width:18px;height:18px;flex:none}
+.ab2-btn.mail{background:#fff;color:#0C2340}
+.ab2-btn.li{background:#0A66C2;color:#fff}
+.ab2-btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px -10px rgba(0,0,0,.55)}
+.ab2-copy{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;cursor:pointer;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);transition:background .2s,transform .2s}
+.ab2-copy svg{width:18px;height:18px}
+.ab2-copy:hover{background:rgba(255,255,255,.22);transform:translateY(-3px)}
+.ab2-copy.done{background:#12B76A;border-color:#12B76A}
+.ab2-btn:focus-visible,.ab2-copy:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.ab2-body{padding:30px 40px 34px;display:grid;gap:24px}
+.ab2-lead{margin:0;font-size:19px;line-height:1.6;color:var(--ink);max-width:78ch}
+.ab2-lead b{font-weight:800}
+.ab2-tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ab2-tiles li{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-content:start;padding:18px 18px 18px;border-radius:16px;background:var(--surface2);border:1px solid var(--line);border-top:3px solid var(--accent);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.ab2-tiles li:nth-child(2){border-top-color:#E8A317}.ab2-tiles li:nth-child(3){border-top-color:#3D63DD}
+.ab2-tiles li:hover{transform:translateY(-4px);box-shadow:0 16px 30px -18px rgba(19,38,58,.45)}
+.ab2-ic{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:var(--surface);border:1px solid var(--line);color:var(--accent)}
+.ab2-ic svg{width:20px;height:20px}
+.ab2-tiles b{align-self:center;font-size:16px;color:var(--ink)}
+.ab2-tiles li>span:last-child{grid-column:1/-1;font-size:15.5px;line-height:1.55;color:var(--mute)}
+.ab2-out{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:20px;border-top:1px dashed var(--line)}
+.ab2-outl{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+.ab2-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.ab2-chips li{display:inline-flex;align-items:center;gap:8px;padding:8px 15px 8px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:14px;font-weight:600;color:var(--ink);transition:transform .25s cubic-bezier(.2,.8,.2,1),border-color .25s,background .25s}
+.ab2-chips li:hover{transform:translateY(-3px) rotate(-1.5deg);border-color:var(--accent);background:rgba(228,0,43,.05)}
+.ab2-chips svg{width:18px;height:18px;color:var(--accent)}
+@media(max-width:900px){.ab2-tiles{grid-template-columns:1fr}.ab2-hero,.ab2-body{padding-left:22px;padding-right:22px}.ab2-id h3{font-size:27px}}
+@media(prefers-reduced-motion:reduce){.ab2-photo,.ab2-photo img{animation:none}}
+@media print{.ab2-hero{background:#0C2340!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.ab2-copy{display:none}}
 </style>
 </head><body>
 <div class="noscript-note">This page needs JavaScript for the prototype and the diagrams.</div>
@@ -7206,35 +7252,31 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
 </div></section>
 <section id="about" class="about"><div class="wrap">
   <div class="eyebrow">About the author</div>
-  <div class="ab-card rv">
-    <div class="ab-i" style="--d:0">
-      <div class="ab-photo"><img src="assets/ashish.jpg" alt="Ashish Anand" width="152" height="152" loading="lazy"></div>
-      <span class="ab-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Paris, France</span>
+  <div class="ab2 rv">
+    <div class="ab2-hero">
+      <div class="ab2-photo"><img src="assets/ashish.jpg" alt="Ashish Anand" width="132" height="132" loading="lazy"></div>
+      <div class="ab2-id">
+        <h3>Ashish Anand</h3>
+        <p class="ab2-role">Product manager · Agentic AI</p>
+        <span class="ab2-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Paris, France</span>
+      </div>
+      <div class="ab2-cta">
+        <span class="ab2-fb">Feedback welcome</span>
+        <div class="ab2-btns">
+          <a class="ab2-btn mail" href="mailto:ashishanand1701@gmail.com" id="ab2-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg>ashishanand1701@gmail.com</a>
+          <button type="button" class="ab2-copy" id="ab2-copy" title="Copy email address" aria-label="Copy email address"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button>
+          <a class="ab2-btn li" href="https://www.linkedin.com/in/aa7" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+        </div>
+      </div>
     </div>
-    <div class="ab-main">
-      <p class="ab-lead ab-i" style="--d:1"><b>Ashish Anand</b> is a product manager based in Paris, working on agentic AI products. This is a personal concept, written to think through what an orchestration layer for enterprise AI could look like.</p>
-      <ul class="ab-list">
-        <li class="ab-i" style="--d:2"><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><span>15+ years in B2B software, fintech and payments, now focused on AI agents and how to evaluate them.</span></li>
-        <li class="ab-i" style="--d:3"><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></span><span>Started as a software engineer in banking systems.</span></li>
-        <li class="ab-i" style="--d:4"><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.500 7-10V6l-7-3z"/><path d="m9 12 2 2 4-4"/></svg></span><span>Interested in evals, guardrails and human review for AI in production.</span></li>
+    <div class="ab2-body">
+      <p class="ab2-lead ab-i" style="--d:1"><b>Ashish Anand</b> is a product manager based in Paris, working on agentic AI products. This is a personal concept, written to think through what an orchestration layer for enterprise AI could look like.</p>
+      <ul class="ab2-tiles">
+        <li class="ab-i" style="--d:2"><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><b>Experience</b><span>15+ years in B2B software, fintech and payments, now focused on AI agents and how to evaluate them.</span></li>
+        <li class="ab-i" style="--d:3"><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></span><b>Roots</b><span>Started as a software engineer in banking systems.</span></li>
+        <li class="ab-i" style="--d:4"><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6l-7-3z"/><path d="m9 12 2 2 4-4"/></svg></span><b>Focus</b><span>Interested in evals, guardrails and human review for AI in production.</span></li>
       </ul>
-    </div>
-    <div class="ab-side">
-      <div class="ab-i" style="--d:5">
-        <p class="ab-sub">Outside work</p>
-        <ul class="ab-hob">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v6m0 0-4 7m4-7 4 7M6 11h12"/></svg>Yoga</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 20 6-11 4 6 3-4 5 9z"/><circle cx="17" cy="6" r="1.5"/></svg>Hiking</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="4.500" r="1.800"/><path d="m11 21 2-6-3-3 2-4 4 2 3 1M7 12l3-3"/></svg>Running</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c2 3 2 5 0 7-2-2-2-4 0-7zM5 20c0-4 3-6 7-6s7 2 7 6M3 20h18"/></svg>Vipassana meditation</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.500 2.500-6 6-6s6 2.500 6 6M17 7a3 3 0 0 1 0 6M21 20c0-2.500-1.500-4.500-4-5.500"/></svg>Product mentoring</li>
-        </ul>
-      </div>
-      <div class="ab-ct ab-i" style="--d:6">
-        <span class="lbl">Feedback welcome:</span>
-        <a class="ab-btn mail" href="mailto:ashishanand1701@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="m3.500 7.500 8.500 6 8.500-6"/></svg>ashishanand1701@gmail.com</a>
-        <a class="ab-btn li" href="https://www.linkedin.com/in/aa7" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.450 20.450h-3.550v-5.570c0-1.330-.03-3.040-1.850-3.040-1.850 0-2.140 1.450-2.140 2.940v5.670H9.350V9h3.410v1.560h.05c.48-.9 1.640-1.850 3.370-1.850 3.600 0 4.270 2.370 4.270 5.460v6.280zM5.340 7.430a2.060 2.060 0 1 1 0-4.130 2.060 2.060 0 0 1 0 4.130zM7.120 20.450H3.560V9h3.560v11.450zM22.220 0H1.770C.79 0 0 .77 0 1.730v20.540C0 23.230.79 24 1.770 24h20.450c.98 0 1.780-.77 1.780-1.730V1.730C24 .77 23.200 0 22.220 0z"/></svg>LinkedIn</a>
-      </div>
+      <div class="ab2-out ab-i" style="--d:5"><span class="ab2-outl">Outside work</span><ul class="ab2-chips"><li style="--d:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v6m0 0-4 7m4-7 4 7M6 11h12"/></svg>Yoga</li><li style="--d:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 20 6-11 4 6 3-4 5 9z"/><circle cx="17" cy="6" r="1.5"/></svg>Hiking</li><li style="--d:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="4.5" r="1.8"/><path d="m11 21 2-6-3-3 2-4 4 2 3 1M7 12l3-3"/></svg>Running</li><li style="--d:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c2 3 2 5 0 7-2-2-2-4 0-7zM5 20c0-4 3-6 7-6s7 2 7 6M3 20h18"/></svg>Vipassana meditation</li><li style="--d:4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.5-6 6-6s6 2.5 6 6M17 7a3 3 0 0 1 0 6M21 20c0-2.5-1.5-4.5-4-5.5"/></svg>Product mentoring</li></ul></div>
     </div>
   </div>
 </div></section>
@@ -10801,6 +10843,8 @@ mirror_assert:
 <button id="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg></button>
 <script>(function(){var b=document.getElementById("to-top"),m=matchMedia("(prefers-reduced-motion: reduce)").matches,h=document.querySelector(".hero-bg"),t=0;b.addEventListener("click",function(){scrollTo({top:0,behavior:m?"auto":"smooth"})});function u(){t=0;b.classList.toggle("show",scrollY>900);if(h&&!m&&scrollY<1200)h.style.transform="translateY("+(scrollY*.12)+"px)"}addEventListener("scroll",function(){t||(t=requestAnimationFrame(u))},{passive:true});u()})();</script>
 <script>(function(){var b=document.getElementById("sp-bar"),t=0;function u(){t=0;var h=document.documentElement,m=h.scrollHeight-innerHeight;b.style.transform="scaleX("+(m>0?Math.min(1,scrollY/m):0)+")"}addEventListener("scroll",function(){t||(t=requestAnimationFrame(u))},{passive:true});u()})();</script>
+<script>(function(){var b=document.getElementById("ab2-copy");if(!b)return;b.addEventListener("click",function(){var t="ashishanand1701@gmail.com";function ok(){b.classList.add("done");b.title="Copied";setTimeout(function(){b.classList.remove("done");b.title="Copy email address"},1600)}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){})}else{var i=document.createElement("input");i.value=t;document.body.appendChild(i);i.select();try{document.execCommand("copy");ok()}catch(e){}i.remove()}})})();</script>
 <button type="button" id="to-top" aria-label="Back to top" title="Back to top">↑</button>
 <script>(function(){var b=document.getElementById("to-top");if(!b)return;var t=0;function u(){t=0;b.classList.toggle("on",scrollY>900)}addEventListener("scroll",function(){t||(t=requestAnimationFrame(u))},{passive:true});b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
 document.addEventListener("keydown",function(e){var el=e.target;if((e.key==="Enter"||e.key===" ")&&el&&el.matches&&el.matches('[data-axopen][role="button"]')){e.preventDefault();el.click()}});})();</script>
@@ -10811,7 +10855,7 @@ var mj=document.getElementById("m-jump");
 if(mj)mj.addEventListener("change",function(){var v=mj.value;mj.value="";if(!v)return;var a=document.querySelector('.tabs a[href="'+v+'"]');if(a)a.click();else{var t=document.querySelector(v);if(t)t.scrollIntoView({behavior:"smooth"})}});
 var lastClick=0;document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".chap-item>summary"))lastClick=Date.now()},true);
 document.addEventListener("toggle",function(e){var d=e.target;if(d&&d.classList&&d.classList.contains("chap-item")&&d.open&&Date.now()-lastClick<500){setTimeout(function(){d.scrollIntoView({behavior:"smooth",block:"start"})},60)}},true);
-var P=[["overview","Top"],["maria","The incident"],["exec-summary","Summary"],["roadmap","The detail"],["about","About"]];
+var P=[["overview","Top"],["maria","The incident"],["exec-summary","Summary"],["roadmap","The chapters"],["about","About"]];
 var pg=document.createElement("button");pg.type="button";pg.id="pager";pg.title="Next section (press N)";var sp0=document.querySelector(".appbar .sp");if(sp0)sp0.after(pg);else document.body.appendChild(pg);
 var idx=0;
 function cur(){var c=0;P.forEach(function(p,i){var el=document.getElementById(p[0]);if(el&&el.getBoundingClientRect().top<140)c=i});return c}
