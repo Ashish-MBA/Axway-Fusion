@@ -6458,13 +6458,12 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
         <span class="priority-score">14 min left</span>
       </div>
       <ol class="alert-events">
-        <li style="--i:0" data-axopen="traffic" role="button" tabindex="0" title="Open this step in the prototype"><b>14 orders stop at a partner gateway</b><small>Cause unknown</small></li>
-        <li style="--i:1" data-axopen="trace" role="button" tabindex="0" title="Open this step in the prototype"><b>One trace shows the cause</b><small>An expired certificate</small></li>
-        <li style="--i:2" data-axopen="trace" role="button" tabindex="0" title="Open this step in the prototype"><b>The fix is tested on a safe copy first</b><small>Production untouched</small></li>
-        <li class="human-decision" style="--i:3" data-axopen="trace" role="button" tabindex="0" title="Open this step in the prototype"><b>A person approves the fix</b><small>Named and recorded</small></li>
-        <li style="--i:4" data-axopen="traffic" role="button" tabindex="0" title="Open this step in the prototype"><b>The orders go through before the cut-off</b><small>€14.2M on time</small></li>
+        <li style="--i:0"><b>14 orders stop at a partner gateway</b><small>Cause unknown</small></li>
+        <li style="--i:1"><b>One trace shows the cause</b><small>An expired certificate</small></li>
+        <li style="--i:2"><b>The fix is tested on a safe copy first</b><small>Production untouched</small></li>
+        <li class="human-decision" style="--i:3"><b>A person approves the fix</b><small>Named and recorded</small></li>
+        <li style="--i:4"><b>The orders go through before the cut-off</b><small>€14.2M on time</small></li>
       </ol>
-      <p class="alert-hint">Click a step to open it in the prototype.</p>
       <div class="alert-footer"><span><strong>One</strong> trace</span><span><strong>One</strong> approval</span><span><strong>Every</strong> step recorded</span></div>
     </aside>
       <div class="lt-mock" data-axopen="traffic" role="button" tabindex="0" title="Open Live Traffic in the prototype">
@@ -7573,7 +7572,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 </svg></div>
           </figure>
         </section>
-      <div class="chap-nx"><button type="button" class="chap-next pri" data-axopen="traffic">Open the prototype <span aria-hidden="true">→</span></button></div></div>
+      <div class="chap-nx"><a class="chap-next" href="#about">Next: About the author <span aria-hidden="true">→</span></a></div></div>
     </details>
 
       </div>
@@ -7616,7 +7615,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
     <span class="ft-chip"><i></i>Illustrative concept</span>
   </div>
   <nav class="ft-grp" aria-label="Story"><b>Story</b><a href="#maria">The incident</a><a href="#exec-summary">Summary</a><a href="#roadmap">The chapters</a></nav>
-  <div class="ft-grp"><b>Prototype</b><button type="button" data-axopen="traffic">Open the prototype</button><button type="button" data-axopen="traffic" data-axtour>Take the guided tour</button></div>
+  <div class="ft-grp"><b>Prototype</b><button type="button" data-axopen="traffic">Open the prototype</button></div>
   <div class="ft-grp"><b>Author</b><a href="#about">About the author</a><a href="https://github.com/Ashish-MBA/Axway-Fusion" target="_blank" rel="noopener noreferrer">Source on GitHub</a><a href="#overview">Back to top</a></div>
   <p class="ft-fine"><b>Illustrative product story, interactive prototype &amp; Agentic Eval System.</b> Every figure is made up to show the idea. Savings are costed from sample data, not from any customer.
     <span class="ft-keys" tabindex="0" role="note" aria-label="Keyboard shortcuts: N for next section, P for previous"><i>?</i><span class="ft-tip"><kbd>N</kbd> next section · <kbd>P</kbd> previous</span></span></p>
@@ -7772,7 +7771,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
       <button class="axp-hbtn ask" id="axp-ask-btn">✦ Ask Fusion</button>
       <button class="axp-hbtn" id="axp-cmd-btn" title="Search (Ctrl/Cmd+K)">⌘K</button>
       <button class="axp-hbtn" id="axp-notif-btn" title="Alerts">🔔<span class="axp-badge" id="axp-nbadge">2</span></button>
-      <button class="axp-hbtn close" id="axp-close-btn" title="Close (Esc)">✕ Close</button>
+      <button class="axp-hbtn close" id="axp-close-btn" title="Back to story (Esc)">← Back to story</button>
     </div>
 
     <div class="axp-body" id="axp-proto-body">
@@ -8794,7 +8793,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     CRUMB.textContent = (idx + 1) + " / " + SCREENS.length + " · " + sc.lbl;
     BACK.disabled = S.hist.length === 0;
     JUMP_SEL.value = S.cur;
-    if (!FS.hidden) { document.title = sc.lbl + " · Amplify Fusion prototype"; try { history.replaceState(null, "", "#proto=" + sc.id); } catch (e) {} }
+    if (!FS.hidden) { document.title = sc.lbl + " · Amplify Fusion prototype"; try { history.replaceState(history.state, "", "#proto=" + sc.id); } catch (e) {} }
     CAP.innerHTML = '<b>' + esc(sc.lbl) + '</b> ' + esc(sc.cap);
     if (PLAY_BTN) PLAY_BTN.textContent = S.playing ? "❚❚ Pause" : "▶ Auto";
     if (PLAY_BTN) PLAY_BTN.classList.toggle("on", S.playing);
@@ -10849,6 +10848,12 @@ mirror_assert:
   function openPrototype(startId = "traffic", auto = false) {
     if (window.innerWidth < 700) setTimeout(() => showToast("Best on a larger screen"), 600);
     prevFocus = document.activeElement;
+    { const hs = !/^#proto=/.test(location.hash);
+      if (hs) { const ids = [["about","About"],["roadmap","the chapters"],["exec-summary","the summary"],["maria","the incident"]]; let from = "the top of the page";
+        for (const p of ids) { const el = document.getElementById(p[0]); if (el && el.getBoundingClientRect().top < window.innerHeight * 0.4) { from = p[1]; break; } }
+        window.__axRet = { y: window.scrollY, from: from };
+        try { history.pushState({ axp: 1 }, "", location.pathname + location.search + "#proto=" + startId); } catch (e) {} }
+      const cb = document.getElementById("axp-close-btn"); if (cb) { const f = (window.__axRet && window.__axRet.from) || "the story"; cb.title = "Back to " + f + " (Esc)"; cb.setAttribute("aria-label", "Back to " + f); } }
     FS.hidden = false;
     if (!S.approvalsDone["app-cert"] && !S.certTested && !S.incTraced) S.incT0 = 0;
     document.documentElement.classList.add("noscroll");
@@ -10858,8 +10863,16 @@ mirror_assert:
     MAIN.focus({ preventScroll: true });
   }
   function closePrototype() {
+    if (FS.hidden) return;
+    if (history.state && history.state.axp) { history.back(); setTimeout(() => { if (!FS.hidden) finishClose(); }, 350); return; }
+    finishClose();
+  }
+  window.addEventListener("popstate", () => { if (!FS.hidden && !/^#proto=/.test(location.hash)) finishClose(); });
+  function finishClose() {
+    if (FS.hidden) return;
     stopAuto(); FS.hidden = true; document.title = STORY_TITLE; try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} DRAWER.hidden = true; S.chatOpen = false; CMD_MODAL.hidden = true; NOTIF_POP.hidden = true;
     document.documentElement.classList.remove("noscroll");
+    if (window.__axRet) { window.scrollTo({ top: window.__axRet.y, behavior: "instant" }); }
     if (prevFocus && prevFocus.isConnected) prevFocus.focus({ preventScroll: true });
   }
 
