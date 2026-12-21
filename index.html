@@ -6094,6 +6094,124 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
 @media(max-width:900px){.ab2-tiles{grid-template-columns:1fr}.ab2-hero,.ab2-body{padding-left:22px;padding-right:22px}.ab2-id h3{font-size:27px}}
 @media(prefers-reduced-motion:reduce){.ab2-photo,.ab2-photo img{animation:none}}
 @media print{.ab2-hero{background:#0C2340!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.ab2-copy{display:none}}
+
+/* round 19: visual incident + summary */
+.mr-stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.mr-stats .st{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 9px}
+.mr-stats .st svg{width:16px;height:16px;color:var(--mute)}
+.mr-stats .st.hot{background:rgba(228,0,43,.08);border-color:rgba(228,0,43,.35);color:#B3001F}
+.mr-stats .st.hot svg{color:#E4002B}
+html.dark .mr-stats .st.hot{color:#FF8FA1}
+.mr-stats .pulse{width:8px;height:8px;border-radius:50%;background:#E4002B;box-shadow:0 0 0 0 rgba(228,0,43,.6);animation:mrPulse 1.6s infinite}
+@keyframes mrPulse{70%{box-shadow:0 0 0 9px rgba(228,0,43,0)}100%{box-shadow:0 0 0 0 rgba(228,0,43,0)}}
+.mr-lane .bar em.cons{display:flex;align-items:center;gap:6px;left:10px;font-size:12px;font-weight:700;white-space:nowrap}
+.cons span{display:inline-flex;align-items:center;gap:5px;background:var(--surface);border:1px solid rgba(228,0,43,.28);border-radius:7px;padding:2px 7px 2px 5px}
+.cons span svg{width:13px;height:13px;color:#C4001F}
+.cons u{text-decoration:none;color:var(--mute);font-weight:600;margin-left:4px}
+.mr-n{width:26px;height:26px;box-shadow:0 0 0 3px rgba(18,183,106,.25);transition:transform .45s cubic-bezier(.3,1.6,.5,1) calc(var(--k)*.22s + .5s)}
+.mr-n svg{width:14px;height:14px}
+.mr-tl:not(.go) .mr-n{transform:translate(-50%,-50%) scale(0)}
+.mr3-steps button{padding:0 0 14px;overflow:hidden}
+.mr3-steps button>i,.mr3-steps button>b{margin-left:16px}
+.mr3-steps button>b{margin-left:0}
+.mr3-steps button>span{padding:0 16px}
+.mr3-steps button>i{margin-top:12px}.mr3-steps button>b{margin-top:12px}
+.mr3-steps .art{grid-column:1/-1;background:linear-gradient(180deg,rgba(18,183,106,.1),rgba(18,183,106,0));border-bottom:1px solid var(--line)}
+.mr3-steps .art svg{display:block;width:100%;height:auto}
+.mr3-steps button:hover .art svg{transform:scale(1.03)}
+.art svg{transition:transform .3s}
+.art .ln{stroke:#9AA7B8;stroke-width:2;stroke-dasharray:3 4;fill:none}
+.art .nd circle{fill:var(--surface);stroke:#12B76A;stroke-width:2.5}.art .nd circle.bad{stroke:#E4002B;fill:rgba(228,0,43,.12)}
+.art .tx text{font-size:9.5px;font-weight:700;fill:var(--mute);text-anchor:middle}
+.art .bang{font-size:12px;font-weight:900;fill:#E4002B;text-anchor:middle}
+.art .ring{fill:none;stroke:#E4002B;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:artRing 1.8s ease-out infinite}
+@keyframes artRing{from{transform:scale(1);opacity:.8}to{transform:scale(2.4);opacity:0}}
+.art .pkt{fill:#3D63DD;animation:artTravel 3.2s ease-in-out infinite}
+@keyframes artTravel{0%{transform:translateX(0);opacity:0}8%{opacity:1}55%{transform:translateX(64px)}85%{opacity:1}100%{transform:translateX(192px);opacity:0}}
+.art .doc{fill:var(--surface);stroke:var(--line);stroke-width:1.5}
+.art .cap{font-size:8.5px;font-weight:700;fill:var(--mute)}
+.art .nm{font-size:10.5px;font-weight:800;fill:var(--ink)}
+.art .bl{fill:var(--line)}
+.art .tk{fill:var(--surface);stroke:#12B76A;stroke-width:1.6;animation:artTk 4.5s infinite;animation-delay:calc(var(--n)*.6s)}
+.art .ck{fill:none;stroke:#12B76A;stroke-width:2;stroke-dasharray:12;animation:artCk 4.5s infinite;animation-delay:calc(var(--n)*.6s)}
+@keyframes artTk{0%,8%{fill:var(--surface)}18%,85%{fill:rgba(18,183,106,.22)}100%{fill:var(--surface)}}
+@keyframes artCk{0%,8%{stroke-dashoffset:12}20%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:12}}
+.art .av{fill:rgba(61,99,221,.14);stroke:#3D63DD;stroke-width:1.6}.art .avh{fill:#3D63DD;opacity:.75}.art .avb{fill:none;stroke:#3D63DD;stroke-width:2;opacity:.75}
+.art .stamp circle{fill:#12B76A;transform-box:fill-box;transform-origin:center;animation:artStamp 4s infinite}
+.art .stamp path{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+@keyframes artStamp{0%,15%{transform:scale(0)}28%{transform:scale(1.25)}36%,88%{transform:scale(1)}100%{transform:scale(0)}}
+.art .od{fill:#E4002B;animation:artOd 5s infinite;animation-delay:calc(var(--n)*.14s)}
+@keyframes artOd{0%,10%{fill:#E4002B}22%,88%{fill:#12B76A}100%{fill:#E4002B}}
+.art .eur{font-size:10px;font-weight:800;fill:#0A7A47;text-anchor:middle;animation:artEur 5s infinite}
+@keyframes artEur{0%,40%{opacity:0}55%,88%{opacity:1}100%{opacity:0}}
+.mr3-steps:not(.go) .art *{animation-play-state:paused}
+.mr3-ai{border-left-color:#E8A317;background:linear-gradient(90deg,rgba(232,163,23,.1),transparent 40%),var(--surface)}
+.mr3-ai .ai-ic{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#E8A317;color:#fff;position:relative}
+.mr3-ai .ai-ic svg{width:20px;height:20px}
+.mr3-ai .ai-ic::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #E8A317;animation:artRing 2.2s ease-out infinite}
+.mr3-ai .ai-t{flex:1 1 280px}
+/* exec head with diagram */
+.exec-head{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:28px;align-items:center}
+.exec-viz{background:linear-gradient(135deg,rgba(61,99,221,.07),rgba(18,183,106,.07));border:1px solid var(--line);border-radius:16px;padding:12px 14px 8px}
+.exec-viz svg{display:block;width:100%;height:auto}
+.vl path{stroke:#9AA7B8;stroke-width:2;stroke-dasharray:4 5;fill:none;animation:vDash 1.2s linear infinite}
+@keyframes vDash{to{stroke-dashoffset:-18}}
+.vn rect{fill:var(--surface);stroke:#E8A317;stroke-width:2}.vn text,.vs text{font-size:12px;font-weight:800;fill:var(--ink)}
+.vi{stroke:#B77B00;stroke-width:2;fill:none;stroke-linecap:round}
+.vf rect{fill:#0C2340;stroke:#3D63DD;stroke-width:2}.vf .t1{font-size:15px;font-weight:800;fill:#fff}.vf .t2{font-size:10.5px;font-weight:600;fill:#AFC3D6}
+.vi2{stroke:#7EE3A8;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:vGlow 2.4s ease-in-out infinite}
+@keyframes vGlow{50%{filter:drop-shadow(0 0 6px rgba(126,227,168,.9))}}
+.vs rect{fill:var(--surface);stroke:#12B76A;stroke-width:2}
+.pk{fill:#12B76A;opacity:0}
+.pa1{animation:vIn 3.6s linear infinite}.pa2{animation:vIn 3.6s linear infinite 1.8s}
+@keyframes vIn{0%{transform:translateX(0);opacity:0}6%{opacity:1}30%{transform:translateX(56px);opacity:1}34%{opacity:0}100%{opacity:0}}
+.pb1{animation:vOut 3.6s linear infinite .5s}.pb2{animation:vOut 3.6s linear infinite 1.3s}.pb3{animation:vOut 3.6s linear infinite 2.1s}
+@keyframes vOut{0%{transform:translateX(0);opacity:0}6%{opacity:1}30%{transform:translateX(56px);opacity:1}34%{opacity:0}100%{opacity:0}}
+.blk{fill:#E8A317;animation:vBlk 3.6s linear infinite .9s}
+@keyframes vBlk{0%{transform:translateX(0);opacity:0}6%{opacity:1}26%{transform:translateX(36px);opacity:1;fill:#E8A317}30%{transform:translateX(40px);fill:#E4002B;opacity:1}40%,100%{transform:translateX(40px);opacity:0}}
+.xx{opacity:0;animation:vX 3.6s linear infinite .9s}
+.xx circle{fill:#E4002B}.xx path{stroke:#fff;stroke-width:2.5;stroke-linecap:round}
+@keyframes vX{0%,26%{opacity:0;transform:scale(.4)}32%{opacity:1;transform:scale(1.15)}38%,52%{opacity:1;transform:scale(1)}60%,100%{opacity:0}}
+.xx{transform-box:fill-box;transform-origin:center}
+.viz-cap{display:flex;gap:16px;flex-wrap:wrap;margin-top:4px;font-size:12px;font-weight:600;color:var(--mute)}
+.viz-cap i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}.viz-cap .g{background:#12B76A}.viz-cap .r{background:#E4002B}
+/* exec columns as cards */
+.exec-cols{gap:16px}
+.exec-card .exec-col,.exec-card .exec-col:first-child,.exec-card .exec-col:last-child{padding:20px 20px 22px;border:1px solid var(--line);border-top:4px solid #3D63DD;border-radius:16px;background:linear-gradient(180deg,rgba(61,99,221,.07),transparent 46%),var(--surface);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.exec-card .exec-col.is-prob{border-top-color:#E4002B;background:linear-gradient(180deg,rgba(228,0,43,.07),transparent 46%),var(--surface)}
+.exec-card .exec-col:last-child{border-top-color:#12B76A;background:linear-gradient(180deg,rgba(18,183,106,.08),transparent 46%),var(--surface)}
+.exec-card .exec-col:hover{transform:translateY(-4px);box-shadow:0 18px 34px -20px rgba(19,38,58,.4)}
+.exec-ico{width:46px;height:46px;border-radius:14px}.exec-ico svg{width:24px;height:24px}
+.exec-col:nth-child(2) .exec-ico{background:#EEF3FF;color:#3D63DD;border-color:#CFDBFA}
+.exec-col:last-child .exec-ico{background:#E8F8F0;color:#0A7A47;border-color:#BFEBD3}
+.exec-col-h b{font-size:19px}
+.exec-list{gap:14px}
+.exec-list li{grid-template-columns:34px minmax(0,1fr);gap:12px}
+.exec-list .bi{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--surface);border:1px solid var(--line);color:#3D63DD;transition:transform .25s}
+.exec-col.is-prob .bi{color:#E4002B}.exec-col:last-child .bi{color:#0A7A47}
+.exec-list .bi svg{width:18px;height:18px;margin:0;stroke:currentColor!important}
+.exec-list li:hover .bi{transform:scale(1.12) rotate(-6deg)}
+/* strategy cards */
+.es-grid>div{display:grid;grid-template-columns:auto 1fr;gap:8px 10px;align-content:start;padding:16px 16px 18px;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.es-grid>div:hover{transform:translateY(-4px);box-shadow:0 16px 30px -18px rgba(19,38,58,.45)}
+.es-grid>div>.es-i{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--surface);border:1px solid var(--line);color:var(--c,#3D63DD)}
+.es-grid>div>.es-i svg{width:19px;height:19px}
+.es-grid>div>b{display:block;align-self:center;margin:0}
+.es-grid>div p{grid-column:1/-1}
+.es-grid>div:nth-child(1){--c:#E4002B;border-top-color:#E4002B}.es-grid>div:nth-child(2){--c:#B77B00;border-top-color:#E8A317}.es-grid>div:nth-child(3){--c:#3D63DD;border-top-color:#3D63DD}.es-grid>div:nth-child(4){--c:#0A7A47;border-top-color:#12B76A}
+/* entrance animation (only when JS is running) */
+html.vz .exec-col,html.vz .es-grid>div,html.vz .exec-viz,html.vz .mr3-steps li,html.vz .mr3-ai,html.vz .mr-stats .st{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
+html.vz .go .exec-col,html.vz .go .es-grid>div,html.vz .go .exec-viz,html.vz .go.exec-sum .exec-viz,html.vz .go .mr3-steps li,html.vz .go .mr3-ai,html.vz .go .mr-stats .st,html.vz .go.maria .mr3-steps li,html.vz .go.maria .mr3-ai,html.vz .go.maria .mr-stats .st{opacity:1;transform:none}
+html.vz .go .exec-col:nth-child(2),html.vz .go .es-grid>div:nth-child(2),html.vz .go .mr3-steps li:nth-child(2),html.vz .go .mr-stats .st:nth-child(2){transition-delay:.12s}
+html.vz .go .exec-col:nth-child(3),html.vz .go .es-grid>div:nth-child(3),html.vz .go .mr3-steps li:nth-child(3),html.vz .go .mr-stats .st:nth-child(3){transition-delay:.24s}
+html.vz .go .es-grid>div:nth-child(4),html.vz .go .mr3-steps li:nth-child(4),html.vz .go .mr3-ai{transition-delay:.36s}
+html.vz .exec-card .exec-col:hover,html.vz .es-grid>div:hover{transition-delay:0s}
+.mr3-steps button{position:relative}.mr3-steps .art{grid-row:1}.mr3-steps button>i{position:absolute;left:12px;top:10px;margin:0;z-index:2;grid-row:auto}.mr3-steps button>b{grid-column:1/-1;grid-row:2;margin:12px 16px 0}.mr3-steps button>span:not(.art){grid-row:3}
+.mr3-ai{justify-content:flex-start}.mr3-ai .jbtn{margin-left:auto}@keyframes artRing2{from{transform:scale(1);opacity:.7}to{transform:scale(1.55);opacity:0}}.mr3-ai .ai-ic::after{animation-name:artRing2}.mr3-ai .ai-ic{margin-right:4px}
+@media(max-width:1000px){.exec-head{grid-template-columns:1fr}}
+@media(max-width:700px){.mr-lane .bar em.cons{font-size:10px;gap:3px}.cons span{padding:1px 4px}.cons u{display:none}}
+@media(prefers-reduced-motion:reduce){.art *,.vl path,.pk,.xx,.vi2,.mr-stats .pulse,.ai-ic::after{animation:none!important}html.vz .exec-col,html.vz .es-grid>div,html.vz .exec-viz,html.vz .mr3-steps li,html.vz .mr3-ai,html.vz .mr-stats .st{opacity:1;transform:none}.mr-tl:not(.go) .mr-n{transform:translate(-50%,-50%)}}
+@media print{html.vz .exec-col,html.vz .es-grid>div,html.vz .exec-viz,html.vz .mr3-steps li,html.vz .mr3-ai,html.vz .mr-stats .st{opacity:1!important;transform:none!important}}
 </style>
 </head><body>
 <div class="noscript-note">This page needs JavaScript for the prototype and the diagrams.</div>
@@ -6169,20 +6287,21 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
   <div class="mr2-who">
     <img src="assets/maria.jpg" alt="Maria, an illustrative persona" width="64" height="64" loading="lazy">
     <div><b>Maria</b> <span>Integration operations lead at a global manufacturer</span>
-    <p>Her job: every order out before the bank cut-off. Overnight, a partner's certificate expired, so 14 orders wait at the gateway.</p></div>
+    <p>Her job: every order out before the bank cut-off. Overnight, a partner's certificate expired, so 14 orders wait at the gateway.</p>
+    <div class="mr-stats"><span class="st hot"><i class="pulse"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>14 min to cut-off</span><span class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 8-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8M12 13v8"/></svg>14 orders held</span><span class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 7a6 6 0 1 0 0 10M4 10h9M4 14h9"/></svg>€14.2M at risk</span></div></div>
   </div>
   <div class="mr-tl" id="mr-tl">
     <div class="mr-lane axis"><span></span><div class="bar-axis"><span style="left:0">9:46 · Alert</span><span class="cut" style="left:var(--cut)">10:00 · Bank cut-off</span></div></div>
-    <div class="mr-lane"><b>Today</b><div class="bar"><i class="fill bad"></i><em>Four consoles, logs matched by hand</em><span class="mr-flag">may miss the cut-off</span></div></div>
-    <div class="mr-lane"><b>With Fusion</b><div class="bar"><i class="fill good"></i><span class="mr-n" style="--x:10%">1</span><span class="mr-n" style="--x:24%">2</span><span class="mr-n" style="--x:38%">3</span><span class="mr-n" style="--x:52%">4</span></div></div>
+    <div class="mr-lane"><b>Today</b><div class="bar"><i class="fill bad"></i><em class="cons"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>API gateway</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>B2B</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>File transfer</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>SAP</span><u>logs matched by hand</u></em><span class="mr-flag">may miss the cut-off</span></div></div>
+    <div class="mr-lane"><b>With Fusion</b><div class="bar"><i class="fill good"></i><span class="mr-n" style="--x:10%;--k:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><span class="mr-n" style="--x:24%;--k:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg></span><span class="mr-n" style="--x:38%;--k:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><span class="mr-n" style="--x:52%;--k:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></span></div></div>
   </div>
   <ol class="mr3-steps">
-    <li><button type="button" data-axopen="trace"><i>1</i><b>Trace</b><span>One trace across the four systems shows the cause: an expired certificate.</span></button></li>
-    <li><button type="button" data-axopen="trace"><i>2</i><b>Test</b><span>The fix is tested on a safe copy of production first.</span></button></li>
-    <li><button type="button" data-axopen="trace"><i>3</i><b>Approve</b><span>A person approves it, and the name goes on the record.</span></button></li>
-    <li><button type="button" data-axopen="traffic"><i>4</i><b>Release</b><span>The 14 orders go through before 10:00, with every step recorded.</span></button></li>
+    <li><button type="button" data-axopen="trace"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><path class="ln" d="M24 38H216"/><g class="nd"><circle cx="24" cy="38" r="9"/><circle cx="88" cy="38" r="9" class="bad"/><circle cx="152" cy="38" r="9"/><circle cx="216" cy="38" r="9"/></g><circle class="ring" cx="88" cy="38" r="9"/><circle class="pkt" cx="24" cy="38" r="4"/><g class="tx"><text x="24" y="66">API</text><text x="88" y="66">B2B</text><text x="152" y="66">Files</text><text x="216" y="66">SAP</text></g><text class="bang" x="88" y="42">!</text></svg></div><i>1</i><b>Trace</b><span>One trace across the four systems shows the cause: an expired certificate.</span></button></li>
+    <li><button type="button" data-axopen="trace"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><rect class="doc" x="40" y="6" width="160" height="64" rx="10"/><text class="cap" x="54" y="22">Safe copy of production</text><g class="row"><rect class="tk" x="54" y="30" width="9" height="9" rx="2.5" style="--n:0"/><path class="ck" d="m56 34.500 2 2 3-4" style="--n:0"/><rect class="bl" x="70" y="33" width="60" height="4" rx="2"/></g><g class="row"><rect class="tk" x="54" y="43" width="9" height="9" rx="2.5" style="--n:1"/><path class="ck" d="m56 47.500 2 2 3-4" style="--n:1"/><rect class="bl" x="70" y="46" width="84" height="4" rx="2"/></g><g class="row"><rect class="tk" x="54" y="56" width="9" height="9" rx="2.5" style="--n:2"/><path class="ck" d="m56 60.500 2 2 3-4" style="--n:2"/><rect class="bl" x="70" y="59" width="46" height="4" rx="2"/></g></svg></div><i>2</i><b>Test</b><span>The fix is tested on a safe copy of production first.</span></button></li>
+    <li><button type="button" data-axopen="trace"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><rect class="doc" x="32" y="12" width="176" height="52" rx="26"/><circle class="av" cx="58" cy="38" r="15"/><circle class="avh" cx="58" cy="34" r="5"/><path class="avb" d="M49 46c1-5 5-7 9-7s8 2 9 7"/><text class="nm" x="82" y="35">Named approver</text><text class="cap" x="82" y="49">Recorded in the audit log</text><g class="stamp"><circle cx="186" cy="38" r="13"/><path d="m180 38 4 4 7-8"/></g></svg></div><i>3</i><b>Approve</b><span>A person approves it, and the name goes on the record.</span></button></li>
+    <li><button type="button" data-axopen="traffic"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><circle class="od" cx="46" cy="24" r="5" style="--n:0"/><circle class="od" cx="67" cy="24" r="5" style="--n:1"/><circle class="od" cx="88" cy="24" r="5" style="--n:2"/><circle class="od" cx="109" cy="24" r="5" style="--n:3"/><circle class="od" cx="130" cy="24" r="5" style="--n:4"/><circle class="od" cx="151" cy="24" r="5" style="--n:5"/><circle class="od" cx="172" cy="24" r="5" style="--n:6"/><circle class="od" cx="46" cy="44" r="5" style="--n:7"/><circle class="od" cx="67" cy="44" r="5" style="--n:8"/><circle class="od" cx="88" cy="44" r="5" style="--n:9"/><circle class="od" cx="109" cy="44" r="5" style="--n:10"/><circle class="od" cx="130" cy="44" r="5" style="--n:11"/><circle class="od" cx="151" cy="44" r="5" style="--n:12"/><circle class="od" cx="172" cy="44" r="5" style="--n:13"/><text class="eur" x="120" y="70">€14.2M on time</text></svg></div><i>4</i><b>Release</b><span>The 14 orders go through before 10:00, with every step recorded.</span></button></li>
   </ol>
-  <div class="mr3-ai"><span><b>Same morning:</b> an unapproved AI assistant tried to change a supplier's bank account. Fusion blocked it and asked a person.</span><button type="button" class="jbtn" data-axopen="sec">See the block →</button></div>
+  <div class="mr3-ai"><span class="ai-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9.500 9.500 5 5M14.500 9.500l-5 5"/></svg></span><span class="ai-t"><b>Same morning:</b> an unapproved AI assistant tried to change a supplier's bank account. Fusion blocked it and asked a person.</span><button type="button" class="jbtn" data-axopen="sec">See the block →</button></div>
   <p class="mr-tl-note">Click any step to open it in the prototype. Illustrative: the point is the order of events, not the minutes. Persona photo: Rodrigo Rodrigues / Unsplash.</p>
 </div></section>
 
@@ -6190,9 +6309,20 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
 <section id="exec-summary" class="exec-sum" aria-labelledby="exec-sum-title"><div class="wrap">
   <div class="exec-card">
     <div class="exec-head">
+      <div class="exec-head-t">
       <span class="exec-kicker">Executive Summary</span>
       <h2 id="exec-sum-title">The orchestration layer that lets enterprise AI work with core systems safely, without replacing them</h2>
       <p class="exec-note" style="margin:10px 0 0;color:var(--mute);font-size:16px;line-height:1.55">AI helps build and fix integrations. Tested, rule-based flows run the day-to-day traffic.</p>
+      </div>
+      <div class="exec-viz" aria-hidden="false"><svg viewBox="0 0 420 180" role="img" aria-label="AI agents reach core systems only through Fusion's governed path. An unapproved call is blocked.">
+        <g class="vl"><path d="M104 90H160"/><path d="M262 54H318"/><path d="M262 90H318"/><path d="M262 126H318"/></g>
+        <g class="vn"><rect x="8" y="58" width="96" height="64" rx="16"/><g transform="translate(40 66)" class="vi"><rect x="4" y="8" width="24" height="18" rx="5"/><path d="M16 3v5M11 16h.01M21 16h.01M12 21h8"/></g><text x="56" y="112" text-anchor="middle">AI agents</text></g>
+        <g class="vf"><rect x="160" y="30" width="102" height="120" rx="20"/><g transform="translate(193 44)" class="vi2"><path d="M18 2 5 8v9c0 8 6 14 13 17 7-3 13-9 13-17V8z"/><path d="m12 18 5 5 8-9"/></g><text x="211" y="114" text-anchor="middle" class="t1">Fusion</text><text x="211" y="130" text-anchor="middle" class="t2">governed path</text></g>
+        <g class="vs"><rect x="318" y="38" width="94" height="32" rx="11"/><text x="365" y="59" text-anchor="middle">SAP</text><rect x="318" y="74" width="94" height="32" rx="11"/><text x="365" y="95" text-anchor="middle">B2Bi</text><rect x="318" y="110" width="94" height="32" rx="11"/><text x="365" y="131" text-anchor="middle">APIs</text></g>
+        <circle class="pk pa1" cx="104" cy="90" r="5"/><circle class="pk pa2" cx="104" cy="90" r="5"/>
+        <circle class="pk pb1" cx="262" cy="54" r="5"/><circle class="pk pb2" cx="262" cy="90" r="5"/><circle class="pk pb3" cx="262" cy="126" r="5"/>
+        <circle class="pk blk" cx="104" cy="90" r="5"/><g class="xx"><circle cx="150" cy="90" r="9"/><path d="m146 86 8 8M154 86l-8 8"/></g>
+      </svg><div class="viz-cap"><span><i class="g"></i>Approved path</span><span><i class="r"></i>Unapproved call, blocked</span></div></div>
     </div>
 
     <div class="exec-cols">
@@ -6202,9 +6332,9 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
           <div><small>01 · Situation</small><b>The Challenge</b></div>
         </div>
         <ul class="exec-list">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><b>Fragmented runtimes.</b> APIs, MFT, B2B/EDI, and ERPs run in separate consoles.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><b>Manual engineering glue.</b> Teams rebuild maps and stitch logs across four tools.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><b>Unmanaged Shadow AI.</b> Copilots reach core systems without central access policy.</span></li>
+          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span><b>Fragmented runtimes.</b> APIs, MFT, B2B/EDI, and ERPs run in separate consoles.</span></li>
+          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.700 6.300a4 4 0 0 0-5 5L3 18l3 3 6.700-6.700a4 4 0 0 0 5-5l-2.500 2.500-2.400-.6-.6-2.400z"/></svg></span><span><b>Manual engineering glue.</b> Teams rebuild maps and stitch logs across four tools.</span></li>
+          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.600 6.100A9.700 9.700 0 0 1 12 6c5 0 9 6 9 6a15 15 0 0 1-2.400 3M6.100 7.500C3.900 9.200 3 12 3 12s4 6 9 6c1.200 0 2.300-.3 3.300-.7"/></svg></span><span><b>Unmanaged Shadow AI.</b> Copilots reach core systems without central access policy.</span></li>
         </ul>
       </div>
 
@@ -6214,9 +6344,9 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
           <div><small>02 · Resolution</small><b>The Architecture</b></div>
         </div>
         <ul class="exec-list">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span><b>Zero rip-and-replace.</b> Keeps SecureTransport, B2Bi, Transfer CFT, and SAP intact.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span><b>Unified correlation spine.</b> One OpenTelemetry trace links APIs, files, EDI, and AI.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span><b>Scoped agentic ops.</b> Agents draft flows, triage failures, and flag drift overnight.</span></li>
+          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg></span><span><b>Zero rip-and-replace.</b> Keeps SecureTransport, B2Bi, Transfer CFT, and SAP intact.</span></li>
+          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="12" r="2"/><path d="M6 7v10M8 12h8"/></svg></span><span><b>Unified correlation spine.</b> One OpenTelemetry trace links APIs, files, EDI, and AI.</span></li>
+          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 16h6"/></svg></span><span><b>Scoped agentic ops.</b> Agents draft flows, triage failures, and flag drift overnight.</span></li>
         </ul>
       </div>
 
@@ -6226,9 +6356,9 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
           <div><small>03 · Control</small><b>Governance &amp; Proof</b></div>
         </div>
         <ul class="exec-list">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Deterministic fast path.</b> Healthy traffic commits in milliseconds with zero LLM latency.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Governed AI edge.</b> Enforces MCP allowlists, PII redaction, and live token caps.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Mirror-verified releases.</b> Replays YAML suites on a read-only mirror before human sign-off.</span></li>
+          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span><b>Deterministic fast path.</b> Healthy traffic commits in milliseconds with zero LLM latency.</span></li>
+          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.500 3 8 7 10 4-2 7-5.500 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span><span><b>Governed AI edge.</b> Enforces MCP allowlists, PII redaction, and live token caps.</span></li>
+          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="8" height="14" rx="2"/><path d="m15 9 2 2 4-4M14 17h7"/></svg></span><span><b>Mirror-verified releases.</b> Replays YAML suites on a read-only mirror before human sign-off.</span></li>
         </ul>
       </div>
     </div>
@@ -6236,10 +6366,10 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
     <div class="exec-strat">
       <div class="es-h">Strategy at a glance</div>
       <div class="es-grid">
-        <div><b>The bet</b><p>As agents start to act on core systems, enterprises will want one controlled, auditable path for them. Fusion can be that path.</p></div>
-        <div><b>Why Axway</b><p>File, EDI and API traffic already runs through its products, in hybrid estates, and it stays neutral across clouds and models. From public information.</p></div>
-        <div><b>Where to start</b><p>One process, partner orders to SAP, with a few design partners. Agree the baseline first. Stop early if there is no gain.</p></div>
-        <div><b>What to watch</b><p>Agents routed through a cloud vendor's own gateway. Exceptions outrunning the fixed path. Approvals becoming the bottleneck.</p></div>
+        <div><span class="es-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><b>The bet</b><p>As agents start to act on core systems, enterprises will want one controlled, auditable path for them. Fusion can be that path.</p></div>
+        <div><span class="es-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg></span><b>Why Axway</b><p>File, EDI and API traffic already runs through its products, in hybrid estates, and it stays neutral across clouds and models. From public information.</p></div>
+        <div><span class="es-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span><b>Where to start</b><p>One process, partner orders to SAP, with a few design partners. Agree the baseline first. Stop early if there is no gain.</p></div>
+        <div><span class="es-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><b>What to watch</b><p>Agents routed through a cloud vendor's own gateway. Exceptions outrunning the fixed path. Approvals becoming the bottleneck.</p></div>
       </div>
     </div>
 
@@ -10845,6 +10975,15 @@ mirror_assert:
 <script>(function(){var b=document.getElementById("sp-bar"),t=0;function u(){t=0;var h=document.documentElement,m=h.scrollHeight-innerHeight;b.style.transform="scaleX("+(m>0?Math.min(1,scrollY/m):0)+")"}addEventListener("scroll",function(){t||(t=requestAnimationFrame(u))},{passive:true});u()})();</script>
 <script>(function(){var b=document.getElementById("ab2-copy");if(!b)return;b.addEventListener("click",function(){var t="ashishanand1701@gmail.com";function ok(){b.classList.add("done");b.title="Copied";setTimeout(function(){b.classList.remove("done");b.title="Copy email address"},1600)}
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){})}else{var i=document.createElement("input");i.value=t;document.body.appendChild(i);i.select();try{document.execCommand("copy");ok()}catch(e){}i.remove()}})})();</script>
+<script>(function(){
+var de=document.documentElement;de.classList.add("vz");
+var T=[document.getElementById("maria"),document.getElementById("exec-summary")].filter(Boolean),tl=document.getElementById("mr-tl"),st=document.querySelector(".mr3-steps");
+function go(el){if(el.classList.contains("go"))return;el.classList.add("go");if(el.id==="maria"){if(tl)tl.classList.add("go");if(st)st.classList.add("go")}}
+function chk(){T.forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight*.78&&r.bottom>0)go(el)})}
+if("IntersectionObserver"in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){go(e.target);io.unobserve(e.target)}})},{threshold:.15});T.forEach(function(el){io.observe(el)})}
+addEventListener("scroll",chk,{passive:true});addEventListener("resize",chk);chk();
+setTimeout(function(){T.forEach(go)},7000);
+})();</script>
 <button type="button" id="to-top" aria-label="Back to top" title="Back to top">↑</button>
 <script>(function(){var b=document.getElementById("to-top");if(!b)return;var t=0;function u(){t=0;b.classList.toggle("on",scrollY>900)}addEventListener("scroll",function(){t||(t=requestAnimationFrame(u))},{passive:true});b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
 document.addEventListener("keydown",function(e){var el=e.target;if((e.key==="Enter"||e.key===" ")&&el&&el.matches&&el.matches('[data-axopen][role="button"]')){e.preventDefault();el.click()}});})();</script>
