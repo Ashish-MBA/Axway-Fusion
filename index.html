@@ -6397,6 +6397,51 @@ html.dark .chap-item,html.dark .exec-card,html.dark .mr3-steps button,html.dark 
 @media(max-width:1000px){.exec-col:not(:last-child)::after{display:none}.ft2{grid-template-columns:1fr 1fr 1fr}.ft-id{grid-column:1/-1}}
 html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-play-state:paused!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* round 23: chapters */
+.chap-short{margin:0;padding:16px 24px;background:var(--surface2);border-bottom:1px solid var(--line);font-size:16px;line-height:1.5}
+.chap-short b{display:inline-block;margin-right:10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#C21026}
+.chap-map{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0;padding:12px 24px 0;font-size:13px;color:var(--mute)}
+.chap-map .cm-l{font-weight:700;margin-right:4px}
+.chap-map .chip{border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:var(--surface);color:var(--ink)}
+.chap-nx{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.chap-see{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:12px;border:1px dashed var(--line);background:transparent;color:var(--mute);font:inherit;font-weight:650;cursor:pointer;transition:border-color .2s,color .2s}
+.chap-see:hover{border-color:#3D63DD;color:var(--ink)}
+.chap-next{text-decoration:none}
+.fy-n{white-space:nowrap}
+.fy-proto{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;padding:3px 11px;border-radius:999px;background:rgba(255,255,255,.18);color:#fff}
+.fy-eras{grid-template-columns:repeat(6,minmax(0,1fr))}
+.fy-eras::before{background:linear-gradient(90deg,#C3CDD8,#C3CDD8 80%,#E4002B)}
+.fy-eras b{font-size:19px}
+.fbig-canvas svg .n.prop .bx{stroke-dasharray:7 5}
+.legend-tp{display:flex;gap:22px;flex-wrap:wrap;margin:14px auto 0;max-width:1100px;font-size:13px;color:var(--mute)}
+.legend-tp i{display:inline-block;width:26px;height:14px;border-radius:4px;border:2px solid #5B6B7C;margin-right:8px;vertical-align:-2px}
+.legend-tp i.d{border-style:dashed}
+.fig-cap{max-width:1100px;margin:10px auto 0;font-size:15px;line-height:1.55;color:var(--mute)}
+.fig-cap b{color:var(--ink)}
+#svg-fig5.focus .n.ndim{opacity:.4;transition:opacity .25s}
+#svg-fig5 .n.ndim{transition:opacity .25s}
+.prf{padding:28px 0 8px}
+.prf-steps{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;position:relative}
+.prf-steps li{position:relative;padding:14px 16px 14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--sh)}
+.prf-steps li:not(:last-child)::after{content:"";position:absolute;right:-14px;top:30px;width:14px;height:2px;background:#C3CDD8}
+.prf-steps i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#0C2340;color:#fff;font-style:normal;font-weight:800;font-size:13px;margin-bottom:8px}
+.prf-steps li.end i{background:#0A7A47}
+.prf-steps b{display:block;font-size:16px}
+.prf-steps span{display:block;font-size:14px;line-height:1.5;color:var(--mute);margin-top:4px}
+.prf-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.prf-metrics>div{padding:16px 18px;border:1px solid var(--line);border-top:3px solid #3D63DD;border-radius:16px;background:var(--surface2)}
+.prf-metrics>div:nth-child(2){border-top-color:#C21026}.prf-metrics>div:nth-child(3){border-top-color:#C07A1A}
+.prf-ic{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--surface);border:1px solid var(--line);color:#3D63DD;flex:none}
+.prf-ic svg{width:18px;height:18px}
+.prf-metrics b{display:block;font-size:17px;margin:10px 0 6px}
+.prf-metrics p{margin:4px 0;font-size:14px;line-height:1.5;color:var(--mute)}
+.prf-metrics em{font-style:normal;font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin-right:6px}
+.prf-stop{display:flex;gap:14px;align-items:center;margin-top:16px;padding:14px 18px;border-radius:16px;border:1px dashed #C21026;background:rgba(194,16,38,.05);font-size:15px;line-height:1.5}
+.prf-stop .prf-ic{color:#C21026}
+.prf-note{margin:12px 0 0;font-size:13px;color:var(--mute)}
+@media(max-width:1000px){.prf-steps,.prf-metrics{grid-template-columns:1fr 1fr}.prf-steps li::after{display:none}.fy-eras{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.prf-steps,.prf-metrics{grid-template-columns:1fr}.chap-nx{justify-content:stretch}.chap-see,.chap-next{width:100%;justify-content:center}}
 </style>
 </head><body>
 <a class="skip-l" href="#story-main">Skip to content</a>
@@ -6414,15 +6459,15 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
       <div class="dd-m" role="menu">
         <a href="#sec-01" data-jump="sec-01"><span class="tn">01 </span>People</a>
         <a href="#sec-02" data-jump="sec-02"><span class="tn">02 </span>The Shift</a>
-        <a href="#sec-03" data-jump="sec-03"><span class="tn">03 </span>Context</a>
-        <a href="#sec-04" data-jump="sec-04"><span class="tn">04 </span>Platform</a>
-        <a href="#sec-05" data-jump="sec-05"><span class="tn">05 </span>Lifecycle</a>
-        <a href="#sec-06" data-jump="sec-06"><span class="tn">06 </span>Evals</a>
+        <a href="#sec-03" data-jump="sec-03"><span class="tn">03 </span>Platform</a>
+        <a href="#sec-04" data-jump="sec-04"><span class="tn">04 </span>Lifecycle</a>
+        <a href="#sec-05" data-jump="sec-05"><span class="tn">05 </span>Evals</a>
+        <a href="#sec-06" data-jump="sec-06"><span class="tn">06 </span>Proof</a>
       </div></div>
     <a href="#about">About</a>
   </nav>
   <span class="sp"></span>
-  <select class="m-jump" id="m-jump" aria-label="Jump to a section"><option value="">Jump to…</option><option value="#maria">Incident</option><option value="#exec-summary">Summary</option><option value="#sec-01">01 People</option><option value="#sec-02">02 The Shift</option><option value="#sec-03">03 Context</option><option value="#sec-04">04 Platform</option><option value="#sec-05">05 Lifecycle</option><option value="#sec-06">06 Evals</option><option value="#about">About</option></select>
+  <select class="m-jump" id="m-jump" aria-label="Jump to a section"><option value="">Jump to…</option><option value="#maria">Incident</option><option value="#exec-summary">Summary</option><option value="#sec-01">01 People</option><option value="#sec-02">02 The Shift</option><option value="#sec-03">03 Platform</option><option value="#sec-04">04 Lifecycle</option><option value="#sec-05">05 Evals</option><option value="#sec-06">06 Proof</option><option value="#about">About</option></select>
   <button class="iconbtn" data-act="theme" aria-label="Dark presentation mode" aria-pressed="false" title="Toggle theme">
     <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor"/></svg>
   </button>
@@ -6604,10 +6649,10 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
         <span class="chap-num">01</span>
         <span class="chap-title"><small>The problem</small>The people &amp; where work breaks</span>
         <span class="chap-desc">Where integration stalls across five stages and four compounding failure loops.</span>
-        <span class="chap-tag" title="5 stages">Start here · 2 min read</span>
+        <span class="chap-tag">Start here · 2 min read</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
-      <div class="chap-body">
+      <div class="chap-body"><p class="chap-short"><b>In short</b>Five stages, four recurring failures. Each starts with one team rebuilding or re-checking what another team already did.</p><p class="chap-map"><span class="cm-l">Where you see it in the prototype</span><span class="chip">Where work stalls → Problem Triage</span><span class="chip">Rebuilt maps → Partner Onboarding</span></p>
         <section class="ppl" id="people"><div class="wrap">
   <div class="eyebrow">The people</div>
   <h2>One enterprise flow, five stages, where work breaks</h2>
@@ -6633,8 +6678,8 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
             <div class="pj-p"><svg class="pi" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><b>Integration Architect</b></div>
             <div class="pj-p"><svg class="pi" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><b>Onboarding Lead</b></div>
           </div>
-          <blockquote class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>“One supplier takes tickets across three teams.”<cite>Onboarding Lead</cite></blockquote>
-          <blockquote class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>“We rebuilt this SAP map four times.”<cite>Integration Architect</cite></blockquote>
+          <div class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>One supplier takes tickets across three teams.</div>
+          <div class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>The same SAP map is rebuilt four times.</div>
           <ol class="pj-st">
             <li><i><svg class="pi" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></i>Discover assets</li>
             <li><i><svg class="pi" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></i>Build visual flows</li>
@@ -6657,8 +6702,8 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
             <div class="pj-p"><svg class="pi" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><b>API Product Mgr</b></div>
             <div class="pj-p"><svg class="pi" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><b>Security Architect</b></div>
           </div>
-          <blockquote class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>“Which AI agents are calling our ERP?”<cite>Security Architect</cite></blockquote>
-          <blockquote class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>“Each cloud gateway enforces different rules.”<cite>API Product Mgr</cite></blockquote>
+          <div class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>Nobody can say which AI agents call the ERP.</div>
+          <div class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>Each cloud gateway enforces different rules.</div>
           <ol class="pj-st">
             <li><i><svg class="pi" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></i>Attach auth &amp; quotas</li>
             <li><i><svg class="pi" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></i>Publish to Engage</li>
@@ -6681,8 +6726,8 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
             <div class="pj-p"><svg class="pi" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><b>Integration Eng.</b></div>
             <div class="pj-p"><svg class="pi" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><b>Platform Operator</b></div>
           </div>
-          <blockquote class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>“API returned 200 OK — why did SAP miss it?”<cite>Integration Eng.</cite></blockquote>
-          <blockquote class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>“Partner file spikes choked our queue.”<cite>Platform Operator</cite></blockquote>
+          <div class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>The API says 200 OK, yet SAP never got the order.</div>
+          <div class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>Partner file spikes choke the queue.</div>
           <ol class="pj-st">
             <li><i><svg class="pi" viewBox="0 0 24 24"><path d="M12 3v18M5 12h14"/></svg></i>Ingest all patterns</li>
             <li><i><svg class="pi" viewBox="0 0 24 24"><path d="M4 7h12M12 3l4 4-4 4"/></svg></i>Any-to-any transform</li>
@@ -6705,10 +6750,10 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
         <div class="pj-b">
           <div class="pj-ps">
             <div class="pj-p"><svg class="pi" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><b>SRE</b></div>
-            <div class="pj-p"><svg class="pi" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><b>B2B / MFT Ops</b></div>
+            <div class="pj-p"><svg class="pi" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><b>Integration ops lead (Maria)</b></div>
           </div>
-          <blockquote class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>“Four dashboards open and still no root cause.”<cite>B2B / MFT Ops</cite></blockquote>
-          <blockquote class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>“One extra field broke 1,400 invoices.”<cite>SRE</cite></blockquote>
+          <div class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>Four dashboards open and still no root cause.</div>
+          <div class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>One extra field breaks 1,400 invoices.</div>
           <ol class="pj-st">
             <li><i><svg class="pi" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></i>Trace correlation IDs</li>
             <li><i><svg class="pi" viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/></svg></i>Inspect drift &amp; errors</li>
@@ -6731,8 +6776,8 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
             <div class="pj-p"><svg class="pi" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><b>Enterprise Architect</b></div>
             <div class="pj-p"><svg class="pi" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><b>Compliance &amp; FinOps</b></div>
           </div>
-          <blockquote class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>“Prove what data that AI agent accessed.”<cite>Compliance</cite></blockquote>
-          <blockquote class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>“We spot AI cost spikes at month-end.”<cite>Enterprise Architect</cite></blockquote>
+          <div class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>Auditors ask what data an AI agent accessed.</div>
+          <div class="pj-ask"><svg class="pi" viewBox="0 0 24 24"><path d="M9 11h3v3H9zM14 11h3v3h-3z"/></svg>AI cost spikes are spotted at month-end.</div>
           <ol class="pj-st">
             <li><i><svg class="pi" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/></svg></i>Assemble audit trails</li>
             <li><i><svg class="pi" viewBox="0 0 24 24"><path d="M4 20h16M7 16v-5M12 16V7"/></svg></i>Track SLAs &amp; costs</li>
@@ -6772,19 +6817,18 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
     </div>
   </div>
 </div></section>
-      <div class="chap-nx"><button type="button" class="chap-next" data-next="sec-02">Next: From legacy pipes to an agentic fabric <span aria-hidden="true">→</span></button></div></div>
+      <div class="chap-nx"><button type="button" class="chap-see" data-axopen="triage">See it in the prototype: Problem Triage <span aria-hidden="true">→</span></button><button type="button" class="chap-next" data-next="sec-02">Next: From legacy pipes to an agentic fabric <span aria-hidden="true">→</span></button></div></div>
     </details>
 
-    <!-- 02 · THE SHIFT + VISUAL TRANSFORMATION SCENARIOS (MERGED WITH RICH VISUALS) -->
     <details class="chap-item" id="sec-02">
       <summary>
         <span class="chap-num">02</span>
         <span class="chap-title"><small>The shift &amp; scenarios</small>From legacy pipes to an agentic fabric</span>
         <span class="chap-desc">Twenty years of integration waves and three visual Before-vs-After transformations.</span>
-        <span class="chap-tag" title="Visual · 3 shifts">3 min read</span>
+        <span class="chap-tag">3 min read</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
-      <div class="chap-body">
+      <div class="chap-body"><p class="chap-short"><b>In short</b>Each wave of tooling moved data faster but left people as the glue. The new step is agents that prepare work while people keep approving it.</p>
         <section class="fy" id="shift"><div class="wrap">
           <div class="eyebrow">02 · The evolution &amp; scenarios</div>
           <h2>Twenty years of tools that only connected pipes</h2>
@@ -6795,16 +6839,17 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
             <li style="--i:1"><small>2011</small><b>API gateways</b><span>Secured REST, left MFT and EDI siloed.</span></li>
             <li style="--i:2"><small>2016</small><b>Cloud iPaaS</b><span>Fast SaaS connectors, outside core MFT/B2B.</span></li>
             <li style="--i:3"><small>2021</small><b>Federated APIs</b><span>Multi-cloud discovery, manual ops.</span></li>
-            <li style="--i:4" class="now"><small>Now</small><b>Agentic fabric</b><span>Acts, connects, and anticipates across runtimes.</span></li>
+            <li style="--i:4"><small>2025</small><b>Agent standards</b><span>MCP and A2A let AI call tools. Who it acts as, and who approves it, is still open.</span></li>
+            <li style="--i:5" class="now"><small>Now</small><b>Governed agentic fabric</b><span>Agents prepare and connect, people approve, fixed flows carry the volume.</span></li>
           </ol>
 
           <div class="fy-cards">
             <!-- CARD 01: IT ACTS (VISUAL MICRO-DIAGRAM + HIGH STAKES) -->
             <article class="fy-c rv" data-w="acts" style="--wc:#3D63DD">
               <div class="fy-top">
-                <div class="fy-top-row"><span class="fy-n">01 · ACT</span><span class="fy-stakes">€2.4M revenue unblocked</span></div>
+                <div class="fy-top-row"><span class="fy-n">01 · ACT</span><span class="fy-stakes">€2.4M launch volume (example)</span></div>
                 <b>Onboard 35 partners at peak, in one go</b>
-                <p>Instead of 35 separate tickets: one bundle, tested on a safe copy, ready to approve.</p>
+                <p>Instead of 35 separate tickets: one bundle, tested on a safe copy, ready to approve.</p><span class="fy-proto">In the prototype: Partner Onboarding</span>
               </div>
               <div class="fy-sec">
                 <small>Today · Hand-built connections</small>
@@ -6813,7 +6858,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
                   <span class="mv-chip">B2Bi</span><i class="mv-ar">›</i><span class="mv-chip">MFT</span><i class="mv-ar">›</i><span class="mv-chip">API GW</span>
                   <span class="mv-clock" title="Weeks per partner"><svg class="pi" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
                 </div>
-                <em>35 peak partners · 140 eng-days · 3 consoles</em>
+                <em>35 peak partners · 140 eng-days a quarter · 3 consoles</em>
               </div>
               <div class="fy-sec ag">
                 <small>With the orchestration layer</small>
@@ -6838,7 +6883,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
               <div class="fy-top">
                 <div class="fy-top-row"><span class="fy-n">02 · INVESTIGATE</span><span class="fy-stakes">€14.2M cut-off saved</span></div>
                 <b>Why did the payment stall? One answer, in seconds</b>
-                <p>One question across four systems returns one verified cause.</p>
+                <p>One question across four systems returns one verified cause.</p><span class="fy-proto">In the prototype: Follow One Order</span>
               </div>
               <div class="fy-sec">
                 <small>Today · Four separate consoles</small>
@@ -6866,7 +6911,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
               <ul class="fy-ex">
                 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Correlates API, AI GW, B2Bi, MFT &amp; SAP in one trace</span></li>
                 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Blocks unapproved AI edits to bank account numbers</span></li>
-                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Replays 14 queued orders before 16:00 bank cut-off</span></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Replays 14 queued orders before 10:00 bank cut-off</span></li>
               </ul>
               <div class="fy-own"><small>Still your decision</small>Approval for the certificate change and the replay.</div>
               <button type="button" class="fy-go" data-scene="connects">▶ Watch 5-step walkthrough</button>
@@ -6877,7 +6922,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
               <div class="fy-top">
                 <div class="fy-top-row"><span class="fy-n">03 · ANTICIPATE</span><span class="fy-stakes">€840K/yr reclaimed</span></div>
                 <b>Fixed overnight, not after the outage</b>
-                <p>At 02:14 AM a partner's invoice format changes. By 08:00 the fix is already tested and waiting.</p>
+                <p>At 02:14 AM a partner's invoice format changes. By 08:00 the fix is already tested and waiting.</p><span class="fy-proto">In the prototype: Safety Checks and Executive Reports</span>
               </div>
               <div class="fy-sec">
                 <small>Today · Fixing it after it breaks</small>
@@ -6908,21 +6953,20 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
             </article>
           </div>
         </div></section>
-      <div class="chap-nx"><button type="button" class="chap-next" data-next="sec-03">Next: What the platform sits between <span aria-hidden="true">→</span></button></div></div>
+      <div class="chap-nx"><button type="button" class="chap-see" data-axopen="trace">See it in the prototype: Follow One Order <span aria-hidden="true">→</span></button><button type="button" class="chap-next" data-next="sec-03">Next: What it sits between, and how it is built <span aria-hidden="true">→</span></button></div></div>
     </details>
 
-    <!-- 03 · THE CONTEXT -->
     <details class="chap-item" id="sec-03">
       <summary>
         <span class="chap-num">03</span>
-        <span class="chap-title"><small>Architecture boundary</small>What the platform sits between</span>
-        <span class="chap-desc">How partners, Axway engines, and customer ERPs converge without rip-and-replace.</span>
-        <span class="chap-tag" title="Diagram · 6 steps">1 min read</span>
+        <span class="chap-title"><small>Architecture</small>What it sits between, and how it is built</span>
+        <span class="chap-desc">Where Fusion sits among partners, Axway engines and your ERPs, then how work flows from entry point to record.</span>
+        <span class="chap-tag">1 min read</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
-      <div class="chap-body">
+      <div class="chap-body"><p class="chap-short"><b>In short</b>Fusion sits between partners, Axway engines and your ERPs. Nothing is replaced, and one gateway checks everything that comes in.</p><p class="chap-map"><span class="cm-l">Where you see it in the prototype</span><span class="chip">Gateway and guardrails → Approvals &amp; AI Rules</span><span class="chip">Trace and audit → Follow One Order</span><span class="chip">Specialist agents → AI Fix &amp; Test</span><span class="chip">Overnight checks → Safety Checks</span></p>
         <section class="fig6" id="sits-between">
-          <div class="eyebrow">03 · The context</div>
+          <div class="eyebrow">03 · Where it sits</div>
           <h2>What the platform sits between</h2>
           <p class="lede6">External ecosystems, Axway engines, and your enterprise stack meet at Amplify Fusion with zero rip-and-replace.</p>
           <div class="tk3">
@@ -6962,8 +7006,8 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
   <g transform="translate(460 58) scale(1.083)" fill="none" stroke="#2A78D6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></g>
   <text x="498" y="79" font-size="19" font-weight="750" fill="#1B2A3A">Axway Amplify portfolio</text>
   <text x="462" y="116" font-size="15" fill="#3B4A5A">Amplify API Mgmt · Engage · AI Gateway</text>
-  <text x="462" y="141" font-size="15" fill="#3B4A5A">SecureTransport · Transfer CFT · Workbench</text>
-  <text x="462" y="166" font-size="15" fill="#3B4A5A">B2Bi · EDI / AS2 / AS4 · Accounting Hub</text>
+  <text x="462" y="141" font-size="15" fill="#3B4A5A">SecureTransport · Transfer CFT · Sentinel</text>
+  <text x="462" y="166" font-size="15" fill="#3B4A5A">B2Bi · AS2 / AS4 · Financial Accounting Hub</text>
   <text x="462" y="202" font-size="14" font-weight="600" fill="#2A78D6" font-style="italic">reliable engines do the heavy lifting</text>
 </g>
 
@@ -6997,7 +7041,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 </g>
 
 <path class="edge" data-f="hub" data-t="acts" d="M220 408 V438" stroke="#8C9AA8" stroke-width="2.4" fill="none" marker-end="url(#f3a)"/>
-<g class="n" data-k="acts" tabindex="0" role="button" aria-label="ACTS">
+<g class="n prop" data-k="acts" tabindex="0" role="button" aria-label="ACTS">
   <rect class="bx" x="40" y="444" width="360" height="86" rx="14" fill="#FEF7E6" stroke="#C98A00" stroke-width="2.2"/>
   <text x="220" y="478" font-size="18" font-weight="800" fill="#7A5300" text-anchor="middle">ACTS</text>
   <text x="220" y="506" font-size="15" font-weight="500" fill="#3B4A5A" text-anchor="middle">runs flows and AI agents under policy</text>
@@ -7005,7 +7049,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 <path class="edge" data-f="acts" data-t="human" d="M220 530 V560" stroke="#8C9AA8" stroke-width="2.4" fill="none" marker-end="url(#f3a)"/>
 
 <path class="edge" data-f="hub" data-t="conn" d="M620 408 V438" stroke="#8C9AA8" stroke-width="2.4" fill="none" marker-end="url(#f3a)"/>
-<g class="n" data-k="conn" tabindex="0" role="button" aria-label="CONNECTS">
+<g class="n prop" data-k="conn" tabindex="0" role="button" aria-label="CONNECTS">
   <rect class="bx" x="440" y="444" width="360" height="86" rx="14" fill="#FEF7E6" stroke="#C98A00" stroke-width="2.2"/>
   <text x="620" y="478" font-size="18" font-weight="800" fill="#7A5300" text-anchor="middle">CONNECTS</text>
   <text x="620" y="506" font-size="15" font-weight="500" fill="#3B4A5A" text-anchor="middle">one trace across APIs, MFT, B2B/EDI &amp; apps</text>
@@ -7013,7 +7057,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 <path class="edge" data-f="conn" data-t="human" d="M620 530 V560" stroke="#8C9AA8" stroke-width="2.4" fill="none" marker-end="url(#f3a)"/>
 
 <path class="edge" data-f="hub" data-t="ant" d="M1020 408 V438" stroke="#8C9AA8" stroke-width="2.4" fill="none" marker-end="url(#f3a)"/>
-<g class="n" data-k="ant" tabindex="0" role="button" aria-label="ANTICIPATES">
+<g class="n prop" data-k="ant" tabindex="0" role="button" aria-label="ANTICIPATES">
   <rect class="bx" x="840" y="444" width="360" height="86" rx="14" fill="#FEF7E6" stroke="#C98A00" stroke-width="2.2"/>
   <text x="1020" y="478" font-size="18" font-weight="800" fill="#7A5300" text-anchor="middle">ANTICIPATES</text>
   <text x="1020" y="506" font-size="15" font-weight="500" fill="#3B4A5A" text-anchor="middle">catches changes, expiries and overload early</text>
@@ -7028,22 +7072,11 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 </g>
 </svg></div>
           </figure>
+          <p class="legend-tp"><span><i></i>Exists in the Axway portfolio today (public information)</span><span><i class="d"></i>Proposed in this concept</span></p><p class="fig-cap"><b>How to read it:</b> partners and AI clients on the left, your systems on the right, Axway engines and Fusion in the middle. <b>Example:</b> a supplier's order file arrives, passes the checks at the door, and lands in SAP, with one trace ID on every hop.</p>
         </section>
-      <div class="chap-nx"><button type="button" class="chap-next" data-next="sec-04">Next: The platform, from entry point to record <span aria-hidden="true">→</span></button></div></div>
-    </details>
-
-    <!-- 04 · THE PLATFORM -->
-    <details class="chap-item" id="sec-04">
-      <summary>
-        <span class="chap-num">04</span>
-        <span class="chap-title"><small>System architecture</small>The platform, from entry point to record</span>
-        <span class="chap-desc">Eight entry points, one API and AI Gateway, and hybrid cloud plus on-prem data planes.</span>
-        <span class="chap-tag" title="Diagram · 9 steps">1 min read</span>
-        <span class="chap-chev" aria-hidden="true"></span>
-      </summary>
-      <div class="chap-body">
+      
         <section class="fig6" id="platform">
-          <div class="eyebrow">04 · The platform</div>
+          <div class="eyebrow">03 · How it is built</div>
           <h2>The platform, from entry point to record</h2>
           <p class="lede6">Eight entry points, one Amplify API &amp; AI Gateway, one routing gate, and one hybrid connector boundary.</p>
           <div class="tk3">
@@ -7053,7 +7086,8 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
           </div>
           <figure class="fbig">
             <div class="fbig-bar">
-              <span class="fnum">04 · Platform</span><b>The platform, from entry point to record</b><span class="sp"></span>
+              <span class="fnum">03 · Platform</span><b>The platform, from entry point to record</b><span class="sp"></span>
+              <button type="button" class="jbtn" id="focus-tg" aria-pressed="true">Focus: core 6</button>
               <button class="jbtn pri" data-jopen="fig5-request">▶ Walk through · 9 steps</button>
               <button class="jbtn" data-jexplore="#svg-fig5">⤢ Explore</button>
               <div class="dl-group">
@@ -7076,29 +7110,29 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
   <rect class="bx" x="32" y="36" width="576" height="114" rx="14" fill="#FBFCFD" stroke="#B5C0CB" stroke-width="1.8"/>
   <text x="48" y="58" font-size="13" font-weight="800" fill="#1F6FB2">EXPERIENCE · HOW PEOPLE ARRIVE</text>
 </g>
-<g class="n" data-k="chat" tabindex="0" role="button" aria-label="Fusion Copilot"><rect class="bx" x="48" y="72" width="128" height="62" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.7"/><text x="112" y="99" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Fusion Copilot</text><text x="112" y="119" font-size="12" fill="#56687B" text-anchor="middle">NL build &amp; ops</text></g>
-<g class="n" data-k="portal" tabindex="0" role="button" aria-label="Amplify Engage"><rect class="bx" x="186" y="72" width="128" height="62" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.7"/><text x="250" y="99" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Amplify Engage</text><text x="250" y="119" font-size="12" fill="#56687B" text-anchor="middle">catalog &amp; portal</text></g>
-<g class="n" data-k="designer" tabindex="0" role="button" aria-label="Visual Designer"><rect class="bx" x="324" y="72" width="132" height="62" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.7"/><text x="390" y="99" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Visual Designer</text><text x="390" y="119" font-size="12" fill="#56687B" text-anchor="middle">low-code canvas</text></g>
-<g class="n" data-k="api" tabindex="0" role="button" aria-label="CLI / API / SDK"><rect class="bx" x="466" y="72" width="126" height="62" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.7"/><text x="529" y="99" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">CLI / API / SDK</text><text x="529" y="119" font-size="12" fill="#56687B" text-anchor="middle">CI/CD &amp; GitOps</text></g>
+<g class="n prop ndim" data-k="chat" tabindex="0" role="button" aria-label="Fusion Copilot"><rect class="bx" x="48" y="72" width="128" height="62" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.7"/><text x="112" y="99" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Fusion Copilot</text><text x="112" y="119" font-size="12" fill="#56687B" text-anchor="middle">NL build &amp; ops</text></g>
+<g class="n ndim" data-k="portal" tabindex="0" role="button" aria-label="Amplify Engage"><rect class="bx" x="186" y="72" width="128" height="62" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.7"/><text x="250" y="99" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Amplify Engage</text><text x="250" y="119" font-size="12" fill="#56687B" text-anchor="middle">catalog &amp; portal</text></g>
+<g class="n ndim" data-k="designer" tabindex="0" role="button" aria-label="Visual Designer"><rect class="bx" x="324" y="72" width="132" height="62" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.7"/><text x="390" y="99" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Visual Designer</text><text x="390" y="119" font-size="12" fill="#56687B" text-anchor="middle">low-code canvas</text></g>
+<g class="n ndim" data-k="api" tabindex="0" role="button" aria-label="CLI / API / SDK"><rect class="bx" x="466" y="72" width="126" height="62" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.7"/><text x="529" y="99" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">CLI / API / SDK</text><text x="529" y="119" font-size="12" fill="#56687B" text-anchor="middle">CI/CD &amp; GitOps</text></g>
 
 <!-- System triggers -->
 <g class="n" data-k="entry-systems" tabindex="0" role="button" aria-label="System triggers: no person involved">
   <rect class="bx" x="632" y="36" width="576" height="114" rx="14" fill="#FBFCFD" stroke="#B5C0CB" stroke-width="1.8"/>
   <text x="648" y="58" font-size="13" font-weight="800" fill="#0F8B8D">SYSTEM TRIGGERS · NO PERSON INVOLVED</text>
 </g>
-<g class="n" data-k="apis" tabindex="0" role="button" aria-label="REST &amp; GraphQL"><rect class="bx" x="648" y="72" width="128" height="62" rx="10" fill="#E3F4F4" stroke="#0F8B8D" stroke-width="1.7"/><text x="712" y="99" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">REST / GraphQL</text><text x="712" y="119" font-size="12" fill="#56687B" text-anchor="middle">real-time sync</text></g>
-<g class="n" data-k="events" tabindex="0" role="button" aria-label="Event Streams"><rect class="bx" x="786" y="72" width="128" height="62" rx="10" fill="#E3F4F4" stroke="#0F8B8D" stroke-width="1.7"/><text x="850" y="99" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Event Streams</text><text x="850" y="119" font-size="12" fill="#56687B" text-anchor="middle">Kafka · MQ · JMS</text></g>
-<g class="n" data-k="batches" tabindex="0" role="button" aria-label="MFT &amp; EDI Drops"><rect class="bx" x="924" y="72" width="132" height="62" rx="10" fill="#E3F4F4" stroke="#0F8B8D" stroke-width="1.7"/><text x="990" y="99" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">MFT &amp; EDI Drops</text><text x="990" y="119" font-size="12" fill="#56687B" text-anchor="middle">AS2 · SFTP · batch</text></g>
-<g class="n" data-k="extagents" tabindex="0" role="button" aria-label="External AI Agents"><rect class="bx" x="1066" y="72" width="126" height="62" rx="10" fill="#E3F4F4" stroke="#0F8B8D" stroke-width="1.7"/><text x="1129" y="99" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">External Agents</text><text x="1129" y="119" font-size="12" fill="#56687B" text-anchor="middle">MCP · A2A calls</text></g>
+<g class="n ndim" data-k="apis" tabindex="0" role="button" aria-label="REST &amp; GraphQL"><rect class="bx" x="648" y="72" width="128" height="62" rx="10" fill="#E3F4F4" stroke="#0F8B8D" stroke-width="1.7"/><text x="712" y="99" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">REST / GraphQL</text><text x="712" y="119" font-size="12" fill="#56687B" text-anchor="middle">real-time sync</text></g>
+<g class="n ndim" data-k="events" tabindex="0" role="button" aria-label="Event Streams"><rect class="bx" x="786" y="72" width="128" height="62" rx="10" fill="#E3F4F4" stroke="#0F8B8D" stroke-width="1.7"/><text x="850" y="99" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Event Streams</text><text x="850" y="119" font-size="12" fill="#56687B" text-anchor="middle">Kafka · MQ · JMS</text></g>
+<g class="n ndim" data-k="batches" tabindex="0" role="button" aria-label="MFT &amp; EDI Drops"><rect class="bx" x="924" y="72" width="132" height="62" rx="10" fill="#E3F4F4" stroke="#0F8B8D" stroke-width="1.7"/><text x="990" y="99" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">MFT &amp; EDI Drops</text><text x="990" y="119" font-size="12" fill="#56687B" text-anchor="middle">AS2 · SFTP · batch</text></g>
+<g class="n ndim" data-k="extagents" tabindex="0" role="button" aria-label="External AI Agents"><rect class="bx" x="1066" y="72" width="126" height="62" rx="10" fill="#E3F4F4" stroke="#0F8B8D" stroke-width="1.7"/><text x="1129" y="99" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">External Agents</text><text x="1129" y="119" font-size="12" fill="#56687B" text-anchor="middle">MCP · A2A calls</text></g>
 
 <path class="edge" data-f="entry-people" data-t="gateway" d="M320 150 V184" stroke="#9AA7B4" stroke-width="2.2" fill="none" marker-end="url(#ah)"/>
 <path class="edge" data-f="entry-systems" data-t="gateway" d="M920 150 V184" stroke="#9AA7B4" stroke-width="2.2" fill="none" marker-end="url(#ah)"/>
 
 <!-- Gateway -->
-<g class="n" data-k="gateway" tabindex="0" role="button" aria-label="Amplify API and AI Gateway">
+<g class="n core" data-k="gateway" tabindex="0" role="button" aria-label="Amplify API and AI Gateway">
   <rect class="bx" x="32" y="190" width="1176" height="68" rx="14" fill="#EEF2F6" stroke="#586A7E" stroke-width="2"/>
   <text x="620" y="218" font-size="17" font-weight="800" fill="#13263A" text-anchor="middle">Amplify API &amp; AI Gateway · one front door, one MCP control point</text>
-  <text x="620" y="241" font-size="13.5" fill="#56687B" text-anchor="middle">OAuth / mTLS identity · MCP tool allowlists · prompt-injection defence &amp; PII masking · token &amp; traffic limits</text>
+  <text x="620" y="241" font-size="13.5" fill="#56687B" text-anchor="middle">Agent identity (acts for a named person) · MCP tool allowlists · prompt-injection defence &amp; PII masking · token &amp; traffic limits</text>
 </g>
 <path class="edge" data-f="gateway" data-t="platform" d="M620 258 V290" stroke="#9AA7B4" stroke-width="2.2" fill="none" marker-end="url(#ah)"/>
 
@@ -7108,49 +7142,49 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
   <text x="50" y="320" font-size="13" font-weight="800" fill="#6B4FA0">THE ORCHESTRATION LAYER · FLOWS &amp; AGENTS UNDER ONE CONTROL</text>
 </g>
 
-<g class="n" data-k="intent" tabindex="0" role="button" aria-label="Pattern and Intent Resolver">
+<g class="n prop ndim" data-k="intent" tabindex="0" role="button" aria-label="Pattern and Intent Resolver">
   <rect class="bx" x="50" y="336" width="346" height="74" rx="12" fill="#FFFFFF" stroke="#6B4FA0" stroke-width="1.8"/>
-  <text x="223" y="365" font-size="15.5" font-weight="750" fill="#13263A" text-anchor="middle">Request Classifier</text>
-  <text x="223" y="388" font-size="13" fill="#56687B" text-anchor="middle">classifies sync API, event, batch or agent task</text>
+  <text x="223" y="365" font-size="15.5" font-weight="750" fill="#13263A" text-anchor="middle">Sorts the work</text>
+  <text x="223" y="388" font-size="13" fill="#56687B" text-anchor="middle">tells a live call, event, file batch or agent task apart</text>
 </g>
 <path class="edge" data-f="intent" data-t="routing" d="M396 373 H440" stroke="#6B4FA0" stroke-width="2.2" fill="none" marker-end="url(#ahv)"/>
 
-<g class="n" data-k="routing" tabindex="0" role="button" aria-label="Orchestration Routing Gate">
+<g class="n prop core" data-k="routing" tabindex="0" role="button" aria-label="Orchestration Routing Gate">
   <rect class="bx" x="446" y="336" width="348" height="74" rx="12" fill="#F1ECF8" stroke="#6B4FA0" stroke-width="2.2"/>
-  <text x="620" y="365" font-size="15.5" font-weight="800" fill="#4A3AA7" text-anchor="middle">Routing Gate</text>
+  <text x="620" y="365" font-size="15.5" font-weight="800" fill="#4A3AA7" text-anchor="middle">Fixed flow or agent?</text>
   <text x="620" y="388" font-size="13" fill="#56687B" text-anchor="middle">sends work to fixed flows or scoped agents</text>
 </g>
 <path class="edge" data-f="routing" data-t="policy" d="M794 373 H838" stroke="#6B4FA0" stroke-width="2.2" fill="none" marker-end="url(#ahv)"/>
 
-<g class="n" data-k="policy" tabindex="0" role="button" aria-label="Federated Policy and AI Guardrails">
+<g class="n core" data-k="policy" tabindex="0" role="button" aria-label="Federated Policy and AI Guardrails">
   <rect class="bx" x="844" y="336" width="346" height="74" rx="12" fill="#FCEDEB" stroke="#C0392B" stroke-width="1.8"/>
   <text x="1017" y="365" font-size="15.5" font-weight="750" fill="#B42318" text-anchor="middle">Policy &amp; Guardrails</text>
   <text x="1017" y="388" font-size="13" fill="#56687B" text-anchor="middle">data residency, roles, AI autonomy limits, go-live gates</text>
 </g>
 
 <!-- Row 2 inside core -->
-<g class="n" data-k="skills" tabindex="0" role="button" aria-label="Connector Studio and MCP Registry">
+<g class="n ndim" data-k="skills" tabindex="0" role="button" aria-label="Connector Studio and MCP Registry">
   <rect class="bx" x="50" y="428" width="272" height="96" rx="12" fill="#FFFFFF" stroke="#B5C0CB" stroke-width="1.6"/>
   <text x="186" y="456" font-size="15" font-weight="750" fill="#13263A" text-anchor="middle">Connector Studio &amp; MCP</text>
   <text x="186" y="479" font-size="13" fill="#56687B" text-anchor="middle">prebuilt + custom connectors</text>
   <text x="186" y="499" font-size="13" fill="#56687B" text-anchor="middle">any-to-any mappers · MCP tools</text>
 </g>
 
-<g class="n" data-k="evidence" tabindex="0" role="button" aria-label="Canonical Correlation and Audit Store">
+<g class="n prop core" data-k="evidence" tabindex="0" role="button" aria-label="Canonical Correlation and Audit Store">
   <rect class="bx" x="338" y="428" width="274" height="96" rx="12" fill="#E6F3EC" stroke="#2F7D5F" stroke-width="1.8"/>
   <text x="475" y="456" font-size="15" font-weight="750" fill="#1F6B4E" text-anchor="middle">Trace &amp; Audit Store</text>
-  <text x="475" y="479" font-size="13" fill="#56687B" text-anchor="middle">end-to-end trace IDs · payload hash</text>
+  <text x="475" y="479" font-size="13" fill="#56687B" text-anchor="middle">trace IDs · proof nothing was altered</text>
   <text x="475" y="499" font-size="13" fill="#56687B" text-anchor="middle">tamper-proof history &amp; replay state</text>
 </g>
 
-<g class="n" data-k="studio" tabindex="0" role="button" aria-label="Amplify Engage and Marketplace">
+<g class="n ndim" data-k="studio" tabindex="0" role="button" aria-label="Amplify Engage and Marketplace">
   <rect class="bx" x="628" y="428" width="274" height="96" rx="12" fill="#FFFFFF" stroke="#B5C0CB" stroke-width="1.6"/>
   <text x="765" y="456" font-size="15" font-weight="750" fill="#13263A" text-anchor="middle">Engage &amp; Asset Marketplace</text>
-  <text x="765" y="479" font-size="13" fill="#56687B" text-anchor="middle">discoverable APIs, flows &amp; templates</text>
+  <text x="765" y="479" font-size="13" fill="#56687B" text-anchor="middle">catalog of APIs, MCP tools, agents &amp; flows</text>
   <text x="765" y="499" font-size="13" fill="#56687B" text-anchor="middle">Axway- and partner-certified assets</text>
 </g>
 
-<g class="n" data-k="deep" tabindex="0" role="button" aria-label="Deep-work Monitoring Agents">
+<g class="n prop ndim" data-k="deep" tabindex="0" role="button" aria-label="Deep-work Monitoring Agents">
   <rect class="bx" x="918" y="428" width="272" height="96" rx="12" fill="#FDF4E3" stroke="#B7791F" stroke-width="1.8"/>
   <text x="1054" y="456" font-size="15" font-weight="750" fill="#8A6A12" text-anchor="middle">Overnight Checks</text>
   <text x="1054" y="479" font-size="13" fill="#56687B" text-anchor="middle">constant format &amp; certificate watch</text>
@@ -7166,15 +7200,15 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 </g>
 
 <!-- 8 cards (2 rows x 4 cols) -->
-<g class="n" data-k="ag-map" tabindex="0" role="button" aria-label="Schema and Mapping Agent"><rect class="bx" x="50" y="618" width="274" height="52" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.6"/><text x="187" y="641" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Schema &amp; Mapping Agent</text><text x="187" y="659" font-size="12" fill="#56687B" text-anchor="middle">EDI · JSON · XML · SAP transforms</text></g>
-<g class="n" data-k="ag-onboard" tabindex="0" role="button" aria-label="Partner Onboarding Agent"><rect class="bx" x="339" y="618" width="274" height="52" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.6"/><text x="476" y="641" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Partner Onboarding Agent</text><text x="476" y="659" font-size="12" fill="#56687B" text-anchor="middle">B2Bi · MFT · API provisioning</text></g>
-<g class="n" data-k="ag-orch" tabindex="0" role="button" aria-label="Multi-Pattern Orchestrator"><rect class="bx" x="628" y="618" width="274" height="52" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.6"/><text x="765" y="641" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Multi-Pattern Orchestrator</text><text x="765" y="659" font-size="12" fill="#56687B" text-anchor="middle">sync API · async event · MFT batch</text></g>
-<g class="n" data-k="ag-triage" tabindex="0" role="button" aria-label="Exception Triage Agent"><rect class="bx" x="917" y="618" width="273" height="52" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.6"/><text x="1053" y="641" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Exception Triage Agent</text><text x="1053" y="659" font-size="12" fill="#56687B" text-anchor="middle">root-cause briefs across systems</text></g>
+<g class="n prop ndim" data-k="ag-map" tabindex="0" role="button" aria-label="Schema and Mapping Agent"><rect class="bx" x="50" y="618" width="274" height="52" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.6"/><text x="187" y="641" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Schema &amp; Mapping Agent</text><text x="187" y="659" font-size="12" fill="#56687B" text-anchor="middle">EDI · JSON · XML · SAP transforms</text></g>
+<g class="n prop ndim" data-k="ag-onboard" tabindex="0" role="button" aria-label="Partner Onboarding Agent"><rect class="bx" x="339" y="618" width="274" height="52" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.6"/><text x="476" y="641" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Partner Onboarding Agent</text><text x="476" y="659" font-size="12" fill="#56687B" text-anchor="middle">B2Bi · MFT · API provisioning</text></g>
+<g class="n prop ndim" data-k="ag-orch" tabindex="0" role="button" aria-label="Multi-Pattern Orchestrator"><rect class="bx" x="628" y="618" width="274" height="52" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.6"/><text x="765" y="641" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Multi-Pattern Orchestrator</text><text x="765" y="659" font-size="12" fill="#56687B" text-anchor="middle">sync API · async event · MFT batch</text></g>
+<g class="n prop core" data-k="ag-triage" tabindex="0" role="button" aria-label="Exception Triage Agent"><rect class="bx" x="917" y="618" width="273" height="52" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.6"/><text x="1053" y="641" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Exception Triage Agent</text><text x="1053" y="659" font-size="12" fill="#56687B" text-anchor="middle">root-cause briefs across systems</text></g>
 
-<g class="n" data-k="ag-drift" tabindex="0" role="button" aria-label="Drift and Cert Watch Agent"><rect class="bx" x="50" y="680" width="274" height="52" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.6"/><text x="187" y="703" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Drift &amp; Cert Watch Agent</text><text x="187" y="721" font-size="12" fill="#56687B" text-anchor="middle">schema drift · AS2/TLS renewals</text></g>
-<g class="n" data-k="ag-guard" tabindex="0" role="button" aria-label="AI Gateway Policy Guard"><rect class="bx" x="339" y="680" width="274" height="52" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.6"/><text x="476" y="703" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">AI Gateway Policy Guard</text><text x="476" y="721" font-size="12" fill="#56687B" text-anchor="middle">MCP scopes · PII · prompt safety</text></g>
-<g class="n" data-k="ag-replay" tabindex="0" role="button" aria-label="Replay and Recovery Agent"><rect class="bx" x="628" y="680" width="274" height="52" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.6"/><text x="765" y="703" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Replay &amp; Recovery Agent</text><text x="765" y="721" font-size="12" fill="#56687B" text-anchor="middle">safe replay · tested first</text></g>
-<g class="n" data-k="ag-finops" tabindex="0" role="button" aria-label="SLA and FinOps Advisor"><rect class="bx" x="917" y="680" width="273" height="52" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.6"/><text x="1053" y="703" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">SLA &amp; FinOps Advisor</text><text x="1053" y="721" font-size="12" fill="#56687B" text-anchor="middle">throughput · token cost · quotas</text></g>
+<g class="n prop ndim" data-k="ag-drift" tabindex="0" role="button" aria-label="Drift and Cert Watch Agent"><rect class="bx" x="50" y="680" width="274" height="52" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.6"/><text x="187" y="703" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Drift &amp; Cert Watch Agent</text><text x="187" y="721" font-size="12" fill="#56687B" text-anchor="middle">schema drift · AS2/TLS renewals</text></g>
+<g class="n prop ndim" data-k="ag-guard" tabindex="0" role="button" aria-label="AI Gateway Policy Guard"><rect class="bx" x="339" y="680" width="274" height="52" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.6"/><text x="476" y="703" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">AI Gateway Policy Guard</text><text x="476" y="721" font-size="12" fill="#56687B" text-anchor="middle">MCP scopes · PII · prompt safety</text></g>
+<g class="n prop core" data-k="ag-replay" tabindex="0" role="button" aria-label="Replay and Recovery Agent"><rect class="bx" x="628" y="680" width="274" height="52" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.6"/><text x="765" y="703" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">Replay &amp; Recovery Agent</text><text x="765" y="721" font-size="12" fill="#56687B" text-anchor="middle">safe replay · tested first</text></g>
+<g class="n prop ndim" data-k="ag-finops" tabindex="0" role="button" aria-label="SLA and FinOps Advisor"><rect class="bx" x="917" y="680" width="273" height="52" rx="10" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.6"/><text x="1053" y="703" font-size="14" font-weight="750" fill="#13263A" text-anchor="middle">SLA &amp; FinOps Advisor</text><text x="1053" y="721" font-size="12" fill="#56687B" text-anchor="middle">throughput · token cost · quotas</text></g>
 
 <path class="edge" data-f="domain" data-t="boundary" d="M620 744 V774" stroke="#9AA7B4" stroke-width="2.2" fill="none" marker-end="url(#ah)"/>
 <path class="edge" data-f="deep" data-t="reached" d="M1190 476 H1222 V854 H1208" stroke="#B7791F" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#ah)"/>
@@ -7196,7 +7230,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
   <rect class="bx" x="436" y="818" width="368" height="94" rx="12" fill="#EAF2FA" stroke="#1F6FB2" stroke-width="1.7"/>
   <text x="620" y="844" font-size="15" font-weight="750" fill="#13263A" text-anchor="middle">Where transfers &amp; APIs are secured</text>
   <text x="620" y="868" font-size="13" fill="#56687B" text-anchor="middle">SecureTransport · Transfer CFT · B2Bi</text>
-  <text x="620" y="889" font-size="13" fill="#56687B" text-anchor="middle">Amplify API Mgmt · Sentinel · Accounting Hub</text>
+  <text x="620" y="889" font-size="13" fill="#56687B" text-anchor="middle">Amplify API Mgmt · Sentinel · Financial Accounting Hub</text>
 </g>
 
 <g class="n" data-k="reached" tabindex="0" role="button" aria-label="What agents keep reaching">
@@ -7207,32 +7241,32 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 </g>
 </svg></div>
           </figure>
+          <p class="legend-tp"><span><i></i>Exists in the Axway portfolio today (public information)</span><span><i class="d"></i>Proposed in this concept</span></p><p class="fig-cap"><b>How to read it:</b> work comes in at the top, passes the gateway, is sorted by the middle layer, and is done by one engine or one agent at the bottom. <b>Example:</b> a partner file arrives by SFTP, the gateway checks it, the router sends it down the fixed flow, and SAP gets the order.</p>
         </section>
-      <div class="chap-nx"><button type="button" class="chap-next" data-next="sec-05">Next: Trigger in, governed execution out <span aria-hidden="true">→</span></button></div></div>
+      <div class="chap-nx"><button type="button" class="chap-see" data-axopen="sec">See it in the prototype: Approvals &amp; AI Rules <span aria-hidden="true">→</span></button><button type="button" class="chap-next" data-next="sec-04">Next: Trigger in, governed execution out <span aria-hidden="true">→</span></button></div></div>
     </details>
 
-    <!-- 05 · THE LIFECYCLE -->
-    <details class="chap-item" id="sec-05">
+    <details class="chap-item" id="sec-04">
       <summary>
-        <span class="chap-num">05</span>
+        <span class="chap-num">04</span>
         <span class="chap-title"><small>Runtime execution</small>Trigger in, governed execution out</span>
         <span class="chap-desc">Deterministic millisecond fast path with agentic triage triggered on exceptions only.</span>
-        <span class="chap-tag" title="Diagram · 12 steps">1 min read</span>
+        <span class="chap-tag">1 min read</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
-      <div class="chap-body">
+      <div class="chap-body"><p class="chap-short"><b>In short</b>Healthy traffic runs on fixed flows. Only exceptions go to an agent, and a person approves every change that goes live.</p><p class="chap-map"><span class="cm-l">Where you see it in the prototype</span><span class="chip">Steps 7 and 8, fast path and exceptions → Live Traffic</span><span class="chip">Step 9, root-cause brief → Problem Triage</span><span class="chip">Step 10, people approve → Work Queue</span><span class="chip">Step 11, safe replay → Batch Recovery</span></p>
         <section class="fig6" id="lifecycle">
-          <div class="eyebrow">05 · The lifecycle</div>
+          <div class="eyebrow">04 · The lifecycle</div>
           <h2>Trigger in, governed execution out</h2>
           <p class="lede6">Healthy payloads commit straight through in milliseconds. Only drift, failures, or policy blocks trigger agentic triage and human approval.</p>
           <div class="tk3">
-            <div style="--tc:#B4233C"><i>1</i><b>Fast path first</b><span>99%+ valid traffic runs deterministically with zero LLM latency.</span></div>
-            <div style="--tc:#B4233C"><i>2</i><b>Agentic exception triage</b><span>Correlates 4 runtimes and pre-tests fixes in sandbox.</span></div>
+            <div style="--tc:#B4233C"><i>1</i><b>Fast path first</b><span>Most traffic is valid, so it runs on fixed flows with no model call.</span></div>
+            <div style="--tc:#B4233C"><i>2</i><b>Author once, run as code</b><span>An agent drafts the flow once; tested code runs it. Agents step in on exceptions.</span></div>
             <div style="--tc:#B4233C"><i>3</i><b>Safe replay &amp; feedback</b><span>Engineers approve promotion; fixes become YAML regression tests.</span></div>
           </div>
           <figure class="fbig">
             <div class="fbig-bar">
-              <span class="fnum">05 · Lifecycle</span><b>Trigger in, governed execution out</b><span class="sp"></span>
+              <span class="fnum">04 · Lifecycle</span><b>Trigger in, governed execution out</b><span class="sp"></span>
               <button class="jbtn pri" data-jopen="fig7-alert">▶ Walk through · 12 steps</button>
               <button class="jbtn" data-jexplore="#svg-fig7">⤢ Explore</button>
               <div class="dl-group">
@@ -7297,9 +7331,9 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 
 <g class="n" data-k="s5" tabindex="0" role="button" aria-label="5 · Any-to-any transformation">
   <rect class="bx" x="32" y="302" width="568" height="106" rx="14" fill="#E3F4F4" stroke="#0F8B8D" stroke-width="2.2"/>
-  <text x="316" y="332" font-size="16.5" font-weight="800" fill="#13263A" text-anchor="middle">5 · Any-to-any data mapping</text>
+  <text x="316" y="332" font-size="16.5" font-weight="800" fill="#13263A" text-anchor="middle">5 · Map any format to any format</text>
   <text x="316" y="357" font-size="13.5" fill="#56687B" text-anchor="middle">versioned EDI-to-JSON, XML, flat-file &amp; canonical mapping · AI-assisted mapping diffs</text>
-  <text x="316" y="379" font-size="13.5" fill="#56687B" text-anchor="middle">deterministic execution at runtime · zero LLM latency on valid payloads</text>
+  <text x="316" y="379" font-size="13.5" fill="#56687B" text-anchor="middle">an agent drafts the map once · tested code runs it every time</text>
 </g>
 <path class="edge" data-f="s5" data-t="s6" d="M600 355 H636" stroke="#8C9AA8" stroke-width="2.2" fill="none" marker-end="url(#l7a)"/>
 
@@ -7325,7 +7359,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 <g class="n" data-k="fast" tabindex="0" role="button" aria-label="7 · Deterministic straight-through execution">
   <rect class="bx" x="32" y="488" width="460" height="172" rx="16" fill="#E6F3EC" stroke="#2F7D5F" stroke-width="2.4"/>
   <text x="262" y="520" font-size="17" font-weight="800" fill="#1F6B4E" text-anchor="middle">7 · Fast path (no AI needed)</text>
-  <text x="262" y="548" font-size="14" fill="#3B4A5A" text-anchor="middle">99%+ of healthy production volume commits directly</text>
+  <text x="262" y="548" font-size="14" fill="#3B4A5A" text-anchor="middle">Most healthy traffic commits directly</text>
   <text x="262" y="572" font-size="13.5" fill="#56687B" text-anchor="middle">• Writes cleanly to SAP, Salesforce, B2Bi, SecureTransport</text>
   <text x="262" y="596" font-size="13.5" fill="#56687B" text-anchor="middle">• Zero human touch · zero LLM inference cost</text>
   <text x="262" y="620" font-size="13.5" fill="#56687B" text-anchor="middle">• Full telemetry and trace ID written to the audit record</text>
@@ -7373,32 +7407,32 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 <path class="edge e-feed" data-f="feedback" data-t="s4" d="M1076 86 V122" stroke="#B0407E" stroke-width="1.8" stroke-dasharray="5 5" fill="none" marker-end="url(#l7p)"/>
 </svg></div>
           </figure>
+          <p class="fig-cap"><b>How to read it:</b> follow the numbers. Healthy messages go straight through at step 7, and only problems leave the fast path for an agent and a person. <b>Example:</b> a new partner format breaks step 4, an agent drafts a fix, a person approves it, and the held orders replay.</p>
         </section>
-      <div class="chap-nx"><button type="button" class="chap-next" data-next="sec-06">Next: Agentic Eval System &amp; Production Mirror <span aria-hidden="true">→</span></button></div></div>
+      <div class="chap-nx"><button type="button" class="chap-see" data-axopen="patch">See it in the prototype: AI Fix &amp; Test <span aria-hidden="true">→</span></button><button type="button" class="chap-next" data-next="sec-05">Next: Agentic Eval System &amp; Production Mirror <span aria-hidden="true">→</span></button></div></div>
     </details>
 
-    <!-- 06 · THE EVAL SYSTEM -->
-    <details class="chap-item" id="sec-06">
+    <details class="chap-item" id="sec-05">
       <summary>
-        <span class="chap-num">06</span>
+        <span class="chap-num">05</span>
         <span class="chap-title"><small>Quality &amp; safety proof</small>Agentic Eval System &amp; Production Mirror</span>
-        <span class="chap-desc">Code checks, Golden YAML suites, and read-only Production Mirror release gates.</span>
-        <span class="chap-tag" title="Full-Screen Eval">1 min read</span>
+        <span class="chap-desc">Code checks, approved test suites, and read-only Production Mirror release gates.</span>
+        <span class="chap-tag">1 min read</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
-      <div class="chap-body">
+      <div class="chap-body"><p class="chap-short"><b>In short</b>Every change is proven on a safe copy before release, and every real failure becomes a new test.</p><p class="chap-map"><span class="cm-l">Where you see it in the prototype</span><span class="chip">Test runner and release gates → Safety Checks</span><span class="chip">Fix tested on a safe copy → AI Fix &amp; Test</span></p>
         <section class="fig6" id="eval-system">
-          <div class="eyebrow">06 · The eval system</div>
+          <div class="eyebrow">05 · The eval system</div>
           <h2>Prove every flow and agent before production</h2>
           <p class="lede6">Deterministic code checks run first, versioned YAML suites replay in a PII-scrubbed production mirror, and contract breaks block release automatically.</p>
           <div class="tk3">
-            <div style="--tc:#0E7C86"><i>1</i><b>Code checks before judges</b><span>Schema, tool calls, and latency assertions run deterministically first, cutting eval cost by about half.</span></div>
+            <div style="--tc:#0E7C86"><i>1</i><b>Code checks before judges</b><span>Schema, tool calls, and latency assertions run deterministically first, cutting eval cost (about half in our example).</span></div>
             <div style="--tc:#0E7C86"><i>2</i><b>Read-only production mirror</b><span>Replays YAML suites against real API specs, EDI contracts, and certs with zero production writes.</span></div>
             <div style="--tc:#0E7C86"><i>3</i><b>Human promotion guardrails</b><span>Prod promotions, MCP write allowlists, and Critical-tier changes stay with named engineers.</span></div>
           </div>
           <figure class="fbig">
             <div class="fbig-bar">
-              <span class="fnum">06 · Eval System</span><b>Agentic Eval Loop &amp; Production Mirror</b><span class="sp"></span>
+              <span class="fnum">05 · Eval System</span><b>Agentic Eval Loop &amp; Production Mirror</b><span class="sp"></span>
               <button class="jbtn pri" data-jopen="figeval-tour">▶ Walk through · 6 steps</button>
               <button class="jbtn" data-jexplore="#svg-fig-eval">⤢ Explore</button>
               <button type="button" class="jbtn" data-axeval="1">Open Full Eval Canvas ↗</button>
@@ -7438,17 +7472,17 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
   <rect class="bx" x="220" y="66" width="194" height="176" rx="12" fill="#ECF8F2" stroke="#2F7D5F" stroke-width="2"/>
   <text x="317" y="92" font-size="14" font-weight="800" fill="#13263A" text-anchor="middle">2–3 · Signals &amp; YAML</text>
   <text x="317" y="116" font-size="12" fill="#475467" text-anchor="middle">Drift &amp; Cert Watch</text>
-  <text x="317" y="136" font-size="12" fill="#475467" text-anchor="middle">Exception Triage + OTel</text>
+  <text x="317" y="136" font-size="12" fill="#475467" text-anchor="middle">Exception Triage + traces</text>
   <text x="317" y="156" font-size="12" fill="#475467" text-anchor="middle">Quarantined EDI / JSON</text>
   <text x="317" y="176" font-size="12" fill="#475467" text-anchor="middle">Adversarial MCP prompts</text>
-  <text x="317" y="204" font-size="12" font-weight="700" fill="#067647" text-anchor="middle">Versioned Golden YAML</text>
+  <text x="317" y="204" font-size="12" font-weight="700" fill="#067647" text-anchor="middle">Versioned approved tests</text>
 </g>
 <path class="edge" data-f="e2" data-t="e4" d="M414 154 H436" stroke="#64748B" stroke-width="2" fill="none" marker-end="url(#ea)"/>
 
 <g class="n" data-k="e4" tabindex="0" role="button" aria-label="4 · Eval Generator">
   <rect class="bx" x="442" y="66" width="196" height="176" rx="12" fill="#FFFAEB" stroke="#C07A1A" stroke-width="2"/>
   <text x="540" y="92" font-size="14" font-weight="800" fill="#13263A" text-anchor="middle">4 · Test Generator</text>
-  <text x="540" y="116" font-size="12" fill="#475467" text-anchor="middle">Code checks first (−50% cost)</text>
+  <text x="540" y="116" font-size="12" fill="#475467" text-anchor="middle">Code checks first (cheaper)</text>
   <text x="540" y="136" font-size="12" fill="#475467" text-anchor="middle">LLM judge for tone &amp; briefs</text>
   <text x="540" y="156" font-size="12" fill="#475467" text-anchor="middle">Human gate for MCP writes</text>
   <text x="540" y="176" font-size="12" fill="#475467" text-anchor="middle">Day-1 templates per agent</text>
@@ -7492,45 +7526,45 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 <text x="54" y="306" font-size="13" font-weight="800" fill="#0E7C86" class="dec">SAFE-COPY TESTS · PROVE EVERY CHANGE ON REAL DATA BEFORE RELEASE</text>
 
 <!-- M1 to M5 row -->
-<g class="n" data-k="m1" tabindex="0" role="button" aria-label="M1 · Flash the mirror">
+<g class="n" data-k="m1" tabindex="0" role="button" aria-label="8 · Flash the mirror">
   <rect class="bx" x="54" y="322" width="210" height="112" rx="12" fill="#FFFFFF" stroke="#0E7C86" stroke-width="1.8"/>
-  <text x="159" y="348" font-size="13.5" font-weight="800" fill="#0E7C86" text-anchor="middle">M1 · Safe Copy</text>
+  <text x="159" y="348" font-size="13.5" font-weight="800" fill="#0E7C86" text-anchor="middle">8 · Safe Copy</text>
   <text x="159" y="370" font-size="12" fill="#475467" text-anchor="middle">API specs, EDI schemas,</text>
   <text x="159" y="388" font-size="12" fill="#475467" text-anchor="middle">AS2 certs &amp; MCP policies</text>
   <text x="159" y="414" font-size="12" font-weight="700" fill="#067647" text-anchor="middle">PII scrubbed · read-only</text>
 </g>
 <path class="edge" data-f="m1" data-t="m2" d="M264 378 H286" stroke="#0E7C86" stroke-width="2" fill="none" marker-end="url(#et)"/>
 
-<g class="n" data-k="m2" tabindex="0" role="button" aria-label="M2 · Golden YAML Suite">
+<g class="n" data-k="m2" tabindex="0" role="button" aria-label="9 · Golden YAML Suite">
   <rect class="bx" x="292" y="322" width="210" height="112" rx="12" fill="#FFFFFF" stroke="#0E7C86" stroke-width="1.8"/>
-  <text x="397" y="348" font-size="13.5" font-weight="800" fill="#0E7C86" text-anchor="middle">M2 · Approved Tests</text>
+  <text x="397" y="348" font-size="13.5" font-weight="800" fill="#0E7C86" text-anchor="middle">9 · Approved Tests</text>
   <text x="397" y="370" font-size="12" fill="#475467" text-anchor="middle">Versioned suite per flow</text>
   <text x="397" y="388" font-size="12" fill="#475467" text-anchor="middle">Expected ERP/MFT state</text>
   <text x="397" y="414" font-size="12" font-weight="700" fill="#13263A" text-anchor="middle">Engineer-approved cases</text>
 </g>
 <path class="edge" data-f="m2" data-t="m3" d="M502 378 H524" stroke="#0E7C86" stroke-width="2" fill="none" marker-end="url(#et)"/>
 
-<g class="n" data-k="m3" tabindex="0" role="button" aria-label="M3 · Run in Mirror">
+<g class="n" data-k="m3" tabindex="0" role="button" aria-label="10 · Run in Mirror">
   <rect class="bx" x="530" y="322" width="210" height="112" rx="12" fill="#FFFFFF" stroke="#0E7C86" stroke-width="1.8"/>
-  <text x="635" y="348" font-size="13.5" font-weight="800" fill="#0E7C86" text-anchor="middle">M3 · Replay</text>
+  <text x="635" y="348" font-size="13.5" font-weight="800" fill="#0E7C86" text-anchor="middle">10 · Replay</text>
   <text x="635" y="370" font-size="12" fill="#475467" text-anchor="middle">Replay YAML + last N days</text>
   <text x="635" y="388" font-size="12" fill="#475467" text-anchor="middle">across all Fusion agents</text>
   <text x="635" y="414" font-size="12" font-weight="700" fill="#13263A" text-anchor="middle">Prod volume vs cut-off</text>
 </g>
 <path class="edge" data-f="m3" data-t="m4" d="M740 378 H762" stroke="#0E7C86" stroke-width="2" fill="none" marker-end="url(#et)"/>
 
-<g class="n" data-k="m4" tabindex="0" role="button" aria-label="M4 · Compare vs Production">
+<g class="n" data-k="m4" tabindex="0" role="button" aria-label="11 · Compare vs Production">
   <rect class="bx" x="768" y="322" width="210" height="112" rx="12" fill="#FFFFFF" stroke="#0E7C86" stroke-width="1.8"/>
-  <text x="873" y="348" font-size="13.5" font-weight="800" fill="#0E7C86" text-anchor="middle">M4 · Release Gates</text>
+  <text x="873" y="348" font-size="13.5" font-weight="800" fill="#0E7C86" text-anchor="middle">11 · Release Gates</text>
   <text x="873" y="370" font-size="12" font-weight="700" fill="#B42318" text-anchor="middle">Contract breaks = 0</text>
   <text x="873" y="388" font-size="12" fill="#475467" text-anchor="middle">0 duplicates · 0 PII leaks</text>
   <text x="873" y="414" font-size="12" fill="#475467" text-anchor="middle">Latency &amp; token cost</text>
 </g>
 <path class="edge" data-f="m4" data-t="m5" d="M978 378 H1000" stroke="#0E7C86" stroke-width="2" fill="none" marker-end="url(#et)"/>
 
-<g class="n" data-k="m5" tabindex="0" role="button" aria-label="M5 · Fingerprinted Signals">
+<g class="n" data-k="m5" tabindex="0" role="button" aria-label="12 · Fingerprinted Signals">
   <rect class="bx" x="1006" y="322" width="180" height="112" rx="12" fill="#FFFFFF" stroke="#0E7C86" stroke-width="1.8"/>
-  <text x="1096" y="348" font-size="13.5" font-weight="800" fill="#0E7C86" text-anchor="middle">M5 · Signals</text>
+  <text x="1096" y="348" font-size="13.5" font-weight="800" fill="#0E7C86" text-anchor="middle">12 · Signals</text>
   <text x="1096" y="370" font-size="12" fill="#475467" text-anchor="middle">Drift · cert · latency</text>
   <text x="1096" y="388" font-size="12" fill="#475467" text-anchor="middle">MCP block · token spike</text>
   <text x="1096" y="414" font-size="12" font-weight="700" fill="#13263A" text-anchor="middle">Carries fingerprint</text>
@@ -7539,9 +7573,9 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 <!-- Row 2 inside mirror: Decision M6 -> Auto-heal / Inform Human + Guardrails -->
 <path class="edge" data-f="m5" data-t="m6" d="M1096 434 V456 H159 V478" stroke="#0E7C86" stroke-width="2" fill="none" marker-end="url(#et)"/>
 
-<g class="n" data-k="m6" tabindex="0" role="button" aria-label="M6 · Seen and fixed before?">
+<g class="n" data-k="m6" tabindex="0" role="button" aria-label="13 · Seen and fixed before?">
   <rect class="bx" x="54" y="484" width="210" height="122" rx="14" fill="#FFF6E8" stroke="#D9A21B" stroke-width="2.2"/>
-  <text x="159" y="516" font-size="14" font-weight="800" fill="#8A6A12" text-anchor="middle">M6 · Seen &amp; fixed?</text>
+  <text x="159" y="516" font-size="14" font-weight="800" fill="#8A6A12" text-anchor="middle">13 · Seen &amp; fixed?</text>
   <text x="159" y="542" font-size="12" fill="#475467" text-anchor="middle">Fingerprint lookup in</text>
   <text x="159" y="560" font-size="12" fill="#475467" text-anchor="middle">remediation memory</text>
   <text x="159" y="586" font-size="12" font-weight="700" fill="#067647" text-anchor="middle">Yes → Auto-heal · No → Human</text>
@@ -7571,8 +7605,39 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 </g>
 </svg></div>
           </figure>
+          <p class="fig-cap"><b>How to read it:</b> the top row builds tests from real events, and the bottom row is the safe copy where each change is proven before release. <b>Example:</b> yesterday's expired certificate becomes a test that blocks the same mistake tomorrow.</p>
         </section>
-      <div class="chap-nx"><a class="chap-next" href="#about">Next: About the author <span aria-hidden="true">→</span></a></div></div>
+      <div class="chap-nx"><button type="button" class="chap-see" data-axopen="evals">See it in the prototype: Safety Checks <span aria-hidden="true">→</span></button><button type="button" class="chap-next" data-next="sec-06">Next: How we would know it works <span aria-hidden="true">→</span></button></div></div>
+    </details>
+
+    <details class="chap-item" id="sec-06">
+      <summary>
+        <span class="chap-num">06</span>
+        <span class="chap-title"><small>The proof</small>How we would know it works</span>
+        <span class="chap-desc">One process, a baseline agreed first, three measures, and a rule for stopping early.</span>
+        <span class="chap-tag">1 min read</span>
+        <span class="chap-chev" aria-hidden="true"></span>
+      </summary>
+      <div class="chap-body"><p class="chap-short"><b>In short</b>Pick one process, agree the baseline, run a small pilot, and stop early if the numbers do not move.</p><p class="chap-map"><span class="cm-l">Where you see it in the prototype</span><span class="chip">The three measures → Executive Reports</span></p>
+        <section class="prf" id="proof"><div class="wrap">
+  <div class="eyebrow">06 · The proof</div>
+  <h2>How we would know it works</h2>
+  <p class="lede6">Start with one process and agree today's numbers before anything is built. Keep the pilot small, and decide in advance what counts as success and what means stop.</p>
+  <ol class="prf-steps">
+    <li><i>1</i><b>Pick one process</b><span>Partner orders to SAP, with two or three design partners.</span></li>
+    <li><i>2</i><b>Agree the baseline</b><span>Measure today's numbers together, before any change.</span></li>
+    <li><i>3</i><b>Run the pilot</b><span>Shadow mode first, then live, with a person approving each change.</span></li>
+    <li class="end"><i>4</i><b>Decide</b><span>Scale, adjust or stop, using the rule agreed in step 2.</span></li>
+  </ol>
+  <div class="prf-metrics">
+    <div><span class="prf-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><b>Time to find the cause</b><p><em>Today</em> Hours, across four consoles.</p><p><em>Pilot goal</em> Minutes, from one trace.</p></div>
+    <div><span class="prf-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/></svg></span><b>Cut-offs missed</b><p><em>Today</em> Baseline to measure with the partners.</p><p><em>Pilot goal</em> Fewer, ideally none.</p></div>
+    <div><span class="prf-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><path d="M16 11l2 2 4-4"/></svg></span><b>Approval load</b><p><em>Watch</em> Approvals per person per day, and how long they wait.</p><p><em>If it grows</em> Narrow what needs a person.</p></div>
+  </div>
+  <div class="prf-stop"><span class="prf-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg></span><div><b>Stop early if</b> the first two measures do not move within the pilot window, or approvals take longer than fixing it by hand would have.</div></div>
+  <p class="prf-note">These are placeholders, not promises. Every baseline comes from the pilot partners' own data.</p>
+</div></section>
+      <div class="chap-nx"><button type="button" class="chap-see" data-axopen="reports">See it in the prototype: Executive Reports <span aria-hidden="true">→</span></button><a class="chap-next" href="#about">Next: About the author <span aria-hidden="true">→</span></a></div></div>
     </details>
 
       </div>
@@ -7713,7 +7778,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
   <p data-s="2"><b>The war-room trap</b> Three ops teams export logs and grep correlation IDs for hours while the bank cut-off passes.</p>
   <p data-s="3"><b>One sovereign spine</b> Fusion links every API, MCP call, EDI envelope, and MFT transfer under one OpenTelemetry trace.</p>
   <p data-s="4"><b>Seconds</b> Exposes expired AS2 cert #991, holds 14 orders safely, and proves AI Gateway blocked a rogue IBAN edit.</p>
-  <p data-s="5"><b>Still yours</b> Your security lead signs cert #992 and replays all 14 orders before 16:00.</p>
+  <p data-s="5"><b>Still yours</b> Your security lead signs cert #992 and replays all 14 orders before 10:00.</p>
 </div></div></template>
 <template id="scene-anticipates"><div class="sc sc-ant" data-n="5" data-d="5400,4800,6000,4800,5200" data-w="anticipates"><div class="sc-cv"><div class="n-sky"><i class="moon"></i><i class="sun"></i></div><div class="sc-z">
   <div class="n-tl">
@@ -7867,7 +7932,7 @@ return {make,reset};})();
 
 
 
-(()=>{const J={"fig3-tour": {"t": "What sits between your partners, AI and core systems", "kicker": "03 · Context", "unit": "Step", "src": "#svg-fig3", "scope": "", "group": "fig3", "intro": "Three worlds meet in one orchestration layer. Nothing has to be replaced.", "wl": "Boundary", "steps": [{"t": "Three worlds, one layer", "l": "Overview", "who": ["Hybrid Fabric"], "wk": ["sys"], "h": "External partners and AI models, Axway products, and your own systems meet in Amplify Fusion.", "w": "Connected through governed contracts and one shared trace ID.", "k": ["out", "suite", "cust", "hub"]}, {"t": "External ecosystems & AI", "l": "The outside edge", "who": ["Partners & AI"], "wk": ["sys"], "h": "Trading partners, SaaS APIs, and external MCP clients enter only through the controlled edge.", "w": "Limited by allowlists, never unrestricted.", "k": ["out"]}, {"t": "Axway products & your systems", "l": "Systems of record", "who": ["Axway + Customer"], "wk": ["sys"], "h": "SecureTransport, Transfer CFT, B2Bi, and API Management run alongside SAP, Salesforce, and Kafka.", "w": "Your existing engines stay in place. Nothing is replaced.", "k": ["suite", "cust"]}, {"t": "The orchestration layer", "l": "The hub", "who": ["Orchestration"], "wk": ["ag"], "h": "Low-code flows, any-to-any data mapping, Connector Studio, and MCP bridging across cloud and on-premises.", "w": "Brings APIs, events, file transfer, and B2B/EDI under one trace.", "k": ["hub"]}, {"t": "Act · connect · anticipate", "l": "Three modes", "who": ["Agents"], "wk": ["ag"], "h": "Acts on onboarding and replays. Connects 4 systems. Anticipates format changes and certificate expiry overnight.", "w": "Automated preparation, with a person approving anything that goes live.", "k": ["acts", "conn", "ant"]}, {"t": "One set of rules", "l": "People in control", "who": ["Engineers"], "wk": ["pp"], "h": "Go-live gates, MCP allowlists, quotas, and a tamper-proof audit trail sit beneath every run.", "w": "Your teams keep the final say.", "k": ["human"]}]}, "fig5-request": {"t": "From request to audit record", "kicker": "04 · Platform", "unit": "Step", "src": "#svg-fig5", "scope": "", "group": "fig5", "intro": "Eight ways in, one gateway, one routing gate, and a secure link to your own systems.", "wl": "Control", "steps": [{"t": "People", "l": "How people arrive", "who": ["Teams"], "wk": ["pp"], "h": "Copilot, Amplify Engage, Visual Designer, and the CI/CD CLI and SDK.", "w": "Every request carries a role-based scope.", "k": ["entry-people"]}, {"t": "System triggers", "l": "Automatic traffic", "who": ["Automated"], "wk": ["sys"], "h": "REST/GraphQL, Kafka/MQ events, file and EDI drops, and external MCP agents.", "w": "Runs continuously with no human involved.", "k": ["entry-systems"]}, {"t": "Amplify API & AI Gateway", "l": "The front door", "who": ["Gateway"], "wk": ["sys"], "h": "Enforces OAuth/mTLS, MCP allowlists, PII masking, prompt-injection defence, and rate and token limits.", "w": "Stops unapproved AI traffic at the door.", "k": ["gateway"]}, {"t": "Request Classifier", "l": "Sort", "who": ["Fusion Core"], "wk": ["ag"], "h": "Separates normal, rule-based traffic from agent tasks such as building or triage.", "w": "No AI cost or delay on healthy traffic.", "k": ["intent"]}, {"t": "Routing Gate", "l": "Send", "who": ["Fusion Core"], "wk": ["ag"], "h": "Sends flows and scoped agents through one control point.", "w": "No agent can bypass policy.", "k": ["routing"]}, {"t": "Policy & Guardrails", "l": "Rules", "who": ["Governance"], "wk": ["pp"], "h": "Checks data residency, roles, AI autonomy limits, and go-live gates.", "w": "The same security across every cloud.", "k": ["policy"]}, {"t": "Connectors, Trace & Engage", "l": "Shared services", "who": ["Platform"], "wk": ["sys"], "h": "Connector Studio, the trace and audit store, the Engage Marketplace, and overnight checks.", "w": "No rebuilding, no hunting through logs.", "k": ["skills", "evidence", "studio", "deep"]}, {"t": "8 specialist agents", "l": "Specialists", "who": ["Agents & Engines"], "wk": ["ag"], "h": "Mapping, Onboarding, Orchestration, Triage, Drift Watch, AI Guard, Replay, and FinOps.", "w": "One job each.", "k": ["domain"]}, {"t": "Connecting to your systems", "l": "Execution", "who": ["Cloud & On-Prem"], "wk": ["sys"], "h": "Runs where your data must stay, across ERPs, Axway products, and external SaaS.", "w": "Every hop is visible.", "k": ["boundary", "recorded", "assured", "reached"]}]}, "fig7-alert": {"t": "From arrival to audit record", "kicker": "05 · Lifecycle", "unit": "Stage", "src": "#svg-fig7", "scope": "", "group": "fig7", "intro": "Healthy traffic goes straight through in milliseconds. Problems are routed to triage and a person for approval.", "wl": "Record", "steps": [{"t": "1 · Trigger arrives", "l": "Inbound", "who": ["Automated"], "wk": ["sys"], "h": "An API call, Kafka event, file drop, EDI message, or MCP call reaches the gateway.", "w": "The payload fingerprint is captured immediately.", "k": ["s1"]}, {"t": "2 · Gateway guardrails", "l": "Edge check", "who": ["AI Gateway"], "wk": ["sys"], "h": "Checks OAuth/mTLS, quotas, MCP allowlists, and PII masking.", "w": "Out-of-policy traffic is blocked early.", "k": ["s2"]}, {"t": "3 · Trace ID stamped", "l": "Trace ID", "who": ["Fusion Core"], "wk": ["sys"], "h": "Stamps one OpenTelemetry trace ID on every step that follows.", "w": "Links API, event, B2Bi, and file-transfer steps.", "k": ["s3"]}, {"t": "4 · Contract check", "l": "Validate", "who": ["Validator"], "wk": ["sys"], "h": "Checks OpenAPI, EDI X12/EDIFACT formats, and AS2/TLS certificates.", "w": "Spots format changes before anything is written.", "k": ["s4"]}, {"t": "5 · Any-to-any map", "l": "Transform", "who": ["Mapper"], "wk": ["sys"], "h": "Runs versioned EDI, JSON, XML, and ERP mappings with fixed rules.", "w": "No AI delay.", "k": ["s5"]}, {"t": "6 · Orchestrate", "l": "Execute", "who": ["Orchestrator"], "wk": ["sys"], "h": "Sequences API calls, events, and hybrid file and B2Bi transfers.", "w": "Checkpoints allow safe recovery.", "k": ["s6"]}, {"t": "7 · Fast path", "l": "Straight through", "who": ["Runtimes"], "wk": ["sys"], "h": "99%+ of healthy traffic commits directly to ERP, CRM, B2Bi, or file transfer.", "w": "Closed automatically with full telemetry.", "k": ["fast"]}, {"t": "8 · Problems held", "l": "Isolate", "who": ["Runtime"], "wk": ["sys"], "h": "Holds format changes, timeouts, and policy blocks, with no data lost.", "w": "The failing step and payload are preserved.", "k": ["exc"]}, {"t": "9 · Triage Agent", "l": "Root cause", "who": ["Triage Agent"], "wk": ["ag"], "h": "Checks 4 systems, drafts a mapping or routing fix, and tests it on a safe copy.", "w": "Replaces hours of reading logs.", "k": ["triage"]}, {"t": "10 · People approve", "l": "Approve", "who": ["T1 · T2 · T3"], "wk": ["pp"], "h": "Tier 1 retries, Tier 2 reviews changes, Tier 3 approves policy and go-live.", "w": "A named person is accountable.", "k": ["tiers", "l1", "l2", "l3"]}, {"t": "11 · Go live & replay", "l": "Close", "who": ["Owner + Agent"], "wk": ["pp", "ag"], "h": "Promotes the fix from Dev to Prod and replays held payloads without duplicates.", "w": "A tamper-proof audit record is written.", "k": ["close"]}, {"t": "12 · Every fix becomes a test", "l": "Learn", "who": ["Ops Loops"], "wk": ["ag"], "h": "Resolved incidents become permanent regression tests.", "w": "Stops repeat outages.", "k": ["feedback"]}]}, "figeval-tour": {"t": "Safety checks on a safe copy of production", "kicker": "06 · Eval System", "unit": "Step", "src": "#svg-fig-eval", "scope": "", "group": "figeval", "intro": "Every flow, mapping fix, and AI agent is tested on versioned test suites and a read-only copy of production before release.", "wl": "Gate", "steps": [{"t": "1 · What is being tested", "l": "In Dev", "who": ["Engineer"], "wk": ["pp"], "h": "Flows, EDI and JSON mappings, prompts, MCP tools, and gateway policies are tested before release.", "w": "Tested on every change and on a schedule.", "k": ["e1"]}, {"t": "2–3 · Signals & approved tests", "l": "Test data", "who": ["Drift Watch & OTel"], "wk": ["ag"], "h": "Held EDI/JSON runs, engineer overrides, and adversarial MCP prompts build versioned test suites.", "w": "Every real failure makes tomorrow's tests stronger.", "k": ["e2"]}, {"t": "4–5 · Test Generator & Runner", "l": "Run tests", "who": ["Eval Agents"], "wk": ["ag"], "h": "Fast code checks run first (cutting AI testing cost by about half), then replay on a safe copy and shadow runs.", "w": "Any contract break stops the release automatically.", "k": ["e4", "e5"]}, {"t": "6–7 · Dashboard & production", "l": "Release", "who": ["Platform Lead"], "wk": ["pp"], "h": "Operators see pass/fail trends, A/B comparisons, and token cost. Changes ship only when every gate passes.", "w": "Live traces feed back into stage 2.", "k": ["e6", "e7"]}, {"t": "M1–M5 · Safe copy of production", "l": "Replay", "who": ["Read-only Mirror"], "wk": ["sys"], "h": "Builds a copy with personal data removed and real API specs, EDI formats, and certificates, then replays tests and recent traffic.", "w": "Nothing is written to production during testing.", "k": ["m1", "m2", "m3", "m4", "m5"]}, {"t": "M6 & guardrails", "l": "Decide & protect", "who": ["T3 Governance"], "wk": ["pp"], "h": "Known, reversible fixes heal on the safe copy first. Going live, MCP write access, and live certificates always need a person.", "w": "Approved fixes are saved for next time.", "k": ["m6", "mh", "mi", "mg"]}]}},TIPS={"fig3": {"out": {"t": "External ecosystems & AI", "s": "Governed at the edge", "c": "Trading partners · SaaS APIs · banks · VANs · external LLMs & MCP clients"}, "suite": {"t": "Axway Amplify portfolio", "s": "Deterministic execution engines", "c": "Amplify API Management · Engage · AI Gateway · SecureTransport · Transfer CFT · B2Bi · Accounting Hub"}, "cust": {"t": "Customer enterprise estate", "s": "Intact systems of record", "c": "SAP · Salesforce · ServiceNow · AWS · Azure · Kafka · IBM MQ · mainframes · data lakes"}, "hub": {"t": "Axway Amplify Fusion", "s": "Hybrid orchestration & integration fabric", "c": "Visual low-code flows · any-to-any transformation · Connector Studio · MCP tool bridge · canonical correlation spine"}, "acts": {"t": "ACTS", "s": "Governed execution", "c": "Prepares partner onboarding, mappings, and safe replays inside explicit policy boundaries"}, "conn": {"t": "CONNECTS", "s": "Unified cross-runtime context", "c": "Links APIs, events, MFT transfers, and B2B/EDI exchanges under one correlation ID"}, "ant": {"t": "ANTICIPATES", "s": "Proactive reliability", "c": "Surfaces schema drift, expiring certificates, and quota saturation before partner SLAs break"}, "human": {"t": "Engineering authority & governance", "s": "Human control plane", "c": "Promotion gates · MCP allowlists · token & rate quotas · audit & compliance attestation"}}, "fig5": {"entry-people": {"t": "Experience: how people arrive", "s": "4 human interfaces", "c": "Fusion Copilot · Amplify Engage · Visual Designer · CLI / API / SDK"}, "chat": {"t": "Fusion Copilot", "s": "Natural language build & ops", "c": "Drafts flows, explains correlated traces, and proposes patches for human approval"}, "portal": {"t": "Amplify Engage", "s": "Federated catalog & marketplace", "c": "Discover, subscribe, and govern APIs, flows, and AI tools across teams"}, "designer": {"t": "Visual Designer", "s": "Low-code orchestration canvas", "c": "Build, test, and version multi-pattern flows and any-to-any transformations"}, "api": {"t": "CLI / API / SDK", "s": "GitOps & CI/CD", "c": "Automate testing, packaging, and promotion across Dev, Staging, and Prod"}, "entry-systems": {"t": "System triggers", "s": "4 runtime channels", "c": "REST / GraphQL · Event Streams · MFT & EDI Drops · External AI Agents via MCP"}, "apis": {"t": "REST / GraphQL", "s": "Synchronous APIs", "c": "Real-time partner, mobile, web, and microservice API traffic"}, "events": {"t": "Event Streams", "s": "Asynchronous messaging", "c": "Kafka, IBM MQ, JMS, and cloud event buses"}, "batches": {"t": "MFT & EDI Drops", "s": "High-volume file & B2B", "c": "SecureTransport, Transfer CFT, AS2/AS4, SFTP, X12, and EDIFACT batches"}, "extagents": {"t": "External AI Agents", "s": "MCP & A2A callers", "c": "Enterprise copilots and partner agents invoking governed MCP tools"}, "gateway": {"t": "Amplify API & AI Gateway", "s": "Unified edge control", "c": "OAuth/mTLS identity · granular MCP tool allowlists · prompt injection & PII redaction · rate/token caps"}, "platform": {"t": "Amplify Fusion Core", "s": "Orchestration & agentic control plane", "c": "Pattern resolver · routing gate · federated policy · Connector Studio · correlation store · deep-work ops"}, "intent": {"t": "Pattern & Intent Resolver", "s": "Inbound classification", "c": "Routes valid traffic to deterministic runtimes and complex tasks to scoped agents"}, "routing": {"t": "Orchestration Routing Gate", "s": "Single dispatch gate", "c": "Enforces scoping so every domain agent and engine runs inside policy"}, "policy": {"t": "Federated Policy & Guardrails", "s": "Control boundary", "c": "Data residency, RBAC, autonomy ceilings, and mandatory promotion approvals"}, "skills": {"t": "Connector Studio & MCP", "s": "Reusable integration assets", "c": "Prebuilt & custom low-code connectors, any-to-any mappers, and MCP server bindings"}, "evidence": {"t": "Correlation & Audit Store", "s": "Immutable lineage", "c": "Unified correlation IDs, payload checksums, latency metrics, and replay audit logs"}, "studio": {"t": "Engage & Asset Marketplace", "s": "Discovery & reuse", "c": "Axway- and partner-certified connectors, API products, and agentic templates"}, "deep": {"t": "Deep-Work Ops Loops", "s": "Continuous monitoring", "c": "Nightly and real-time drift detection, certificate watch, SLA and FinOps analysis"}, "domain": {"t": "Domain Capability Agents & Engines", "s": "8 focused specialists", "c": "Mapping · Onboarding · Orchestration · Exception Triage · Drift Watch · AI Guard · Replay · FinOps"}, "ag-map": {"t": "Schema & Mapping Agent", "s": "AI-assisted transforms", "c": "Generates and diffs EDI, JSON, XML, and SAP mappings for engineer review"}, "ag-onboard": {"t": "Partner Onboarding Agent", "s": "Rapid partner setup", "c": "Prepares B2Bi, MFT, and API provisioning bundles with validation tests"}, "ag-orch": {"t": "Multi-Pattern Orchestrator", "s": "Hybrid execution", "c": "Coordinates sync APIs, events, and batch transfers across cloud and on-prem"}, "ag-triage": {"t": "Exception Triage Agent", "s": "Cross-runtime diagnostics", "c": "Correlates logs across gateways, Fusion, B2Bi, and MFT into one root-cause brief"}, "ag-drift": {"t": "Drift & Cert Watch Agent", "s": "Proactive prevention", "c": "Flags upstream schema drift and expiring AS2/TLS certs before cut-off"}, "ag-guard": {"t": "AI Gateway Policy Guard", "s": "Agentic security", "c": "Enforces MCP tool allowlists, PII redaction, and prompt-injection blocks"}, "ag-replay": {"t": "Replay & Recovery Agent", "s": "Safe recovery", "c": "Simulates patches in sandbox and replays quarantined batches without duplicates"}, "ag-finops": {"t": "SLA & FinOps Advisor", "s": "Capacity & cost steering", "c": "Monitors throughput, SLA headroom, and LLM token budgets across tenants"}, "boundary": {"t": "Hybrid Connector Boundary", "s": "Cloud, multi-cloud & on-prem", "c": "Deploy data planes where data sovereignty and latency demand"}, "recorded": {"t": "Where business state executes", "s": "Enterprise applications", "c": "SAP · Salesforce · ServiceNow · Core ERPs · Cloud DBs · Mainframes · Data lakes"}, "assured": {"t": "Where transfers & APIs are assured", "s": "Axway core runtimes", "c": "SecureTransport · Transfer CFT · B2Bi · Amplify API Management · Sentinel · Accounting Hub"}, "reached": {"t": "What agents keep reaching", "s": "External & operational systems", "c": "Multi-cloud gateways · secret vaults · ITSM · partner registries · external LLMs"}}, "fig7": {"feedback": {"t": "12 · Continuous feedback loop", "s": "Compounding resilience", "c": "Updates regression tests, drift baselines, Connector Studio templates, and Amplify Engage"}, "s1": {"t": "1 · Trigger arrives", "s": "Multi-pattern entry", "c": "REST API, Kafka event, MFT file drop, B2Bi EDI message, or external MCP call"}, "s2": {"t": "2 · Gateway & AI guardrails", "s": "Edge security", "c": "OAuth/mTLS, rate & token caps, MCP tool allowlisting, prompt safety, PII masking"}, "s3": {"t": "3 · Correlation stamped", "s": "Unified trace ID", "c": "Stamps one canonical correlation ID before any hop or transformation runs"}, "s4": {"t": "4 · Contract & schema check", "s": "Early validation", "c": "Checks OpenAPI, X12/EDIFACT schemas, partner rules, and certificate validity"}, "s5": {"t": "5 · Any-to-any transformation", "s": "Deterministic mapping", "c": "Versioned EDI-to-JSON, XML, flat-file, and ERP conversions at production throughput"}, "s6": {"t": "6 · Multi-pattern orchestration", "s": "Hybrid execution", "c": "Coordinates sync APIs, async events, and MFT/B2Bi transfers with checkpoints"}, "fast": {"t": "7 · Deterministic fast path", "s": "99%+ straight-through", "c": "Commits directly to ERP/CRM/MFT/B2Bi with zero human touch and zero LLM latency"}, "exc": {"t": "8 · Exception & drift interception", "s": "Safe quarantine", "c": "Isolates schema breaks, timeouts, or policy blocks with zero data loss"}, "triage": {"t": "9 · Exception Triage Agent", "s": "Correlated root cause", "c": "Assembles cross-runtime brief, drafts mapping/routing patch, simulates in sandbox"}, "tiers": {"t": "10 · Tiered human ownership", "s": "Accountable approvals", "c": "Tier 1 Ops · Tier 2 Integration Engineer · Tier 3 Security & Architecture"}, "l1": {"t": "Tier 1 · Ops / SRE", "s": "First-line reliability", "c": "Handles standard retries, endpoint failover, and partner notifications"}, "l2": {"t": "Tier 2 · Integration Engineer", "s": "Flow & schema fixes", "c": "Reviews AI-drafted mapping patches and sandbox replay diffs"}, "l3": {"t": "Tier 3 · Architecture & Security", "s": "Policy & promotion", "c": "Approves MCP tool scopes, security policy updates, and production promotions"}, "close": {"t": "11 · Promotion, replay & audit", "s": "Closed & provable", "c": "Promotes Dev → Staging → Prod, replays quarantined batches safely, writes immutable audit record"}}, "figeval": {"e1": {"t": "1 · In Development", "s": "Under test", "c": "Fusion flow, map, prompt, MCP tools, partner contract, AI Gateway policy"}, "e2": {"t": "2–3 · Signals & Golden YAML", "s": "Versioned dataset", "c": "Drift Watch, Triage, OTel traces, quarantined payloads & adversarial MCP prompts"}, "e4": {"t": "4 · Eval Generator", "s": "Code first", "c": "Deterministic code checks first (about half the cost), LLM judge for briefs, human gate for writes"}, "e5": {"t": "5 · Eval Runner", "s": "Offline + Mirror + Shadow", "c": "Replays YAML suite and blocks release if contract breaks > 0"}, "e6": {"t": "6 · Quality Intelligence", "s": "Operator view", "c": "Status board, action queue, A/B diffs, cost & latency trends, Slack/Teams alerts"}, "e7": {"t": "7 · On Production", "s": "Closed flywheel", "c": "Ships only when all gates pass; OTel traces close the loop"}, "m1": {"t": "M1 · Flash Mirror", "s": "PII scrubbed", "c": "Real API specs, EDI schemas, AS2 certs & MCP allowlists, read-only"}, "m2": {"t": "M2 · Golden YAML", "s": "Engineer-approved", "c": "Versioned test cases per flow checking 0 duplicate writes & PII masking"}, "m3": {"t": "M3 · Run Mirror", "s": "Production load", "c": "Replays YAML + last N days across all Fusion agents against cut-off"}, "m4": {"t": "M4 · Compare Gates", "s": "Strict thresholds", "c": "Contract breaks = 0, 0 duplicates, 0 PII leaks, latency & token budgets"}, "m5": {"t": "M5 · Fingerprinted Signals", "s": "Structured diffs", "c": "Drift, cert expiry, MCP block, connector latency, token spike"}, "m6": {"t": "M6 · Seen & fixed before?", "s": "Memory lookup", "c": "Matches signal fingerprint against approved remediation playbooks"}, "mh": {"t": "Auto-heal (mirror first)", "s": "Reversible", "c": "Re-pins map or warms pool in mirror, re-runs YAML, 1-step rollback"}, "mi": {"t": "Inform Engineer", "s": "Human action", "c": "Sends evidence pack + diff; approved fix saved to remediation memory"}, "mg": {"t": "Guardrails", "s": "Non-negotiable", "c": "Prod promotions, MCP writes, live certs & Critical tier always stay human"}}},KIDS={"entry-people": ["chat", "portal", "designer", "api"], "entry-systems": ["apis", "events", "batches", "extagents"], "domain": ["ag-map", "ag-onboard", "ag-orch", "ag-triage", "ag-drift", "ag-guard", "ag-replay", "ag-finops"], "tiers": ["l1", "l2", "l3"]},NS="http://www.w3.org/2000/svg";
+(()=>{const J={"fig3-tour": {"t": "What sits between your partners, AI and core systems", "kicker": "03 · Context", "unit": "Step", "src": "#svg-fig3", "scope": "", "group": "fig3", "intro": "Three worlds meet in one orchestration layer. Nothing has to be replaced.", "wl": "Boundary", "steps": [{"t": "Three worlds, one layer", "l": "Overview", "who": ["Hybrid Fabric"], "wk": ["sys"], "h": "External partners and AI models, Axway products, and your own systems meet in Amplify Fusion.", "w": "Connected through governed contracts and one shared trace ID.", "k": ["out", "suite", "cust", "hub"]}, {"t": "External ecosystems & AI", "l": "The outside edge", "who": ["Partners & AI"], "wk": ["sys"], "h": "Trading partners, SaaS APIs, and external MCP clients enter only through the controlled edge.", "w": "Limited by allowlists, never unrestricted.", "k": ["out"]}, {"t": "Axway products & your systems", "l": "Systems of record", "who": ["Axway + Customer"], "wk": ["sys"], "h": "SecureTransport, Transfer CFT, B2Bi, and API Management run alongside SAP, Salesforce, and Kafka.", "w": "Your existing engines stay in place. Nothing is replaced.", "k": ["suite", "cust"]}, {"t": "The orchestration layer", "l": "The hub", "who": ["Orchestration"], "wk": ["ag"], "h": "Low-code flows, any-to-any data mapping, Connector Studio, and MCP bridging across cloud and on-premises.", "w": "Brings APIs, events, file transfer, and B2B/EDI under one trace.", "k": ["hub"]}, {"t": "Act · connect · anticipate", "l": "Three modes", "who": ["Agents"], "wk": ["ag"], "h": "Acts on onboarding and replays. Connects 4 systems. Anticipates format changes and certificate expiry overnight.", "w": "Automated preparation, with a person approving anything that goes live.", "k": ["acts", "conn", "ant"]}, {"t": "One set of rules", "l": "People in control", "who": ["Engineers"], "wk": ["pp"], "h": "Go-live gates, MCP allowlists, quotas, and a tamper-proof audit trail sit beneath every run.", "w": "Your teams keep the final say.", "k": ["human"]}]}, "fig5-request": {"t": "From request to audit record", "kicker": "03 · Platform", "unit": "Step", "src": "#svg-fig5", "scope": "", "group": "fig5", "intro": "Eight ways in, one gateway, one routing gate, and a secure link to your own systems.", "wl": "Control", "steps": [{"t": "People", "l": "How people arrive", "who": ["Teams"], "wk": ["pp"], "h": "Copilot, Amplify Engage, Visual Designer, and the CI/CD CLI and SDK.", "w": "Every request carries a role-based scope.", "k": ["entry-people"]}, {"t": "System triggers", "l": "Automatic traffic", "who": ["Automated"], "wk": ["sys"], "h": "REST/GraphQL, Kafka/MQ events, file and EDI drops, and external MCP agents.", "w": "Runs continuously with no human involved.", "k": ["entry-systems"]}, {"t": "Amplify API & AI Gateway", "l": "The front door", "who": ["Gateway"], "wk": ["sys"], "h": "Enforces OAuth/mTLS, MCP allowlists, PII masking, prompt-injection defence, and rate and token limits.", "w": "Stops unapproved AI traffic at the door.", "k": ["gateway"]}, {"t": "Sorts the work", "l": "Sort", "who": ["Fusion Core"], "wk": ["ag"], "h": "Separates normal, rule-based traffic from agent tasks such as building or triage.", "w": "No AI cost or delay on healthy traffic.", "k": ["intent"]}, {"t": "Fixed flow or agent?", "l": "Send", "who": ["Fusion Core"], "wk": ["ag"], "h": "Sends flows and scoped agents through one control point.", "w": "No agent can bypass policy.", "k": ["routing"]}, {"t": "Policy & Guardrails", "l": "Rules", "who": ["Governance"], "wk": ["pp"], "h": "Checks data residency, roles, AI autonomy limits, and go-live gates.", "w": "The same security across every cloud.", "k": ["policy"]}, {"t": "Connectors, Trace & Engage", "l": "Shared services", "who": ["Platform"], "wk": ["sys"], "h": "Connector Studio, the trace and audit store, the Engage Marketplace, and overnight checks.", "w": "No rebuilding, no hunting through logs.", "k": ["skills", "evidence", "studio", "deep"]}, {"t": "8 specialist agents", "l": "Specialists", "who": ["Agents & Engines"], "wk": ["ag"], "h": "Mapping, Onboarding, Orchestration, Triage, Drift Watch, AI Guard, Replay, and FinOps.", "w": "One job each.", "k": ["domain"]}, {"t": "Connecting to your systems", "l": "Execution", "who": ["Cloud & On-Prem"], "wk": ["sys"], "h": "Runs where your data must stay, across ERPs, Axway products, and external SaaS.", "w": "Every hop is visible.", "k": ["boundary", "recorded", "assured", "reached"]}]}, "fig7-alert": {"t": "From arrival to audit record", "kicker": "04 · Lifecycle", "unit": "Stage", "src": "#svg-fig7", "scope": "", "group": "fig7", "intro": "Healthy traffic goes straight through in milliseconds. Problems are routed to triage and a person for approval.", "wl": "Record", "steps": [{"t": "1 · Trigger arrives", "l": "Inbound", "who": ["Automated"], "wk": ["sys"], "h": "An API call, Kafka event, file drop, EDI message, or MCP call reaches the gateway.", "w": "The payload fingerprint is captured immediately.", "k": ["s1"]}, {"t": "2 · Gateway guardrails", "l": "Edge check", "who": ["AI Gateway"], "wk": ["sys"], "h": "Checks OAuth/mTLS, quotas, MCP allowlists, and PII masking.", "w": "Out-of-policy traffic is blocked early.", "k": ["s2"]}, {"t": "3 · Trace ID stamped", "l": "Trace ID", "who": ["Fusion Core"], "wk": ["sys"], "h": "Stamps one OpenTelemetry trace ID on every step that follows.", "w": "Links API, event, B2Bi, and file-transfer steps.", "k": ["s3"]}, {"t": "4 · Contract check", "l": "Validate", "who": ["Validator"], "wk": ["sys"], "h": "Checks OpenAPI, EDI X12/EDIFACT formats, and AS2/TLS certificates.", "w": "Spots format changes before anything is written.", "k": ["s4"]}, {"t": "5 · Any-to-any map", "l": "Transform", "who": ["Mapper"], "wk": ["sys"], "h": "Runs versioned EDI, JSON, XML, and ERP mappings with fixed rules.", "w": "No AI delay.", "k": ["s5"]}, {"t": "6 · Orchestrate", "l": "Execute", "who": ["Orchestrator"], "wk": ["sys"], "h": "Sequences API calls, events, and hybrid file and B2Bi transfers.", "w": "Checkpoints allow safe recovery.", "k": ["s6"]}, {"t": "7 · Fast path", "l": "Straight through", "who": ["Runtimes"], "wk": ["sys"], "h": "Most healthy traffic commits directly to ERP, CRM, B2Bi, or file transfer.", "w": "Closed automatically with full telemetry.", "k": ["fast"]}, {"t": "8 · Problems held", "l": "Isolate", "who": ["Runtime"], "wk": ["sys"], "h": "Holds format changes, timeouts, and policy blocks, with no data lost.", "w": "The failing step and payload are preserved.", "k": ["exc"]}, {"t": "9 · Triage Agent", "l": "Root cause", "who": ["Triage Agent"], "wk": ["ag"], "h": "Checks 4 systems, drafts a mapping or routing fix, and tests it on a safe copy.", "w": "Replaces hours of reading logs.", "k": ["triage"]}, {"t": "10 · People approve", "l": "Approve", "who": ["T1 · T2 · T3"], "wk": ["pp"], "h": "Tier 1 retries, Tier 2 reviews changes, Tier 3 approves policy and go-live.", "w": "A named person is accountable.", "k": ["tiers", "l1", "l2", "l3"]}, {"t": "11 · Go live & replay", "l": "Close", "who": ["Owner + Agent"], "wk": ["pp", "ag"], "h": "Promotes the fix from Dev to Prod and replays held payloads without duplicates.", "w": "A tamper-proof audit record is written.", "k": ["close"]}, {"t": "12 · Every fix becomes a test", "l": "Learn", "who": ["Ops Loops"], "wk": ["ag"], "h": "Resolved incidents become permanent regression tests.", "w": "Stops repeat outages.", "k": ["feedback"]}]}, "figeval-tour": {"t": "Safety checks on a safe copy of production", "kicker": "05 · Eval System", "unit": "Step", "src": "#svg-fig-eval", "scope": "", "group": "figeval", "intro": "Every flow, mapping fix, and AI agent is tested on versioned test suites and a read-only copy of production before release.", "wl": "Gate", "steps": [{"t": "1 · What is being tested", "l": "In Dev", "who": ["Engineer"], "wk": ["pp"], "h": "Flows, EDI and JSON mappings, prompts, MCP tools, and gateway policies are tested before release.", "w": "Tested on every change and on a schedule.", "k": ["e1"]}, {"t": "2–3 · Signals & approved tests", "l": "Test data", "who": ["Drift Watch & OTel"], "wk": ["ag"], "h": "Held EDI/JSON runs, engineer overrides, and adversarial MCP prompts build versioned test suites.", "w": "Every real failure makes tomorrow's tests stronger.", "k": ["e2"]}, {"t": "4–5 · Test Generator & Runner", "l": "Run tests", "who": ["Eval Agents"], "wk": ["ag"], "h": "Fast code checks run first (cutting AI testing cost by about half), then replay on a safe copy and shadow runs.", "w": "Any contract break stops the release automatically.", "k": ["e4", "e5"]}, {"t": "6–7 · Dashboard & production", "l": "Release", "who": ["Platform Lead"], "wk": ["pp"], "h": "Operators see pass/fail trends, A/B comparisons, and token cost. Changes ship only when every gate passes.", "w": "Live traces feed back into stage 2.", "k": ["e6", "e7"]}, {"t": "M1–12 · Safe copy of production", "l": "Replay", "who": ["Read-only Mirror"], "wk": ["sys"], "h": "Builds a copy with personal data removed and real API specs, EDI formats, and certificates, then replays tests and recent traffic.", "w": "Nothing is written to production during testing.", "k": ["m1", "m2", "m3", "m4", "m5"]}, {"t": "M6 & guardrails", "l": "Decide & protect", "who": ["T3 Governance"], "wk": ["pp"], "h": "Known, reversible fixes heal on the safe copy first. Going live, MCP write access, and live certificates always need a person.", "w": "Approved fixes are saved for next time.", "k": ["m6", "mh", "mi", "mg"]}]}},TIPS={"fig3": {"out": {"t": "External ecosystems & AI", "s": "Governed at the edge", "c": "Trading partners · SaaS APIs · banks · VANs · external LLMs & MCP clients"}, "suite": {"t": "Axway Amplify portfolio", "s": "Deterministic execution engines", "c": "Amplify API Management · Engage · AI Gateway · SecureTransport · Transfer CFT · B2Bi · Financial Accounting Hub"}, "cust": {"t": "Customer enterprise estate", "s": "Intact systems of record", "c": "SAP · Salesforce · ServiceNow · AWS · Azure · Kafka · IBM MQ · mainframes · data lakes"}, "hub": {"t": "Axway Amplify Fusion", "s": "Hybrid orchestration & integration fabric", "c": "Visual low-code flows · any-to-any transformation · Connector Studio · MCP tool bridge · canonical correlation spine"}, "acts": {"t": "ACTS", "s": "Governed execution", "c": "Prepares partner onboarding, mappings, and safe replays inside explicit policy boundaries"}, "conn": {"t": "CONNECTS", "s": "Unified cross-runtime context", "c": "Links APIs, events, MFT transfers, and B2B/EDI exchanges under one correlation ID"}, "ant": {"t": "ANTICIPATES", "s": "Proactive reliability", "c": "Surfaces schema drift, expiring certificates, and quota saturation before partner SLAs break"}, "human": {"t": "Engineering authority & governance", "s": "Human control plane", "c": "Promotion gates · MCP allowlists · token & rate quotas · audit & compliance attestation"}}, "fig5": {"entry-people": {"t": "Experience: how people arrive", "s": "4 human interfaces", "c": "Fusion Copilot · Amplify Engage · Visual Designer · CLI / API / SDK"}, "chat": {"t": "Fusion Copilot", "s": "Natural language build & ops", "c": "Drafts flows, explains correlated traces, and proposes patches for human approval"}, "portal": {"t": "Amplify Engage", "s": "Federated catalog & marketplace", "c": "Discover, subscribe, and govern APIs, flows, and AI tools across teams"}, "designer": {"t": "Visual Designer", "s": "Low-code orchestration canvas", "c": "Build, test, and version multi-pattern flows and any-to-any transformations"}, "api": {"t": "CLI / API / SDK", "s": "GitOps & CI/CD", "c": "Automate testing, packaging, and promotion across Dev, Staging, and Prod"}, "entry-systems": {"t": "System triggers", "s": "4 runtime channels", "c": "REST / GraphQL · Event Streams · MFT & EDI Drops · External AI Agents via MCP"}, "apis": {"t": "REST / GraphQL", "s": "Synchronous APIs", "c": "Real-time partner, mobile, web, and microservice API traffic"}, "events": {"t": "Event Streams", "s": "Asynchronous messaging", "c": "Kafka, IBM MQ, JMS, and cloud event buses"}, "batches": {"t": "MFT & EDI Drops", "s": "High-volume file & B2B", "c": "SecureTransport, Transfer CFT, AS2/AS4, SFTP, X12, and EDIFACT batches"}, "extagents": {"t": "External AI Agents", "s": "MCP & A2A callers", "c": "Enterprise copilots and partner agents invoking governed MCP tools"}, "gateway": {"t": "Amplify API & AI Gateway", "s": "Unified edge control", "c": "OAuth/mTLS identity · granular MCP tool allowlists · prompt injection & PII redaction · rate/token caps"}, "platform": {"t": "Amplify Fusion Core", "s": "Orchestration & agentic control plane", "c": "Pattern resolver · routing gate · federated policy · Connector Studio · correlation store · deep-work ops"}, "intent": {"t": "Pattern & Intent Resolver", "s": "Inbound classification", "c": "Routes valid traffic to deterministic runtimes and complex tasks to scoped agents"}, "routing": {"t": "Fixed flow or agent?", "s": "Single dispatch gate", "c": "Enforces scoping so every domain agent and engine runs inside policy"}, "policy": {"t": "Federated Policy & Guardrails", "s": "Control boundary", "c": "Data residency, RBAC, autonomy ceilings, and mandatory promotion approvals"}, "skills": {"t": "Connector Studio & MCP", "s": "Reusable integration assets", "c": "Prebuilt & custom low-code connectors, any-to-any mappers, and MCP server bindings"}, "evidence": {"t": "Correlation & Audit Store", "s": "Immutable lineage", "c": "Unified correlation IDs, payload checksums, latency metrics, and replay audit logs"}, "studio": {"t": "Engage & Asset Marketplace", "s": "Discovery & reuse", "c": "Axway- and partner-certified connectors, API products, and agentic templates"}, "deep": {"t": "Deep-Work Ops Loops", "s": "Continuous monitoring", "c": "Nightly and real-time drift detection, certificate watch, SLA and FinOps analysis"}, "domain": {"t": "Domain Capability Agents & Engines", "s": "8 focused specialists", "c": "Mapping · Onboarding · Orchestration · Exception Triage · Drift Watch · AI Guard · Replay · FinOps"}, "ag-map": {"t": "Schema & Mapping Agent", "s": "AI-assisted transforms", "c": "Generates and diffs EDI, JSON, XML, and SAP mappings for engineer review"}, "ag-onboard": {"t": "Partner Onboarding Agent", "s": "Rapid partner setup", "c": "Prepares B2Bi, MFT, and API provisioning bundles with validation tests"}, "ag-orch": {"t": "Multi-Pattern Orchestrator", "s": "Hybrid execution", "c": "Coordinates sync APIs, events, and batch transfers across cloud and on-prem"}, "ag-triage": {"t": "Exception Triage Agent", "s": "Cross-runtime diagnostics", "c": "Correlates logs across gateways, Fusion, B2Bi, and MFT into one root-cause brief"}, "ag-drift": {"t": "Drift & Cert Watch Agent", "s": "Proactive prevention", "c": "Flags upstream schema drift and expiring AS2/TLS certs before cut-off"}, "ag-guard": {"t": "AI Gateway Policy Guard", "s": "Agentic security", "c": "Enforces MCP tool allowlists, PII redaction, and prompt-injection blocks"}, "ag-replay": {"t": "Replay & Recovery Agent", "s": "Safe recovery", "c": "Simulates patches in sandbox and replays quarantined batches without duplicates"}, "ag-finops": {"t": "SLA & FinOps Advisor", "s": "Capacity & cost steering", "c": "Monitors throughput, SLA headroom, and LLM token budgets across tenants"}, "boundary": {"t": "Hybrid Connector Boundary", "s": "Cloud, multi-cloud & on-prem", "c": "Deploy data planes where data sovereignty and latency demand"}, "recorded": {"t": "Where business state executes", "s": "Enterprise applications", "c": "SAP · Salesforce · ServiceNow · Core ERPs · Cloud DBs · Mainframes · Data lakes"}, "assured": {"t": "Where transfers & APIs are assured", "s": "Axway core runtimes", "c": "SecureTransport · Transfer CFT · B2Bi · Amplify API Management · Sentinel · Financial Accounting Hub"}, "reached": {"t": "What agents keep reaching", "s": "External & operational systems", "c": "Multi-cloud gateways · secret vaults · ITSM · partner registries · external LLMs"}}, "fig7": {"feedback": {"t": "12 · Continuous feedback loop", "s": "Compounding resilience", "c": "Updates regression tests, drift baselines, Connector Studio templates, and Amplify Engage"}, "s1": {"t": "1 · Trigger arrives", "s": "Multi-pattern entry", "c": "REST API, Kafka event, MFT file drop, B2Bi EDI message, or external MCP call"}, "s2": {"t": "2 · Gateway & AI guardrails", "s": "Edge security", "c": "OAuth/mTLS, rate & token caps, MCP tool allowlisting, prompt safety, PII masking"}, "s3": {"t": "3 · Correlation stamped", "s": "Unified trace ID", "c": "Stamps one canonical correlation ID before any hop or transformation runs"}, "s4": {"t": "4 · Contract & schema check", "s": "Early validation", "c": "Checks OpenAPI, X12/EDIFACT schemas, partner rules, and certificate validity"}, "s5": {"t": "5 · Any-to-any transformation", "s": "Deterministic mapping", "c": "Versioned EDI-to-JSON, XML, flat-file, and ERP conversions at production throughput"}, "s6": {"t": "6 · Multi-pattern orchestration", "s": "Hybrid execution", "c": "Coordinates sync APIs, async events, and MFT/B2Bi transfers with checkpoints"}, "fast": {"t": "7 · Deterministic fast path", "s": "Most traffic goes straight through", "c": "Commits directly to ERP/CRM/MFT/B2Bi with zero human touch and zero LLM latency"}, "exc": {"t": "8 · Exception & drift interception", "s": "Safe quarantine", "c": "Isolates schema breaks, timeouts, or policy blocks with zero data loss"}, "triage": {"t": "9 · Exception Triage Agent", "s": "Correlated root cause", "c": "Assembles cross-runtime brief, drafts mapping/routing patch, simulates in sandbox"}, "tiers": {"t": "10 · Tiered human ownership", "s": "Accountable approvals", "c": "Tier 1 Ops · Tier 2 Integration Engineer · Tier 3 Security & Architecture"}, "l1": {"t": "Tier 1 · Ops / SRE", "s": "First-line reliability", "c": "Handles standard retries, endpoint failover, and partner notifications"}, "l2": {"t": "Tier 2 · Integration Engineer", "s": "Flow & schema fixes", "c": "Reviews AI-drafted mapping patches and sandbox replay diffs"}, "l3": {"t": "Tier 3 · Architecture & Security", "s": "Policy & promotion", "c": "Approves MCP tool scopes, security policy updates, and production promotions"}, "close": {"t": "11 · Promotion, replay & audit", "s": "Closed & provable", "c": "Promotes Dev → Staging → Prod, replays quarantined batches safely, writes immutable audit record"}}, "figeval": {"e1": {"t": "1 · In Development", "s": "Under test", "c": "Fusion flow, map, prompt, MCP tools, partner contract, AI Gateway policy"}, "e2": {"t": "2–3 · Signals & Golden YAML", "s": "Versioned dataset", "c": "Drift Watch, Triage, OTel traces, quarantined payloads & adversarial MCP prompts"}, "e4": {"t": "4 · Eval Generator", "s": "Code first", "c": "Deterministic code checks first (about half the cost), LLM judge for briefs, human gate for writes"}, "e5": {"t": "5 · Eval Runner", "s": "Offline + Mirror + Shadow", "c": "Replays YAML suite and blocks release if contract breaks > 0"}, "e6": {"t": "6 · Quality Intelligence", "s": "Operator view", "c": "Status board, action queue, A/B diffs, cost & latency trends, Slack/Teams alerts"}, "e7": {"t": "7 · On Production", "s": "Closed flywheel", "c": "Ships only when all gates pass; OTel traces close the loop"}, "m1": {"t": "8 · Flash Mirror", "s": "PII scrubbed", "c": "Real API specs, EDI schemas, AS2 certs & MCP allowlists, read-only"}, "m2": {"t": "9 · Golden YAML", "s": "Engineer-approved", "c": "Versioned test cases per flow checking 0 duplicate writes & PII masking"}, "m3": {"t": "10 · Run Mirror", "s": "Production load", "c": "Replays YAML + last N days across all Fusion agents against cut-off"}, "m4": {"t": "11 · Compare Gates", "s": "Strict thresholds", "c": "Contract breaks = 0, 0 duplicates, 0 PII leaks, latency & token budgets"}, "m5": {"t": "12 · Fingerprinted Signals", "s": "Structured diffs", "c": "Drift, cert expiry, MCP block, connector latency, token spike"}, "m6": {"t": "13 · Seen & fixed before?", "s": "Memory lookup", "c": "Matches signal fingerprint against approved remediation playbooks"}, "mh": {"t": "Auto-heal (mirror first)", "s": "Reversible", "c": "Re-pins map or warms pool in mirror, re-runs YAML, 1-step rollback"}, "mi": {"t": "Inform Engineer", "s": "Human action", "c": "Sends evidence pack + diff; approved fix saved to remediation memory"}, "mg": {"t": "Guardrails", "s": "Non-negotiable", "c": "Prod promotions, MCP writes, live certs & Critical tier always stay human"}}},KIDS={"entry-people": ["chat", "portal", "designer", "api"], "entry-systems": ["apis", "events", "batches", "extagents"], "domain": ["ag-map", "ag-onboard", "ag-orch", "ag-triage", "ag-drift", "ag-guard", "ag-replay", "ag-finops"], "tiers": ["l1", "l2", "l3"]},NS="http://www.w3.org/2000/svg";
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];const O=$(".jy"),TIP=$(".tip");if(!O)return;
 
 const RM=matchMedia("(prefers-reduced-motion: reduce)").matches,P=$(".jy-panel",O),CV=$(".jy-canvas",O),HOST=$(".jy-svg",O);
@@ -9016,10 +9081,10 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
       q3: rel ? "Done. Tested on a safe copy, then approved by " + (S.certSigner || "Daniel Moreau") + "." : "Yes. Fusion drafted it: rotate to #992 and replay the 14 orders. Test it on a safe copy, then a person approves."
     };
     const cols = [
-      { n:"1 · API Gateway", sub:"200 OK · 42 ms", c:"#067647", ev:[["13:41:02.11","mTLS & OAuth OK"],["13:41:02.14","OTel ID stamped"]] },
-      { n:"2 · Axway B2Bi", sub:"QUARANTINED", c:"#E4002B", ev:[["13:41:02.18","X12 850 parsed"],["13:41:02.21","Cert #991 expired",1]] },
-      { n:"3 · SecureTransport", sub:"Waiting", c:"#D97706", ev:[["13:41:02.22","ASN listener ready"],["13:42:00.00","14m to cut-off"]] },
-      { n:"4 · SAP S/4HANA", sub:"Protected", c:"#3538CD", ev:[["13:41:02.19","Idempotency reserved"],["Ready","Awaiting safe replay"]] }
+      { n:"1 · API Gateway", sub:"200 OK · 42 ms", c:"#067647", ev:[["09:41:02.11","mTLS & OAuth OK"],["09:41:02.14","OTel ID stamped"]] },
+      { n:"2 · Axway B2Bi", sub:"QUARANTINED", c:"#E4002B", ev:[["09:41:02.18","X12 850 parsed"],["09:41:02.21","Cert #991 expired",1]] },
+      { n:"3 · SecureTransport", sub:"Waiting", c:"#D97706", ev:[["09:41:02.22","ASN listener ready"],["09:42:00.00","14m to cut-off"]] },
+      { n:"4 · SAP S/4HANA", sub:"Protected", c:"#3538CD", ev:[["09:41:02.19","Idempotency reserved"],["Ready","Awaiting safe replay"]] }
     ];
     return `<div class="axp-scr">
       <div class="axp-sh">
@@ -9465,7 +9530,7 @@ mirror_assert:
     ];
     const ask360Ans = {
       savings: savAns(sc),
-      sla: "Two partner cut-offs are at risk before 16:00: Nordic Freight AS2 cert #991 (14m left, 14 orders queued) and Helios Pharma X12 810 batch (28m left, 140 invoices ready for v2.4 replay).",
+      sla: "Two partner cut-offs are at risk before 10:00: Nordic Freight AS2 cert #991 (14m left, 14 orders queued) and Helios Pharma X12 810 batch (28m left, 140 invoices ready for v2.4 replay).",
       drift: "3 of 118 integration & AI controls are drifting (0 failing): ERP Copilot MCP call volume (+38%), uncached status lookups on SAP, and 3 partner AS2 certs expiring inside 72 hours."
     };
 
@@ -9523,7 +9588,7 @@ mirror_assert:
         <div class="axw-ask">
           <span class="axw-ask-lbl">✦ Ask 360°</span>
           <button class="axw-qbtn ${S.ask360Q==="savings"?"on":""}" data-act="sav-run">Find me savings</button>
-          <button class="axw-qbtn ${S.ask360Q==="sla"?"on":""}" data-act="ask360" data-v="sla">Where will we breach SLA before 16:00?</button>
+          <button class="axw-qbtn ${S.ask360Q==="sla"?"on":""}" data-act="ask360" data-v="sla">Where will we breach SLA before 10:00?</button>
           <button class="axw-qbtn ${S.ask360Q==="drift"?"on":""}" data-act="ask360" data-v="drift">Which AI &amp; gateway controls are drifting?</button>
           <div class="axw-ans">${esc(ask360Ans[S.ask360Q])}</div>
         </div>
@@ -11221,6 +11286,14 @@ var RM=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches
 var nn=document.querySelector(".ab-n [data-to]");if(nn){var to=+nn.dataset.to;if(RM||!("IntersectionObserver" in window)){nn.textContent=to}else{nn.textContent="0";var io=new IntersectionObserver(function(en){if(!en[0].isIntersecting)return;io.disconnect();var t0=performance.now();(function f(t){var p=Math.min(1,(t-t0)/900);nn.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)},{threshold:.6});io.observe(nn)}}
 document.addEventListener("visibilitychange",function(){document.documentElement.classList.toggle("tab-hidden",document.hidden)});
 var mc=document.getElementById("m-cta");if(mc){var tk=0;window.addEventListener("scroll",function(){if(tk)return;tk=1;requestAnimationFrame(function(){tk=0;mc.classList.toggle("on",window.scrollY>520)})},{passive:true})}
+})();</script>
+<script>(function(){
+var svg=document.getElementById("svg-fig5"),tg=document.getElementById("focus-tg");
+if(svg&&tg){var nAll=svg.querySelectorAll(".n.core,.n.ndim").length,nCore=svg.querySelectorAll(".n.core").length;
+function lab(){var on=svg.classList.contains("focus");tg.textContent=on?"Show all "+nAll:"Focus: core "+nCore;tg.setAttribute("aria-pressed",on)}
+svg.classList.add("focus");lab();
+tg.addEventListener("click",function(){svg.classList.toggle("focus");lab()});
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".fbig-bar .jbtn");if(!b||b===tg)return;var f=b.closest("figure");if(f&&f.contains(svg)&&svg.classList.contains("focus")){svg.classList.remove("focus");lab()}},true)}
 })();</script>
 <button type="button" id="m-cta" data-axopen="traffic">Open the prototype</button>
 <button type="button" id="to-top" aria-label="Back to top" title="Back to top">↑</button>
