@@ -6016,46 +6016,38 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
 .exec-fitem[data-axopen]:focus-visible{outline:2px solid var(--accent,#3D63DD);outline-offset:2px}
 .ft-keys{font-size:12px;color:#AFC3D6}.ft-keys kbd{font:inherit;font-weight:700;border:1px solid rgba(255,255,255,.35);border-radius:4px;padding:0 5px;color:#fff}
 
-/* round 16: interactive incident + lighter summary */
-.mr2-who{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:center;margin:4px 0 14px}
-.mr2-who img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 12%;transform:scale(1.12);border:2px solid var(--surface);box-shadow:0 0 0 1px var(--line)}
-.mr2-who b{font-size:17px}.mr2-who span{color:var(--mute);font-size:13.5px;margin-left:6px}
-.mr2-who p{margin:2px 0 0;font-size:16px;line-height:1.5;max-width:62ch}
-.mr2-who .mr-credit{grid-column:1/-1;font-size:11px;color:var(--faint)}
-.mr-lab{font:inherit;font-size:13px;font-weight:700;color:var(--ink);text-align:left;background:none;border:0;padding:4px 0;cursor:pointer;text-decoration:underline dotted;text-underline-offset:4px}
-.mr-lab[aria-pressed="true"]{color:#E4002B}
-.mr-dots{position:absolute;inset:0;list-style:none;margin:0;padding:0}
-.mr-dots button{position:absolute;left:var(--x);top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:6px;font:inherit;font-size:12px;font-weight:700;color:var(--ink);white-space:nowrap;background:var(--surface);border:1px solid #12B76A;border-radius:999px;padding:4px 11px 4px 8px;cursor:pointer;transition:transform .15s,box-shadow .15s}
-.mr-dots button::before{content:"";width:9px;height:9px;border-radius:50%;background:#12B76A}
-.mr-dots button.warn{border-color:#E8A317}.mr-dots button.warn::before{background:#E8A317}
-.mr-dots button:hover{transform:translate(-50%,-50%) scale(1.06)}
-.mr-dots button[aria-pressed="true"]{box-shadow:0 0 0 3px rgba(61,99,221,.35);background:var(--ink);color:var(--surface)}
-.mr-dots button:focus-visible,.mr-lab:focus-visible{outline:2px solid var(--accent,#3D63DD);outline-offset:2px}
-.mr-detail{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:14px;padding:14px 16px;border-radius:12px;background:var(--surface2);border:1px solid var(--line);border-left:4px solid #12B76A}
-.mr-detail.bad{border-left-color:#E4002B}.mr-detail.warn{border-left-color:#E8A317}
-.mr-detail .t{display:block;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
-.mr-detail p{margin:4px 0 0;font-size:17px;line-height:1.45;color:var(--ink);max-width:60ch}
-.mr-lane .bar{overflow:visible}
-.mr-lane .fill.bad{border-radius:10px}
-.es-more{margin-top:12px;font:inherit;font-size:13px;font-weight:700;color:var(--accent,#3D63DD);background:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer}
-.es-more:hover{background:var(--surface2)}
-.exec-card:not(.more) .exec-list li:not(.open) .d{display:none}
-.exec-card:not(.more) .exec-fitem>div>span{display:none}
-.exec-list li[role="button"]{cursor:pointer}
-.exec-list li>span>b::after{content:" +";color:var(--faint);font-weight:500}
-.exec-card.more .exec-list li>span>b::after,.exec-list li.open>span>b::after{content:""}
-.exec-list li>span{font-size:15.5px;line-height:1.5}
-.exec-list li:focus-visible{outline:2px solid var(--accent,#3D63DD);outline-offset:2px;border-radius:6px}
-.es-grid.tabbed{display:block}
-.es-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
-.es-tabs button{font:inherit;font-size:13.5px;font-weight:700;padding:7px 15px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--mute);cursor:pointer}
-.es-tabs button[aria-selected="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
-.es-tabs button:focus-visible{outline:2px solid var(--accent,#3D63DD);outline-offset:2px}
-.es-grid.tabbed>div{display:none}.es-grid.tabbed>div.on{display:block}
-.es-grid.tabbed>div>b{display:none}
-.es-grid.tabbed>div p{margin:0;font-size:18px;line-height:1.5;color:var(--ink);max-width:62ch}
-@media(max-width:700px){.mr2-who{grid-template-columns:1fr}.mr-dots button{font-size:10.5px;padding:3px 8px 3px 6px}.mr-detail p{font-size:16px}}
-@media print{.es-more{display:none}.exec-card .exec-list .d,.exec-card .exec-fitem>div>span{display:inline!important}.es-grid.tabbed>div{display:block!important}.es-tabs{display:none}}
+
+/* round 17: everything visible, calmer */
+.mr2-who{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:center;margin:4px 0 18px}
+.mr2-who img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:3px solid var(--surface);box-shadow:0 0 0 1px var(--line)}
+.mr2-who b{font-size:18px}.mr2-who span{color:var(--mute);font-size:14px;margin-left:8px}
+.mr2-who p{margin:3px 0 0;font-size:17px;line-height:1.5;max-width:64ch}
+.mr-tl{margin:0 0 16px;padding:14px 18px 10px}
+.mr-lane .bar{height:34px;overflow:visible}
+.mr-lane .fill.bad{width:94%;background:rgba(228,0,43,.1);border:1px solid rgba(228,0,43,.28);border-right:3px dashed #E4002B;border-radius:8px}
+.mr-lane .fill.good{width:56%;background:rgba(18,183,106,.18);border:1px solid rgba(18,183,106,.4);border-radius:8px 0 0 8px}
+.mr-lane .bar em{left:12px;font-size:13px;font-weight:600;color:var(--ink)}
+.mr-flag{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-size:12px;font-weight:700;color:#C4001F;background:var(--surface);padding:2px 8px;border-radius:999px;border:1px solid rgba(228,0,43,.35)}
+.mr-n{position:absolute;left:var(--x);top:50%;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#12B76A;color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center}
+.mr3-steps{list-style:none;margin:0 0 12px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.mr3-steps button{width:100%;height:100%;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-content:start;text-align:left;font:inherit;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-top:3px solid #12B76A;border-radius:12px;cursor:pointer;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.mr3-steps button:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(12,35,64,.12)}
+.mr3-steps button:focus-visible,.mr3-ai .jbtn:focus-visible{outline:2px solid var(--accent,#3D63DD);outline-offset:2px}
+.mr3-steps i{grid-row:1;width:24px;height:24px;border-radius:50%;background:#12B76A;color:#fff;font-style:normal;font-size:12.5px;font-weight:800;display:grid;place-items:center}
+.mr3-steps b{font-size:16px;align-self:center}
+.mr3-steps span{grid-column:1/-1;font-size:14.5px;line-height:1.5;color:var(--mute)}
+.mr3-ai{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:14px 18px;border-radius:12px;background:var(--surface);border:1px solid var(--line);border-left:4px solid #E8A317}
+.mr3-ai span{font-size:15.5px;line-height:1.5;max-width:72ch}
+.mr-tl-note{margin:10px 0 0;font-size:12px;color:var(--faint)}
+.es-grid>div{background:var(--surface2);border:1px solid var(--line);border-top:3px solid var(--accent,#3D63DD);border-radius:12px;padding:14px 16px}
+.es-grid>div>b{display:block;font-size:15px;margin-bottom:6px;color:var(--ink)}
+.es-grid>div p{font-size:14.5px;line-height:1.55}
+.es-grid>div p{font-size:15.5px;line-height:1.55;color:var(--ink);opacity:.82}
+.exec-card .exec-list li>span{font-size:15px;line-height:1.5}
+.mr-flag{right:22px}
+.mr3-steps span{font-size:15px;color:var(--ink);opacity:.8}
+@media(max-width:1000px){.mr3-steps{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.mr3-steps{grid-template-columns:1fr}.mr2-who{grid-template-columns:1fr}.mr-flag{display:none}}
 </style>
 </head><body>
 <div class="noscript-note">This page needs JavaScript for the prototype and the diagrams.</div>
@@ -6129,24 +6121,23 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
   <div class="eyebrow">A day in the life</div>
   <h2>9:46. A €14.2M payment is stuck, and the bank cuts off at 10:00.</h2>
   <div class="mr2-who">
-    <img src="assets/maria.jpg" alt="Maria, an illustrative persona" width="56" height="56" loading="lazy">
+    <img src="assets/maria.jpg" alt="Maria, an illustrative persona" width="64" height="64" loading="lazy">
     <div><b>Maria</b> <span>Integration operations lead at a global manufacturer</span>
     <p>Her job: every order out before the bank cut-off. Overnight, a partner's certificate expired, so 14 orders wait at the gateway.</p></div>
-    <small class="mr-credit">Illustrative persona · Photo: Rodrigo Rodrigues / Unsplash</small>
   </div>
   <div class="mr-tl" id="mr-tl">
     <div class="mr-lane axis"><span></span><div class="bar-axis"><span style="left:0">9:46 · Alert</span><span class="cut" style="left:var(--cut)">10:00 · Bank cut-off</span></div></div>
-    <div class="mr-lane"><button type="button" class="mr-lab" data-step="today" data-k="bad" data-t="Today" data-d="Open four consoles, match the IDs by hand, find the expired certificate, then wait for a new one. The cut-off may pass first." data-go="traffic" data-cta="Start the incident in the prototype →" aria-pressed="false">Today</button><div class="bar"><i class="fill bad"></i><em>Four consoles, logs matched by hand</em></div></div>
-    <div class="mr-lane"><b>With Fusion</b><div class="bar"><i class="fill good"></i><div class="mr-dots">
-      <button type="button" style="--x:12%" data-step="trace" data-t="1 · Trace" data-d="One trace across the four systems shows the cause: an expired certificate." data-go="trace" aria-pressed="false">Trace</button>
-      <button type="button" style="--x:26%" data-step="test" data-t="2 · Test" data-d="The fix is tested on a safe copy of production before anyone approves it." data-go="trace" aria-pressed="false">Test</button>
-      <button type="button" style="--x:40%" data-step="approve" data-t="3 · Approve" data-d="A person approves it, and the name goes on the record." data-go="trace" aria-pressed="false">Approve</button>
-      <button type="button" style="--x:54%" data-step="release" data-t="4 · Release" data-d="The 14 orders go through before 10:00. Every step is on the record." data-go="traffic" aria-pressed="false">Release</button>
-    </div></div></div>
-    <div class="mr-lane"><b>Same morning</b><div class="bar"><div class="mr-dots"><button type="button" class="warn" style="--x:34%" data-step="ai" data-k="warn" data-t="An AI call, blocked" data-d="An unapproved AI assistant tried to change a supplier's bank account. Fusion blocked it and asked a person. Agents get speed. People keep authority." data-go="sec" aria-pressed="false">AI call blocked</button></div></div></div>
-    <div class="mr-detail" id="mr-detail" aria-live="polite"><div><b class="t"></b><p></p></div><button type="button" class="jbtn pri" data-axopen="trace">See it in the prototype →</button></div>
-    <p class="mr-tl-note">Click a step. Illustrative: the point is the order of events, not the exact minutes.</p>
+    <div class="mr-lane"><b>Today</b><div class="bar"><i class="fill bad"></i><em>Four consoles, logs matched by hand</em><span class="mr-flag">may miss the cut-off</span></div></div>
+    <div class="mr-lane"><b>With Fusion</b><div class="bar"><i class="fill good"></i><span class="mr-n" style="--x:10%">1</span><span class="mr-n" style="--x:24%">2</span><span class="mr-n" style="--x:38%">3</span><span class="mr-n" style="--x:52%">4</span></div></div>
   </div>
+  <ol class="mr3-steps">
+    <li><button type="button" data-axopen="trace"><i>1</i><b>Trace</b><span>One trace across the four systems shows the cause: an expired certificate.</span></button></li>
+    <li><button type="button" data-axopen="trace"><i>2</i><b>Test</b><span>The fix is tested on a safe copy of production first.</span></button></li>
+    <li><button type="button" data-axopen="trace"><i>3</i><b>Approve</b><span>A person approves it, and the name goes on the record.</span></button></li>
+    <li><button type="button" data-axopen="traffic"><i>4</i><b>Release</b><span>The 14 orders go through before 10:00, with every step recorded.</span></button></li>
+  </ol>
+  <div class="mr3-ai"><span><b>Same morning:</b> an unapproved AI assistant tried to change a supplier's bank account. Fusion blocked it and asked a person.</span><button type="button" class="jbtn" data-axopen="sec">See the block →</button></div>
+  <p class="mr-tl-note">Click any step to open it in the prototype. Illustrative: the point is the order of events, not the minutes. Persona photo: Rodrigo Rodrigues / Unsplash.</p>
 </div></section>
 
 <!-- ==================== EXECUTIVE SUMMARY ==================== -->
@@ -6156,7 +6147,6 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
       <span class="exec-kicker">Executive Summary</span>
       <h2 id="exec-sum-title">The orchestration layer that lets enterprise AI work with core systems safely, without replacing them</h2>
       <p class="exec-note" style="margin:10px 0 0;color:var(--mute);font-size:16px;line-height:1.55">AI helps build and fix integrations. Tested, rule-based flows run the day-to-day traffic.</p>
-      <button type="button" class="es-more" id="es-more" aria-expanded="false">Show detail</button>
     </div>
 
     <div class="exec-cols">
@@ -6166,9 +6156,9 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
           <div><small>01 · Situation</small><b>The Challenge</b></div>
         </div>
         <ul class="exec-list">
-          <li tabindex="0" role="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><b>Fragmented runtimes.</b><span class="d"> APIs, MFT, B2B/EDI, and ERPs run in separate consoles.</span></span></li>
-          <li tabindex="0" role="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><b>Manual engineering glue.</b><span class="d"> Teams rebuild maps and stitch logs across four tools.</span></span></li>
-          <li tabindex="0" role="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><b>Unmanaged Shadow AI.</b><span class="d"> Copilots reach core systems without central access policy.</span></span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><b>Fragmented runtimes.</b> APIs, MFT, B2B/EDI, and ERPs run in separate consoles.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><b>Manual engineering glue.</b> Teams rebuild maps and stitch logs across four tools.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><b>Unmanaged Shadow AI.</b> Copilots reach core systems without central access policy.</span></li>
         </ul>
       </div>
 
@@ -6178,9 +6168,9 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
           <div><small>02 · Resolution</small><b>The Architecture</b></div>
         </div>
         <ul class="exec-list">
-          <li tabindex="0" role="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span><b>Zero rip-and-replace.</b><span class="d"> Keeps SecureTransport, B2Bi, Transfer CFT, and SAP intact.</span></span></li>
-          <li tabindex="0" role="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span><b>Unified correlation spine.</b><span class="d"> One OpenTelemetry trace links APIs, files, EDI, and AI.</span></span></li>
-          <li tabindex="0" role="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span><b>Scoped agentic ops.</b><span class="d"> Agents draft flows, triage failures, and flag drift overnight.</span></span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span><b>Zero rip-and-replace.</b> Keeps SecureTransport, B2Bi, Transfer CFT, and SAP intact.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span><b>Unified correlation spine.</b> One OpenTelemetry trace links APIs, files, EDI, and AI.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span><b>Scoped agentic ops.</b> Agents draft flows, triage failures, and flag drift overnight.</span></li>
         </ul>
       </div>
 
@@ -6190,9 +6180,9 @@ html.noscroll #pager,html.noscroll #to-top{display:none}
           <div><small>03 · Control</small><b>Governance &amp; Proof</b></div>
         </div>
         <ul class="exec-list">
-          <li tabindex="0" role="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Deterministic fast path.</b><span class="d"> Healthy traffic commits in milliseconds with zero LLM latency.</span></span></li>
-          <li tabindex="0" role="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Governed AI edge.</b><span class="d"> Enforces MCP allowlists, PII redaction, and live token caps.</span></span></li>
-          <li tabindex="0" role="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Mirror-verified releases.</b><span class="d"> Replays YAML suites on a read-only mirror before human sign-off.</span></span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Deterministic fast path.</b> Healthy traffic commits in milliseconds with zero LLM latency.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Governed AI edge.</b> Enforces MCP allowlists, PII redaction, and live token caps.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Mirror-verified releases.</b> Replays YAML suites on a read-only mirror before human sign-off.</span></li>
         </ul>
       </div>
     </div>
@@ -10811,20 +10801,6 @@ mirror_assert:
 <button id="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg></button>
 <script>(function(){var b=document.getElementById("to-top"),m=matchMedia("(prefers-reduced-motion: reduce)").matches,h=document.querySelector(".hero-bg"),t=0;b.addEventListener("click",function(){scrollTo({top:0,behavior:m?"auto":"smooth"})});function u(){t=0;b.classList.toggle("show",scrollY>900);if(h&&!m&&scrollY<1200)h.style.transform="translateY("+(scrollY*.12)+"px)"}addEventListener("scroll",function(){t||(t=requestAnimationFrame(u))},{passive:true});u()})();</script>
 <script>(function(){var b=document.getElementById("sp-bar"),t=0;function u(){t=0;var h=document.documentElement,m=h.scrollHeight-innerHeight;b.style.transform="scaleX("+(m>0?Math.min(1,scrollY/m):0)+")"}addEventListener("scroll",function(){t||(t=requestAnimationFrame(u))},{passive:true});u()})();</script>
-<script>(function(){
-var tl=document.getElementById("mr-tl");
-if(tl){var d=document.getElementById("mr-detail"),T=d.querySelector(".t"),Pp=d.querySelector("p"),B=d.querySelector("button"),btns=tl.querySelectorAll("[data-step]");
-function pick(b){btns.forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});T.textContent=b.dataset.t;Pp.textContent=b.dataset.d;B.dataset.axopen=b.dataset.go;B.textContent=b.dataset.cta||"See it in the prototype →";d.className="mr-detail "+(b.dataset.k||"")}
-btns.forEach(function(b){b.addEventListener("click",function(){pick(b)})});pick(tl.querySelector('[data-step="trace"]'))}
-var card=document.querySelector(".exec-card"),mb=document.getElementById("es-more");
-if(card&&mb){mb.addEventListener("click",function(){var on=card.classList.toggle("more");mb.textContent=on?"Hide detail":"Show detail";mb.setAttribute("aria-expanded",on)});
-card.querySelectorAll(".exec-list li[role=button]").forEach(function(li){function t(){if(card.classList.contains("more"))return;var o=li.classList.toggle("open");li.setAttribute("aria-expanded",o)}li.addEventListener("click",t);li.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();t()}})})}
-var g=document.querySelector(".es-grid");
-if(g){var items=Array.prototype.slice.call(g.children),bar=document.createElement("div");bar.className="es-tabs";bar.setAttribute("role","tablist");
-items.forEach(function(it,i){var b=document.createElement("button");b.type="button";b.setAttribute("role","tab");b.textContent=it.querySelector("b").textContent;b.addEventListener("click",function(){sel(i)});bar.appendChild(b)});
-function sel(i){items.forEach(function(it,k){it.classList.toggle("on",k===i);bar.children[k].setAttribute("aria-selected",k===i?"true":"false")})}
-g.parentNode.insertBefore(bar,g);g.classList.add("tabbed");sel(0)}
-})();</script>
 <button type="button" id="to-top" aria-label="Back to top" title="Back to top">↑</button>
 <script>(function(){var b=document.getElementById("to-top");if(!b)return;var t=0;function u(){t=0;b.classList.toggle("on",scrollY>900)}addEventListener("scroll",function(){t||(t=requestAnimationFrame(u))},{passive:true});b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
 document.addEventListener("keydown",function(e){var el=e.target;if((e.key==="Enter"||e.key===" ")&&el&&el.matches&&el.matches('[data-axopen][role="button"]')){e.preventDefault();el.click()}});})();</script>
