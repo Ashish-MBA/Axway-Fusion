@@ -6747,6 +6747,31 @@ section.srcs{padding:26px 0 4px}
 .pr-3 .rk-c{border-left-color:#12B76A}
 .pr-3 .rk-c em{display:block;margin-bottom:1px;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#0E7A4B}
 html.dark .pr-3 .rk-c em{color:#5BD9A1}
+/* round 51: summary first, and a shorter one */
+@media(min-width:821px){
+.xs-row{grid-template-columns:176px minmax(0,1fr);grid-template-rows:auto 1fr;gap:2px 24px;padding:11px 0}
+.xs-row>.xs-l{grid-column:1;grid-row:1}
+.xs-row>.xs-t{grid-column:2;grid-row:1/span 2}
+.xs-row>.xs-d{grid-column:1;grid-row:2;margin-left:44px}
+.xs-row.xs-ask{padding-left:12px;padding-right:12px}
+.exec-card{padding:24px 30px 14px}
+.exec-head{padding-bottom:14px;margin-bottom:10px}
+}
+@media(min-width:1180px){.exec-head{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:24px}.exec-head h2{max-width:none}.xs-t .pb-grid{gap:8px}}
+@media(min-width:1180px){
+.xs-t .pb-grid,.xs-t .sl-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.xs-t .pb-grid>li{display:grid;grid-template-columns:26px minmax(0,1fr);column-gap:8px;row-gap:5px;align-items:center;padding:11px 12px}
+.xs-t .pb-i{width:26px;height:26px;border-radius:8px;grid-column:1;grid-row:1}
+.xs-t .pb-i svg{width:15px;height:15px}
+.xs-t .pb-b{display:contents}
+.xs-t .pb-b>b{grid-column:2;grid-row:1}
+.xs-t .pb-t{grid-column:1/-1;grid-row:2;margin-top:0}
+.xs-t .sl-c{padding:11px 13px}
+.xs-t .wy-c{padding:10px 12px}
+}
+.pr-3 .rk-c.pr-stop{border-left-color:#E4002B;background:rgba(228,0,43,.05)}
+.pr-3 .rk-c.pr-stop b{color:#C4122F}
+html.dark .pr-3 .rk-c.pr-stop b{color:#FF8FA2}
 /* round 45: the prototype plays the story by itself */
 .jp{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;width:min(1000px,calc(100% - 24px));background:#0B1620;color:#E8EEF3;border:1px solid rgba(255,255,255,.14);border-radius:16px;box-shadow:0 18px 48px rgba(3,10,18,.5);overflow:hidden}
 .jp[hidden]{display:none}
@@ -6822,8 +6847,8 @@ html.dark .pr-3 .rk-c em{color:#5BD9A1}
 <header class="appbar"><div class="wrap">
   <a class="brand" href="#overview"><svg class="ax-logo" viewBox="0 0 132 32" height="26" aria-label="Axway" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0,2) scale(0.28)"><path d="M0 2 L0 15.4 L90.2 58.4 L90.4 38.5 L99.8 42.6 L99.8 28.9 L79.5 18.9 L79.1 39.6 Z" fill="#D9272D"/><path d="M10.9 27.5 L11.1 41.2 L74.0 71.5 L90.2 65.6 Z" fill="#D9272D"/><path d="M54.3 68.8 L20.3 52.7 L20.3 66.2 L35.0 73.2 L11.5 97.9 L26.8 97.9 Z" fill="#D9272D"/></g><text x="35" y="23.5" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.03em" fill="currentColor">axway</text></svg><span class="ax-brand-sep" aria-hidden="true"></span><span>Amplify Fusion</span><small>Orchestration &amp; Integration</small></a>
   <nav class="tabs" aria-label="Sections">
-    <a href="#maria">Story</a>
     <a href="#exec-summary">Summary</a>
+    <a href="#maria">Story</a>
     <div class="dd" id="dd"><button type="button" class="dd-b" id="dd-b" aria-haspopup="true" aria-expanded="false">Evidence<i aria-hidden="true"></i></button>
       <div class="dd-m" role="menu">
         <a href="#sec-01" data-jump="sec-01"><span class="tn">01 </span>People</a>
@@ -6836,7 +6861,7 @@ html.dark .pr-3 .rk-c em{color:#5BD9A1}
     <a href="#about">About</a>
   </nav>
   <span class="sp"></span>
-  <select class="m-jump" id="m-jump" aria-label="Jump to a section"><option value="">Jump to…</option><option value="#maria">Story</option><option value="#exec-summary">Summary</option><option value="#sec-01">01 People</option><option value="#sec-02">02 Platform</option><option value="#sec-03">03 The Shift</option><option value="#sec-04">04 Lifecycle</option><option value="#sec-05">05 Safe copy</option><option value="#sec-06">06 Proof</option><option value="#about">About</option></select>
+  <select class="m-jump" id="m-jump" aria-label="Jump to a section"><option value="">Jump to…</option><option value="#exec-summary">Summary</option><option value="#maria">Story</option><option value="#sec-01">01 People</option><option value="#sec-02">02 Platform</option><option value="#sec-03">03 The Shift</option><option value="#sec-04">04 Lifecycle</option><option value="#sec-05">05 Safe copy</option><option value="#sec-06">06 Proof</option><option value="#about">About</option></select>
   <button class="iconbtn" data-act="theme" aria-label="Dark presentation mode" aria-pressed="false" title="Toggle theme">
     <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor"/></svg>
   </button>
@@ -6883,6 +6908,36 @@ html.dark .pr-3 .rk-c em{color:#5BD9A1}
   </div>
 </div></section>
 
+<!-- ==================== EXECUTIVE SUMMARY ==================== -->
+<section id="exec-summary" class="exec-sum" aria-labelledby="exec-sum-title"><div class="wrap">
+  <div class="exec-card">
+    <div class="exec-head">
+      <div class="exec-head-t">
+      <span class="exec-kicker">Executive Summary · Proposal for Axway</span>
+      <h2 id="exec-sum-title">Axway should offer Amplify Fusion as the safe layer between a company's AI agents, trading partners and business systems.</h2>
+      <p class="xs-try">Or see it work first: <button type="button" class="xs-link" data-axopen="traffic" data-axjourney="0">open the 11-screen prototype →</button></p>
+      </div>
+      <div class="exec-viz" aria-hidden="false"><svg viewBox="0 0 420 180" role="img" aria-label="AI agents reach business systems only through Fusion's governed path. An unapproved call is blocked.">
+        <g class="vl"><path d="M104 90H160"/><path d="M262 54H318"/><path d="M262 90H318"/><path d="M262 126H318"/></g>
+        <g class="vn"><rect x="8" y="58" width="96" height="64" rx="16"/><g transform="translate(40 66)" class="vi"><rect x="4" y="8" width="24" height="18" rx="5"/><path d="M16 3v5M11 16h.01M21 16h.01M12 21h8"/></g><text x="56" y="112" text-anchor="middle">AI agents</text></g>
+        <g class="vf"><rect x="160" y="30" width="102" height="120" rx="20"/><g transform="translate(193 44)" class="vi2"><path d="M18 2 5 8v9c0 8 6 14 13 17 7-3 13-9 13-17V8z"/><path d="m12 18 5 5 8-9"/></g><text x="211" y="114" text-anchor="middle" class="t1">Fusion</text><text x="211" y="130" text-anchor="middle" class="t2">governed path</text></g>
+        <g class="vs"><rect x="318" y="38" width="94" height="32" rx="11"/><text x="365" y="59" text-anchor="middle">ERP</text><rect x="318" y="74" width="94" height="32" rx="11"/><text x="365" y="95" text-anchor="middle">B2Bi</text><rect x="318" y="110" width="94" height="32" rx="11"/><text x="365" y="131" text-anchor="middle">APIs</text></g>
+        <circle class="pk pa1" cx="104" cy="90" r="5"/><circle class="pk pa2" cx="104" cy="90" r="5"/>
+        <circle class="pk pb1" cx="262" cy="54" r="5"/><circle class="pk pb2" cx="262" cy="90" r="5"/><circle class="pk pb3" cx="262" cy="126" r="5"/>
+        <circle class="pk blk" cx="104" cy="90" r="5"/><g class="xx"><circle cx="150" cy="90" r="9"/><path d="m146 86 8 8M154 86l-8 8"/></g>
+      </svg><div class="viz-cap"><span><i class="g"></i>Approved path</span><span><i class="r"></i>Unapproved call, blocked</span></div><p class="viz-line">Every call to a business system passes one checked gate.</p></div>
+    </div>
+
+    <div class="xs-rows">
+      <div class="xs-row" style="--k:0"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span><b>The problems</b></div><div class="xs-t"><ul class="pb-grid"><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.4"/><circle cx="18" cy="12" r="2.4"/><path d="M8.6 12h1.4M14 12h1.4"/></svg></span><div class="pb-b"><b><em>1</em>Disconnected</b><span class="pb-t">Each system and partner has its own tool, rules and view.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.5-4M4 13a8 8 0 0 0 14.5 4"/><path d="M5 3v4h4M19 21v-4h-4"/></svg></span><div class="pb-b"><b><em>2</em>Slow to integrate</b><span class="pb-t">Every new partner or agent means redoing the same maps and checks.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 6h8M6 8v4a6 6 0 0 0 6 6h4"/></svg></span><div class="pb-b"><b><em>3</em>Not orchestrated</b><span class="pb-t">Steps across APIs, files, B2B and ERP are stitched together by people.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.2-4.2M9.6 9.4a1.6 1.6 0 1 1 2.2 1.5c-.5.3-.8.6-.8 1.1"/></svg></span><div class="pb-b"><b><em>4</em>Hard to investigate</b><span class="pb-t">Four dashboards say fine, yet nobody can find the one cause.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="8" width="14" height="10" rx="3"/><path d="M12 4v4M9.5 13h.01M14.5 13h.01"/></svg></span><div class="pb-b"><b><em>5</em>Ungoverned agents</b><span class="pb-t">Nobody can say which agents reach the ERP, or what they did.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path d="M12 9v4l2.5 1.5M9 3h6"/></svg></span><div class="pb-b"><b><em>6</em>Found too late</b><span class="pb-t">Expiring certificates and format changes show up as live failures.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M15.5 18.5h5"/></svg></span><div class="pb-b"><b><em>7</em>No big picture</b><span class="pb-t">Leaders cannot see what is connected, where it is slow or what it costs.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></span><div class="pb-b"><b><em>8</em>Reports by hand</b><span class="pb-t">Audit proof and savings figures are pulled together from many consoles, weeks later.</span></div></li></ul><p class="pb-eg"><i></i><span><b>Example:</b> one expired certificate held &euro;14.2M of orders while four tools each said all was fine.</span></p></div><a class="xs-d" href="#sec-01" data-jump="sec-01">Chapter 01 →</a></div>
+      <div class="xs-row" style="--k:1"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></span><b>Solution</b></div><div class="xs-t"><p class="sl-lead">One layer in the middle of every exchange does four jobs. A person approves every change.</p><div class="sl-grid"><div class="sl-c" style="--c:#3D63DD"><b><em>1</em>Connect safely</b><span>APIs, files, B2B, ERP and AI agents run under one set of rules.</span><small>Answers <i>1</i><i>2</i><i>3</i><i>5</i></small></div><div class="sl-c" style="--c:#1F8A5B"><b><em>2</em>Investigate across systems</b><span>One question across all of them returns one verified cause.</span><small>Answers <i>4</i></small></div><div class="sl-c" style="--c:#7B3FE4"><b><em>3</em>See problems coming</b><span>Warns before a certificate, format or quota breaks.</span><small>Answers <i>6</i></small></div><div class="sl-c" style="--c:#C2570C"><b><em>4</em>Know the whole picture</b><span>One view of cost, speed and value, with every fix costed and owned.</span><small>Answers <i>7</i><i>8</i></small></div></div></div><a class="xs-d" href="#sec-02" data-jump="sec-02">Chapter 02 →</a></div>
+      <div class="xs-row" style="--k:2"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l6-6 4 4 6-7M15 8h5v5"/></svg></span><b>Why Axway, why now</b></div><div class="xs-t"><div class="wy-grid"><div class="wy-c" style="--c:#12B76A"><small>Already true</small><span>Axway&#39;s products already move partner orders, files and API calls.</span></div><div class="wy-c" style="--c:#E8A317"><small>Still open</small><span>Agent standards are arriving, but who approves what an agent does is not settled.</span></div><div class="wy-c" style="--c:#3D63DD"><small>New in this concept</small><span>One layer on top: shared rules, causes found across systems, early warnings.</span></div></div><p class="wy-src"><a class="pi-chip" href="#sources">From public information</a></p></div><a class="xs-d" href="#sec-03" data-jump="sec-03">Chapter 03 →</a></div>
+      <div class="xs-row xs-ask" style="--k:3"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span><b>Proposal</b></div><div class="xs-t"><p class="pr-lead"><b>Run a pilot with two or three integrator partners.</b> Each builds the same real integration for a customer on Fusion: partner orders reaching the customer&#39;s ERP. It tests three promises.</p><div class="rk-grid pr-3"><div class="rk-c"><b>Quick to connect</b><i>Integrator partners build from ready templates, not a custom build.</i><span><em>Measure</em>Days from kickoff to first live order, and projects per partner team, against their usual.</span></div><div class="rk-c"><b>Predictable</b><i>Every run follows the same approved path. AI can propose a change, and a person approves it.</i><span><em>Measure</em>Changes that went live without approval. Target: none.</span></div><div class="rk-c"><b>Learns from use</b><i>Each exchange adds to the map, so causes are found faster and risks flagged earlier.</i><span><em>Measure</em>Time to find a cause, missed cut-offs, warnings that proved right.</span></div><div class="rk-c pr-stop"><b>Stop early</b><i>At week 6, if build time and time to find a cause are not both better than the partner&#39;s usual.</i></div></div></div><a class="xs-d" href="#sec-06" data-jump="sec-06">Chapter 06 →</a></div>
+      <div class="xs-row" style="--k:4"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><b>Top risks</b></div><div class="xs-t"><div class="rk-grid"><div class="rk-c"><b>Data trust</b><i>Will customers let it see their data?</i><span>Keep only the map and traces.</span></div><div class="rk-c"><b>Cloud gateways</b><i>Each cloud enforces its own rules.</i><span>Stay neutral across clouds.</span></div><div class="rk-c"><b>Approval bottleneck</b><i>Too many approvals slow people down.</i><span>Narrow what needs a person.</span></div></div></div><a class="xs-d" href="#sec-06" data-jump="sec-06">Chapter 06 →</a></div>
+    </div>
+  </div>
+</div></section>
+
 <!-- ==================== MARIA ==================== -->
 <section id="maria" class="maria"><div class="wrap">
   <div class="eyebrow">A day in the life</div>
@@ -6924,40 +6979,7 @@ html.dark .pr-3 .rk-c em{color:#5BD9A1}
 </div></section>
 
 
-<!-- ==================== EXECUTIVE SUMMARY ==================== -->
-<section id="exec-summary" class="exec-sum" aria-labelledby="exec-sum-title"><div class="wrap">
-  <div class="exec-card">
-    <div class="exec-head">
-      <div class="exec-head-t">
-      <span class="exec-kicker">Executive Summary · Proposal for Axway</span>
-      <h2 id="exec-sum-title">Axway should offer Amplify Fusion as the safe layer between a company's AI agents, partners and business systems.</h2>
-      <p class="xs-try">Or see it work first: <button type="button" class="xs-link" data-axopen="traffic" data-axjourney="0">open the 11-screen prototype →</button></p>
-      </div>
-      <div class="exec-viz" aria-hidden="false"><svg viewBox="0 0 420 180" role="img" aria-label="AI agents reach business systems only through Fusion's governed path. An unapproved call is blocked.">
-        <g class="vl"><path d="M104 90H160"/><path d="M262 54H318"/><path d="M262 90H318"/><path d="M262 126H318"/></g>
-        <g class="vn"><rect x="8" y="58" width="96" height="64" rx="16"/><g transform="translate(40 66)" class="vi"><rect x="4" y="8" width="24" height="18" rx="5"/><path d="M16 3v5M11 16h.01M21 16h.01M12 21h8"/></g><text x="56" y="112" text-anchor="middle">AI agents</text></g>
-        <g class="vf"><rect x="160" y="30" width="102" height="120" rx="20"/><g transform="translate(193 44)" class="vi2"><path d="M18 2 5 8v9c0 8 6 14 13 17 7-3 13-9 13-17V8z"/><path d="m12 18 5 5 8-9"/></g><text x="211" y="114" text-anchor="middle" class="t1">Fusion</text><text x="211" y="130" text-anchor="middle" class="t2">governed path</text></g>
-        <g class="vs"><rect x="318" y="38" width="94" height="32" rx="11"/><text x="365" y="59" text-anchor="middle">ERP</text><rect x="318" y="74" width="94" height="32" rx="11"/><text x="365" y="95" text-anchor="middle">B2Bi</text><rect x="318" y="110" width="94" height="32" rx="11"/><text x="365" y="131" text-anchor="middle">APIs</text></g>
-        <circle class="pk pa1" cx="104" cy="90" r="5"/><circle class="pk pa2" cx="104" cy="90" r="5"/>
-        <circle class="pk pb1" cx="262" cy="54" r="5"/><circle class="pk pb2" cx="262" cy="90" r="5"/><circle class="pk pb3" cx="262" cy="126" r="5"/>
-        <circle class="pk blk" cx="104" cy="90" r="5"/><g class="xx"><circle cx="150" cy="90" r="9"/><path d="m146 86 8 8M154 86l-8 8"/></g>
-      </svg><div class="viz-cap"><span><i class="g"></i>Approved path</span><span><i class="r"></i>Unapproved call, blocked</span></div><p class="viz-line">Every call to a business system passes one checked gate.</p></div>
-    </div>
 
-    <div class="xs-rows">
-      <div class="xs-row" style="--k:0"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span><b>The problems</b></div><div class="xs-t"><ul class="pb-grid"><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.4"/><circle cx="18" cy="12" r="2.4"/><path d="M8.6 12h1.4M14 12h1.4"/></svg></span><div class="pb-b"><b><em>1</em>Disconnected</b><span class="pb-t">Each system and partner has its own tool, rules and view.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.5-4M4 13a8 8 0 0 0 14.5 4"/><path d="M5 3v4h4M19 21v-4h-4"/></svg></span><div class="pb-b"><b><em>2</em>Slow to integrate</b><span class="pb-t">Every new partner or agent means redoing the same maps and checks.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 6h8M6 8v4a6 6 0 0 0 6 6h4"/></svg></span><div class="pb-b"><b><em>3</em>Not orchestrated</b><span class="pb-t">Steps across APIs, files, B2B and ERP are stitched together by people.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.2-4.2M9.6 9.4a1.6 1.6 0 1 1 2.2 1.5c-.5.3-.8.6-.8 1.1"/></svg></span><div class="pb-b"><b><em>4</em>Hard to investigate</b><span class="pb-t">Four dashboards say fine, yet nobody can find the one cause.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="8" width="14" height="10" rx="3"/><path d="M12 4v4M9.5 13h.01M14.5 13h.01"/></svg></span><div class="pb-b"><b><em>5</em>Ungoverned agents</b><span class="pb-t">Nobody can say which agents reach the ERP, or what they did.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path d="M12 9v4l2.5 1.5M9 3h6"/></svg></span><div class="pb-b"><b><em>6</em>Found too late</b><span class="pb-t">Expiring certificates and format changes show up as live failures.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M15.5 18.5h5"/></svg></span><div class="pb-b"><b><em>7</em>No big picture</b><span class="pb-t">Leaders cannot see what is connected, where it is slow or what it costs.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></span><div class="pb-b"><b><em>8</em>Reports by hand</b><span class="pb-t">Audit proof and savings figures are pulled together from many consoles, weeks later.</span></div></li></ul><p class="pb-eg"><i></i><span><b>Example:</b> one expired certificate held &euro;14.2M of orders while four tools each said all was fine.</span></p></div><a class="xs-d" href="#sec-01" data-jump="sec-01">Chapter 01 →</a></div>
-      <div class="xs-row" style="--k:1"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></span><b>Solution</b></div><div class="xs-t"><p class="sl-lead">One layer in the middle of every exchange does four jobs. A person approves every change.</p><div class="sl-grid"><div class="sl-c" style="--c:#3D63DD"><b><em>1</em>Connect safely</b><span>APIs, files, B2B, ERP and AI agents run under one set of rules.</span><small>Answers <i>1</i><i>2</i><i>3</i><i>5</i></small></div><div class="sl-c" style="--c:#1F8A5B"><b><em>2</em>Investigate across systems</b><span>One question across all of them returns one verified cause.</span><small>Answers <i>4</i></small></div><div class="sl-c" style="--c:#7B3FE4"><b><em>3</em>See problems coming</b><span>Warns before a certificate, format or quota breaks.</span><small>Answers <i>6</i></small></div><div class="sl-c" style="--c:#C2570C"><b><em>4</em>Know the whole picture</b><span>One view of cost, speed and value, with every fix costed and owned.</span><small>Answers <i>7</i><i>8</i></small></div></div></div><a class="xs-d" href="#sec-02" data-jump="sec-02">Chapter 02 →</a></div>
-      <div class="xs-row" style="--k:2"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l6-6 4 4 6-7M15 8h5v5"/></svg></span><b>Why Axway, why now</b></div><div class="xs-t"><div class="wy-grid"><div class="wy-c" style="--c:#12B76A"><small>Already true</small><span>Axway&#39;s products already move partner orders, files and API calls.</span></div><div class="wy-c" style="--c:#E8A317"><small>Still open</small><span>Agent standards are arriving, but who approves what an agent does is not settled.</span></div><div class="wy-c" style="--c:#3D63DD"><small>New in this concept</small><span>One layer on top: shared rules, causes found across systems, early warnings.</span></div></div><p class="wy-src"><a class="pi-chip" href="#sources">From public information</a></p></div><a class="xs-d" href="#sec-03" data-jump="sec-03">Chapter 03 →</a></div>
-      <div class="xs-row xs-ask" style="--k:3"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span><b>Proposal</b></div><div class="xs-t"><p class="pr-lead"><b>Run a pilot with two or three customers on one process:</b> partner orders reaching the customer&#39;s ERP. It tests three promises.</p><div class="rk-grid pr-3"><div class="rk-c"><b>Quick to connect</b><i>Customers and partners go live from ready templates, not a custom build.</i><span><em>Measure</em>Days from a signed partner to the first live order.</span></div><div class="rk-c"><b>Predictable</b><i>Every run follows the same approved path. AI can propose a change, and a person approves it.</i><span><em>Measure</em>Changes that went live without approval. Target: none.</span></div><div class="rk-c"><b>Learns from use</b><i>Each exchange adds to the map, so causes are found faster and risks flagged earlier.</i><span><em>Measure</em>Time to find a cause, missed cut-offs, warnings that proved right.</span></div></div><div class="pr-steps"><div><small>Stop early</small><span>At week 6, if connect time and time to find a cause are not both better than today&#39;s numbers.</span></div></div></div><a class="xs-d" href="#sec-06" data-jump="sec-06">Chapter 06 →</a></div>
-      <div class="xs-row" style="--k:4"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><b>Top risks</b></div><div class="xs-t"><div class="rk-grid"><div class="rk-c"><b>Data trust</b><i>Will customers let it see their data?</i><span>Keep only the map and traces.</span></div><div class="rk-c"><b>Cloud gateways</b><i>Each cloud enforces its own rules.</i><span>Stay neutral across clouds.</span></div><div class="rk-c"><b>Approval bottleneck</b><i>Too many approvals slow people down.</i><span>Narrow what needs a person.</span></div></div></div><a class="xs-d" href="#sec-06" data-jump="sec-06">Chapter 06 →</a></div>
-    </div>
-  </div>
-</div></section>
-
-<section class="bridge" aria-label="Try it"><div class="wrap"><div class="br-in">
-  <div><b>That is the idea. Now see it work.</b><span>Follow one incident through the prototype, or pick any of the four journeys.</span></div>
-  <div class="br-a"><button type="button" class="jbtn pri" data-axopen="traffic" data-axjourney="0">Open the prototype</button><button type="button" class="jbtn" data-axopen="traffic">Explore it yourself</button></div>
-</div></div></section>
 
 <!-- ==================== 6 NUMBERED SECTIONS ==================== -->
 <section class="story-roadmap" id="roadmap" aria-labelledby="roadmap-title"><div class="wrap">
@@ -7975,7 +7997,7 @@ html.dark .pr-3 .rk-c em{color:#5BD9A1}
     <p>An independent product concept and clickable prototype, by Ashish Anand.</p>
     <span class="ft-chip"><i></i>Illustrative concept</span>
   </div>
-  <nav class="ft-grp" aria-label="Story"><b>Story</b><a href="#maria">The story</a><a href="#exec-summary">Summary</a><a href="#roadmap">The evidence</a><a href="#sources">Sources</a></nav>
+  <nav class="ft-grp" aria-label="Story"><b>Story</b><a href="#exec-summary">Summary</a><a href="#maria">The story</a><a href="#roadmap">The evidence</a><a href="#sources">Sources</a></nav>
   <div class="ft-grp"><b>Prototype</b><button type="button" data-axopen="traffic" data-axjourney="0">Open the prototype</button></div>
   <div class="ft-grp"><b>Author</b><a href="#about">About the author</a><a href="https://github.com/Ashish-MBA/Axway-Fusion" target="_blank" rel="noopener noreferrer">Source on GitHub</a><a href="#overview">Back to top</a></div>
   <p class="ft-fine"><b>Illustrative product story and interactive prototype.</b> Every figure is made up to show the idea. Savings are costed from sample data, not from any customer.
@@ -11235,7 +11257,7 @@ safe_copy_assert:
     if (window.innerWidth < 700) setTimeout(() => showToast("Best on a larger screen"), 600);
     prevFocus = document.activeElement;
     { const hs = !/^#proto=/.test(location.hash);
-      if (hs) { const ids = [["about","About"],["roadmap","the chapters"],["exec-summary","the summary"],["maria","the incident"]]; let from = "the top of the page";
+      if (hs) { const ids = [["about","About"],["roadmap","the chapters"],["maria","the incident"],["exec-summary","the summary"]]; let from = "the top of the page";
         for (const p of ids) { const el = document.getElementById(p[0]); if (el && el.getBoundingClientRect().top < window.innerHeight * 0.4) { from = p[1]; break; } }
         window.__axRet = { y: window.scrollY, from: from };
         try { history.pushState({ axp: 1 }, "", location.pathname + location.search + "#proto=" + startId); } catch (e) {} }
@@ -11977,7 +11999,7 @@ var mj=document.getElementById("m-jump");
 if(mj)mj.addEventListener("change",function(){var v=mj.value;mj.value="";if(!v)return;var a=document.querySelector('.tabs a[href="'+v+'"]');if(a)a.click();else{var t=document.querySelector(v);if(t)t.scrollIntoView({behavior:"smooth"})}});
 var lastClick=0;document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".chap-item>summary"))lastClick=Date.now()},true);
 document.addEventListener("toggle",function(e){var d=e.target;if(d&&d.classList&&d.classList.contains("chap-item")&&d.open&&Date.now()-lastClick<500){setTimeout(function(){d.scrollIntoView({behavior:"smooth",block:"start"})},60)}},true);
-var P=[["overview","Top"],["maria","The story"],["exec-summary","Summary"],["roadmap","The evidence"],["about","About"]];
+var P=[["overview","Top"],["exec-summary","Summary"],["maria","The story"],["roadmap","The evidence"],["about","About"]];
 var pg=document.createElement("button");pg.type="button";pg.id="pager";pg.title="Next section (press N)";var sp0=document.querySelector(".appbar .sp");if(sp0)sp0.after(pg);else document.body.appendChild(pg);
 var idx=0;
 function cur(){var c=0;P.forEach(function(p,i){var el=document.getElementById(p[0]);if(el&&el.getBoundingClientRect().top<140)c=i});return c}
