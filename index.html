@@ -6633,6 +6633,68 @@ html.dark .ln-t em i{color:#061116}
 .why-more{margin:16px 0 0;font-size:15px}
 .why-more a{font-weight:700;color:var(--accent,#3D63DD);text-decoration:none}
 .why-more a:hover{text-decoration:underline}
+/* round 45: the prototype plays the story by itself */
+.jp{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;width:min(1000px,calc(100% - 24px));background:#0B1620;color:#E8EEF3;border:1px solid rgba(255,255,255,.14);border-radius:16px;box-shadow:0 18px 48px rgba(3,10,18,.5);overflow:hidden}
+.jp[hidden]{display:none}
+.jp-prog{height:3px;background:rgba(255,255,255,.12)}
+.jp-prog i{display:block;height:100%;width:0;background:var(--jc,#F2C94C);transition:width .6s ease,background .3s}
+.jp-row{display:flex;align-items:center;gap:14px;padding:10px 12px}
+.jp-tabs{display:flex;gap:6px;flex:none}
+.jp-tab{display:flex;align-items:center;gap:7px;height:34px;padding:0 12px 0 6px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#B9C7D3;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+.jp-tab i{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#fff;font-style:normal;font-size:12px;font-weight:800}
+.jp-tab:hover{background:rgba(255,255,255,.14)}
+.jp-tab.on{background:rgba(255,255,255,.16);color:#fff;border-color:var(--c)}
+.jp-tab.done i{background:#12B76A}
+.jp-cap{flex:1 1 auto;min-width:0;display:grid;gap:1px}
+.jp-cap b{font-size:14.5px;line-height:1.25;color:#fff}
+.jp-cap span{font-size:13px;line-height:1.35;color:#C8D5E0}
+.jp.jpop .jp-cap{animation:jpCap .45s ease both}
+.jp.paused .jp-cap b::before{content:"Paused: ";color:#F2C94C}
+@keyframes jpCap{from{opacity:.4;transform:translateY(6px)}to{opacity:1;transform:none}}
+.jp-ctl{display:flex;gap:6px;flex:none;align-items:center}
+.jp-ctl button{height:34px;min-width:34px;padding:0 10px;border-radius:9px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);color:#fff;font:inherit;font-size:12.5px;font-weight:750;cursor:pointer;white-space:nowrap}
+.jp-ctl button:hover{background:rgba(255,255,255,.2)}
+.jp-ctl .pp{background:#F2C94C;color:#0C2340;border-color:transparent;min-width:104px}
+.jp-ctl .pp:hover{background:#F7D66E}
+.jp-ctl .ex{background:transparent}
+.jp button:focus-visible{outline:2px solid #F2C94C;outline-offset:2px}
+.jp-cur{position:absolute;left:0;top:0;z-index:58;pointer-events:none;width:26px;height:26px;transition:transform .8s cubic-bezier(.22,.8,.25,1);filter:drop-shadow(0 3px 6px rgba(0,0,0,.35))}
+.jp-cur.nt{transition:none}
+.jp-cur[hidden]{display:none}
+.jp-cur i{position:absolute;left:-9px;top:-10px;width:22px;height:22px;border-radius:50%;border:3px solid #F2C94C;opacity:0}
+.jp-cur.tap i{animation:jpTap .6s ease-out}
+@keyframes jpTap{0%{transform:scale(.3);opacity:.95}100%{transform:scale(2.6);opacity:0}}
+.jp-ring{position:absolute;z-index:57;pointer-events:none;border:3px solid #F2C94C;border-radius:12px;transition:left .35s ease,top .35s ease,width .35s ease,height .35s ease;animation:jpRing 1.6s ease-in-out infinite}
+.jp-ring[hidden]{display:none}
+@keyframes jpRing{0%,100%{box-shadow:0 0 0 3px rgba(242,201,76,.2),0 0 18px rgba(242,201,76,.35)}50%{box-shadow:0 0 0 8px rgba(242,201,76,.12),0 0 34px rgba(242,201,76,.6)}}
+.jp-card{position:absolute;inset:0;z-index:59;display:grid;place-content:center;justify-items:center;gap:10px;text-align:center;padding:24px;background:rgba(7,17,28,.84);backdrop-filter:blur(4px);color:#fff;opacity:0;transition:opacity .35s ease}
+.jp-card[hidden]{display:none}
+.jp-card.in{opacity:1}
+.jp-card.out{opacity:0}
+.jp-card small{font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#C8D5E0}
+.jp-card .jn{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;background:var(--c);font-style:normal;font-size:32px;font-weight:800}
+.jp-card.in .jn{animation:jpPop .6s cubic-bezier(.2,1.4,.4,1) both}
+.jp-card b{font-size:clamp(26px,4vw,40px);line-height:1.1;letter-spacing:-.01em}
+.jp-card .t{font-size:clamp(15px,2vw,19px);color:#DCE6EE;max-width:34ch}
+@keyframes jpPop{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+.axfs.jp-on .axp-bar,.axfs.jp-on .axp-bar-pill{display:none!important}
+.axfs.jp-on .axp-main{padding-bottom:120px}
+.axfs.jp-on .axp-toast{bottom:104px}
+.axp-hbtn.jp-start{background:rgba(242,201,76,.2);border-color:rgba(242,201,76,.5)}
+.axp-hbtn.jp-start:hover{background:rgba(242,201,76,.32)}
+@media(min-width:901px) and (max-width:1440px){#axp-role-sel{width:188px!important;min-width:0}.axp-top{gap:5px}}
+@media(max-width:900px){
+ .axp-hbtn.jp-start .pt{display:none}
+ .jp-row{flex-wrap:wrap}
+ .jp-tabs{order:1;width:100%}
+ .jp-tab span{display:none}.jp-tab.on span{display:inline}
+ .jp-cap{order:2;flex:1 1 100%}
+ .jp-ctl{order:3;width:100%}.jp-ctl .ex{margin-left:auto}
+ .axfs.jp-on .axp-main{padding-bottom:190px}
+ .axfs.jp-on .axp-toast{bottom:214px}
+}
+@media(prefers-reduced-motion:reduce){.jp-cur,.jp-ring,.jp-prog i{transition:none}.jp-ring,.jp.jpop .jp-cap,.jp-card.in .jn{animation:none}}
+
 
 </style>
 </head><body>
@@ -6663,7 +6725,7 @@ html.dark .ln-t em i{color:#061116}
   <button class="iconbtn" data-act="theme" aria-label="Dark presentation mode" aria-pressed="false" title="Toggle theme">
     <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor"/></svg>
   </button>
-  <button type="button" class="ax-launch-btn" data-axopen="traffic">Open prototype</button>
+  <button type="button" class="ax-launch-btn" data-axopen="traffic" data-axjourney="0">Open prototype</button>
   <span class="progress"></span>
 </div></header>
 
@@ -6678,7 +6740,7 @@ html.dark .ln-t em i{color:#061116}
       <p class="lede">Because Amplify Fusion sits in the middle of every exchange, it keeps AI agents under one set of rules, finds a cause across systems, and warns before it repeats.</p>
       <div class="entry-actions">
         <a class="jbtn pri" href="#maria">See the story <span aria-hidden="true">↓</span></a>
-        <button type="button" class="jbtn" data-axopen="traffic">Open the prototype</button>
+        <button type="button" class="jbtn" data-axopen="traffic" data-axjourney="0">Open the prototype</button>
       </div>
       <ul class="intro-benefits">
         <li title="APIs, Kafka, SecureTransport, B2Bi, Transfer CFT and ERP, with AI agents under one set of rules."><i class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.8 15.8 7.2M8.2 13.2l7.6 3.6"/></svg></i><b>Connect everything safely</b></li>
@@ -6717,7 +6779,7 @@ html.dark .ln-t em i{color:#061116}
     <div class="mr-stats"><span class="st hot"><i class="pulse"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>14 min to cut-off</span></div></div>
   </div>
   <div class="mr-beat b1"><i>1</i><b>Connect safely</b><span>Already in place: AI agents work under one set of rules.</span></div>
-<div class="mr3-ai"><span class="ai-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9.500 9.500 5 5M14.500 9.500l-5 5"/></svg></span><span class="ai-t"><b>Earlier that morning:</b> an unapproved AI assistant tried to change a supplier's bank account. Fusion blocked it and asked a person.</span><button type="button" class="jbtn" data-axopen="sec">See the block →</button></div>
+<div class="mr3-ai"><span class="ai-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9.500 9.500 5 5M14.500 9.500l-5 5"/></svg></span><span class="ai-t"><b>Earlier that morning:</b> an unapproved AI assistant tried to change a supplier's bank account. Fusion blocked it and asked a person.</span><button type="button" class="jbtn" data-axopen="sec" data-axjourney="0" data-axstep="3" data-axchain="0">See the block →</button></div>
 <div class="mr-beat b2"><i>2</i><b>Investigate</b><span>The same layer finds one cause across four systems.</span></div>
 <div class="mr-tl" id="mr-tl">
     <div class="mr-lane axis"><span></span><div class="bar-axis"><span style="left:0">9:46 · Alert</span><span class="cut" style="left:var(--cut)">10:00 · Bank cut-off</span></div></div>
@@ -6725,13 +6787,13 @@ html.dark .ln-t em i{color:#061116}
     <div class="mr-lane"><b>With Fusion</b><div class="bar"><i class="fill good"></i><span class="mr-spare" style="left:56%;width:22%"><b>time to spare</b></span><span class="mr-n" style="--x:10%;--k:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><span class="mr-n" style="--x:24%;--k:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg></span><span class="mr-n" style="--x:38%;--k:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><span class="mr-n" style="--x:52%;--k:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></span></div></div>
   </div>
   <ol class="mr3-steps">
-    <li><button type="button" data-axopen="trace"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><path class="ln" d="M24 38H216"/><g class="nd"><circle cx="24" cy="38" r="9"/><circle cx="88" cy="38" r="9" class="bad"/><circle cx="152" cy="38" r="9"/><circle cx="216" cy="38" r="9"/></g><circle class="ring" cx="88" cy="38" r="9"/><circle class="pkt" cx="24" cy="38" r="4"/><g class="tx"><text x="24" y="66">API</text><text x="88" y="66">B2B</text><text x="152" y="66">Files</text><text x="216" y="66">ERP</text></g><text class="bang" x="88" y="42">!</text></svg></div><i>1</i><b>Trace</b><span>One trace across the four systems shows the cause: an expired certificate.</span></button></li>
-    <li><button type="button" data-axopen="trace"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><rect class="doc" x="40" y="6" width="160" height="64" rx="10"/><text class="cap" x="54" y="22">Safe copy of production</text><g class="row"><rect class="tk" x="54" y="30" width="9" height="9" rx="2.5" style="--n:0"/><path class="ck" d="m56 34.500 2 2 3-4" style="--n:0"/><rect class="bl" x="70" y="33" width="60" height="4" rx="2"/></g><g class="row"><rect class="tk" x="54" y="43" width="9" height="9" rx="2.5" style="--n:1"/><path class="ck" d="m56 47.500 2 2 3-4" style="--n:1"/><rect class="bl" x="70" y="46" width="84" height="4" rx="2"/></g><g class="row"><rect class="tk" x="54" y="56" width="9" height="9" rx="2.5" style="--n:2"/><path class="ck" d="m56 60.500 2 2 3-4" style="--n:2"/><rect class="bl" x="70" y="59" width="46" height="4" rx="2"/></g></svg></div><i>2</i><b>Test</b><span>The fix is tested on a safe copy of production first.</span></button></li>
-    <li><button type="button" data-axopen="trace"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><rect class="doc" x="32" y="12" width="176" height="52" rx="26"/><circle class="av" cx="58" cy="38" r="15"/><circle class="avh" cx="58" cy="34" r="5"/><path class="avb" d="M49 46c1-5 5-7 9-7s8 2 9 7"/><text class="nm" x="82" y="35">Named approver</text><text class="cap" x="82" y="49">Recorded in the audit log</text><g class="stamp"><circle cx="186" cy="38" r="13"/><path d="m180 38 4 4 7-8"/></g></svg></div><i>3</i><b>Approve</b><span>A person approves it, and the name goes on the record.</span></button></li>
-    <li><button type="button" data-axopen="traffic"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><circle class="od" cx="46" cy="24" r="5" style="--n:0"/><circle class="od" cx="67" cy="24" r="5" style="--n:1"/><circle class="od" cx="88" cy="24" r="5" style="--n:2"/><circle class="od" cx="109" cy="24" r="5" style="--n:3"/><circle class="od" cx="130" cy="24" r="5" style="--n:4"/><circle class="od" cx="151" cy="24" r="5" style="--n:5"/><circle class="od" cx="172" cy="24" r="5" style="--n:6"/><circle class="od" cx="46" cy="44" r="5" style="--n:7"/><circle class="od" cx="67" cy="44" r="5" style="--n:8"/><circle class="od" cx="88" cy="44" r="5" style="--n:9"/><circle class="od" cx="109" cy="44" r="5" style="--n:10"/><circle class="od" cx="130" cy="44" r="5" style="--n:11"/><circle class="od" cx="151" cy="44" r="5" style="--n:12"/><circle class="od" cx="172" cy="44" r="5" style="--n:13"/><text class="eur" x="120" y="70">€14.2M on time</text></svg><span class="rel-n"><b>14</b> held</span></div><i>4</i><b>Release<em class="out">Outcome</em></b><span>The orders go through before the cut-off, with every step recorded.</span></button></li>
+    <li><button type="button" data-axopen="trace" data-axjourney="1" data-axstep="1" data-axchain="0"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><path class="ln" d="M24 38H216"/><g class="nd"><circle cx="24" cy="38" r="9"/><circle cx="88" cy="38" r="9" class="bad"/><circle cx="152" cy="38" r="9"/><circle cx="216" cy="38" r="9"/></g><circle class="ring" cx="88" cy="38" r="9"/><circle class="pkt" cx="24" cy="38" r="4"/><g class="tx"><text x="24" y="66">API</text><text x="88" y="66">B2B</text><text x="152" y="66">Files</text><text x="216" y="66">ERP</text></g><text class="bang" x="88" y="42">!</text></svg></div><i>1</i><b>Trace</b><span>One trace across the four systems shows the cause: an expired certificate.</span></button></li>
+    <li><button type="button" data-axopen="trace" data-axjourney="1" data-axstep="2" data-axchain="0"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><rect class="doc" x="40" y="6" width="160" height="64" rx="10"/><text class="cap" x="54" y="22">Safe copy of production</text><g class="row"><rect class="tk" x="54" y="30" width="9" height="9" rx="2.5" style="--n:0"/><path class="ck" d="m56 34.500 2 2 3-4" style="--n:0"/><rect class="bl" x="70" y="33" width="60" height="4" rx="2"/></g><g class="row"><rect class="tk" x="54" y="43" width="9" height="9" rx="2.5" style="--n:1"/><path class="ck" d="m56 47.500 2 2 3-4" style="--n:1"/><rect class="bl" x="70" y="46" width="84" height="4" rx="2"/></g><g class="row"><rect class="tk" x="54" y="56" width="9" height="9" rx="2.5" style="--n:2"/><path class="ck" d="m56 60.500 2 2 3-4" style="--n:2"/><rect class="bl" x="70" y="59" width="46" height="4" rx="2"/></g></svg></div><i>2</i><b>Test</b><span>The fix is tested on a safe copy of production first.</span></button></li>
+    <li><button type="button" data-axopen="trace" data-axjourney="1" data-axstep="4" data-axchain="0"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><rect class="doc" x="32" y="12" width="176" height="52" rx="26"/><circle class="av" cx="58" cy="38" r="15"/><circle class="avh" cx="58" cy="34" r="5"/><path class="avb" d="M49 46c1-5 5-7 9-7s8 2 9 7"/><text class="nm" x="82" y="35">Named approver</text><text class="cap" x="82" y="49">Recorded in the audit log</text><g class="stamp"><circle cx="186" cy="38" r="13"/><path d="m180 38 4 4 7-8"/></g></svg></div><i>3</i><b>Approve</b><span>A person approves it, and the name goes on the record.</span></button></li>
+    <li><button type="button" data-axopen="traffic" data-axjourney="1" data-axstep="5" data-axchain="0"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><circle class="od" cx="46" cy="24" r="5" style="--n:0"/><circle class="od" cx="67" cy="24" r="5" style="--n:1"/><circle class="od" cx="88" cy="24" r="5" style="--n:2"/><circle class="od" cx="109" cy="24" r="5" style="--n:3"/><circle class="od" cx="130" cy="24" r="5" style="--n:4"/><circle class="od" cx="151" cy="24" r="5" style="--n:5"/><circle class="od" cx="172" cy="24" r="5" style="--n:6"/><circle class="od" cx="46" cy="44" r="5" style="--n:7"/><circle class="od" cx="67" cy="44" r="5" style="--n:8"/><circle class="od" cx="88" cy="44" r="5" style="--n:9"/><circle class="od" cx="109" cy="44" r="5" style="--n:10"/><circle class="od" cx="130" cy="44" r="5" style="--n:11"/><circle class="od" cx="151" cy="44" r="5" style="--n:12"/><circle class="od" cx="172" cy="44" r="5" style="--n:13"/><text class="eur" x="120" y="70">€14.2M on time</text></svg><span class="rel-n"><b>14</b> held</span></div><i>4</i><b>Release<em class="out">Outcome</em></b><span>The orders go through before the cut-off, with every step recorded.</span></button></li>
   </ol>
   <div class="mr-beat b3"><i>3</i><b>Anticipate</b><span>The same layer flags the next problem before it breaks.</span></div>
-<div class="mr3-ai mr-next"><span class="ai-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="ai-t"><b>That afternoon:</b> Fusion finds 3 more partner certificates that expire within 72 hours. Maria approves the renewals first.</span><button type="button" class="jbtn" data-axopen="traffic" data-axfocus="#ew-card">See the early warnings →</button></div>
+<div class="mr3-ai mr-next"><span class="ai-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="ai-t"><b>That afternoon:</b> Fusion finds 3 more partner certificates that expire within 72 hours. Maria approves the renewals first.</span><button type="button" class="jbtn" data-axopen="traffic" data-axjourney="2" data-axchain="0">See the early warnings →</button></div>
   <p class="mr-tl-note">Illustrative: the point is the order of events, not the minutes.</p>
 </div></section>
 <section class="why" id="why" aria-labelledby="why-t"><div class="wrap">
@@ -6759,7 +6821,7 @@ html.dark .ln-t em i{color:#061116}
       <div class="exec-head-t">
       <span class="exec-kicker">Executive Summary · Proposal for Axway</span>
       <h2 id="exec-sum-title">Axway should offer Amplify Fusion as the safe layer between a company's AI agents, partners and business systems.</h2>
-      <p class="xs-try">Or see it work first: <button type="button" class="xs-link" data-axopen="traffic">open the 11-screen prototype →</button></p>
+      <p class="xs-try">Or see it work first: <button type="button" class="xs-link" data-axopen="traffic" data-axjourney="0">open the 11-screen prototype →</button></p>
       </div>
       <div class="exec-viz" aria-hidden="false"><svg viewBox="0 0 420 180" role="img" aria-label="AI agents reach business systems only through Fusion's governed path. An unapproved call is blocked.">
         <g class="vl"><path d="M104 90H160"/><path d="M262 54H318"/><path d="M262 90H318"/><path d="M262 126H318"/></g>
@@ -6784,7 +6846,7 @@ html.dark .ln-t em i{color:#061116}
 
 <section class="bridge" aria-label="Try it"><div class="wrap"><div class="br-in">
   <div><b>That is the idea. Now see it work.</b><span>Follow one incident through the prototype, or take the 9-step tour.</span></div>
-  <div class="br-a"><button type="button" class="jbtn pri" data-axopen="traffic">Open the prototype</button><button type="button" class="jbtn" data-axopen="traffic" data-axtour>Take the guided tour</button></div>
+  <div class="br-a"><button type="button" class="jbtn pri" data-axopen="traffic" data-axjourney="0">Open the prototype</button><button type="button" class="jbtn" data-axopen="traffic">Explore it yourself</button></div>
 </div></div></section>
 
 <!-- ==================== 6 NUMBERED SECTIONS ==================== -->
@@ -7804,7 +7866,7 @@ html.dark .ln-t em i{color:#061116}
     <span class="ft-chip"><i></i>Illustrative concept</span>
   </div>
   <nav class="ft-grp" aria-label="Story"><b>Story</b><a href="#maria">The story</a><a href="#exec-summary">Summary</a><a href="#roadmap">The evidence</a><a href="#sources">Sources</a></nav>
-  <div class="ft-grp"><b>Prototype</b><button type="button" data-axopen="traffic">Open the prototype</button></div>
+  <div class="ft-grp"><b>Prototype</b><button type="button" data-axopen="traffic" data-axjourney="0">Open the prototype</button></div>
   <div class="ft-grp"><b>Author</b><a href="#about">About the author</a><a href="https://github.com/Ashish-MBA/Axway-Fusion" target="_blank" rel="noopener noreferrer">Source on GitHub</a><a href="#overview">Back to top</a></div>
   <p class="ft-fine"><b>Illustrative product story and interactive prototype.</b> Every figure is made up to show the idea. Savings are costed from sample data, not from any customer.
     <span class="ft-keys" tabindex="0" role="note" aria-label="Keyboard shortcuts: N for next section, P for previous"><i>?</i><span class="ft-tip"><kbd>N</kbd> next section · <kbd>P</kbd> previous</span></span></p>
@@ -7956,6 +8018,7 @@ html.dark .ln-t em i{color:#061116}
           <option value="sec">Daniel Moreau · Security (Tier 3)</option>
         </select>
       </div>
+      <button class="axp-hbtn jp-start" data-jp="restart" title="Replay the story: three journeys, played for you">▶<span class="pt"> Journeys</span></button>
       <button class="axp-hbtn pres" data-act="pres-start" title="Guided walkthrough with a talk track">▶<span class="pt"> Present</span></button>
       <button class="axp-hbtn ask" id="axp-ask-btn">✦ Ask Fusion</button>
       <button class="axp-hbtn" id="axp-cmd-btn" title="Search (Ctrl/Cmd+K)">⌘K</button>
@@ -11084,7 +11147,7 @@ safe_copy_assert:
   window.addEventListener("popstate", () => { if (!FS.hidden && !/^#proto=/.test(location.hash)) finishClose(); });
   function finishClose() {
     if (FS.hidden) return;
-    stopAuto(); FS.hidden = true; document.title = STORY_TITLE; try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} DRAWER.hidden = true; S.chatOpen = false; CMD_MODAL.hidden = true; NOTIF_POP.hidden = true;
+    stopAuto(); if (window.__axJP) window.__axJP.exit(); FS.hidden = true; document.title = STORY_TITLE; try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} DRAWER.hidden = true; S.chatOpen = false; CMD_MODAL.hidden = true; NOTIF_POP.hidden = true;
     document.documentElement.classList.remove("noscroll");
     if (window.__axRet) { window.scrollTo({ top: window.__axRet.y, behavior: "instant" }); }
     if (prevFocus && prevFocus.isConnected) prevFocus.focus({ preventScroll: true });
@@ -11097,7 +11160,7 @@ safe_copy_assert:
     if (!el) return;
     const launcher = el.closest("[data-axopen]");
     if (launcher) {
-      e.preventDefault(); openPrototype(launcher.dataset.axopen || "traffic", launcher.hasAttribute("data-axplay")); if (launcher.dataset.axtab) { S.studioTab = launcher.dataset.axtab; render(); }
+      e.preventDefault(); const jl = launcher.dataset.axjourney; openPrototype(jl !== undefined ? ["studio", "traffic", "traffic"][+jl] || "traffic" : launcher.dataset.axopen || "traffic", launcher.hasAttribute("data-axplay")); if (jl !== undefined) { window.__axJP.start(+jl, +(launcher.dataset.axstep || 0), launcher.dataset.axchain !== "0"); return; } if (launcher.dataset.axtab) { S.studioTab = launcher.dataset.axtab; render(); }
  if (launcher.dataset.axfocus) { setTimeout(() => { const t = FS.querySelector(launcher.dataset.axfocus); if (t) t.scrollIntoView({ block: "center", behavior: "auto" }); }, 300); }
       if (launcher.hasAttribute("data-axtour")) { resetDemo(); S.pres = { on: true, i: 0, min: false }; presGo(0); presAutoOn(); }
       return;
@@ -11328,6 +11391,273 @@ safe_copy_assert:
     }
   });
 
+  // ---------- story journeys: the prototype plays the case by itself; pause any time and take over ----------
+  const JSPEED = +(new URLSearchParams(location.search).get("jspeed")) || 1;
+  const JBODY = document.getElementById("axp-proto-body");
+  const JP = { on: false, paused: false, ended: false, chain: true, j: 0, s: 0, tk: 0, find: null };
+  const JCANCEL = { jp: "cancel" };
+  const jsleep = ms => new Promise(r => setTimeout(r, ms / JSPEED));
+  const jq = sel => MAIN.querySelector(sel);
+  const jtested = () => { if (S.certTested) return; S.incTraced = true; S.certTested = true; S.certTest = { st: "done", n: INC_N, rid: (S.certTest && S.certTest.rid) || 0 }; };
+  const jresolve = () => { if (S.approvalsDone["app-cert"]) return false; jtested(); S.reqd = true; S.approvalsDone["app-cert"] = true; S.certSigner = "Daniel Moreau"; return true; };
+
+  const JOURNEYS = [
+    { n: "Connect safely", c: "#3D63DD", tag: "AI agents work under one set of rules.",
+      prep() { resetDemo(); S.studioTab = "disc"; go("studio", false); },
+      steps: [
+        { async run(c) {
+          await c.go("studio", { tab: "disc" });
+          c.cap("Find every AI agent", "Fusion looks across the AI platforms your teams already use.");
+          await c.wait(1300);
+          await c.press('[data-act="dv-connect"][data-id="agentforce"]');
+          await c.wait(1600); } },
+        { async run(c) {
+          S.disc.conn.agentforce = true;
+          await c.go("studio", { tab: "disc", force: true });
+          c.cap("Spot the risky one", "This agent can reach the tool that changes supplier bank details.");
+          await c.look('[data-act="dv-adopt"][data-id="d4"]', "tr");
+          await c.wait(2800); } },
+        { async run(c) {
+          S.disc.conn.agentforce = true;
+          await c.go("studio", { tab: "disc", force: true });
+          c.cap("Put it under the rules", "Its own 15-minute key. Read-only tools. Bank details stay blocked.");
+          await c.press('[data-act="dv-adopt"][data-id="d4"]');
+          await c.wait(600);
+          await c.look(".dv-form", null, 900);
+          await c.wait(2400);
+          await c.press('[data-act="dv-confirm"]', null, 900);
+          await c.wait(1800); } },
+        { async run(c) {
+          await c.go("sec");
+          c.flash();
+          c.cap("Blocked, and a person signs", "An unapproved assistant tried to change a bank account. Fusion stopped it.");
+          await c.look('[data-act="sign-approval"][data-id="app-mcp"]', ".axp-card");
+          await c.wait(2600);
+          await c.press('[data-act="sign-approval"][data-id="app-mcp"]', null, 900);
+          await c.wait(2200); } }
+      ] },
+    { n: "Investigate", c: "#1F8A5B", tag: "9:46. A €14.2M payment is stuck.",
+      prep() { resetDemo(); go("traffic", false); },
+      steps: [
+        { async run(c) {
+          await c.go("traffic");
+          c.cap("The alert", "14 orders and €14.2M are held. The bank cuts off at 10:00.");
+          await c.look("#held");
+          await c.wait(2600);
+          await c.press('#held [data-go="trace"]', null, 900);
+          await c.wait(500); } },
+        { async run(c) {
+          await c.go("trace");
+          c.cap("One trace, four systems", "The same order, followed across API, B2B, files and ERP. The cause: an expired certificate.");
+          await c.look('.tn[data-v="b2bi"]');
+          await c.wait(3800); } },
+        { async run(c) {
+          await c.go("trace");
+          c.cap("Test the fix on a safe copy", "All 14 orders replay first. Production stays untouched.");
+          await c.look("#fixw");
+          await c.wait(900);
+          await c.press('[data-act="cert-test"]', null, 900);
+          await c.until(() => S.certTested, 7000);
+          await c.wait(2200); } },
+        { async run(c) {
+          const ch = !S.certTested; jtested();
+          await c.go("trace", { force: ch });
+          c.cap("Maria asks for a sign-off", "One person asks. A second person approves.");
+          await c.look("#fixw");
+          await c.wait(1300);
+          await c.press('[data-act="inc-request"]', null, 900);
+          await c.wait(1500);
+          if (S.cur !== "sec") await c.go("sec"); } },
+        { async run(c) {
+          jtested(); S.reqd = true;
+          await c.go("sec", { force: true });
+          c.flash();
+          c.cap("Daniel approves", "His name goes on the audit trail.");
+          await c.look('[data-act="sign-approval"][data-id="app-cert"]', ".apc", 900);
+          await c.wait(2200);
+          await c.press('[data-act="sign-approval"][data-id="app-cert"]', null, 900);
+          await c.wait(1100); } },
+        { async run(c) {
+          const ch = jresolve();
+          await c.go("traffic", { force: ch });
+          c.cap("The orders go through", "€14.2M on time, and every step is on the record.");
+          await c.look("#held");
+          await c.wait(4200); } }
+      ] },
+    { n: "Anticipate", c: "#7B3FE4", tag: "That afternoon: the next problem, before it breaks.",
+      prep(carry) { if (!carry) resetDemo(); go("traffic", false); },
+      steps: [
+        { async run(c) {
+          const ch = jresolve();
+          await c.go("traffic", { force: ch });
+          c.cap("Fusion sees it coming", "That afternoon: 3 more partner certificates expire within 72 hours.");
+          await c.look("#ew-card");
+          await c.wait(3400); } },
+        { async run(c) {
+          const ch = jresolve();
+          await c.go("traffic", { force: ch });
+          c.cap("Send each one for approval", "Nothing changes until a person approves.");
+          for (const id of ["cert", "fmt", "quota"]) { await c.press('[data-act="warn-send"][data-v="' + id + '"]', null, 900); await c.wait(350); }
+          await c.wait(1500); } },
+        { async run(c) {
+          jresolve(); S.warnSent = Object.assign({}, S.warnSent, { cert: true, fmt: true, quota: true });
+          c.cap("Waiting for approval", "Maria approves the renewals before anything breaks.");
+          await c.go("queue");
+          await c.press('[data-act="qtab"][data-v="eng"]', null, 900);
+          await c.look(".axp-tbl", ".axp-card");
+          await c.wait(3600); } }
+      ] }
+  ];
+
+  const JUI = document.createElement("div");
+  JUI.className = "jp"; JUI.id = "axp-jp"; JUI.hidden = true;
+  JUI.setAttribute("role", "region"); JUI.setAttribute("aria-label", "Story journey");
+  JUI.innerHTML = '<div class="jp-prog"><i></i></div><div class="jp-row"><div class="jp-tabs">'
+    + JOURNEYS.map((j, i) => '<button type="button" class="jp-tab" data-jp="j' + i + '" style="--c:' + j.c + '"><i>' + (i + 1) + '</i><span>' + j.n + '</span></button>').join("")
+    + '</div><div class="jp-cap" aria-live="polite"><b></b><span></span></div><div class="jp-ctl"><button type="button" data-jp="prev" aria-label="Previous step" title="Previous step (left arrow)">\u25C0</button><button type="button" class="pp" data-jp="pp"></button><button type="button" data-jp="next" aria-label="Next step" title="Next step (right arrow)">\u25B6</button><button type="button" class="ex" data-jp="exit">Explore on my own</button></div></div>';
+  const JCAPB = JUI.querySelector(".jp-cap b"), JCAPS = JUI.querySelector(".jp-cap span"), JPROG = JUI.querySelector(".jp-prog i"), JPP = JUI.querySelector(".pp");
+  const JCUR = document.createElement("div");
+  JCUR.className = "jp-cur"; JCUR.hidden = true;
+  JCUR.innerHTML = '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 2l15 9-6.5 1.7L9.6 19z" fill="#fff" stroke="#0C2340" stroke-width="1.6" stroke-linejoin="round"/></svg><i></i>';
+  const JRING = document.createElement("div"); JRING.className = "jp-ring"; JRING.hidden = true;
+  const JCARD = document.createElement("div"); JCARD.className = "jp-card"; JCARD.hidden = true;
+  JCARD.innerHTML = '<small></small><i class="jn"></i><b></b><span class="t"></span>';
+  JBODY.append(JUI, JCUR, JRING, JCARD);
+
+  function jcap(t, l) { JCAPB.textContent = t; JCAPS.textContent = l; JUI.classList.remove("jpop"); void JUI.offsetWidth; JUI.classList.add("jpop"); }
+  function jring(el) {
+    if (!el) { JRING.hidden = true; return; }
+    const b = JBODY.getBoundingClientRect(), r = el.getBoundingClientRect(), m = MAIN.getBoundingClientRect();
+    if (r.bottom < m.top || r.top > m.bottom) { JRING.hidden = true; return; }
+    JRING.style.left = (r.left - b.left - 6) + "px"; JRING.style.top = (r.top - b.top - 6) + "px";
+    JRING.style.width = (r.width + 12) + "px"; JRING.style.height = (r.height + 12) + "px"; JRING.hidden = false;
+  }
+  setInterval(() => { if (JP.on && !JP.paused && JP.find) jring(JP.find()); }, 220);
+  function jscroll(el) {
+    return new Promise(res => {
+      if (!el) return res();
+      const mr = MAIN.getBoundingClientRect(), er = el.getBoundingClientRect(), pad = 64;
+      if (er.top >= mr.top + pad && er.bottom <= mr.bottom - 140) return res();
+      let want = MAIN.scrollTop + (er.top - mr.top) - Math.max(pad, (mr.height - 140 - er.height) / 2);
+      want = Math.max(0, Math.min(MAIN.scrollHeight - MAIN.clientHeight, want));
+      const from = MAIN.scrollTop, d = want - from, t0 = performance.now(), T = 520 / JSPEED;
+      const step = now => { const p = Math.min(1, (now - t0) / T), e = 1 - Math.pow(1 - p, 3); MAIN.scrollTop = from + d * e; if (p < 1) requestAnimationFrame(step); else res(); };
+      requestAnimationFrame(step); setTimeout(res, T + 250);
+    });
+  }
+  function jcursor(el) {
+    const b = JBODY.getBoundingClientRect(), r = el.getBoundingClientRect();
+    const x = r.left - b.left + Math.min(r.width * 0.6, r.width - 10), y = r.top - b.top + r.height * 0.55;
+    if (JCUR.hidden) { JCUR.classList.add("nt"); JCUR.style.transform = "translate(" + (b.width * 0.62) + "px," + (b.height * 0.78) + "px)"; JCUR.hidden = false; void JCUR.offsetWidth; JCUR.classList.remove("nt"); }
+    JCUR.style.transform = "translate(" + (x - 4) + "px," + (y - 2) + "px)";
+    return jsleep(850);
+  }
+  function jtap() { JCUR.classList.remove("tap"); void JCUR.offsetWidth; JCUR.classList.add("tap"); }
+
+  function jctx(tk) {
+    const live = () => { if (tk !== JP.tk || FS.hidden) throw JCANCEL; };
+    const finder = (sel, up) => () => { const e = jq(sel); return e ? ((up && e.closest(up)) || e) : null; };
+    const c = {
+      cap: jcap,
+      async wait(ms) { await jsleep(ms); live(); },
+      async until(fn, ms = 3000) { const t0 = Date.now(); while (!fn()) { if ((Date.now() - t0) * JSPEED > ms) return false; await jsleep(60); live(); } return true; },
+      async go(id, o = {}) {
+        live(); DRAWER.hidden = true; NOTIF_POP.hidden = true; S.chatOpen = false;
+        if (o.tab) S.studioTab = o.tab;
+        if (S.cur !== id) go(id, false); else if (o.tab || o.force) { render(); MAIN.scrollTop = 0; }
+        await jsleep(o.settle || 550); live();
+      },
+      async seek(sel, ms = 2600) { await c.until(() => jq(sel), ms); return jq(sel); },
+      async look(sel, up, ms) {
+        const el = await c.seek(sel, ms); if (!el) return null;
+        const f = finder(sel, up); JP.find = f; await jscroll(f()); live(); jring(f()); await jsleep(300); live(); return el;
+      },
+      async press(sel, up, ms) {
+        const el = await c.seek(sel, ms); if (!el) return false;
+        const f = finder(sel, up); JP.find = f; await jscroll(f()); live(); jring(f());
+        await jcursor(jq(sel) || el); live(); jtap(); await jsleep(180); live();
+        const t = jq(sel); if (t) t.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true, view: window }));
+        JP.find = null; JRING.hidden = true; await jsleep(350); live(); return true;
+      },
+      flash() { ROLE_SEL.classList.add("flash"); setTimeout(() => ROLE_SEL.classList.remove("flash"), 1500); },
+      async card(j) {
+        const J = JOURNEYS[j], n = JCARD.querySelector(".jn");
+        JCARD.querySelector("small").textContent = "Journey " + (j + 1) + " of " + JOURNEYS.length;
+        n.textContent = j + 1; n.style.setProperty("--c", J.c);
+        JCARD.querySelector("b").textContent = J.n; JCARD.querySelector(".t").textContent = J.tag;
+        jcap(J.n, J.tag); JCUR.hidden = true; JRING.hidden = true;
+        JCARD.hidden = false; JCARD.classList.remove("out"); void JCARD.offsetWidth; JCARD.classList.add("in");
+        await jsleep(2100); live();
+        JCARD.classList.remove("in"); JCARD.classList.add("out"); await jsleep(380); live();
+        JCARD.hidden = true; JCARD.classList.remove("out");
+      }
+    };
+    return c;
+  }
+
+  function uiSync() {
+    const n = JOURNEYS[JP.j].steps.length;
+    JUI.querySelectorAll(".jp-tab").forEach((t, i) => { t.classList.toggle("on", i === JP.j); t.classList.toggle("done", i < JP.j || (JP.ended && i === JP.j)); t.setAttribute("aria-current", i === JP.j ? "step" : "false"); });
+    JPROG.style.width = ((JP.ended ? n : JP.s + 1) / n * 100) + "%";
+    JUI.style.setProperty("--jc", JOURNEYS[JP.j].c);
+    JUI.classList.toggle("paused", JP.paused);
+    JPP.textContent = JP.paused ? "\u25B6 Resume" : JP.ended ? (!JP.chain && JP.j < JOURNEYS.length - 1 ? "\u25B6 Next journey" : "\u21BA Replay") : "\u275A\u275A Pause";
+  }
+  function jfinish() {
+    JP.ended = true; JP.find = null; JCUR.hidden = true; JRING.hidden = true;
+    if (JP.j === JOURNEYS.length - 1) jcap("That is the story", "Connect safely. Investigate across systems. See problems coming.");
+    else jcap("Journey done", "Next: " + JOURNEYS[JP.j + 1].n + ".");
+    uiSync();
+  }
+  async function play(j, s, o) {
+    const tk = ++JP.tk;
+    JP.on = true; JP.paused = false; JP.ended = false; JP.j = j; JP.s = s;
+    FS.classList.add("jp-on"); JUI.hidden = false; JCARD.hidden = true; JCARD.classList.remove("in", "out");
+    const c = jctx(tk);
+    try {
+      if (o && o.prep) JOURNEYS[j].prep(!!o.carry);
+      uiSync();
+      if (o && o.title) await c.card(j);
+      for (;;) {
+        const J = JOURNEYS[JP.j]; uiSync();
+        await J.steps[JP.s].run(c);
+        if (JP.s < J.steps.length - 1) { JP.s++; continue; }
+        if (JP.chain && JP.j < JOURNEYS.length - 1) { const from = JP.j; JP.j++; JP.s = 0; JOURNEYS[JP.j].prep(from === 1); uiSync(); await c.card(JP.j); continue; }
+        jfinish(); return;
+      }
+    } catch (e) { if (e !== JCANCEL) console.error("journey", e); }
+  }
+  function jstart(j, s = 0, chain = true) { if (FS.hidden) openPrototype(["studio", "traffic", "traffic"][j] || "traffic"); JP.chain = chain; play(j, s, { prep: true, title: s === 0 }); }
+  function jpause() { JP.tk++; JP.paused = true; JP.find = null; JCUR.hidden = true; JRING.hidden = true; JCARD.hidden = true; uiSync(); }
+  function jresume() { play(JP.j, JP.s, {}); }
+  function jexit() { JP.tk++; JP.on = false; JP.paused = false; JP.find = null; JUI.hidden = true; JCUR.hidden = true; JRING.hidden = true; JCARD.hidden = true; FS.classList.remove("jp-on"); }
+  function jstep(d) {
+    let j = JP.j, s = JP.s + d;
+    if (s < 0) { if (j === 0) s = 0; else { j--; s = JOURNEYS[j].steps.length - 1; } }
+    else if (s >= JOURNEYS[j].steps.length) { if (j < JOURNEYS.length - 1) { j++; s = 0; } else return; }
+    const jc = j !== JP.j;
+    play(j, s, { prep: jc && s === 0, carry: jc && JP.j === 1 && j === 2, title: jc && s === 0 });
+  }
+  FS.addEventListener("pointerdown", e => { if (JP.on && !JP.paused && !JP.ended && !(e.target.closest && e.target.closest("#axp-jp"))) jpause(); }, true);
+  FS.addEventListener("click", e => {
+    const t = e.target.closest ? e.target : null; if (!t) return;
+    if (t.closest('[data-act="pres-start"]')) { jexit(); return; }
+    const b = t.closest("[data-jp]"); if (!b) return;
+    const a = b.dataset.jp;
+    if (a === "pp") { if (JP.ended) { if (!JP.chain && JP.j < JOURNEYS.length - 1) jstart(JP.j + 1, 0, false); else jstart(0, 0, true); } else if (JP.paused) jresume(); else jpause(); }
+    else if (a === "next") jstep(1);
+    else if (a === "prev") jstep(-1);
+    else if (a === "exit") jexit();
+    else if (a === "restart") jstart(0, 0, true);
+    else if (/^j\d$/.test(a)) jstart(+a.slice(1), 0, true);
+  });
+  document.addEventListener("keydown", e => {
+    if (FS.hidden || !JP.on) return;
+    const t = e.target; if (t && /^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName)) return;
+    if (e.key === "ArrowRight") { e.preventDefault(); jstep(1); } else if (e.key === "ArrowLeft") { e.preventDefault(); jstep(-1); }
+  });
+  window.__axJP = { start: jstart, exit: jexit };
+
   window.__axProto = { open: openPrototype, close: closePrototype, go, sync: syncTopAndBar };
   { const m = /^#proto=([a-z]+)$/.exec(location.hash); if (m && SCREENS.some(x => x.id === m[1])) openPrototype(m[1]); }
 })();
@@ -11446,7 +11776,7 @@ svg.classList.add("focus");lab();
 tg.addEventListener("click",function(){svg.classList.toggle("focus");lab()});
 document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".fbig-bar .jbtn");if(!b||b===tg)return;var f=b.closest("figure");if(f&&f.contains(svg)&&svg.classList.contains("focus")){svg.classList.remove("focus");lab()}},true)}
 })();</script>
-<button type="button" id="m-cta" data-axopen="traffic">Open the prototype</button>
+<button type="button" id="m-cta" data-axopen="traffic" data-axjourney="0">Open the prototype</button>
 <button type="button" id="to-top" aria-label="Back to top" title="Back to top">↑</button>
 <script>(function(){var b=document.getElementById("to-top");if(!b)return;var t=0;function u(){t=0;b.classList.toggle("on",scrollY>900)}addEventListener("scroll",function(){t||(t=requestAnimationFrame(u))},{passive:true});b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
 document.addEventListener("keydown",function(e){var el=e.target;if((e.key==="Enter"||e.key===" ")&&el&&el.matches&&el.matches('[data-axopen][role="button"]')){e.preventDefault();el.click()}});})();</script>
