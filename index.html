@@ -6484,7 +6484,13 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 .ab3-say{margin:4px 0 0;font-size:20px;line-height:1.35;font-weight:650;letter-spacing:-.01em;color:#fff}
 .ab3-sub{margin:0;font-size:14.5px;line-height:1.55;color:#C9D8E8}
 .ab3-sub .ab-n{color:#fff;font-weight:800}
-.ab3-ct{display:grid;gap:8px;margin-top:auto}
+.ab3-edu{margin-top:auto;display:grid;gap:8px}
+.ab3-eh{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#AFC3D6}
+.ab3-edu ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.ab3-edu li{display:grid;grid-template-columns:44px 1fr auto;gap:8px;align-items:baseline;font-size:14px;color:#C9D8E8}
+.ab3-edu li b{color:#fff;font-size:13px}
+.ab3-edu li em{font-style:normal;font-weight:700;color:#FF8FA1;font-variant-numeric:tabular-nums}
+.ab3-ct{display:grid;gap:8px;margin-top:6px}
 .ab3-ct .ab2-btns{flex-wrap:nowrap}
 .ab3-ct .ab2-btns .ab2-btn{flex:1;min-width:0;justify-content:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .ab3-ct>.ab2-btn{justify-content:center}
@@ -6503,16 +6509,18 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 .ab3-do li{display:flex;align-items:center}
 .ab3-do li{padding:10px 14px;border-radius:12px;background:var(--surface2);border:1px solid var(--line);border-left:4px solid #E4002B;font-size:15px;font-weight:650;color:var(--ink)}
 .ab3-do li:nth-child(2){border-left-color:#E8A317}.ab3-do li:nth-child(3){border-left-color:#3D63DD}.ab3-do li:nth-child(4){border-left-color:#1F9D6B}
-.ab3-path{list-style:none;margin:0;padding:0 0 0 18px;display:grid;gap:11px;position:relative}
+.ab3-path{list-style:none;margin:0;padding:0 0 0 18px;display:grid;gap:12px;position:relative}
 .ab3-path::before{content:"";position:absolute;left:4px;top:8px;bottom:8px;width:2px;background:var(--line)}
-.ab3-path li{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:4px 14px;align-items:baseline}
+.ab3-path li{position:relative;display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:baseline}
+.ab3-path time{font-size:13px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ab3-path li>div{display:grid;gap:1px}
 .ab3-path li::before{content:"";position:absolute;left:-18px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--surface);border:2px solid var(--accent)}
 .ab3-path b{font-size:15px;color:var(--ink)}
 .ab3-path span{font-size:14px;line-height:1.4;color:var(--mute)}
 .ab3-foot{grid-column:1/-1;display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 30px;border-top:1px solid var(--line);background:var(--surface2)}
 .ab3-foot .ab2-chips li{background:var(--surface)}
 @media(max-width:1000px){.ab2{grid-template-columns:1fr}.ab3-id{padding:26px 22px}.ab3-main{padding:24px 22px}.ab3-foot{padding:16px 22px}.ab3-why{grid-template-columns:1fr}.ab3-two{grid-template-columns:1fr}}
-@media(max-width:520px){.ab3-path li{grid-template-columns:1fr}.ab3-ct .ab2-btns{flex-wrap:wrap}}
+@media(max-width:520px){.ab3-path li{grid-template-columns:60px minmax(0,1fr);gap:8px}.ab3-ct .ab2-btns{flex-wrap:wrap}}
 </style>
 </head><body>
 <a class="skip-l" href="#story-main">Skip to content</a>
@@ -7719,6 +7727,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
       </div>
       <p class="ab3-say">Agentic AI products, from zero to production: evals, human review and a path to revenue.</p>
       <p class="ab3-sub"><strong class="ab-n"><em data-to="15">15</em>+</strong> years in B2B software, fintech and payments. Started as a banking-systems engineer. Hands-on, first-principles, evaluation-driven.</p>
+      <div class="ab3-edu"><span class="ab3-eh">Education</span><ul><li><b>MBA</b>ESCP Business School<em>2019</em></li><li><b>CORe</b>Harvard Business School Online<em>2018</em></li><li><b>B.E.</b>Siddaganga Institute of Technology<em>2008</em></li></ul></div>
       <div class="ab3-ct">
         <div class="ab2-btns">
           <a class="ab2-btn mail" href="mailto:ashishanand1701@gmail.com" id="ab2-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg>ashishanand1701@gmail.com</a>
@@ -7750,12 +7759,14 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
         <section class="ab3-blk">
           <h4>Where I have worked</h4>
           <ol class="ab3-path">
-            <li><b>LexisNexis Risk Solutions</b><span>Financial crime screening agents</span></li>
-            <li><b>Fountain</b><span>Agent platform, evals, Agent Studio</span></li>
-            <li><b>Inno3</b><span>Self-hosted AI agent suite</span></li>
-            <li><b>Ingenico</b><span>SoftPOS, GenAI agent for merchants</span></li>
-            <li><b>Fime</b><span>Payment testing, SaaS and PaaS pricing</span></li>
-            <li><b>FIS Global, Fiserv</b><span>Payments and banking software</span></li>
+            <li><time>2026</time><div><b>LexisNexis Risk Solutions</b><span>Principal AI PM, financial crime screening agents</span></div></li>
+            <li><time>2025–26</time><div><b>Fountain</b><span>Freelance, agent platform, evals, Agent Studio</span></div></li>
+            <li><time>2025</time><div><b>Inno3</b><span>Freelance, self-hosted AI agent suite</span></div></li>
+            <li><time>2023–24</time><div><b>Ingenico</b><span>Product Lead, SoftPOS, GenAI agent for merchants</span></div></li>
+            <li><time>2022–23</time><div><b>PayComplete</b><span>Senior Product Manager (contract)</span></div></li>
+            <li><time>2020–22</time><div><b>Fime</b><span>Product Manager, payment testing, SaaS and PaaS pricing</span></div></li>
+            <li><time>2015–18</time><div><b>FIS Global</b><span>Product Manager, India</span></div></li>
+            <li><time>2009–14</time><div><b>Fiserv</b><span>Software engineer, banking systems</span></div></li>
           </ol>
         </section>
       </div>
