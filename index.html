@@ -6608,6 +6608,10 @@ a.pi-chip:hover{border-color:currentColor}
 @media(max-width:760px){.srcs-g{grid-template-columns:1fr}}
 @media(min-width:1025px){.axp-bar,.axp-bar-pill{display:none!important}}
 @media(max-width:1024px){.axp-rail{display:none!important}.axp-body{grid-template-columns:minmax(0,1fr)!important}}
+/* round 37: quiet shortcut buttons */
+.axp-btn.q{background:transparent;border-color:transparent;color:inherit;opacity:.78;font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:0 8px}
+.axp-btn.q:hover{opacity:1;background:rgba(16,24,40,.06)}
+.fy-c .mv-flow{min-width:14px}
 
 </style>
 </head><body>
@@ -6620,9 +6624,9 @@ a.pi-chip:hover{border-color:currentColor}
 <header class="appbar"><div class="wrap">
   <a class="brand" href="#overview"><svg class="ax-logo" viewBox="0 0 132 32" height="26" aria-label="Axway" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0,2) scale(0.28)"><path d="M0 2 L0 15.4 L90.2 58.4 L90.4 38.5 L99.8 42.6 L99.8 28.9 L79.5 18.9 L79.1 39.6 Z" fill="#D9272D"/><path d="M10.9 27.5 L11.1 41.2 L74.0 71.5 L90.2 65.6 Z" fill="#D9272D"/><path d="M54.3 68.8 L20.3 52.7 L20.3 66.2 L35.0 73.2 L11.5 97.9 L26.8 97.9 Z" fill="#D9272D"/></g><text x="35" y="23.5" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.03em" fill="currentColor">axway</text></svg><span class="ax-brand-sep" aria-hidden="true"></span><span>Amplify Fusion</span><small>Orchestration &amp; Integration</small></a>
   <nav class="tabs" aria-label="Sections">
-    <a href="#maria">Incident</a>
+    <a href="#maria">Story</a>
     <a href="#exec-summary">Summary</a>
-    <div class="dd" id="dd"><button type="button" class="dd-b" id="dd-b" aria-haspopup="true" aria-expanded="false">Chapters<i aria-hidden="true"></i></button>
+    <div class="dd" id="dd"><button type="button" class="dd-b" id="dd-b" aria-haspopup="true" aria-expanded="false">Evidence<i aria-hidden="true"></i></button>
       <div class="dd-m" role="menu">
         <a href="#sec-01" data-jump="sec-01"><span class="tn">01 </span>People</a>
         <a href="#sec-02" data-jump="sec-02"><span class="tn">02 </span>The Shift</a>
@@ -6634,7 +6638,7 @@ a.pi-chip:hover{border-color:currentColor}
     <a href="#about">About</a>
   </nav>
   <span class="sp"></span>
-  <select class="m-jump" id="m-jump" aria-label="Jump to a section"><option value="">Jump to…</option><option value="#maria">Incident</option><option value="#exec-summary">Summary</option><option value="#sec-01">01 People</option><option value="#sec-02">02 The Shift</option><option value="#sec-03">03 Platform</option><option value="#sec-04">04 Lifecycle</option><option value="#sec-05">05 Evals</option><option value="#sec-06">06 Proof</option><option value="#about">About</option></select>
+  <select class="m-jump" id="m-jump" aria-label="Jump to a section"><option value="">Jump to…</option><option value="#maria">Story</option><option value="#exec-summary">Summary</option><option value="#sec-01">01 People</option><option value="#sec-02">02 The Shift</option><option value="#sec-03">03 Platform</option><option value="#sec-04">04 Lifecycle</option><option value="#sec-05">05 Evals</option><option value="#sec-06">06 Proof</option><option value="#about">About</option></select>
   <button class="iconbtn" data-act="theme" aria-label="Dark presentation mode" aria-pressed="false" title="Toggle theme">
     <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor"/></svg>
   </button>
@@ -6704,7 +6708,7 @@ a.pi-chip:hover{border-color:currentColor}
     <li><button type="button" data-axopen="traffic"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><circle class="od" cx="46" cy="24" r="5" style="--n:0"/><circle class="od" cx="67" cy="24" r="5" style="--n:1"/><circle class="od" cx="88" cy="24" r="5" style="--n:2"/><circle class="od" cx="109" cy="24" r="5" style="--n:3"/><circle class="od" cx="130" cy="24" r="5" style="--n:4"/><circle class="od" cx="151" cy="24" r="5" style="--n:5"/><circle class="od" cx="172" cy="24" r="5" style="--n:6"/><circle class="od" cx="46" cy="44" r="5" style="--n:7"/><circle class="od" cx="67" cy="44" r="5" style="--n:8"/><circle class="od" cx="88" cy="44" r="5" style="--n:9"/><circle class="od" cx="109" cy="44" r="5" style="--n:10"/><circle class="od" cx="130" cy="44" r="5" style="--n:11"/><circle class="od" cx="151" cy="44" r="5" style="--n:12"/><circle class="od" cx="172" cy="44" r="5" style="--n:13"/><text class="eur" x="120" y="70">€14.2M on time</text></svg><span class="rel-n"><b>14</b> held</span></div><i>4</i><b>Release<em class="out">Outcome</em></b><span>The orders go through before the cut-off, with every step recorded.</span></button></li>
   </ol>
   <div class="mr3-ai"><span class="ai-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9.500 9.500 5 5M14.500 9.500l-5 5"/></svg></span><span class="ai-t"><b>Same morning:</b> an unapproved AI assistant tried to change a supplier's bank account. Fusion blocked it and asked a person.</span><button type="button" class="jbtn" data-axopen="sec">See the block →</button></div>
-  <div class="mr3-ai mr-next"><span class="ai-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="ai-t"><b>That afternoon:</b> Fusion finds 3 more partner certificates that expire within 72 hours. Maria approves the renewals first.</span><button type="button" class="jbtn" data-axopen="traffic">See the early warnings →</button></div>
+  <div class="mr3-ai mr-next"><span class="ai-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="ai-t"><b>That afternoon:</b> Fusion finds 3 more partner certificates that expire within 72 hours. Maria approves the renewals first.</span><button type="button" class="jbtn" data-axopen="traffic" data-axfocus="#ew-card">See the early warnings →</button></div>
   <p class="mr-tl-note">Illustrative: the point is the order of events, not the minutes.</p>
 </div></section>
 
@@ -6763,7 +6767,7 @@ a.pi-chip:hover{border-color:currentColor}
       <summary>
         <span class="chap-num">01</span>
         <span class="chap-title"><small>The problem</small>The people &amp; where work breaks</span>
-        <span class="chap-desc">Where integration stalls across five stages and four compounding failure loops.</span>
+        <span class="chap-desc">Where integration stalls, in five stages.</span>
         <span class="chap-tag">Start here · 2 min read</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
@@ -6889,21 +6893,21 @@ a.pi-chip:hover{border-color:currentColor}
       <summary>
         <span class="chap-num">02</span>
         <span class="chap-title"><small>The shift &amp; scenarios</small>From legacy pipes to an agentic fabric</span>
-        <span class="chap-desc">Twenty years of integration waves and three visual Before-vs-After transformations.</span>
+        <span class="chap-desc">Twenty years of tools, and three before-and-after cases.</span>
         <span class="chap-tag">3 min read</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
-      <div class="chap-body"><p class="chap-short"><b>In short</b>Each wave of tooling moved data faster but left people as the glue. The new step is agents that prepare work while people keep approving it. Because it sits in the middle of every exchange, it can also warn before things break.</p>
+      <div class="chap-body"><p class="chap-short"><b>In short</b>Each wave moved data faster but left people as the glue. Now agents can prepare the work while people approve it, and warn before things break.</p>
         <section class="fy" id="shift"><div class="wrap">
           <div class="eyebrow">02 · The evolution &amp; scenarios</div>
           <h2>Twenty years of tools that only connected pipes</h2>
-          <p class="lede6">Each wave moved data faster, yet people still chase logs by hand. Now agents prepare the work and people approve it.</p>
+          
 
           <ol class="fy-eras rv">
-            <li style="--i:0"><small>2006</small><b>ESBs &amp; scripts</b><span>Brittle XML buses and custom glue.</span></li>
-            <li style="--i:1"><small>2011</small><b>API gateways</b><span>Secured REST, left MFT and EDI siloed.</span></li>
-            <li style="--i:2"><small>2016</small><b>Cloud iPaaS</b><span>Fast SaaS connectors, outside core MFT/B2B.</span></li>
-            <li style="--i:3"><small>2021</small><b>Federated APIs</b><span>Multi-cloud discovery, manual ops.</span></li>
+            <li style="--i:0"><small>2006</small><b>ESBs &amp; scripts</b></li>
+            <li style="--i:1"><small>2011</small><b>API gateways</b></li>
+            <li style="--i:2"><small>2016</small><b>Cloud iPaaS</b></li>
+            <li style="--i:3"><small>2021</small><b>Federated APIs</b></li>
             <li style="--i:4"><small>2025</small><b>Agent standards</b><span>MCP and A2A let AI call tools. Who it acts as, and who approves it, is still open.</span></li>
             <li style="--i:5" class="now"><small>Now</small><b>Governed agentic fabric</b><span>Agents prepare and connect, people approve, fixed flows carry the volume.</span></li>
           </ol>
@@ -6912,9 +6916,9 @@ a.pi-chip:hover{border-color:currentColor}
             <!-- CARD 01: IT ACTS (VISUAL MICRO-DIAGRAM + HIGH STAKES) -->
             <article class="fy-c rv" data-w="acts" style="--wc:#3D63DD">
               <div class="fy-top">
-                <div class="fy-top-row"><span class="fy-n">01 · CONNECT</span><span class="fy-stakes">€2.4M launch volume (example)</span></div>
+                <div class="fy-top-row"><span class="fy-n">01 · CONNECT</span><span class="fy-stakes">€2.4M at launch (example)</span></div>
                 <b>Onboard 35 partners at peak, in one go</b>
-                <p>Instead of 35 separate tickets: one bundle, tested on a safe copy, ready to approve.</p><span class="fy-proto">In the prototype: Partner Onboarding</span>
+                <p>Instead of 35 separate tickets: one bundle, tested on a safe copy, ready to approve.</p>
               </div>
               <div class="fy-sec">
                 <small>Today · Hand-built connections</small>
@@ -6923,7 +6927,7 @@ a.pi-chip:hover{border-color:currentColor}
                   <span class="mv-chip">B2Bi</span><i class="mv-ar">›</i><span class="mv-chip">MFT</span><i class="mv-ar">›</i><span class="mv-chip">API GW</span>
                   <span class="mv-clock" title="Weeks per partner"><svg class="pi" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
                 </div>
-                <em>35 peak partners · 140 eng-days a quarter · 3 consoles</em>
+                
               </div>
               <div class="fy-sec ag">
                 <small>With the orchestration layer</small>
@@ -6943,7 +6947,7 @@ a.pi-chip:hover{border-color:currentColor}
               <div class="fy-top">
                 <div class="fy-top-row"><span class="fy-n">02 · INVESTIGATE</span><span class="fy-stakes">€14.2M cut-off saved</span></div>
                 <b>Why did the payment stall? One answer, in seconds</b>
-                <p>One question across four systems returns one verified cause.</p><span class="fy-proto">In the prototype: Follow One Order</span>
+                <p>One question across four systems returns one verified cause.</p>
               </div>
               <div class="fy-sec">
                 <small>Today · Four separate consoles</small>
@@ -6953,7 +6957,7 @@ a.pi-chip:hover{border-color:currentColor}
                   <span class="mv-chip">MFT<em>×</em></span>
                   <span class="mv-chip">ERP<em>×</em></span>
                 </div>
-                <em>4 consoles · manual log grep · cut-off missed</em>
+                
               </div>
               <div class="fy-sec ag">
                 <small>With the orchestration layer</small>
@@ -6977,7 +6981,7 @@ a.pi-chip:hover{border-color:currentColor}
               <div class="fy-top">
                 <div class="fy-top-row"><span class="fy-n">03 · ANTICIPATE</span><span class="fy-stakes">€840K/yr reclaimed</span></div>
                 <b>Seen coming, fixed before it breaks</b>
-                <p>It has seen every trace and past fix, so it spots a format change at 02:14 AM. The fix is tested by 08:00.</p><span class="fy-proto">In the prototype: Safety Checks and Executive Reports</span>
+                <p>It has seen every trace and past fix, so it spots a format change at 02:14 AM. The fix is tested by 08:00.</p>
               </div>
               <div class="fy-sec">
                 <small>Today · Fixing it after it breaks</small>
@@ -6985,7 +6989,7 @@ a.pi-chip:hover{border-color:currentColor}
                   <i class="a"></i><i class="b"></i><b>4 weeks</b>
                   <small>02:14 AM drift</small><small>post-mortem</small>
                 </div>
-                <em>silent format breaks and AI cost spikes show up on the bill</em>
+                
               </div>
               <div class="fy-sec ag">
                 <small>With the orchestration layer</small>
@@ -7010,7 +7014,7 @@ a.pi-chip:hover{border-color:currentColor}
       <summary>
         <span class="chap-num">03</span>
         <span class="chap-title"><small>Architecture</small>What it sits between, and how it is built</span>
-        <span class="chap-desc">Where Fusion sits among partners, Axway engines and your ERPs, then how work flows from entry point to record.</span>
+        <span class="chap-desc">Where Fusion sits, and how work flows through it.</span>
         <span class="chap-tag">1 min read</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
@@ -7018,7 +7022,7 @@ a.pi-chip:hover{border-color:currentColor}
         <section class="fig6" id="sits-between">
           <div class="eyebrow">03 · Where it sits</div>
           <h2>What the platform sits between</h2>
-          <p class="lede6">External ecosystems, Axway engines, and your enterprise stack meet at Amplify Fusion with zero rip-and-replace.</p>
+          <p class="lede6">Partners, Axway engines and your systems meet at Fusion. Nothing is replaced.</p>
           <div class="tk3">
             <div style="--tc:#4A3AA7"><i>1</i><b>Three worlds, one fabric</b><span>Partners, Axway runtimes, and your apps converge at Fusion.</span></div>
             <div style="--tc:#4A3AA7"><i>2</i><b>No rip-and-replace</b><span>B2Bi, SecureTransport, and ERPs stay intact as systems of record.</span></div>
@@ -7122,7 +7126,7 @@ a.pi-chip:hover{border-color:currentColor}
 </g>
 </svg></div>
           </figure>
-          <p class="legend-tp"><span><i></i>Exists in the Axway portfolio today (public information)</span><span><i class="d"></i>Proposed in this concept</span></p><p class="fig-cap"><b>How to read it:</b> partners and AI clients on the left, your systems on the right, Axway engines and Fusion in the middle. <b>Example:</b> a supplier's order file arrives, passes the checks at the door, and lands in the ERP, with one trace ID on every hop.</p>
+          <p class="legend-tp"><span><i></i>Exists in the Axway portfolio today (public information)</span><span><i class="d"></i>Proposed in this concept</span></p><p class="fig-cap"><b>Example:</b> a supplier's order file arrives, passes the checks at the door, and lands in the ERP, with one trace ID on every hop.</p>
           <div class="learn">
             <div class="ln-h"><div><b>What Fusion learns by sitting in the middle</b></div><span class="ln-p">Proposed in this concept</span></div>
             <div class="ln-grid"><button type="button" class="ln-t" data-axopen="studio" data-axtab="disc"><i>1</i><b>Map of your systems</b><span>Who depends on what</span></button><button type="button" class="ln-t" data-axopen="studio" data-axtab="registry"><i>2</i><b>Every agent and tool</b><span>Including ones built elsewhere</span></button><button type="button" class="ln-t" data-axopen="trace"><i>3</i><b>Every trace</b><span>One ID across all systems</span></button><button type="button" class="ln-t" data-axopen="patch"><i>4</i><b>Past fixes</b><span>So repeats are recognised</span></button><button type="button" class="ln-t" data-axopen="reports"><i>5</i><b>Partner behaviour</b><span>Formats, certificates, volumes</span></button></div>
@@ -7138,7 +7142,7 @@ a.pi-chip:hover{border-color:currentColor}
         <section class="fig6" id="platform">
           <div class="eyebrow">03 · How it is built</div>
           <h2>The platform, from entry point to record</h2>
-          <p class="lede6">Eight entry points, one Amplify API &amp; AI Gateway, one routing gate, and one hybrid connector boundary.</p>
+          <p class="lede6">Work comes in at the top, passes one gateway, and is done by one engine or one agent.</p>
           <div class="tk3">
             <div style="--tc:#0C2340"><i>1</i><b>One unified gateway</b><span>People, APIs, events, MFT/EDI, and MCP agents share one edge.</span></div>
             <div style="--tc:#0C2340"><i>2</i><b>Eight focused capabilities</b><span>Deterministic engines run volume; scoped agents prep and triage.</span></div>
@@ -7301,7 +7305,7 @@ a.pi-chip:hover{border-color:currentColor}
 </g>
 </svg></div>
           </figure>
-          <p class="legend-tp"><span><i></i>Exists in the Axway portfolio today (public information)</span><span><i class="d"></i>Proposed in this concept</span></p><p class="fig-cap"><b>How to read it:</b> work comes in at the top, passes the gateway, is sorted by the middle layer, and is done by one engine or one agent at the bottom. <b>Example:</b> a partner file arrives by SFTP, the gateway checks it, the router sends it down the fixed flow, and the ERP gets the order.</p>
+          <p class="legend-tp"><span><i></i>Exists in the Axway portfolio today (public information)</span><span><i class="d"></i>Proposed in this concept</span></p><p class="fig-cap"><b>Example:</b> a partner file arrives by SFTP, the gateway checks it, the router sends it down the fixed flow, and the ERP gets the order.</p>
         </section>
       <div class="chap-nx"><button type="button" class="chap-see" data-axopen="sec">See it in the prototype: Approvals &amp; AI Rules <span aria-hidden="true">→</span></button><button type="button" class="chap-next" data-next="sec-04">Next: Trigger in, governed execution out <span aria-hidden="true">→</span></button></div></div>
     </details>
@@ -7310,7 +7314,7 @@ a.pi-chip:hover{border-color:currentColor}
       <summary>
         <span class="chap-num">04</span>
         <span class="chap-title"><small>Runtime execution</small>Trigger in, governed execution out</span>
-        <span class="chap-desc">Deterministic millisecond fast path with agentic triage triggered on exceptions only.</span>
+        <span class="chap-desc">Fixed flows carry the volume. Agents only handle exceptions.</span>
         <span class="chap-tag">1 min read</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
@@ -7318,7 +7322,6 @@ a.pi-chip:hover{border-color:currentColor}
         <section class="fig6" id="lifecycle">
           <div class="eyebrow">04 · The lifecycle</div>
           <h2>Trigger in, governed execution out</h2>
-          <p class="lede6">Healthy payloads commit straight through in milliseconds. Only drift, failures, or policy blocks trigger agentic triage and human approval.</p>
           <div class="tk3">
             <div style="--tc:#B4233C"><i>1</i><b>Fast path first</b><span>Most traffic is valid, so it runs on fixed flows with no model call.</span></div>
             <div style="--tc:#B4233C"><i>2</i><b>Author once, run as code</b><span>An agent drafts the flow once; tested code runs it. Agents step in on exceptions.</span></div>
@@ -7467,7 +7470,7 @@ a.pi-chip:hover{border-color:currentColor}
 <path class="edge e-feed" data-f="feedback" data-t="s4" d="M1076 86 V122" stroke="#B0407E" stroke-width="1.8" stroke-dasharray="5 5" fill="none" marker-end="url(#l7p)"/>
 </svg></div>
           </figure>
-          <p class="fig-cap"><b>How to read it:</b> follow the numbers. Healthy messages go straight through at step 7, and only problems leave the fast path for an agent and a person. <b>Example:</b> a new partner format breaks step 4, an agent drafts a fix, a person approves it, and the held orders replay.</p>
+          <p class="fig-cap"><b>Follow the numbers.</b> <b>Example:</b> a new partner format breaks step 4, an agent drafts a fix, a person approves it, and the held orders replay.</p>
         </section>
       <div class="chap-nx"><button type="button" class="chap-see" data-axopen="patch">See it in the prototype: AI Fix &amp; Test <span aria-hidden="true">→</span></button><button type="button" class="chap-next" data-next="sec-05">Next: Agentic Eval System &amp; Safe Copy <span aria-hidden="true">→</span></button></div></div>
     </details>
@@ -7476,7 +7479,7 @@ a.pi-chip:hover{border-color:currentColor}
       <summary>
         <span class="chap-num">05</span>
         <span class="chap-title"><small>Quality &amp; safety proof</small>Agentic Eval System &amp; Safe Copy</span>
-        <span class="chap-desc">Code checks, approved test suites, and read-only Safe Copy release gates.</span>
+        <span class="chap-desc">Every change is proved on a safe copy first.</span>
         <span class="chap-tag">1 min read</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
@@ -7484,7 +7487,6 @@ a.pi-chip:hover{border-color:currentColor}
         <section class="fig6" id="eval-system">
           <div class="eyebrow">05 · The eval system</div>
           <h2>Prove every flow and agent before production</h2>
-          <p class="lede6">Deterministic code checks run first, versioned YAML suites replay in a PII-scrubbed safe copy, and contract breaks block release automatically.</p>
           <div class="tk3">
             <div style="--tc:#0E7C86"><i>1</i><b>Code checks before judges</b><span>Schema, tool calls, and latency assertions run deterministically first, cutting eval cost (about half in our example).</span></div>
             <div style="--tc:#0E7C86"><i>2</i><b>Read-only safe copy</b><span>Replays YAML suites against real API specs, EDI contracts, and certs with zero production writes.</span></div>
@@ -7665,7 +7667,7 @@ a.pi-chip:hover{border-color:currentColor}
 </g>
 </svg></div>
           </figure>
-          <p class="fig-cap"><b>How to read it:</b> the top row builds tests from real events, and the bottom row is the safe copy where each change is proven before release. <b>Example:</b> yesterday's expired certificate becomes a test that blocks the same mistake tomorrow.</p>
+          <p class="fig-cap"><b>Example:</b> yesterday's expired certificate becomes a test that blocks the same mistake tomorrow.</p>
         </section>
       <div class="chap-nx"><button type="button" class="chap-see" data-axopen="evals">See it in the prototype: Safety Checks <span aria-hidden="true">→</span></button><button type="button" class="chap-next" data-next="sec-06">Next: How we would know it works <span aria-hidden="true">→</span></button></div></div>
     </details>
@@ -7674,7 +7676,7 @@ a.pi-chip:hover{border-color:currentColor}
       <summary>
         <span class="chap-num">06</span>
         <span class="chap-title"><small>The proof</small>How we would know it works</span>
-        <span class="chap-desc">One process, a baseline agreed first, three measures, and a rule for stopping early.</span>
+        <span class="chap-desc">One process, three measures, and a rule for stopping early.</span>
         <span class="chap-tag">1 min read</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
@@ -7682,7 +7684,6 @@ a.pi-chip:hover{border-color:currentColor}
         <section class="prf" id="proof"><div class="wrap">
   <div class="eyebrow">06 · The proof</div>
   <h2>How we would know it works</h2>
-  <p class="lede6">Start with one process and agree today's numbers before anything is built. Keep the pilot small, and decide in advance what counts as success and what means stop.</p>
   <ol class="prf-steps">
     <li><i>1</i><b>Pick one process</b><span>Partner orders into the customer's ERP, with two or three customers.</span></li>
     <li><i>2</i><b>Agree the baseline</b><span>Measure today's numbers together, before any change.</span></li>
@@ -7768,7 +7769,7 @@ a.pi-chip:hover{border-color:currentColor}
     <p>An independent product concept and clickable prototype, by Ashish Anand.</p>
     <span class="ft-chip"><i></i>Illustrative concept</span>
   </div>
-  <nav class="ft-grp" aria-label="Story"><b>Story</b><a href="#maria">The incident</a><a href="#exec-summary">Summary</a><a href="#roadmap">The chapters</a><a href="#sources">Sources</a></nav>
+  <nav class="ft-grp" aria-label="Story"><b>Story</b><a href="#maria">The story</a><a href="#exec-summary">Summary</a><a href="#roadmap">The evidence</a><a href="#sources">Sources</a></nav>
   <div class="ft-grp"><b>Prototype</b><button type="button" data-axopen="traffic">Open the prototype</button></div>
   <div class="ft-grp"><b>Author</b><a href="#about">About the author</a><a href="https://github.com/Ashish-MBA/Axway-Fusion" target="_blank" rel="noopener noreferrer">Source on GitHub</a><a href="#overview">Back to top</a></div>
   <p class="ft-fine"><b>Illustrative product story, interactive prototype &amp; Agentic Eval System.</b> Every figure is made up to show the idea. Savings are costed from sample data, not from any customer.
@@ -9005,8 +9006,8 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
  { id:"quota", t:"Apex Retail retries are rising", d:"The rate limit will be hit at peak.", q:"Apex Retail SFTP retries, 3 to 5", tone:"a" }
  ];
  function ewCard() {
- const ws = S.warnSent || {};
- return `<div class="axp-card ew"><div class="axp-ch"><b>Early warnings</b><small>Nothing changes until a person approves.</small></div><div class="ew-grid">${EW.map(w => `<div class="ew-i ${w.tone}"><b>${esc(w.t)}</b><span>${esc(w.d)}</span>${ws[w.id] ? `<button type="button" class="axp-btn sm" data-go="queue">✓ In the Work Queue, waiting for approval</button>` : `<button type="button" class="axp-btn sm pri" data-act="warn-send" data-v="${w.id}">Send for approval</button>`}</div>`).join("")}</div></div>`;
+ const ws = S.warnSent || {}, up = !!S.approvalsDone["app-cert"];
+ return `<div class="axp-card ew" id="ew-card"><div class="axp-ch"><b>Early warnings</b><small>Nothing changes until a person approves.</small></div><div class="ew-grid">${EW.map(w => `<div class="ew-i ${w.tone}"><b>${esc(w.t)}</b><span>${esc(w.d)}</span>${ws[w.id] ? `<button type="button" class="axp-btn sm" data-go="queue">✓ In the Work Queue, waiting for approval</button>` : `<button type="button" class="axp-btn sm${up ? " pri" : ""}" data-act="warn-send" data-v="${w.id}">Send for approval</button>`}</div>`).join("")}</div></div>`;
  }
  function ewRows() {
  const ws = S.warnSent || {};
@@ -9024,12 +9025,12 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
       <div class="axp-sh">
         <div><small>1 · Live Traffic</small><h2>Everything flowing through your systems</h2><p>APIs, events, file transfers, EDI and AI agent calls, each with its own trace ID.</p></div>
         <div class="axp-sh-r">
-          <button class="axp-btn" data-go="reports">360° Reports (€840K) →</button>
-          <button class="axp-btn pri" data-go="triage">Exception Triage (${excN()}) →</button>
+          <button class="axp-btn q" data-go="reports">360° Reports (€840K) →</button>
+          <button class="axp-btn q" data-go="triage">Exception Triage (${excN()}) →</button>
         </div>
       </div>
       ${heldBanner()}
- ${ewCard()}
+ ${rel ? ewCard() : ""}
       <div class="axp-card">
         <div class="axp-ch"><b>Execution Stream</b><small>Click a row to inspect payload</small></div>
         <div class="axp-pills">
@@ -9050,7 +9051,8 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
           </tr>`).join("")}</tbody>
         </table></div>
       </div>
-      ${estateStrip()}
+      ${rel ? "" : ewCard()}
+ ${estateStrip()}
       <div class="axp-kpis c3">
         ${outcomeTiles("51,240 committed this hour")}
         <div class="axp-kpi r"><div class="axp-kpi-top"><span>Quarantined</span><span class="axp-tr r">${S.approvalsDone["app-cert"]?3:4} groups</span></div><b>${excN()}</b><em>0 lost payloads</em></div>
@@ -11062,6 +11064,7 @@ safe_copy_assert:
     const launcher = el.closest("[data-axopen]");
     if (launcher) {
       e.preventDefault(); openPrototype(launcher.dataset.axopen || "traffic", launcher.hasAttribute("data-axplay")); if (launcher.dataset.axtab) { S.studioTab = launcher.dataset.axtab; render(); }
+ if (launcher.dataset.axfocus) { setTimeout(() => { const t = FS.querySelector(launcher.dataset.axfocus); if (t) t.scrollIntoView({ block: "center", behavior: "auto" }); }, 300); }
       if (launcher.hasAttribute("data-axtour")) { resetDemo(); S.pres = { on: true, i: 0, min: false }; presGo(0); presAutoOn(); }
       return;
     }
@@ -11420,7 +11423,7 @@ var mj=document.getElementById("m-jump");
 if(mj)mj.addEventListener("change",function(){var v=mj.value;mj.value="";if(!v)return;var a=document.querySelector('.tabs a[href="'+v+'"]');if(a)a.click();else{var t=document.querySelector(v);if(t)t.scrollIntoView({behavior:"smooth"})}});
 var lastClick=0;document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".chap-item>summary"))lastClick=Date.now()},true);
 document.addEventListener("toggle",function(e){var d=e.target;if(d&&d.classList&&d.classList.contains("chap-item")&&d.open&&Date.now()-lastClick<500){setTimeout(function(){d.scrollIntoView({behavior:"smooth",block:"start"})},60)}},true);
-var P=[["overview","Top"],["maria","The incident"],["exec-summary","Summary"],["roadmap","The chapters"],["about","About"]];
+var P=[["overview","Top"],["maria","The story"],["exec-summary","Summary"],["roadmap","The evidence"],["about","About"]];
 var pg=document.createElement("button");pg.type="button";pg.id="pager";pg.title="Next section (press N)";var sp0=document.querySelector(".appbar .sp");if(sp0)sp0.after(pg);else document.body.appendChild(pg);
 var idx=0;
 function cur(){var c=0;P.forEach(function(p,i){var el=document.getElementById(p[0]);if(el&&el.getBoundingClientRect().top<140)c=i});return c}
