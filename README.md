@@ -45,6 +45,6 @@ Any static host works. For GitHub Pages, publish `main` from the repository root
 
 ## Notes
 
-- **Who builds it:** Chapter 07 compares building with your own team or an integrator, having an agent write a tested script, and using a unified-API partner such as Merge or Kombo, and suggests a mix. Partner scope is as the vendors describe it publicly. No relationship with them is assumed.
+- **Who builds it:** Chapter 06 compares building with your own team or an integrator, having an agent write a tested script, and using a unified-API partner such as Merge or Kombo, and suggests a mix. Partner scope is as the vendors describe it publicly. No relationship with them is assumed.
 - Competitor and market views are the author's reading of public information, not verified fact.
 - Sample data only. No customer data is used anywhere.
