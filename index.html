@@ -6621,6 +6621,18 @@ a.pi-chip:hover{border-color:currentColor}
 .chap-grp{display:flex;align-items:center;gap:10px;margin:14px 2px 0;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
 .chap-grp::after{content:"";flex:1;height:1px;background:var(--line)}
 .chap-grp:first-child{margin-top:0}
+/* round 42: tiles say which scene they power */
+.ln-t.b1{--bc:#3D63DD}.ln-t.b2{--bc:#1F8A5B}.ln-t.b3{--bc:#7B3FE4}
+.ln-t em{display:flex;align-items:center;gap:7px;font-style:normal;font-size:13px;font-weight:800;color:var(--bc)}
+.ln-t em i{width:20px;height:20px;font-size:11px;background:var(--bc)}
+.ln-t:hover{border-color:var(--bc)}
+html.dark .ln-t.b1{--bc:#8EA6F5}html.dark .ln-t.b2{--bc:#4FC48C}html.dark .ln-t.b3{--bc:#B592F5}
+html.dark .ln-t em i{color:#061116}
+.ln-rh{margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.ln-rh+.ln-rules{border-top:0;padding-top:10px}
+.why-more{margin:16px 0 0;font-size:15px}
+.why-more a{font-weight:700;color:var(--accent,#3D63DD);text-decoration:none}
+.why-more a:hover{text-decoration:underline}
 
 </style>
 </head><body>
@@ -6704,9 +6716,9 @@ a.pi-chip:hover{border-color:currentColor}
     <p>Her job: every order out before the bank cut-off. Overnight, a partner's certificate expired, so 14 orders wait at the gateway.</p>
     <div class="mr-stats"><span class="st hot"><i class="pulse"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>14 min to cut-off</span></div></div>
   </div>
-  <div class="mr-beat b1"><i>1</i><b>Connect safely</b><span>AI agents work under one set of rules.</span></div>
-<div class="mr3-ai"><span class="ai-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9.500 9.500 5 5M14.500 9.500l-5 5"/></svg></span><span class="ai-t"><b>Same morning:</b> an unapproved AI assistant tried to change a supplier's bank account. Fusion blocked it and asked a person.</span><button type="button" class="jbtn" data-axopen="sec">See the block →</button></div>
-<div class="mr-beat b2"><i>2</i><b>Investigate</b><span>One cause, found across four systems.</span></div>
+  <div class="mr-beat b1"><i>1</i><b>Connect safely</b><span>Already in place: AI agents work under one set of rules.</span></div>
+<div class="mr3-ai"><span class="ai-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9.500 9.500 5 5M14.500 9.500l-5 5"/></svg></span><span class="ai-t"><b>Earlier that morning:</b> an unapproved AI assistant tried to change a supplier's bank account. Fusion blocked it and asked a person.</span><button type="button" class="jbtn" data-axopen="sec">See the block →</button></div>
+<div class="mr-beat b2"><i>2</i><b>Investigate</b><span>The same layer finds one cause across four systems.</span></div>
 <div class="mr-tl" id="mr-tl">
     <div class="mr-lane axis"><span></span><div class="bar-axis"><span style="left:0">9:46 · Alert</span><span class="cut" style="left:var(--cut)">10:00 · Bank cut-off</span></div></div>
     <div class="mr-lane"><b>Today</b><div class="bar"><i class="fill bad"></i><em class="cons"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>API gateway</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>B2B</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>File transfer</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>ERP</span><u>logs matched by hand</u></em><span class="mr-flag">may miss the cut-off</span></div></div>
@@ -6718,7 +6730,7 @@ a.pi-chip:hover{border-color:currentColor}
     <li><button type="button" data-axopen="trace"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><rect class="doc" x="32" y="12" width="176" height="52" rx="26"/><circle class="av" cx="58" cy="38" r="15"/><circle class="avh" cx="58" cy="34" r="5"/><path class="avb" d="M49 46c1-5 5-7 9-7s8 2 9 7"/><text class="nm" x="82" y="35">Named approver</text><text class="cap" x="82" y="49">Recorded in the audit log</text><g class="stamp"><circle cx="186" cy="38" r="13"/><path d="m180 38 4 4 7-8"/></g></svg></div><i>3</i><b>Approve</b><span>A person approves it, and the name goes on the record.</span></button></li>
     <li><button type="button" data-axopen="traffic"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><circle class="od" cx="46" cy="24" r="5" style="--n:0"/><circle class="od" cx="67" cy="24" r="5" style="--n:1"/><circle class="od" cx="88" cy="24" r="5" style="--n:2"/><circle class="od" cx="109" cy="24" r="5" style="--n:3"/><circle class="od" cx="130" cy="24" r="5" style="--n:4"/><circle class="od" cx="151" cy="24" r="5" style="--n:5"/><circle class="od" cx="172" cy="24" r="5" style="--n:6"/><circle class="od" cx="46" cy="44" r="5" style="--n:7"/><circle class="od" cx="67" cy="44" r="5" style="--n:8"/><circle class="od" cx="88" cy="44" r="5" style="--n:9"/><circle class="od" cx="109" cy="44" r="5" style="--n:10"/><circle class="od" cx="130" cy="44" r="5" style="--n:11"/><circle class="od" cx="151" cy="44" r="5" style="--n:12"/><circle class="od" cx="172" cy="44" r="5" style="--n:13"/><text class="eur" x="120" y="70">€14.2M on time</text></svg><span class="rel-n"><b>14</b> held</span></div><i>4</i><b>Release<em class="out">Outcome</em></b><span>The orders go through before the cut-off, with every step recorded.</span></button></li>
   </ol>
-  <div class="mr-beat b3"><i>3</i><b>Anticipate</b><span>The next problem, flagged before it breaks.</span></div>
+  <div class="mr-beat b3"><i>3</i><b>Anticipate</b><span>The same layer flags the next problem before it breaks.</span></div>
 <div class="mr3-ai mr-next"><span class="ai-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="ai-t"><b>That afternoon:</b> Fusion finds 3 more partner certificates that expire within 72 hours. Maria approves the renewals first.</span><button type="button" class="jbtn" data-axopen="traffic" data-axfocus="#ew-card">See the early warnings →</button></div>
   <p class="mr-tl-note">Illustrative: the point is the order of events, not the minutes.</p>
 </div></section>
@@ -6726,14 +6738,16 @@ a.pi-chip:hover{border-color:currentColor}
 <div class="eyebrow">Why it can do all three</div>
 <h2 id="why-t">Because it sits in the middle of every exchange</h2>
 <div class="learn">
-            <div class="ln-h"><div><b>What it learns there</b></div><span class="ln-p">Proposed in this concept</span></div>
-            <div class="ln-grid"><button type="button" class="ln-t" data-axopen="studio" data-axtab="disc"><i>1</i><b>Map of your systems</b><span>Who depends on what</span></button><button type="button" class="ln-t" data-axopen="studio" data-axtab="registry"><i>2</i><b>Every agent and tool</b><span>Including ones built elsewhere</span></button><button type="button" class="ln-t" data-axopen="trace"><i>3</i><b>Every trace</b><span>One ID across all systems</span></button><button type="button" class="ln-t" data-axopen="patch"><i>4</i><b>Past fixes</b><span>So repeats are recognised</span></button><button type="button" class="ln-t" data-axopen="traffic" data-axfocus="#ew-card"><i>5</i><b>Partner behaviour</b><span>Formats, certificates, volumes</span></button></div>
+            <div class="ln-h"><div><b>What it learns there</b></div><span class="ln-p">Design intent, not shipped features</span></div>
+            <div class="ln-grid"><button type="button" class="ln-t b1" data-axopen="studio" data-axtab="disc"><em><i>1</i>Connect safely</em><b>Map of your systems</b><span>Who depends on what</span></button><button type="button" class="ln-t b1" data-axopen="studio" data-axtab="registry"><em><i>1</i>Connect safely</em><b>Every agent and tool</b><span>Including ones built elsewhere</span></button><button type="button" class="ln-t b2" data-axopen="trace"><em><i>2</i>Investigate</em><b>Every trace</b><span>One ID across all systems</span></button><button type="button" class="ln-t b2" data-axopen="patch"><em><i>2</i>Investigate</em><b>Past fixes</b><span>So repeats are recognised</span></button><button type="button" class="ln-t b3" data-axopen="traffic" data-axfocus="#ew-card"><em><i>3</i>Anticipate</em><b>Partner behaviour</b><span>Formats, certificates, volumes</span></button></div>
+            <div class="ln-rh">Trust rules</div>
             <ul class="ln-rules">
               <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span><b>Keeps</b> the map, traces and fix history.</span></li>
               <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span><b>Never keeps</b> message contents. Sharing across customers is opt-in.</span></li>
               <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/></svg><span><b>Never acts alone.</b> A person approves.</span></li>
               <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Sharpens with history.</b> Warnings start simple and improve over a few weeks.</span></li>
             </ul>
+            <p class="why-more"><a href="#sec-02" data-jump="sec-02">See how it is built: Chapter 02 →</a></p>
           </div>
 </div></section>
 
