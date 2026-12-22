@@ -6634,7 +6634,7 @@ html.dark .ln-t em i{color:#061116}
 .why-more a{font-weight:700;color:var(--accent,#3D63DD);text-decoration:none}
 .why-more a:hover{text-decoration:underline}
 /* round 46: the summary names every problem and finishes each row */
-.xs-t .pb-grid{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;font-size:inherit}
+.xs-t .pb-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;font-size:inherit}
 .xs-t .pb-grid>li{padding:12px 14px;display:flex;gap:12px;align-items:flex-start;background:var(--surface2);border:1px solid var(--line);border-radius:12px;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,border-color .25s}
 .xs-t .pb-grid>li::before{display:none}
 .xs-t .pb-grid>li:hover{transform:translateY(-2px);border-color:rgba(228,0,43,.35);box-shadow:0 12px 24px -18px rgba(19,38,58,.45)}
@@ -6649,6 +6649,7 @@ html.dark .ln-t em i{color:#061116}
 .pb-eg b{color:var(--ink)}
 .xs-t .sl-lead{max-width:none;margin:0 0 10px;font-size:16px}
 .sl-grid,.wy-grid,.rk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.sl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .sl-c{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid var(--line);border-top:3px solid var(--c);border-radius:12px;background:linear-gradient(180deg,color-mix(in srgb,var(--c) 9%,transparent),transparent 62%),var(--surface);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
 .sl-c:hover{transform:translateY(-2px);box-shadow:0 12px 24px -18px rgba(19,38,58,.45)}
 .sl-c b em{background:var(--c);color:#fff}
@@ -6670,6 +6671,8 @@ html.dark .ln-t em i{color:#061116}
 .rk-c span{font-size:14.5px;line-height:1.4;font-weight:600;color:var(--ink)}
 html.dark .pb-i,html.dark .pb-grid b em,html.dark .xs-t .sl-c small i{color:#FF8FA2}
 html.dark .pr-steps small{color:#5BD9A1}
+@media(min-width:1500px){.xs-t .pb-grid,.sl-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:560px){.xs-t .pb-grid,.sl-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:no-preference){.pb-eg i{animation:pbDot 1.8s ease-in-out infinite}@keyframes pbDot{0%,100%{box-shadow:0 0 0 0 rgba(228,0,43,.45)}50%{box-shadow:0 0 0 6px rgba(228,0,43,0)}}}
 /* round 45: the prototype plays the story by itself */
 .jp{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;width:min(1000px,calc(100% - 24px));background:#0B1620;color:#E8EEF3;border:1px solid rgba(255,255,255,.14);border-radius:16px;box-shadow:0 18px 48px rgba(3,10,18,.5);overflow:hidden}
@@ -6721,11 +6724,12 @@ html.dark .pr-steps small{color:#5BD9A1}
 .axp-hbtn.jp-start{background:rgba(242,201,76,.2);border-color:rgba(242,201,76,.5)}
 .axp-hbtn.jp-start:hover{background:rgba(242,201,76,.32)}
 @media(min-width:901px) and (max-width:1440px){#axp-role-sel{width:188px!important;min-width:0}.axp-top{gap:5px}}
+.jp-tab span{display:none}.jp-tab.on span{display:inline}
+.jp-tab{padding-right:6px}.jp-tab.on{padding-right:12px}
 @media(max-width:900px){
  .axp-hbtn.jp-start .pt{display:none}
  .jp-row{flex-wrap:wrap}
  .jp-tabs{order:1;width:100%}
- .jp-tab span{display:none}.jp-tab.on span{display:inline}
  .jp-cap{order:2;flex:1 1 100%}
  .jp-ctl{order:3;width:100%}.jp-ctl .ex{margin-left:auto}
  .axfs.jp-on .axp-main{padding-bottom:190px}
@@ -6873,8 +6877,8 @@ html.dark .pr-steps small{color:#5BD9A1}
     </div>
 
     <div class="xs-rows">
-      <div class="xs-row" style="--k:0"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span><b>The problems</b></div><div class="xs-t"><ul class="pb-grid"><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.4"/><circle cx="18" cy="12" r="2.4"/><path d="M8.6 12h1.4M14 12h1.4"/></svg></span><div class="pb-b"><b><em>1</em>Disconnected</b><span class="pb-t">Each system and partner has its own tool, rules and view.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.5-4M4 13a8 8 0 0 0 14.5 4"/><path d="M5 3v4h4M19 21v-4h-4"/></svg></span><div class="pb-b"><b><em>2</em>Slow to integrate</b><span class="pb-t">Every new partner or agent means redoing the same maps and checks.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 6h8M6 8v4a6 6 0 0 0 6 6h4"/></svg></span><div class="pb-b"><b><em>3</em>Not orchestrated</b><span class="pb-t">Steps across APIs, files, B2B and ERP are stitched together by people.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.2-4.2M9.6 9.4a1.6 1.6 0 1 1 2.2 1.5c-.5.3-.8.6-.8 1.1"/></svg></span><div class="pb-b"><b><em>4</em>Hard to investigate</b><span class="pb-t">Four dashboards say fine, yet nobody can find the one cause.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="8" width="14" height="10" rx="3"/><path d="M12 4v4M9.5 13h.01M14.5 13h.01"/></svg></span><div class="pb-b"><b><em>5</em>Ungoverned agents</b><span class="pb-t">Nobody can say which agents reach the ERP, or what they did.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path d="M12 9v4l2.5 1.5M9 3h6"/></svg></span><div class="pb-b"><b><em>6</em>Found too late</b><span class="pb-t">Expiring certificates and format changes show up as live failures.</span></div></li></ul><p class="pb-eg"><i></i><span><b>Example:</b> one expired certificate held &euro;14.2M of orders while four tools each said all was fine.</span> <button type="button" class="xs-link" data-axopen="traffic" data-axjourney="1" data-axchain="0">Watch it play &rarr;</button></p></div><a class="xs-d" href="#sec-01" data-jump="sec-01">Chapter 01 →</a></div>
-      <div class="xs-row" style="--k:1"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></span><b>Solution</b></div><div class="xs-t"><p class="sl-lead">One layer in the middle of every exchange does three jobs. A person approves every change.</p><div class="sl-grid"><div class="sl-c" style="--c:#3D63DD"><b><em>1</em>Connect safely</b><span>APIs, files, B2B, ERP and AI agents run under one set of rules.</span><small>Answers <i>1</i><i>2</i><i>3</i><i>5</i></small></div><div class="sl-c" style="--c:#1F8A5B"><b><em>2</em>Investigate across systems</b><span>One question across all of them returns one verified cause.</span><small>Answers <i>4</i></small></div><div class="sl-c" style="--c:#7B3FE4"><b><em>3</em>See problems coming</b><span>Warns before a certificate, format or quota breaks.</span><small>Answers <i>6</i></small></div></div></div><a class="xs-d" href="#sec-02" data-jump="sec-02">Chapter 02 →</a></div>
+      <div class="xs-row" style="--k:0"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span><b>The problems</b></div><div class="xs-t"><ul class="pb-grid"><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.4"/><circle cx="18" cy="12" r="2.4"/><path d="M8.6 12h1.4M14 12h1.4"/></svg></span><div class="pb-b"><b><em>1</em>Disconnected</b><span class="pb-t">Each system and partner has its own tool, rules and view.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.5-4M4 13a8 8 0 0 0 14.5 4"/><path d="M5 3v4h4M19 21v-4h-4"/></svg></span><div class="pb-b"><b><em>2</em>Slow to integrate</b><span class="pb-t">Every new partner or agent means redoing the same maps and checks.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 6h8M6 8v4a6 6 0 0 0 6 6h4"/></svg></span><div class="pb-b"><b><em>3</em>Not orchestrated</b><span class="pb-t">Steps across APIs, files, B2B and ERP are stitched together by people.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.2-4.2M9.6 9.4a1.6 1.6 0 1 1 2.2 1.5c-.5.3-.8.6-.8 1.1"/></svg></span><div class="pb-b"><b><em>4</em>Hard to investigate</b><span class="pb-t">Four dashboards say fine, yet nobody can find the one cause.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="8" width="14" height="10" rx="3"/><path d="M12 4v4M9.5 13h.01M14.5 13h.01"/></svg></span><div class="pb-b"><b><em>5</em>Ungoverned agents</b><span class="pb-t">Nobody can say which agents reach the ERP, or what they did.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path d="M12 9v4l2.5 1.5M9 3h6"/></svg></span><div class="pb-b"><b><em>6</em>Found too late</b><span class="pb-t">Expiring certificates and format changes show up as live failures.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M15.5 18.5h5"/></svg></span><div class="pb-b"><b><em>7</em>No big picture</b><span class="pb-t">Leaders cannot see what is connected, where it is slow or what it costs.</span></div></li><li><span class="pb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></span><div class="pb-b"><b><em>8</em>Reports by hand</b><span class="pb-t">Audit proof and savings figures are pulled together from many consoles, weeks later.</span></div></li></ul><p class="pb-eg"><i></i><span><b>Example:</b> one expired certificate held &euro;14.2M of orders while four tools each said all was fine.</span> <button type="button" class="xs-link" data-axopen="traffic" data-axjourney="1" data-axchain="0">Watch it play &rarr;</button></p></div><a class="xs-d" href="#sec-01" data-jump="sec-01">Chapter 01 →</a></div>
+      <div class="xs-row" style="--k:1"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></span><b>Solution</b></div><div class="xs-t"><p class="sl-lead">One layer in the middle of every exchange does four jobs. A person approves every change.</p><div class="sl-grid"><div class="sl-c" style="--c:#3D63DD"><b><em>1</em>Connect safely</b><span>APIs, files, B2B, ERP and AI agents run under one set of rules.</span><small>Answers <i>1</i><i>2</i><i>3</i><i>5</i></small></div><div class="sl-c" style="--c:#1F8A5B"><b><em>2</em>Investigate across systems</b><span>One question across all of them returns one verified cause.</span><small>Answers <i>4</i></small></div><div class="sl-c" style="--c:#7B3FE4"><b><em>3</em>See problems coming</b><span>Warns before a certificate, format or quota breaks.</span><small>Answers <i>6</i></small></div><div class="sl-c" style="--c:#C2570C"><b><em>4</em>Know the whole picture</b><span>One view of cost, speed and value, with every fix costed and owned.</span><small>Answers <i>7</i><i>8</i></small></div></div></div><a class="xs-d" href="#sec-02" data-jump="sec-02">Chapter 02 →</a></div>
       <div class="xs-row" style="--k:2"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l6-6 4 4 6-7M15 8h5v5"/></svg></span><b>Why Axway, why now</b></div><div class="xs-t"><div class="wy-grid"><div class="wy-c" style="--c:#12B76A"><small>Already true</small><span>Axway&#39;s products already move partner orders, files and API calls.</span></div><div class="wy-c" style="--c:#E8A317"><small>Still open</small><span>Agent standards are arriving, but who approves what an agent does is not settled.</span></div><div class="wy-c" style="--c:#3D63DD"><small>New in this concept</small><span>One layer on top: shared rules, causes found across systems, early warnings.</span></div></div><p class="wy-src"><a class="pi-chip" href="#sources">From public information</a></p></div><a class="xs-d" href="#sec-03" data-jump="sec-03">Chapter 03 →</a></div>
       <div class="xs-row xs-ask" style="--k:3"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span><b>Proposal</b></div><div class="xs-t"><p class="pr-lead"><b>Run a pilot with two or three customers on one process:</b> partner orders reaching the customer&#39;s ERP.</p><div class="pr-steps"><div><small>Measure</small><span>Time to find a cause and missed cut-offs, against today&#39;s numbers.</span></div><div><small>Stop early</small><span>If those numbers don&#39;t improve.</span></div></div></div><a class="xs-d" href="#sec-06" data-jump="sec-06">Chapter 06 →</a></div>
       <div class="xs-row" style="--k:4"><div class="xs-l"><span class="xs-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><b>Top risks</b></div><div class="xs-t"><div class="rk-grid"><div class="rk-c"><b>Data trust</b><i>Will customers let it see their data?</i><span>Keep only the map and traces.</span></div><div class="rk-c"><b>Cloud gateways</b><i>Each cloud enforces its own rules.</i><span>Stay neutral across clouds.</span></div><div class="rk-c"><b>Approval bottleneck</b><i>Too many approvals slow people down.</i><span>Narrow what needs a person.</span></div></div></div><a class="xs-d" href="#sec-06" data-jump="sec-06">Chapter 06 →</a></div>
@@ -7814,7 +7818,7 @@ html.dark .pr-steps small{color:#5BD9A1}
         <span class="chap-tag">1 min read</span>
         <span class="chap-chev" aria-hidden="true"></span>
       </summary>
-      <div class="chap-body"><p class="chap-short"><b>In short</b>Pick one process, agree the baseline, run a small pilot, and stop early if the numbers do not move.</p><p class="chap-map"><span class="cm-l">Where you see it in the prototype</span><span class="chip">The three measures → Executive Reports</span></p>
+      <div class="chap-body"><p class="chap-short"><b>In short</b>Pick one process, agree the baseline, run a small pilot, and stop early if the numbers do not move.</p><p class="chap-map"><span class="cm-l">Where you see it in the prototype</span><span class="chip">The three measures → Business Insights</span></p>
         <section class="prf" id="proof"><div class="wrap">
   <div class="eyebrow">06 · The proof</div>
   <h2>How we would know it works</h2>
@@ -7833,7 +7837,7 @@ html.dark .pr-steps small{color:#5BD9A1}
   <div class="prf-stop"><span class="prf-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg></span><div><b>Stop early if</b> the first two measures do not move within the pilot window, or approvals take longer than fixing it by hand would have.</div></div>
   <p class="prf-note">These are placeholders, not promises. Every baseline comes from the pilot customers' own data. Early warnings need a few weeks of history, so judge them last.</p>
 </div></section>
-      <div class="chap-nx"><button type="button" class="chap-see" data-axopen="reports">See it in the prototype: Executive Reports <span aria-hidden="true">→</span></button><a class="chap-next" href="#about">Next: About the author <span aria-hidden="true">→</span></a></div></div>
+      <div class="chap-nx"><button type="button" class="chap-see" data-axopen="reports" data-axjourney="3" data-axchain="0">See it in the prototype: Business Insights <span aria-hidden="true">→</span></button><a class="chap-next" href="#about">Next: About the author <span aria-hidden="true">→</span></a></div></div>
     </details>
 
       </div>
@@ -8906,7 +8910,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
     { id: "onboard",  grp: "Resolve & onboard",    ic: "✚",  lbl: "Partner Onboarding",     role: "eng",  cap: "1-action onboarding bundle across B2Bi, SecureTransport, Fusion & MCP allowlist." },
     { id: "sec",      grp: "Connect safely",   ic: "🛡", lbl: "Approvals & AI Rules",     role: "sec",  cap: "Two-person approvals for certificates, mapping fixes and onboarding, plus blocked MCP writes." },
     { id: "evals",    grp: "Connect safely",   ic: "✓",  lbl: "Safety Checks",           role: "sec",  cap: "Tests on a safe copy of production: 0 contract breaks, 0 duplicates, 0 personal-data leaks." },
-    { id: "reports",  grp: "Anticipate & build", ic: "▥",  lbl: "Executive Reports",       role: "lead", cap: "Three leadership analyses: €840K of costed fixes, latency bottlenecks, and live AI spend." },
+    { id: "reports",  grp: "Anticipate & build", ic: "▥",  lbl: "Business Insights",       role: "lead", cap: "What Fusion learned from every exchange: €840K of costed fixes, the slowest hop, and live AI spend." },
     { id: "studio",   grp: "Anticipate & build", ic: "✦",  lbl: "Studio",                 role: "lead", cap: "Build, run and govern integrations, skills, agents and workflows. AI drafts, fixed flows carry the volume, and every agent stays inside written limits." }
   ];
 
@@ -9160,7 +9164,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
       <div class="axp-sh">
         <div><small>1 · Live Traffic</small><h2>Everything flowing through your systems</h2><p>APIs, events, file transfers, EDI and AI agent calls, each with its own trace ID.</p></div>
         <div class="axp-sh-r">
-          <button class="axp-btn q" data-go="reports">360° Reports (€840K) →</button>
+          <button class="axp-btn q" data-go="reports">Business Insights (€840K) →</button>
           <button class="axp-btn q" data-go="triage">Exception Triage (${excN()}) →</button>
         </div>
       </div>
@@ -9491,7 +9495,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
         <div class="axp-sh-r">
           <button type="button" class="axp-btn pri" data-axeval="1">Open Full Eval Canvas ↗</button>
           <button class="axp-btn ${S.evalCaseAdded?"ok":"pri"}" data-act="add-eval" ${S.evalCaseAdded?"disabled":""}>${S.evalCaseAdded?"✓ G1 Case Added":"+ Add G1 to YAML Suite"}</button>
-          <button class="axp-btn red" data-go="reports">360° Analysis &amp; Reports →</button>
+          <button class="axp-btn red" data-go="reports">Business Insights →</button>
         </div>
       </div>
       <div class="axp-kpis">
@@ -9811,7 +9815,7 @@ safe_copy_assert:
     if (S.sav.st === "run") queueMicrotask(savPaint);
     return `<div class="axp-scr">
       <div class="axp-sh">
-        <div><small>10 · Executive Reports</small><h2>Three analyses for leaders</h2><p>Headline findings first, costed fixes, simulators and one-click approvals.</p></div>
+        <div><small>10 · Business Insights</small><h2>What Fusion learned from every exchange</h2><p>Costed fixes, the slowest hop and the AI bill, each ready to send to its owner.</p></div>
         <div class="axp-sh-r">
           <button class="axp-btn" data-act="export-pack">⬇ Audit Pack</button>
           <button class="axp-btn pri" data-go="studio">Studio →</button>
@@ -9820,14 +9824,14 @@ safe_copy_assert:
       ${S.approvalsDone["app-cert"] ? `<div class="axp-banner g"><b>Today:</b><span>€14.2M of held orders were released with ${clkFmt(S.incLeft || 0)} to spare. The certificate finding below is the follow-up.</span></div>` : ""}
 
       <div class="axp-tabs">
-        <button class="${S.repTab==="r360"?"on":""}" data-act="reptab" data-v="r360">1 · 360° Value &amp; Costed Fixes</button>
+        <button class="${S.repTab==="r360"?"on":""}" data-act="reptab" data-v="r360">1 · Value &amp; Costed Fixes</button>
         <button class="${S.repTab==="sys"?"on":""}" data-act="reptab" data-v="sys">2 · Hybrid Latency &amp; Bottlenecks</button>
         <button class="${S.repTab==="fin"?"on":""}" data-act="reptab" data-v="fin">3 · Partner Drift &amp; AI FinOps Simulator</button>
       </div>
 
       ${S.repTab==="r360" ? `
         <div class="axw-ask">
-          <span class="axw-ask-lbl">✦ Ask 360°</span>
+          <span class="axw-ask-lbl">✦ Ask Fusion</span>
           <button class="axw-qbtn ${S.ask360Q==="savings"?"on":""}" data-act="sav-run">Find me savings</button>
           <button class="axw-qbtn ${S.ask360Q==="sla"?"on":""}" data-act="ask360" data-v="sla">Where will we breach SLA before 10:00?</button>
           <button class="axw-qbtn ${S.ask360Q==="drift"?"on":""}" data-act="ask360" data-v="drift">Which AI &amp; gateway controls are drifting?</button>
@@ -10453,7 +10457,7 @@ safe_copy_assert:
       ${rows.map(r => `<div class="dec-r"><div><small>${r.t}</small><b>${r.a}</b></div><div>${r.c}</div><span class="axp-chip ${r.r[0]}">${r.r[1]}</span></div>`).join("")}</div>`;
   }
 
-  // ---------- shared outcome numbers (estate view, Live Traffic, Executive Reports) ----------
+  // ---------- shared outcome numbers (estate view, Live Traffic, Business Insights) ----------
   function outcomeTiles(sub) {
     return `<div class="axp-kpi g"><div class="axp-kpi-top"><span>Straight-through</span><span class="axp-tr g">▲ 0.3%</span></div><b>99.4%</b><em>${sub}</em></div>
       <div class="axp-kpi b"><div class="axp-kpi-top"><span>Cost per message</span><span class="axp-tr g">AI included</span></div><b>€0.25<small> per 1,000</small></b><em>Includes €0.04 for model calls</em></div>
@@ -11128,7 +11132,7 @@ safe_copy_assert:
     if (!q.trim()) return;
     S.chatMsgs.push({ who: "u", text: q });
     const lq = q.toLowerCase();
-    let r = "99.4% straight-through across runtimes; 6 costed fixes worth €840K/yr are ready in 360° Analysis.", btn = ["reports", "Open 360° Reports"];
+    let r = "99.4% straight-through across runtimes; 6 costed fixes worth €840K/yr are ready in Business Insights.", btn = ["reports", "Open Business Insights"];
     const ia = !lq.includes("saving") && /8842|stall|nordic|cert|order|cut-?off|next step|what next|what should|stuck|held|audit|who approved|who signed/.test(lq) ? incAnswer(lq) : null;
     if (ia) { r = ia[0]; btn = ia[1]; }
     else if (lq.includes("840") || lq.includes("saving")) { S.repTab = "r360"; r = "6 costed fixes total €840K/yr across Partner Onboarding (€280K), B2Bi Drift (€195K), ERP/MFT Ops (€217K), and AI FinOps/Audit (€148K)."; btn = ["reports", "View €840K Plan"]; }
@@ -11198,7 +11202,7 @@ safe_copy_assert:
     if (!el) return;
     const launcher = el.closest("[data-axopen]");
     if (launcher) {
-      e.preventDefault(); const jl = launcher.dataset.axjourney; openPrototype(jl !== undefined ? ["studio", "traffic", "traffic"][+jl] || "traffic" : launcher.dataset.axopen || "traffic", launcher.hasAttribute("data-axplay")); if (jl !== undefined) { window.__axJP.start(+jl, +(launcher.dataset.axstep || 0), launcher.dataset.axchain !== "0"); return; } if (launcher.dataset.axtab) { S.studioTab = launcher.dataset.axtab; render(); }
+      e.preventDefault(); const jl = launcher.dataset.axjourney; openPrototype(jl !== undefined ? ["studio", "traffic", "traffic", "reports"][+jl] || "traffic" : launcher.dataset.axopen || "traffic", launcher.hasAttribute("data-axplay")); if (jl !== undefined) { window.__axJP.start(+jl, +(launcher.dataset.axstep || 0), launcher.dataset.axchain !== "0"); return; } if (launcher.dataset.axtab) { S.studioTab = launcher.dataset.axtab; render(); }
  if (launcher.dataset.axfocus) { setTimeout(() => { const t = FS.querySelector(launcher.dataset.axfocus); if (t) t.scrollIntoView({ block: "center", behavior: "auto" }); }, 300); }
       if (launcher.hasAttribute("data-axtour")) { resetDemo(); S.pres = { on: true, i: 0, min: false }; presGo(0); presAutoOn(); }
       return;
@@ -11268,7 +11272,7 @@ safe_copy_assert:
     else if (act === "sav-send") { const n = Object.keys(S.sav.plan).filter(k => S.sav.plan[k]).length; S.sav.sent = true; pushNotif("Savings finder", n + " new " + (n === 1 ? "saving" : "savings") + " sent to owners", "Each owner agrees how it will be measured."); showToast("Sent " + n + " to owners", () => { S.sav.sent = false; render(); }); render(); }
     else if (act === "sav-ex") { S.sav.ex = !S.sav.ex; render(); }
     else if (act === "ask360") { S.ask360Q = actEl.dataset.v; render(); }
-    else if (act === "send-fixes") { S.fixesSent = true; pushNotif("360° Reports", "6 costed fixes (€840K/yr) sent", "Dispatched to Integration, B2B, MFT, and Security owners."); showToast("Sent all 6 costed fixes to owners", () => { S.fixesSent = false; }); render(); }
+    else if (act === "send-fixes") { S.fixesSent = true; pushNotif("Business Insights", "6 costed fixes (€840K/yr) sent", "Dispatched to Integration, B2B, MFT, and Security owners."); showToast("Sent all 6 costed fixes to owners", () => { S.fixesSent = false; }); render(); }
     else if (act === "tmode") { S.trendMode = actEl.dataset.v; render(); }
     else if (act === "fd-sim") { S.fdState[actEl.dataset.id] = "sim"; showToast("Safe-copy simulation complete · 0 regressions"); render(); }
     else if (act === "fd-apply") { S.fdState[actEl.dataset.id] = "ask"; render(); }
@@ -11437,7 +11441,7 @@ safe_copy_assert:
   const jsleep = ms => new Promise(r => setTimeout(r, ms / JSPEED));
   const jq = sel => MAIN.querySelector(sel);
   const jtested = () => { if (S.certTested) return; S.incTraced = true; S.certTested = true; S.certTest = { st: "done", n: INC_N, rid: (S.certTest && S.certTest.rid) || 0 }; };
-  const jresolve = () => { if (S.approvalsDone["app-cert"]) return false; jtested(); S.reqd = true; S.approvalsDone["app-cert"] = true; S.certSigner = "Daniel Moreau"; return true; };
+  const jresolve = () => { if (S.approvalsDone["app-cert"]) return false; jtested(); S.reqd = true; S.approvalsDone["app-cert"] = true; S.certSigner = "Daniel Moreau"; if (S.incLeft == null) S.incLeft = clockLeft(); return true; };
 
   const JOURNEYS = [
     { n: "Connect safely", c: "#3D63DD", tag: "AI agents work under one set of rules.",
@@ -11545,13 +11549,78 @@ safe_copy_assert:
           await c.look(".axp-tbl", ".axp-card");
           await c.wait(3600); } }
       ] }
+
+    ,{ n: "Know the whole picture", short: "Insights", c: "#C2570C", tag: "By evening: what all of it is worth, in one view.",
+      prep(carry) { if (!carry) resetDemo(); S.repTab = "r360"; S.ask360Q = "savings"; go("reports", false); },
+      steps: [
+        { async run(c) {
+          S.repTab = "r360";
+          await c.go("reports", { force: true });
+          c.cap("Ask in plain words", "Fusion holds the map, the traces and the rules, so leaders can just ask.");
+          await c.look(".axw-ask");
+          await c.wait(1500);
+          await c.press('[data-act="ask360"][data-v="drift"]');
+          await c.wait(500);
+          c.cap("One answer from the whole map", "3 of 118 controls are drifting. None are failing yet.");
+          await c.look(".axw-ans", null, 900);
+          await c.wait(3200); } },
+        { async run(c) {
+          S.repTab = "r360";
+          await c.go("reports", { force: true });
+          c.cap("Find savings nobody listed", "It reads the records Fusion already holds and re-costs every fix.");
+          await c.press('[data-act="sav-run"]');
+          await c.look("#sv-card", null, 1500);
+          await c.wait(4300);
+          await c.press('[data-act="sav-skip"]', null, 900);
+          await c.until(() => S.sav.st === "done", 2000);
+          const t = jq("#sv-r-total");
+          c.cap("A costed list, not a guess", t ? "Found " + t.textContent + " a year, including savings nobody had listed." : "Costed fixes, plus savings nobody had listed.");
+          await c.look("#sv-r-total", ".sv", 1500);
+          await c.wait(3600); } },
+        { async run(c) {
+          S.repTab = "sys";
+          await c.go("reports", { force: true });
+          c.cap("Where it is slow", "The ERP connection takes 890 ms. Every other hop is under 150 ms.");
+          await c.look(".axw-hop.hot", null, 1500);
+          await c.wait(2800);
+          c.cap("Test the fix first", "Replayed on 14 days of real traffic: 890 ms falls to 210 ms.");
+          await c.press('[data-act="fd-sim"][data-id="sy1"]', null, 900);
+          await c.look(".axw-fd .simbox", ".axw-fd", 1200);
+          await c.wait(3200); } },
+        { async run(c) {
+          S.repTab = "fin";
+          await c.go("reports", { force: true });
+          c.cap("What the AI costs", "Slide the cache or the rate limit and the monthly AI bill changes at once.");
+          await c.point('[data-act="sim-ttl"]', ".axp-card", 1500);
+          await c.wait(900);
+          for (const v of [90, 120, 150]) {
+            const el = jq('[data-act="sim-ttl"]'); if (!el) break;
+            el.value = v; el.dispatchEvent(new Event("input", { bubbles: true }));
+            await c.wait(650);
+          }
+          const k = jq(".axp-kpi b"), m = k && /\u20ac(\d+)/.exec(k.textContent);
+          c.cap("Model it before changing it", m ? "With a 150 second cache the projected AI bill is \u20ac" + m[1].replace(/\B(?=(\d{3})+$)/g, ",") + " a month, down from \u20ac1,850." : "The projected AI bill updates as you move the sliders.");
+          await c.look(".axp-kpi", null, 1200);
+          await c.wait(3200); } },
+        { async run(c) {
+          S.repTab = "r360";
+          await c.go("reports", { force: true });
+          c.cap("Every fix has an owner", "Each one is sent to a named person, and nothing changes until they approve.");
+          await c.look('[data-act="send-fixes"]', ".axp-card", 1500);
+          await c.wait(1300);
+          await c.press('[data-act="send-fixes"]', null, 900);
+          await c.wait(1000);
+          c.cap("Proof, not promises", "A saving only counts once it is measured. The value tracker keeps score.");
+          await c.look('[data-act="led-all"]', ".axp-card", 1500);
+          await c.wait(3600); } }
+      ] }
   ];
 
   const JUI = document.createElement("div");
   JUI.className = "jp"; JUI.id = "axp-jp"; JUI.hidden = true;
   JUI.setAttribute("role", "region"); JUI.setAttribute("aria-label", "Story journey");
   JUI.innerHTML = '<div class="jp-prog"><i></i></div><div class="jp-row"><div class="jp-tabs">'
-    + JOURNEYS.map((j, i) => '<button type="button" class="jp-tab" data-jp="j' + i + '" style="--c:' + j.c + '"><i>' + (i + 1) + '</i><span>' + j.n + '</span></button>').join("")
+    + JOURNEYS.map((j, i) => '<button type="button" class="jp-tab" data-jp="j' + i + '" style="--c:' + j.c + '" title="Journey ' + (i + 1) + ': ' + j.n + '" aria-label="Journey ' + (i + 1) + ': ' + j.n + '"><i>' + (i + 1) + '</i><span>' + (j.short || j.n) + '</span></button>').join("")
     + '</div><div class="jp-cap" aria-live="polite"><b></b><span></span></div><div class="jp-ctl"><button type="button" data-jp="prev" aria-label="Previous step" title="Previous step (left arrow)">\u25C0</button><button type="button" class="pp" data-jp="pp"></button><button type="button" data-jp="next" aria-label="Next step" title="Next step (right arrow)">\u25B6</button><button type="button" class="ex" data-jp="exit">Explore on my own</button></div></div>';
   const JCAPB = JUI.querySelector(".jp-cap b"), JCAPS = JUI.querySelector(".jp-cap span"), JPROG = JUI.querySelector(".jp-prog i"), JPP = JUI.querySelector(".pp");
   const JCUR = document.createElement("div");
@@ -11617,6 +11686,11 @@ safe_copy_assert:
         const t = jq(sel); if (t) t.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true, view: window }));
         JP.find = null; JRING.hidden = true; await jsleep(350); live(); return true;
       },
+      async point(sel, up, ms) {
+        const el = await c.seek(sel, ms); if (!el) return false;
+        const f = finder(sel, up); JP.find = f; await jscroll(f()); live(); jring(f());
+        await jcursor(jq(sel) || el); live(); return true;
+      },
       flash() { ROLE_SEL.classList.add("flash"); setTimeout(() => ROLE_SEL.classList.remove("flash"), 1500); },
       async card(j) {
         const J = JOURNEYS[j], n = JCARD.querySelector(".jn");
@@ -11643,7 +11717,7 @@ safe_copy_assert:
   }
   function jfinish() {
     JP.ended = true; JP.find = null; JCUR.hidden = true; JRING.hidden = true;
-    if (JP.j === JOURNEYS.length - 1) jcap("That is the story", "Connect safely. Investigate across systems. See problems coming.");
+    if (JP.j === JOURNEYS.length - 1) jcap("That is the story", "Connect safely. Investigate. See problems coming. Know the whole picture.");
     else jcap("Journey done", "Next: " + JOURNEYS[JP.j + 1].n + ".");
     uiSync();
   }
@@ -11660,12 +11734,12 @@ safe_copy_assert:
         const J = JOURNEYS[JP.j]; uiSync();
         await J.steps[JP.s].run(c);
         if (JP.s < J.steps.length - 1) { JP.s++; continue; }
-        if (JP.chain && JP.j < JOURNEYS.length - 1) { const from = JP.j; JP.j++; JP.s = 0; JOURNEYS[JP.j].prep(from === 1); uiSync(); await c.card(JP.j); continue; }
+        if (JP.chain && JP.j < JOURNEYS.length - 1) { const from = JP.j; JP.j++; JP.s = 0; JOURNEYS[JP.j].prep(from === 1 || from === 2); uiSync(); await c.card(JP.j); continue; }
         jfinish(); return;
       }
     } catch (e) { if (e !== JCANCEL) console.error("journey", e); }
   }
-  function jstart(j, s = 0, chain = true) { if (FS.hidden) openPrototype(["studio", "traffic", "traffic"][j] || "traffic"); JP.chain = chain; play(j, s, { prep: true, title: s === 0 }); }
+  function jstart(j, s = 0, chain = true) { if (FS.hidden) openPrototype(["studio", "traffic", "traffic", "reports"][j] || "traffic"); JP.chain = chain; play(j, s, { prep: true, title: s === 0 }); }
   function jpause() { JP.tk++; JP.paused = true; JP.find = null; JCUR.hidden = true; JRING.hidden = true; JCARD.hidden = true; uiSync(); }
   function jresume() { play(JP.j, JP.s, {}); }
   function jexit() { JP.tk++; JP.on = false; JP.paused = false; JP.find = null; JUI.hidden = true; JCUR.hidden = true; JRING.hidden = true; JCARD.hidden = true; FS.classList.remove("jp-on"); }
@@ -11674,7 +11748,7 @@ safe_copy_assert:
     if (s < 0) { if (j === 0) s = 0; else { j--; s = JOURNEYS[j].steps.length - 1; } }
     else if (s >= JOURNEYS[j].steps.length) { if (j < JOURNEYS.length - 1) { j++; s = 0; } else return; }
     const jc = j !== JP.j;
-    play(j, s, { prep: jc && s === 0, carry: jc && JP.j === 1 && j === 2, title: jc && s === 0 });
+    play(j, s, { prep: jc && s === 0, carry: jc && ((JP.j === 1 && j === 2) || (JP.j === 2 && j === 3)), title: jc && s === 0 });
   }
   FS.addEventListener("pointerdown", e => { if (JP.on && !JP.paused && !JP.ended && !(e.target.closest && e.target.closest("#axp-jp"))) jpause(); }, true);
   FS.addEventListener("click", e => {
