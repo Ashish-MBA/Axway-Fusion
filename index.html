@@ -6999,7 +6999,7 @@ html.dark .pr-3 .rk-c em.mm-main{color:#fff}
 .axp-start .st-b{position:relative;overflow:hidden;display:grid;gap:2px;padding:13px 16px;text-align:left;border:1px solid #D0D5DD;border-radius:12px;background:#fff;color:#13263A;cursor:pointer;font:inherit}
 .axp-start .st-b span{position:relative;font-size:16px;font-weight:700}.axp-start .st-b small{position:relative;font-size:13px;color:#475467}
 .axp-start .st-b.pri{border-color:#C4122F;background:#C4122F;color:#fff}.axp-start .st-b.pri small{color:#fff}
-.axp-start .st-b.pri i{position:absolute;inset:0;background:rgba(0,0,0,.18);transform-origin:left;animation:stFill 6s linear both}
+.axp-start .st-b.pri>i{position:absolute;inset:0;background:rgba(0,0,0,.18);transform-origin:left;animation:stFill 6s linear both}
 @keyframes stFill{from{transform:scaleX(0)}to{transform:none}}
 /* round 68: across vendors, past traffic, exact version, proven templates */
 .pv-m .pv-biz{grid-column:1/-1;order:9;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;border-color:#7B3FE4}.pv-biz .prf-ic{margin:0}.pv-bl{font-size:14px;color:var(--mute)}
@@ -7094,6 +7094,41 @@ html.dark .pr-3 .rk-c em.mm-main{color:#fff}
 @media(prefers-reduced-motion:reduce){.jp-cur,.jp-ring,.jp-prog i{transition:none}.jp-ring,.jp.jpop .jp-cap,.jp-card.in .jn{animation:none}}
 
 
+/* round 69: hero journey back, journeys easier to follow */
+.alert-events.ae5 li{padding:9px 0}.alert-events.ae5 b{font-size:14.5px}.alert-events.ae5 small{font-size:13px}
+.alert-events.ae5 .human-decision{padding:9px 5px}
+.axp-start .st-l{display:grid;gap:7px;margin:0 0 4px;padding:2px 4px;list-style:none;font-size:14px;color:#13263A}
+.axp-start .st-l li{display:flex;align-items:center;gap:9px}.axp-start .st-l i{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#fff;font:800 11px/1 inherit;font-style:normal}
+.jp-tip{position:absolute;z-index:61;width:310px;padding:12px 15px 13px;border-radius:13px;background:#0B1620;color:#fff;border-top:4px solid var(--c);box-shadow:0 18px 44px rgba(3,10,18,.45);pointer-events:none;transition:left .35s ease,top .35s ease}
+.jp-tip[hidden]{display:none}
+.jp-tip em{display:block;margin-bottom:4px;font-style:normal;font-size:12px;font-weight:700;color:#C8D5E0}
+.jp-tip b{display:block;font-size:17px;line-height:1.25}.jp-tip span{display:block;margin-top:4px;font-size:14px;line-height:1.4;color:#DCE6EE}
+.jp-steps{flex:1 1 auto;min-width:0;display:flex;align-items:center;justify-content:center;gap:4px}
+.jp-steps button{position:relative;padding:7px 10px;border:0;border-radius:8px;background:transparent;color:#9FB0BE;font:inherit;font-size:13px;font-weight:650;white-space:nowrap;cursor:pointer}
+.jp-steps button+button{margin-left:12px}.jp-steps button+button::before{content:"";position:absolute;left:-13px;top:50%;width:10px;height:2px;background:rgba(255,255,255,.25)}
+.jp-steps button:hover{background:rgba(255,255,255,.1)}
+.jp-steps .done{color:#7FE3B0}.jp-steps .on{background:var(--jc);color:#fff}
+.jp-card{gap:12px;opacity:1;transition:none;background:rgba(7,17,28,.93)}.jp-card .jn{background:var(--c)}.jp-card .t{max-width:44ch}
+.jc-st{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin:6px 0 4px;padding:0;list-style:none;font-size:14px;font-weight:650}
+.jc-st li{position:relative;padding:6px 12px;border-radius:8px;background:rgba(255,255,255,.1)}
+.jc-st li+li::before{content:"\2192";position:absolute;left:-19px;color:#9FB0BE}
+.jc-go{position:relative;overflow:hidden;min-height:46px;margin-top:6px;padding:0 24px;border:0;border-radius:12px;background:#C4122F;color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.jc-go span{position:relative}.jc-go i{position:absolute;inset:0;background:rgba(0,0,0,.2);transform-origin:left;animation:stFill var(--t) linear both}
+.jc-go.alt{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3)}.jc-go:focus-visible{outline:3px solid #F2C94C;outline-offset:2px}
+.jc-bt{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.jc-ba{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:center;width:min(680px,100%);font-size:18px;line-height:1.35;font-weight:650}
+.jc-ba>div{align-self:stretch;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.08);color:#C8D5E0;text-align:left}
+.jc-ba>div.ok{background:rgba(18,183,106,.2);color:#fff;box-shadow:inset 0 0 0 1px rgba(18,183,106,.7)}
+.jc-ba em{display:block;margin-bottom:4px;font-style:normal;font-size:13px;font-weight:700}.jc-ba>i{font-style:normal;font-size:24px}
+.jc-all{display:grid;gap:8px;width:min(760px,100%);margin:4px 0;padding:0;list-style:none;text-align:left}
+.jc-all li{display:grid;grid-template-columns:28px minmax(0,.8fr) minmax(0,1.2fr);gap:12px;align-items:center;padding:9px 13px;border-radius:11px;background:rgba(255,255,255,.08)}
+.jc-all i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--c);font-style:normal;font-weight:800;font-size:13px}
+.jc-all s{color:#B9C7D3;font-size:14px}.jp-card .jc-all b{font-size:15.5px;line-height:1.3;letter-spacing:0}
+@media(min-width:861px){.jp{width:min(1180px,calc(100% - 24px))}.jp-tab span,.jp-tab.on span{display:none}.jp-tab,.jp-tab.on{padding:0 5px}
+.jp-cap{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+@media(min-width:861px) and (max-width:1120px){.jp-steps button{padding:7px 6px;font-size:12px}.jp-steps button+button{margin-left:6px}.jp-steps button+button::before{display:none}}
+@media(max-width:860px){.jp-tip,.jp-steps{display:none}.jc-ba{grid-template-columns:1fr;font-size:16px}.jc-ba>i{transform:rotate(90deg);justify-self:center}.jc-all li{grid-template-columns:28px minmax(0,1fr)}.jc-all s{display:none}}
+@media(prefers-reduced-motion:reduce){.jp-tip{transition:none}.jc-go i{animation:none}}
 </style>
 </head><body>
 <a class="skip-l" href="#story-main">Skip to content</a>
@@ -7151,12 +7186,15 @@ html.dark .pr-3 .rk-c em.mm-main{color:#fff}
     <div class="intro-side">
     <aside class="alert-story rv in" aria-label="Incident preview">
       <div class="alert-heading">
-        <div><span class="alert-id">EXAMPLE · €14.2M AT RISK</span><h2>14 stuck orders, out on time</h2></div>
+        <div><span class="alert-id">EXAMPLE · €14.2M AT RISK</span><h2>14 stuck orders, and how they get fixed</h2></div>
         <span class="priority-score">14 min left</span>
       </div>
-      <ol class="alert-events ae2">
-        <li style="--i:0"><b>All 14 are held</b><small>Cause unknown</small></li>
-        <li style="--i:2"><b>All 14 go out on time</b><small>One cause found, one person approved</small></li>
+      <ol class="alert-events ae5">
+        <li style="--i:0"><b>14 orders stop at a partner gateway</b><small>Cause unknown</small></li>
+        <li style="--i:1"><b>One trace shows the cause</b><small>An expired certificate</small></li>
+        <li style="--i:2"><b>The fix is tested on a safe copy first</b><small>Production untouched</small></li>
+        <li class="human-decision" style="--i:3"><b>A person approves the fix</b><small>Named and recorded</small></li>
+        <li style="--i:4"><b>The orders go through before the cut-off</b><small>€14.2M on time</small></li>
       </ol>
     </aside>
 
@@ -7216,7 +7254,7 @@ html.dark .pr-3 .rk-c em.mm-main{color:#fff}
     <li><div class="stp"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><circle class="od" cx="46" cy="24" r="5" style="--n:0"/><circle class="od" cx="67" cy="24" r="5" style="--n:1"/><circle class="od" cx="88" cy="24" r="5" style="--n:2"/><circle class="od" cx="109" cy="24" r="5" style="--n:3"/><circle class="od" cx="130" cy="24" r="5" style="--n:4"/><circle class="od" cx="151" cy="24" r="5" style="--n:5"/><circle class="od" cx="172" cy="24" r="5" style="--n:6"/><circle class="od" cx="46" cy="44" r="5" style="--n:7"/><circle class="od" cx="67" cy="44" r="5" style="--n:8"/><circle class="od" cx="88" cy="44" r="5" style="--n:9"/><circle class="od" cx="109" cy="44" r="5" style="--n:10"/><circle class="od" cx="130" cy="44" r="5" style="--n:11"/><circle class="od" cx="151" cy="44" r="5" style="--n:12"/><circle class="od" cx="172" cy="44" r="5" style="--n:13"/><text class="eur" x="120" y="70">€14.2M on time</text></svg><span class="rel-n"><b>14</b> held</span></div><i>4</i><b>Release<em class="out">Outcome</em></b><span>Orders out in time.</span></div></li>
   </ol>
   <div class="mr-next rv"><span class="nx-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.5-4M4 13a8 8 0 0 0 14.5 4"/><path d="M5 3v4h4M19 21v-4h-4"/></svg></span><b>The fix becomes a template.</b><span>The next partner starts with it.</span></div>
-  <div class="day rv"><ol class="day-rail"><li class="day-n" style="--c:#3D63DD;--k:0"><span class="dd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><div class="dx"><span class="dt">Morning</span><b>Connect safely</b><span class="dc">Rogue AI action blocked.</span></div></li><li class="day-n" style="--c:#1F8A5B;--k:1"><span class="dd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><div class="dx"><span class="dt">9:46</span><b>Investigate</b><span class="dc">One cause, four systems.</span></div></li><li class="day-n" style="--c:#7B3FE4;--k:2"><span class="dd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><div class="dx"><span class="dt">Afternoon</span><b>See problems coming</b><span class="dc">Expiring certificates caught.</span></div></li><li class="day-n" style="--c:#C2570C;--k:3"><span class="dd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-6"/></svg></span><div class="dx"><span class="dt">Evening</span><b>Know the whole picture</b><span class="dc">One view of cost.</span></div></li><li class="day-n" style="--c:#0E7C86;--k:4"><span class="dd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8"/></svg></span><div class="dx"><span class="dt">Next week</span><b>Build it in days</b><span class="dc">Partner builds the next one.</span></div></li></ol><div class="day-bus"><b><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z"/></svg></span>In the middle of every exchange</b><ul><li title="Keeps the map, traces and fix history. Sharing across customers is opt-in."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>No message contents kept</li><li title="A person approves every change."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Never acts alone</li><li title="Warnings start simple and improve over a few weeks."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Better with history</li></ul></div></div>
+  <div class="day rv"><ol class="day-rail"><li class="day-n" style="--c:#3D63DD;--k:0"><span class="dd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><div class="dx"><span class="dt">Morning</span><b>Connect safely</b><span class="dc">Rogue AI action blocked.</span></div></li><li class="day-n" style="--c:#1F8A5B;--k:1"><span class="dd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><div class="dx"><span class="dt">9:46</span><b>Investigate</b><span class="dc">One cause, four systems.</span></div></li><li class="day-n" style="--c:#7B3FE4;--k:2"><span class="dd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><div class="dx"><span class="dt">Afternoon</span><b>See problems coming</b><span class="dc">Expiring certificates caught.</span></div></li><li class="day-n" style="--c:#C2570C;--k:3"><span class="dd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-6"/></svg></span><div class="dx"><span class="dt">Evening</span><b>Know the whole picture</b><span class="dc">One view of cost.</span></div></li><li class="day-n" style="--c:#0E7C86;--k:4"><span class="dd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8"/></svg></span><div class="dx"><span class="dt">Next week</span><b>Fix once, reuse everywhere</b><span class="dc">One proven fix, many partners.</span></div></li></ol><div class="day-bus"><b><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z"/></svg></span>In the middle of every exchange</b><ul><li title="Keeps the map, traces and fix history. Sharing across customers is opt-in."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>No message contents kept</li><li title="A person approves every change."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Never acts alone</li><li title="Warnings start simple and improve over a few weeks."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Better with history</li></ul></div></div>
 <div class="mr-cta"><button type="button" class="jbtn pri" data-axopen="traffic" data-axjourney="0">&#9654; Watch it in the prototype</button></div>
   <p class="mr-tl-note">Illustrative times.</p>
 </div></section>
@@ -9560,7 +9598,7 @@ addEventListener("resize",lay);lay();setTimeout(lay,700);setTimeout(lay,1600);wi
   function startCard() {
     const old = document.getElementById("axp-start"); if (old) old.remove();
     const d = document.createElement("div"); d.id = "axp-start"; d.className = "axp-start"; d.setAttribute("role", "dialog"); d.setAttribute("aria-label", "How to start");
-    d.innerHTML = '<div class="st-box"><b>How do you want to see it?</b><button type="button" class="st-b pri"><i></i><span>▶ Play the story</span><small>Five short journeys. Starts by itself.</small></button><button type="button" class="st-b"><span>Explore on my own</span><small>All 11 screens, everything clickable.</small></button></div>';
+    d.innerHTML = '<div class="st-box"><b>How do you want to see it?</b><button type="button" class="st-b pri"><i></i><span>▶ Play the story</span><small>Five short journeys. Starts by itself.</small></button><ol class="st-l">' + JOURNEYS.map((j, i) => '<li style="--c:' + j.c + '"><i>' + (i + 1) + '</i>' + j.n + '</li>').join("") + '</ol><button type="button" class="st-b"><span>Explore on my own</span><small>All 11 screens, everything clickable.</small></button></div>';
     let done = false; const b = d.querySelectorAll("button");
     const end = play => { if (done) return; done = true; clearTimeout(tm); d.remove(); if (FS.hidden) return; if (play) window.__axJP.start(0, 0, true); else go("traffic", false); };
     const tm = setTimeout(() => end(true), 6000);
@@ -11573,7 +11611,7 @@ safe_copy_assert:
     if (!el) return;
     const launcher = el.closest("[data-axopen]");
     if (launcher) {
-      e.preventDefault(); const jl = launcher.dataset.axjourney; openPrototype(jl !== undefined ? ["studio", "traffic", "traffic", "reports", "onboard"][+jl] || "traffic" : launcher.dataset.axopen || "traffic", launcher.hasAttribute("data-axplay")); if (jl === "0" && !launcher.dataset.axstep) { startCard(); return; } if (jl !== undefined) { window.__axJP.start(+jl, +(launcher.dataset.axstep || 0), launcher.dataset.axchain !== "0"); return; } if (launcher.dataset.axtab) { S.studioTab = launcher.dataset.axtab; render(); }
+      e.preventDefault(); const jl = launcher.dataset.axjourney; openPrototype(jl !== undefined ? ["studio", "traffic", "traffic", "reports", "bulk"][+jl] || "traffic" : launcher.dataset.axopen || "traffic", launcher.hasAttribute("data-axplay")); if (jl === "0" && !launcher.dataset.axstep) { startCard(); return; } if (jl !== undefined) { window.__axJP.start(+jl, +(launcher.dataset.axstep || 0), launcher.dataset.axchain !== "0"); return; } if (launcher.dataset.axtab) { S.studioTab = launcher.dataset.axtab; render(); }
  if (launcher.dataset.axfocus) { setTimeout(() => { const t = FS.querySelector(launcher.dataset.axfocus); if (t) t.scrollIntoView({ block: "center", behavior: "auto" }); }, 300); }
       if (launcher.hasAttribute("data-axtour")) { resetDemo(); S.pres = { on: true, i: 0, min: false }; presGo(0); presAutoOn(); }
       return;
@@ -11818,8 +11856,10 @@ safe_copy_assert:
   const jresolve = () => { if (S.approvalsDone["app-cert"]) return false; jtested(); S.reqd = true; S.approvalsDone["app-cert"] = true; S.certSigner = "Daniel Moreau"; if (S.incLeft == null) S.incLeft = clockLeft(); return true; };
 
   function jwave(pre, sub, appr) { S.onboardView = "wave"; S.wave.pre = pre; S.wave.submitted = sub; if (appr) S.approvalsDone["app-wave"] = true; else delete S.approvalsDone["app-wave"]; }
+  // the tax-field fix at a known point: 0 not tested, 1 submitted, 2 signed
+  function jfix(n) { S.bulkReplayed = false; S.mapEdited = false; S.tplSaved = false; S.tplUsed = false; S.sandboxRan = n > 0; S.patchSubmitted = n > 0; if (n > 1) S.approvalsDone["app-map"] = true; else delete S.approvalsDone["app-map"]; }
   const JOURNEYS = [
-    { n: "Connect safely", c: "#3D63DD", tag: "AI agents work under one set of rules.",
+    { n: "Connect safely", c: "#3D63DD", tag: "AI agents reach company systems. Nobody has the full list.", who: "Elena, Platform lead", was: "Unknown agents, no limits", now: "Every agent listed, limited and signed for", lb: ["Find", "Spot", "Limit", "Block"],
       prep() { resetDemo(); S.studioTab = "disc"; go("studio", false); },
       steps: [
         { async run(c) {
@@ -11853,7 +11893,7 @@ safe_copy_assert:
           await c.press('[data-act="sign-approval"][data-id="app-mcp"]', null, 900);
           await c.wait(2200); } }
       ] },
-    { n: "Investigate", c: "#1F8A5B", tag: "9:46. 14 orders worth €14.2M are stuck.",
+    { n: "Investigate across systems", short: "Investigate", c: "#1F8A5B", tag: "9:46. 14 orders worth €14.2M are stuck. The bank closes at 10:00.", who: "Maria, Operations", was: "Four consoles, no cause", now: "One trace, one fix, all 14 out on time", lb: ["Alert", "Cause", "Test", "Ask", "Approve", "Released"],
       prep() { resetDemo(); go("traffic", false); },
       steps: [
         { async run(c) {
@@ -11899,31 +11939,15 @@ safe_copy_assert:
           await c.go("traffic", { force: ch });
           c.cap("The orders go through", "€14.2M on time, and every step is on the record.");
           await c.look("#held");
-          await c.wait(4200); } },
-        { async run(c) {
-          S.bulkReplayed = false;
-          await c.go("bulk", { force: true });
-          c.cap("Another line is stuck", "A new tax field stopped 140 invoices from Helios Pharma.");
-          await c.look(".ho-chk");
-          await c.wait(2400);
-          S.sandboxRan = false;
-          await c.go("patch", { force: true });
-          c.cap("Proved on past traffic", "Both maps run on the same 622 past messages. Nothing that worked breaks.");
-          await c.press('[data-act="run-sandbox"]', null, 900);
-          await c.look(".ptx");
-          await c.wait(3400);
-          await c.go("bulk", { force: true });
-          await c.press('[data-act="replay-bulk"]', null, 900);
-          c.cap("Checked first, replayed once", "134 replayed, 6 held for review. 0 duplicates.");
-          await c.wait(3200); } }
+          await c.wait(4200); } }
       ] },
-    { n: "See problems coming", c: "#7B3FE4", tag: "That afternoon: the next problem, before it breaks.",
+    { n: "See problems coming", c: "#7B3FE4", tag: "That afternoon. The same failure is about to hit three more partners.", who: "Maria, Operations", was: "Found when orders stop", now: "Caught up to 72 hours early, waiting for a signature", lb: ["Warning", "Prepare", "Approval"],
       prep(carry) { if (!carry) resetDemo(); go("traffic", false); },
       steps: [
         { async run(c) {
           const ch = jresolve();
           await c.go("traffic", { force: ch });
-          c.cap("Fusion sees it coming", "That afternoon: 3 more partner certificates expire within 72 hours.");
+          c.cap("Fusion sees it coming", "3 more partner certificates expire within 72 hours.");
           await c.look("#ew-card");
           await c.wait(3400); } },
         { async run(c) {
@@ -11934,14 +11958,14 @@ safe_copy_assert:
           await c.wait(1500); } },
         { async run(c) {
           jresolve(); S.warnSent = Object.assign({}, S.warnSent, { cert: true, fmt: true, quota: true });
-          c.cap("Waiting for approval", "Maria approves the renewals before anything breaks.");
+          c.cap("Ready to sign", "Each fix waits for a person. Nothing has broken yet.");
           await c.go("queue");
           await c.press('[data-act="qtab"][data-v="eng"]', null, 900);
           await c.look(".axp-tbl", ".axp-card");
           await c.wait(3600); } }
       ] }
 
-    ,{ n: "Know the whole picture", short: "Insights", c: "#C2570C", tag: "By evening: what all of it is worth, in one view.",
+    ,{ n: "Know the whole picture", short: "Insights", c: "#C2570C", tag: "That evening. Cost, speed and proof sit in separate tools.", who: "Elena, Platform lead", was: "Reports stitched by hand", now: "One view, every fix costed and owned", lb: ["Ask", "Savings", "Speed", "AI cost", "Owners"],
       prep(carry) { if (!carry) resetDemo(); S.repTab = "r360"; S.ask360Q = "savings"; go("reports", false); },
       steps: [
         { async run(c) {
@@ -12005,15 +12029,15 @@ safe_copy_assert:
           await c.look('[data-act="led-all"]', ".axp-card", 1500);
           await c.wait(3600); } }
       ] }
-  , { n: "Build it in days", short: "Build", c: "#0E7C86", tag: "Next week: a partner builds the next one.",
-    prep() { resetDemo(); S.onboardView = "one"; go("onboard", false); },
+  , { n: "Fix once, reuse everywhere", short: "Reuse", c: "#0E7C86", tag: "Next week. The same fix gets rebuilt for every partner.", who: "Marcus, Integration", was: "One rebuild per partner", now: "One proven fix, 21 partners live with one signature", lb: ["Problem", "Proof", "Sign", "Reuse", "35 partners", "Live"],
+    prep() { resetDemo(); jresolve(); go("bulk", false); },
     steps: [
-      { async run(c) { S.onboardView = "one"; S.onboardChecked = false; S.onboardSubmitted = false; await c.go("onboard", { force: true }); c.cap("Start from a ready bundle", "Profile, file route, ERP flow and AI limits come built in."); await c.press('[data-act="pick-partner"][data-v="Apex Retail"]', null, 900); await c.wait(500); await c.look(".axp-grid2.eq", null, 900); await c.wait(2400); } },
-      { async run(c) { S.onboardView = "one"; S.onboardChecked = false; S.onboardSubmitted = false; await c.go("onboard", { force: true }); c.cap("Check before it goes live", "12 checks run on a safe copy. Production is untouched."); await c.look('[data-act="check-onboard"]', null, 900); await c.wait(900); await c.press('[data-act="check-onboard"]', null, 900); await c.wait(500); await c.look(".axp-card ul", ".axp-card", 900); await c.wait(2400); } },
-      { async run(c) { jwave(false, false, false); await c.go("onboard", { force: true }); c.cap("Then the whole wave", "35 partners on one board. It shows who owes what."); await c.look(".wv-stats", null, 900); await c.wait(3000); } },
-      { async run(c) { jwave(false, false, false); await c.go("onboard", { force: true }); c.cap("Check them all together", "The ready partners are checked and sent for approval in one go."); await c.press('[data-act="wv-pre"]', null, 900); await c.wait(1300); await c.press('[data-act="wv-submit"]', null, 900); await c.wait(1400); } },
-      { async run(c) { jwave(true, true, false); await c.go("sec", { force: true }); c.cap("One approval for the batch", "A person signs once, and it goes on the audit trail."); await c.look('[data-act="sign-approval"][data-id="app-wave"]', ".axp-card", 900); await c.wait(1800); await c.press('[data-act="sign-approval"][data-id="app-wave"]', null, 900); await c.wait(1200); } },
-      { async run(c) { jwave(true, true, true); await c.go("onboard", { force: true }); c.cap("They go live", "Ready partners are live. The rest wait on their own side."); await c.look(".wv-stats", null, 900); await c.wait(3800); } }
+      { async run(c) { jfix(0); await c.go("bulk", { force: true }); c.cap("A supplier changed one field", "A new tax field stopped 140 invoices from Helios Pharma."); await c.look(".ho-chk"); await c.wait(2400); } },
+      { async run(c) { jfix(0); await c.go("patch", { force: true }); c.cap("Prove the fix on past traffic", "Both maps run on the same 622 past messages."); await c.look(".ptx"); await c.press('[data-act="run-sandbox"]', null, 900); c.cap("Nothing that worked breaks", "616 pass. 6 are held for a person."); await c.look(".ptx"); await c.wait(2400); } },
+      { async run(c) { jfix(1); await c.go("sec", { force: true }); c.flash(); c.cap("Daniel signs this exact version", "Edit it later and the signature is void."); await c.look('[data-act="sign-approval"][data-id="app-map"]', ".axp-card", 900); await c.wait(1600); await c.press('[data-act="sign-approval"][data-id="app-map"]', null, 900); await c.wait(900); } },
+      { async run(c) { jfix(2); S.studioTab = "market"; await c.go("studio", { tab: "market", force: true }); c.cap("Save it with its proof", "The fix becomes a template that carries its test results."); await c.look(".tpl", null, 900); await c.press('.tpl [data-act="tpl-save"]', null, 900); c.cap("Reuse it for the next partner", "Apex Retail: 96 of 96 of its own past invoices pass."); await c.press('.tpl [data-act="tpl-use"]', null, 900); await c.look(".tpl", null, 900); await c.wait(2400); } },
+      { async run(c) { jwave(false, false, false); await c.go("onboard", { force: true }); c.cap("Then 35 partners at once", "Each tile is a partner. Colour shows who has to act next."); await c.look(".wv-map", null, 900); await c.wait(1800); await c.press('[data-act="wv-pre"]', null, 900); c.cap("21 are ready", "They go for approval together."); await c.press('[data-act="wv-submit"]', null, 900); await c.wait(900); } },
+      { async run(c) { jwave(true, true, false); await c.go("sec", { force: true }); c.cap("One signature for the batch", "It goes on the audit trail with a name."); await c.look('[data-act="sign-approval"][data-id="app-wave"]', ".axp-card", 900); await c.press('[data-act="sign-approval"][data-id="app-wave"]', null, 900); jwave(true, true, true); await c.go("onboard", { force: true }); c.cap("21 partners are live", "The rest wait on their own side, and you can see why."); await c.look(".wv-map", null, 900); await c.wait(2600); } }
     ] }
   ];
 
@@ -12022,15 +12046,16 @@ safe_copy_assert:
   JUI.setAttribute("role", "region"); JUI.setAttribute("aria-label", "Story journey");
   JUI.innerHTML = '<div class="jp-prog"><i></i></div><div class="jp-row"><div class="jp-tabs">'
     + JOURNEYS.map((j, i) => '<button type="button" class="jp-tab" data-jp="j' + i + '" style="--c:' + j.c + '" title="Journey ' + (i + 1) + ': ' + j.n + '" aria-label="Journey ' + (i + 1) + ': ' + j.n + '"><i>' + (i + 1) + '</i><span>' + (j.short || j.n) + '</span></button>').join("")
-    + '</div><div class="jp-cap" aria-live="polite"><b></b><span></span></div><div class="jp-ctl"><button type="button" data-jp="prev" aria-label="Previous step" title="Previous step (left arrow)">\u25C0</button><button type="button" class="pp" data-jp="pp"></button><button type="button" data-jp="next" aria-label="Next step" title="Next step (right arrow)">\u25B6</button><button type="button" class="ex" data-jp="exit">Explore on my own</button></div></div>';
+    + '</div><div class="jp-steps"></div><div class="jp-cap" aria-live="polite"><b></b><span></span></div><div class="jp-ctl"><button type="button" data-jp="prev" aria-label="Previous step" title="Previous step (left arrow)">\u25C0</button><button type="button" class="pp" data-jp="pp"></button><button type="button" data-jp="next" aria-label="Next step" title="Next step (right arrow)">\u25B6</button><button type="button" class="ex" data-jp="exit">Explore on my own</button></div></div>';
   const JCAPB = JUI.querySelector(".jp-cap b"), JCAPS = JUI.querySelector(".jp-cap span"), JPROG = JUI.querySelector(".jp-prog i"), JPP = JUI.querySelector(".pp");
   const JCUR = document.createElement("div");
   JCUR.className = "jp-cur"; JCUR.hidden = true;
   JCUR.innerHTML = '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 2l15 9-6.5 1.7L9.6 19z" fill="#fff" stroke="#0C2340" stroke-width="1.6" stroke-linejoin="round"/></svg><i></i>';
   const JRING = document.createElement("div"); JRING.className = "jp-ring"; JRING.hidden = true;
   const JCARD = document.createElement("div"); JCARD.className = "jp-card"; JCARD.hidden = true;
-  JCARD.innerHTML = '<small></small><i class="jn"></i><b></b><span class="t"></span>';
-  JBODY.append(JUI, JCUR, JRING, JCARD);
+  const JTIP = document.createElement("div"); JTIP.className = "jp-tip"; JTIP.hidden = true; JTIP.setAttribute("aria-hidden", "true"); JTIP.innerHTML = '<em></em><b></b><span></span>';
+  const JSTEPS = JUI.querySelector(".jp-steps");
+  JBODY.append(JUI, JCUR, JRING, JTIP, JCARD);
   const JMENU = document.createElement("div"); JMENU.className = "axp-jmenu"; JMENU.id = "axp-jmenu"; JMENU.hidden = true; JMENU.setAttribute("role", "menu"); JMENU.setAttribute("aria-label", "Story journeys");
   JMENU.innerHTML = '<button type="button" class="jm-all" role="menuitem" data-jp="all"><span aria-hidden="true">\u25B6</span>Play all ' + (["one", "two", "three", "four", "five", "six"][JOURNEYS.length - 1] || JOURNEYS.length) + '</button><div class="jm-h">Or pick one</div>' + JOURNEYS.map((j, i) => '<button type="button" class="jm-it" role="menuitem" data-jp="solo' + i + '" style="--c:' + j.c + '"><i>' + (i + 1) + '</i><b>' + j.n + '</b><span>' + j.tag + '</span><em>' + j.steps.length + ' steps</em></button>').join("");
   FS.append(JMENU);
@@ -12040,13 +12065,37 @@ safe_copy_assert:
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !JMENU.hidden) { e.preventDefault(); e.stopImmediatePropagation(); jmClose(); if (JBTN) JBTN.focus({ preventScroll: true }); } }, true);
   window.addEventListener("resize", jmClose);
 
-  function jcap(t, l) { JCAPB.textContent = t; JCAPS.textContent = l; JUI.classList.remove("jpop"); void JUI.offsetWidth; JUI.classList.add("jpop"); }
+  const jwho = () => ({ lead: "Elena, Platform lead", ops: "Maria, Operations", eng: "Marcus, Integration", sec: "Daniel, Security" }[S.role] || JOURNEYS[JP.j].who);
+  // the caption sits next to what it talks about, and stays long enough to read
+  function jtipAt(r, b) {
+    const w = JTIP.offsetWidth, h = JTIP.offsetHeight, g = 18, bar = JUI.getBoundingClientRect(), m = MAIN.getBoundingClientRect();
+    const L = m.left - b.left + 8, R = b.width - 12, T = 8, B = bar.top - b.top - 10;
+    const cx = Math.max(L, Math.min(r.left - b.left + r.width / 2 - w / 2, R - w)), cy = Math.max(T, Math.min(r.top - b.top + r.height / 2 - h / 2, B - h));
+    let p;
+    if (r.right - b.left + g + w <= R) p = [r.right - b.left + g, cy];
+    else if (r.left - b.left - g - w >= L) p = [r.left - b.left - g - w, cy];
+    else if (r.bottom - b.top + g + h <= B) p = [cx, r.bottom - b.top + g];
+    else if (r.top - b.top - g - h >= T) p = [cx, r.top - b.top - g - h];
+    else p = [R - w, B - h];
+    JTIP.style.left = Math.round(p[0]) + "px"; JTIP.style.top = Math.round(p[1]) + "px";
+  }
+  function jtipFree() { const b = JBODY.getBoundingClientRect(), bar = JUI.getBoundingClientRect(); JTIP.style.left = Math.round((b.width - JTIP.offsetWidth) / 2) + "px"; JTIP.style.top = Math.round(bar.top - b.top - JTIP.offsetHeight - 14) + "px"; }
+  const jstepLbl = () => { JTIP.children[0].textContent = "Step " + (JP.s + 1) + " of " + JOURNEYS[JP.j].steps.length + " \u00b7 " + jwho(); };
+  let jtipTm = 0;
+  function jcap(t, l) {
+    JP.capAt = performance.now(); JP.capMs = 900 + 36 * (t.length + l.length);
+    const J = JOURNEYS[JP.j], q = JTIP.children;
+    jstepLbl(); q[1].textContent = t; q[2].textContent = l;
+    JTIP.style.setProperty("--c", J.c); clearTimeout(jtipTm);
+    if (JTIP.hidden) { const tk = JP.tk; jtipTm = setTimeout(() => { if (tk === JP.tk && JP.on && !JP.paused && JCARD.hidden && JTIP.hidden) { JTIP.hidden = false; jtipFree(); } }, 700 / JSPEED); }
+    JCAPB.textContent = t; JCAPS.textContent = l; JUI.classList.remove("jpop"); void JUI.offsetWidth; JUI.classList.add("jpop"); }
   function jring(el) {
     if (!el) { JRING.hidden = true; return; }
     const b = JBODY.getBoundingClientRect(), r = el.getBoundingClientRect(), m = MAIN.getBoundingClientRect();
     if (r.bottom < m.top || r.top > m.bottom) { JRING.hidden = true; return; }
     JRING.style.left = (r.left - b.left - 6) + "px"; JRING.style.top = (r.top - b.top - 6) + "px";
     JRING.style.width = (r.width + 12) + "px"; JRING.style.height = (r.height + 12) + "px"; JRING.hidden = false;
+    if (JCARD.hidden) { JTIP.hidden = false; jstepLbl(); jtipAt(r, b); }
   }
   setInterval(() => { if (JP.on && !JP.paused && JP.find) jring(JP.find()); }, 220);
   function jscroll(el) {
@@ -12070,15 +12119,25 @@ safe_copy_assert:
   }
   function jtap() { JCUR.classList.remove("tap"); void JCUR.offsetWidth; JCUR.classList.add("tap"); }
 
+  const jdone = j => { const J = JOURNEYS[j]; return '<small>Journey ' + (j + 1) + ' done</small><b>' + J.n + '</b><div class="jc-ba"><div><em>Before</em>' + J.was + '</div><i aria-hidden="true">\u2192</i><div class="ok"><em>Now</em>' + J.now + '</div></div>'; };
+  function jshow(J, html, ms) {
+    JTIP.hidden = true; TOAST.classList.remove("on"); JP.find = null; JCUR.hidden = true; JRING.hidden = true;
+    JCARD.style.setProperty("--c", J.c); JCARD.style.setProperty("--t", (ms || 0) / JSPEED + "ms"); JCARD.innerHTML = html;
+    JCARD.hidden = false; JCARD.classList.remove("out"); void JCARD.offsetWidth; JCARD.classList.add("in");
+    if (!ms) return;
+    return new Promise(res => { const tk = JP.tk, end = () => { clearTimeout(tm); JP.skip = null; if (tk === JP.tk) { JCARD.hidden = true; JCARD.classList.remove("in"); } res(); }; const tm = setTimeout(end, ms / JSPEED); JP.skip = end; });
+  }
   function jctx(tk) {
     const live = () => { if (tk !== JP.tk || FS.hidden) throw JCANCEL; };
     const finder = (sel, up) => () => { const e = jq(sel); return e ? ((up && e.closest(up)) || e) : null; };
     const c = {
       cap: jcap,
+      async hold() { const left = (JP.capMs || 0) - (performance.now() - (JP.capAt || 0)) * JSPEED; if (left > 0) await jsleep(left); live(); },
       async wait(ms) { await jsleep(ms); live(); },
       async until(fn, ms = 3000) { const t0 = Date.now(); while (!fn()) { if ((Date.now() - t0) * JSPEED > ms) return false; await jsleep(60); live(); } return true; },
       async go(id, o = {}) {
         live(); DRAWER.hidden = true; NOTIF_POP.hidden = true; S.chatOpen = false;
+        if (S.cur !== id) { JP.find = null; JRING.hidden = true; JTIP.hidden = true; }
         if (o.tab) S.studioTab = o.tab;
         if (S.cur !== id) go(id, false); else if (o.tab || o.force) { render(); MAIN.scrollTop = 0; }
         await jsleep(o.settle || 550); live();
@@ -12091,9 +12150,9 @@ safe_copy_assert:
       async press(sel, up, ms) {
         const el = await c.seek(sel, ms); if (!el) return false;
         const f = finder(sel, up); JP.find = f; await jscroll(f()); live(); jring(f());
-        await jcursor(jq(sel) || el); live(); jtap(); await jsleep(180); live();
+        await jcursor(jq(sel) || el); live(); await c.hold(); jtap(); await jsleep(180); live();
         const t = jq(sel); if (t) t.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true, view: window }));
-        JP.find = null; JRING.hidden = true; await jsleep(350); live(); return true;
+        JP.find = null; JRING.hidden = true; if (!JTIP.hidden) jtipFree(); await jsleep(350); live(); return true;
       },
       async point(sel, up, ms) {
         const el = await c.seek(sel, ms); if (!el) return false;
@@ -12101,16 +12160,15 @@ safe_copy_assert:
         await jcursor(jq(sel) || el); live(); return true;
       },
       flash() { ROLE_SEL.classList.add("flash"); setTimeout(() => ROLE_SEL.classList.remove("flash"), 1500); },
-      async card(j) {
-        const J = JOURNEYS[j], n = JCARD.querySelector(".jn");
-        JCARD.querySelector("small").textContent = "Journey " + (j + 1) + " of " + JOURNEYS.length;
-        n.textContent = j + 1; n.style.setProperty("--c", J.c);
-        JCARD.querySelector("b").textContent = J.n; JCARD.querySelector(".t").textContent = J.tag;
-        jcap(J.n, J.tag); JCUR.hidden = true; JRING.hidden = true;
-        JCARD.hidden = false; JCARD.classList.remove("out"); void JCARD.offsetWidth; JCARD.classList.add("in");
-        await jsleep(2100); live();
-        JCARD.classList.remove("in"); JCARD.classList.add("out"); await jsleep(380); live();
-        JCARD.hidden = true; JCARD.classList.remove("out");
+async card(j) {
+        const J = JOURNEYS[j];
+        await jshow(J, '<small>Journey ' + (j + 1) + ' of ' + JOURNEYS.length + ' \u00b7 ' + J.who + '</small><i class="jn">' + (j + 1) + '</i><b>' + J.n + '</b><span class="t">' + J.tag + '</span><ol class="jc-st">' + J.lb.map(x => '<li>' + x + '</li>').join("") + '</ol><button type="button" class="jc-go" data-jp="skip"><i></i><span>Start \u25B6</span></button>', 5600);
+        live();
+      },
+      async result(j) {
+        const N = JOURNEYS[j + 1];
+        await jshow(JOURNEYS[j], jdone(j) + '<button type="button" class="jc-go" data-jp="skip"><i></i><span>Next: ' + N.n + ' \u25B6</span></button>', 4600);
+        live();
       }
     };
     return c;
@@ -12119,6 +12177,7 @@ safe_copy_assert:
   function uiSync() {
     const n = JOURNEYS[JP.j].steps.length;
     JUI.querySelectorAll(".jp-tab").forEach((t, i) => { t.classList.toggle("on", i === JP.j); t.classList.toggle("done", i < JP.j || (JP.ended && i === JP.j)); t.setAttribute("aria-current", i === JP.j ? "step" : "false"); });
+    JSTEPS.innerHTML = JOURNEYS[JP.j].lb.map((x, i) => '<button type="button" data-jp="s' + i + '" class="' + (JP.ended || i < JP.s ? "done" : i === JP.s ? "on" : "") + '"' + (i === JP.s && !JP.ended ? ' aria-current="step"' : "") + '>' + x + '</button>').join("");
     JPROG.style.width = ((JP.ended ? n : JP.s + 1) / n * 100) + "%";
     JUI.style.setProperty("--jc", JOURNEYS[JP.j].c);
     JUI.classList.toggle("paused", JP.paused);
@@ -12126,14 +12185,15 @@ safe_copy_assert:
   }
   function jfinish() {
     JP.ended = true; JP.find = null; JCUR.hidden = true; JRING.hidden = true;
-    if (JP.j === JOURNEYS.length - 1) jcap("That is the story", "Connect. Investigate. Anticipate. Know it all. Build.");
-    else jcap("Journey done", "Next: " + JOURNEYS[JP.j + 1].n + ".");
+    const last = JP.j === JOURNEYS.length - 1, solo = !JP.chain && !last;
+    JCAPB.textContent = "Journey done"; JCAPS.textContent = JOURNEYS[JP.j].now + ".";
+    jshow(JOURNEYS[JP.j], (last && JP.chain ? '<small>All five journeys</small><b>One governed layer, start to finish</b><ol class="jc-all">' + JOURNEYS.map((J, i) => '<li style="--c:' + J.c + '"><i>' + (i + 1) + '</i><s>' + J.was + '</s><b>' + J.now + '</b></li>').join("") + '</ol>' : jdone(JP.j)) + '<div class="jc-bt"><button type="button" class="jc-go" data-jp="' + (solo ? "pp" : "exit") + '"><span>' + (solo ? "Next journey \u25B6" : "Explore on my own") + '</span></button><button type="button" class="jc-go alt" data-jp="' + (solo ? "exit" : "restart") + '"><span>' + (solo ? "Explore on my own" : "Play again") + '</span></button></div>');
     uiSync();
   }
   async function play(j, s, o) {
     const tk = ++JP.tk;
     JP.on = true; JP.paused = false; JP.ended = false; JP.j = j; JP.s = s;
-    FS.classList.add("jp-on"); JUI.hidden = false; JCARD.hidden = true; JCARD.classList.remove("in", "out");
+    FS.classList.add("jp-on"); JUI.hidden = false; JTIP.hidden = true; JP.find = null; JCARD.hidden = true; JCARD.classList.remove("in", "out");
     const c = jctx(tk);
     try {
       if (o && o.prep) JOURNEYS[j].prep(!!o.carry);
@@ -12141,17 +12201,17 @@ safe_copy_assert:
       if (o && o.title) await c.card(j);
       for (;;) {
         const J = JOURNEYS[JP.j]; uiSync();
-        await J.steps[JP.s].run(c);
+        JP.find = null; JRING.hidden = true; JTIP.hidden = true; await J.steps[JP.s].run(c); await c.hold();
         if (JP.s < J.steps.length - 1) { JP.s++; continue; }
-        if (JP.chain && JP.j < JOURNEYS.length - 1) { const from = JP.j; JP.j++; JP.s = 0; JOURNEYS[JP.j].prep(from === 1 || from === 2); uiSync(); await c.card(JP.j); continue; }
+        if (JP.chain && JP.j < JOURNEYS.length - 1) { const from = JP.j; await c.result(from); JP.j++; JP.s = 0; JOURNEYS[JP.j].prep(from === 1 || from === 2); uiSync(); await c.card(JP.j); continue; }
         jfinish(); return;
       }
     } catch (e) { if (e !== JCANCEL) console.error("journey", e); }
   }
-  function jstart(j, s = 0, chain = true) { if (FS.hidden) openPrototype(["studio", "traffic", "traffic", "reports", "onboard"][j] || "traffic"); JP.chain = chain; play(j, s, { prep: true, title: s === 0 }); }
-  function jpause() { JP.tk++; JP.paused = true; JP.find = null; JCUR.hidden = true; JRING.hidden = true; JCARD.hidden = true; uiSync(); }
+  function jstart(j, s = 0, chain = true) { if (FS.hidden) openPrototype(["studio", "traffic", "traffic", "reports", "bulk"][j] || "traffic"); JP.chain = chain; play(j, s, { prep: true, title: s === 0 }); }
+  function jpause() { JP.tk++; JP.paused = true; JP.find = null; JCUR.hidden = true; JRING.hidden = true; JCARD.hidden = true; JTIP.hidden = true; uiSync(); }
   function jresume() { play(JP.j, JP.s, {}); }
-  function jexit() { JP.tk++; JP.on = false; JP.paused = false; JP.find = null; JUI.hidden = true; JCUR.hidden = true; JRING.hidden = true; JCARD.hidden = true; FS.classList.remove("jp-on"); }
+  function jexit() { JP.tk++; JP.on = false; JP.paused = false; JP.find = null; JUI.hidden = true; JTIP.hidden = true; JCUR.hidden = true; JRING.hidden = true; JCARD.hidden = true; FS.classList.remove("jp-on"); }
   function jstep(d) {
     let j = JP.j, s = JP.s + d;
     if (s < 0) { if (j === 0) s = 0; else { j--; s = JOURNEYS[j].steps.length - 1; } }
@@ -12159,13 +12219,15 @@ safe_copy_assert:
     const jc = j !== JP.j;
     play(j, s, { prep: jc && s === 0, carry: jc && ((JP.j === 1 && j === 2) || (JP.j === 2 && j === 3)), title: jc && s === 0 });
   }
-  FS.addEventListener("pointerdown", e => { if (JP.on && !JP.paused && !JP.ended && !(e.target.closest && e.target.closest("#axp-jp"))) jpause(); }, true);
+  FS.addEventListener("pointerdown", e => { if (JP.on && !JP.paused && !JP.ended && !(e.target.closest && e.target.closest("#axp-jp, .jp-card"))) jpause(); }, true);
   FS.addEventListener("click", e => {
     const t = e.target.closest ? e.target : null; if (!t) return;
     if (!JMENU.hidden && !t.closest("#axp-jmenu") && !t.closest('[data-jp="menu"]')) jmClose();
     const b = t.closest("[data-jp]"); if (!b) return;
     const a = b.dataset.jp;
     if (a === "pp") { if (JP.ended) { if (!JP.chain && JP.j < JOURNEYS.length - 1) jstart(JP.j + 1, 0, false); else jstart(0, 0, true); } else if (JP.paused) jresume(); else jpause(); }
+    else if (a === "skip") { if (JP.skip) JP.skip(); }
+    else if (/^s\d$/.test(a)) play(JP.j, +a.slice(1), {});
     else if (a === "next") jstep(1);
     else if (a === "prev") jstep(-1);
     else if (a === "exit") jexit();
