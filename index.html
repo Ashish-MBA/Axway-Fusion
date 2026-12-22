@@ -6530,6 +6530,52 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 @media(max-width:640px){.ab4-more>summary{padding:16px 22px}}
 @media print{.ab4-more>summary{display:none}}
 @media(prefers-reduced-motion:reduce){.ab4-more[open]>.ab4,.ab4-more[open]>.ab4-foot{animation:none}}
+/* round 31: clearer story */
+.hc-kpis{list-style:none;margin:16px 0 12px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.hc-kpis li{display:grid;gap:2px;padding:12px;border-radius:12px;background:var(--surface2);border:1px solid var(--line)}
+.hc-kpis b{font-size:26px;line-height:1.05;font-weight:800;letter-spacing:-.02em;color:var(--ink);font-variant-numeric:tabular-nums}
+.hc-kpis span{font-size:13px;color:var(--mute)}
+.hc-kpis .hot{background:rgba(228,0,43,.08);border-color:rgba(228,0,43,.3)}.hc-kpis .hot b{color:#C4001F}
+html.dark .hc-kpis .hot b{color:#FF8FA1}
+.hc-q{margin:0 0 14px;font-size:15px;line-height:1.5;color:var(--mute)}
+.hc-go{display:flex;justify-content:center;text-decoration:none}
+.mr-stake{color:#B3001F!important;font-weight:650}
+html.dark .mr-stake{color:#FF8FA1!important}
+.mr-act{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin:28px 0 12px}
+.mr-act-n{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;padding:5px 12px;border-radius:999px;background:rgba(228,0,43,.1);color:#B3001F;border:1px solid rgba(228,0,43,.3)}
+.mr-act-n.g{background:rgba(18,183,106,.12);color:#0E7A4B;border-color:rgba(18,183,106,.4)}
+html.dark .mr-act-n{color:#FF8FA1}html.dark .mr-act-n.g{color:#6EE7A8}
+.mr-act h3{margin:0;font-size:20px;letter-spacing:-.01em;color:var(--ink)}
+.mr-hops{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.mr-hops li{position:relative;display:grid;gap:2px;padding:14px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);border-top:4px solid #12B76A}
+.mr-hops li.q{border-top-color:#E8A317}
+.mr-hops li.bad{border-top-color:#E4002B;background:rgba(228,0,43,.05)}
+.mr-hops small{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--faint)}
+.mr-hops b{font-size:20px;color:var(--ink)}
+.mr-hops li::after{content:"→";position:absolute;right:-14px;top:50%;transform:translateY(-50%);color:var(--faint);font-weight:700;z-index:1}
+.mr-hops li:last-child::after{display:none}
+.mr-hops .gl{position:absolute;top:12px;right:12px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:12px;font-weight:800;color:#fff;background:#12B76A}
+.mr-hops .q .gl{background:#E8A317}.mr-hops .bad .gl{background:#E4002B}
+.mr-act-cap{margin:12px 0 0;font-size:16px;line-height:1.5;color:var(--mute);max-width:70ch}
+.mr-after{display:grid;grid-template-columns:1fr 1.2fr;gap:16px;align-items:start}
+.mr-after>div{padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
+.mr-after .bef{border-left:4px solid #E4002B}
+.mr-after .aft{border-left:4px solid #12B76A;background:rgba(18,183,106,.06)}
+.mr-after b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:8px}
+.mr-after ul{margin:0;padding:0;list-style:none;display:grid;gap:7px;font-size:16px;line-height:1.45;color:var(--ink)}
+.mr-after li{position:relative;padding-left:22px}
+.mr-after li::before{position:absolute;left:0;font-weight:800}
+.mr-after .bef li::before{content:"✕";color:#E4002B}.mr-after .aft li::before{content:"✓";color:#12B76A}
+html.vz .maria .mr-hops li,html.vz .maria .mr-after>div{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--k,0)*.12s)}
+html.vz .go.maria .mr-hops li,html.vz .go.maria .mr-after>div{opacity:1;transform:none}
+.mr-after>div:nth-child(2){--k:2}
+.exec-p{margin:12px 0 0;font-size:16px;line-height:1.55;color:var(--ink)}
+.exec-uh{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:13px;line-height:1.5;color:var(--mute)}
+.exec-uh small{display:block;margin-bottom:3px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--faint)}
+.exec-proof{margin-top:20px}
+.exec-cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:20px;padding-top:18px;border-top:1px solid var(--line);font-size:15px;line-height:1.5;color:var(--mute)}
+@media(max-width:900px){.mr-hops{grid-template-columns:repeat(2,minmax(0,1fr))}.mr-hops li::after{display:none}.mr-after{grid-template-columns:1fr}}
+@media(max-width:520px){.hc-kpis b{font-size:22px}}
 </style>
 </head><body>
 <a class="skip-l" href="#story-main">Skip to content</a>
@@ -6586,16 +6632,12 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
     <div class="intro-side">
     <aside class="alert-story rv in" aria-label="Incident preview">
       <div class="alert-heading">
-        <div><span class="alert-id">EXAMPLE · A €14.2M PAYMENT AT RISK</span><h2>One stuck payment, and how it gets fixed</h2></div>
+        <div><span class="alert-id">EXAMPLE · A €14.2M PAYMENT AT RISK</span><h2>What happens when a payment gets stuck at 9:46?</h2></div>
         <span class="priority-score">14 min left</span>
       </div>
-      <ol class="alert-events">
-        <li style="--i:0"><b>14 orders stop at a partner gateway</b><small>Cause unknown</small></li>
-        <li style="--i:1"><b>One trace shows the cause</b><small>An expired certificate</small></li>
-        <li style="--i:2"><b>The fix is tested on a safe copy first</b><small>Production untouched</small></li>
-        <li class="human-decision" style="--i:3"><b>A person approves the fix</b><small>Named and recorded</small></li>
-        <li style="--i:4"><b>The orders go through before the cut-off</b><small>€14.2M on time</small></li>
-      </ol>
+      <ul class="hc-kpis"><li><b>14</b><span>orders held</span></li><li class="hot"><b>€14.2M</b><span>at risk</span></li><li><b>10:00</b><span>bank cut-off</span></li></ul>
+      <p class="hc-q">Four systems, no single view, and the clock is running.</p>
+      <a class="jbtn pri hc-go" href="#maria">See how it plays out <span aria-hidden="true">↓</span></a>
     </aside>
 
     </div>
@@ -6609,7 +6651,8 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
   <div class="mr2-who">
     <figure class="mr-ph"><img src="assets/maria.jpg" alt="Maria, an illustrative persona" width="72" height="72" loading="lazy"><figcaption>Photo: Rodrigo Rodrigues / Unsplash</figcaption></figure>
     <div><b>Maria</b> <span>Integration operations lead at a global manufacturer</span>
-    <p>Her job: every order out before the bank cut-off. Overnight, a partner's certificate expired, so 14 orders wait at the gateway.</p>
+    <p>Her job: get every order out before the bank cut-off. Overnight, a partner's digital certificate (the ID that proves who they are) expired, so 14 orders are held at the gateway.</p>
+    <p class="mr-stake">Miss 10:00 and the payments wait until the next banking day.</p>
     <div class="mr-stats"><span class="st hot"><i class="pulse"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>14 min to cut-off</span><span class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 8-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8M12 13v8"/></svg>14 orders held</span><span class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 7a6 6 0 1 0 0 10M4 10h9M4 14h9"/></svg>€14.2M at risk</span></div></div>
   </div>
   <div class="mr-tl" id="mr-tl">
@@ -6617,13 +6660,26 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
     <div class="mr-lane"><b>Today</b><div class="bar"><i class="fill bad"></i><em class="cons"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>API gateway</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>B2B</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>File transfer</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>SAP</span><u>logs matched by hand</u></em><span class="mr-flag">may miss the cut-off</span></div></div>
     <div class="mr-lane"><b>With Fusion</b><div class="bar"><i class="fill good"></i><span class="mr-spare" style="left:56%;width:22%"><b>time to spare</b></span><span class="mr-n" style="--x:10%;--k:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><span class="mr-n" style="--x:24%;--k:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg></span><span class="mr-n" style="--x:38%;--k:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><span class="mr-n" style="--x:52%;--k:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></span></div></div>
   </div>
+  <div class="mr-act"><span class="mr-act-n">Before</span><h3>Maria checks four consoles</h3></div>
+  <ul class="mr-hops">
+    <li class="ok" style="--k:0"><i class="gl">✓</i><small>API gateway</small><b>200 OK</b></li>
+    <li class="ok" style="--k:1"><i class="gl">✓</i><small>File transfer</small><b>Sent</b></li>
+    <li class="q" style="--k:2"><i class="gl">?</i><small>Partner (B2B)</small><b>No reply</b></li>
+    <li class="bad" style="--k:3"><i class="gl">✕</i><small>SAP</small><b>Nothing received</b></li>
+  </ul>
+  <p class="mr-act-cap">Each console looks fine on its own. Nobody can see where the order stopped, so she matches logs by hand.</p>
+  <div class="mr-act"><span class="mr-act-n g">With Fusion</span><h3>The same morning, in four steps</h3></div>
   <ol class="mr3-steps">
-    <li><button type="button" data-axopen="trace"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><path class="ln" d="M24 38H216"/><g class="nd"><circle cx="24" cy="38" r="9"/><circle cx="88" cy="38" r="9" class="bad"/><circle cx="152" cy="38" r="9"/><circle cx="216" cy="38" r="9"/></g><circle class="ring" cx="88" cy="38" r="9"/><circle class="pkt" cx="24" cy="38" r="4"/><g class="tx"><text x="24" y="66">API</text><text x="88" y="66">B2B</text><text x="152" y="66">Files</text><text x="216" y="66">SAP</text></g><text class="bang" x="88" y="42">!</text></svg></div><i>1</i><b>Trace</b><span>One trace across the four systems shows the cause: an expired certificate.</span></button></li>
-    <li><button type="button" data-axopen="trace"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><rect class="doc" x="40" y="6" width="160" height="64" rx="10"/><text class="cap" x="54" y="22">Safe copy of production</text><g class="row"><rect class="tk" x="54" y="30" width="9" height="9" rx="2.5" style="--n:0"/><path class="ck" d="m56 34.500 2 2 3-4" style="--n:0"/><rect class="bl" x="70" y="33" width="60" height="4" rx="2"/></g><g class="row"><rect class="tk" x="54" y="43" width="9" height="9" rx="2.5" style="--n:1"/><path class="ck" d="m56 47.500 2 2 3-4" style="--n:1"/><rect class="bl" x="70" y="46" width="84" height="4" rx="2"/></g><g class="row"><rect class="tk" x="54" y="56" width="9" height="9" rx="2.5" style="--n:2"/><path class="ck" d="m56 60.500 2 2 3-4" style="--n:2"/><rect class="bl" x="70" y="59" width="46" height="4" rx="2"/></g></svg></div><i>2</i><b>Test</b><span>The fix is tested on a safe copy of production first.</span></button></li>
-    <li><button type="button" data-axopen="trace"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><rect class="doc" x="32" y="12" width="176" height="52" rx="26"/><circle class="av" cx="58" cy="38" r="15"/><circle class="avh" cx="58" cy="34" r="5"/><path class="avb" d="M49 46c1-5 5-7 9-7s8 2 9 7"/><text class="nm" x="82" y="35">Named approver</text><text class="cap" x="82" y="49">Recorded in the audit log</text><g class="stamp"><circle cx="186" cy="38" r="13"/><path d="m180 38 4 4 7-8"/></g></svg></div><i>3</i><b>Approve</b><span>A person approves it, and the name goes on the record.</span></button></li>
+    <li><button type="button" data-axopen="trace"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><path class="ln" d="M24 38H216"/><g class="nd"><circle cx="24" cy="38" r="9"/><circle cx="88" cy="38" r="9" class="bad"/><circle cx="152" cy="38" r="9"/><circle cx="216" cy="38" r="9"/></g><circle class="ring" cx="88" cy="38" r="9"/><circle class="pkt" cx="24" cy="38" r="4"/><g class="tx"><text x="24" y="66">API</text><text x="88" y="66">B2B</text><text x="152" y="66">Files</text><text x="216" y="66">SAP</text></g><text class="bang" x="88" y="42">!</text></svg></div><i>1</i><b>Trace</b><span>Maria opens one trace across all four systems. It shows the cause: the partner's certificate expired.</span></button></li>
+    <li><button type="button" data-axopen="trace"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><rect class="doc" x="40" y="6" width="160" height="64" rx="10"/><text class="cap" x="54" y="22">Safe copy of production</text><g class="row"><rect class="tk" x="54" y="30" width="9" height="9" rx="2.5" style="--n:0"/><path class="ck" d="m56 34.500 2 2 3-4" style="--n:0"/><rect class="bl" x="70" y="33" width="60" height="4" rx="2"/></g><g class="row"><rect class="tk" x="54" y="43" width="9" height="9" rx="2.5" style="--n:1"/><path class="ck" d="m56 47.500 2 2 3-4" style="--n:1"/><rect class="bl" x="70" y="46" width="84" height="4" rx="2"/></g><g class="row"><rect class="tk" x="54" y="56" width="9" height="9" rx="2.5" style="--n:2"/><path class="ck" d="m56 60.500 2 2 3-4" style="--n:2"/><rect class="bl" x="70" y="59" width="46" height="4" rx="2"/></g></svg></div><i>2</i><b>Test</b><span>She tests the fix on a safe copy of production first. Nothing live is touched.</span></button></li>
+    <li><button type="button" data-axopen="trace"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><rect class="doc" x="32" y="12" width="176" height="52" rx="26"/><circle class="av" cx="58" cy="38" r="15"/><circle class="avh" cx="58" cy="34" r="5"/><path class="avb" d="M49 46c1-5 5-7 9-7s8 2 9 7"/><text class="nm" x="82" y="35">Named approver</text><text class="cap" x="82" y="49">Recorded in the audit log</text><g class="stamp"><circle cx="186" cy="38" r="13"/><path d="m180 38 4 4 7-8"/></g></svg></div><i>3</i><b>Approve</b><span>A named person approves the fix. The name goes on the record.</span></button></li>
     <li><button type="button" data-axopen="traffic"><div class="art"><svg viewBox="0 0 240 76" aria-hidden="true"><circle class="od" cx="46" cy="24" r="5" style="--n:0"/><circle class="od" cx="67" cy="24" r="5" style="--n:1"/><circle class="od" cx="88" cy="24" r="5" style="--n:2"/><circle class="od" cx="109" cy="24" r="5" style="--n:3"/><circle class="od" cx="130" cy="24" r="5" style="--n:4"/><circle class="od" cx="151" cy="24" r="5" style="--n:5"/><circle class="od" cx="172" cy="24" r="5" style="--n:6"/><circle class="od" cx="46" cy="44" r="5" style="--n:7"/><circle class="od" cx="67" cy="44" r="5" style="--n:8"/><circle class="od" cx="88" cy="44" r="5" style="--n:9"/><circle class="od" cx="109" cy="44" r="5" style="--n:10"/><circle class="od" cx="130" cy="44" r="5" style="--n:11"/><circle class="od" cx="151" cy="44" r="5" style="--n:12"/><circle class="od" cx="172" cy="44" r="5" style="--n:13"/><text class="eur" x="120" y="70">€14.2M on time</text></svg><span class="rel-n"><b>14</b> held</span></div><i>4</i><b>Release<em class="out">Outcome</em></b><span>The 14 orders go through before 10:00, with every step recorded.</span></button></li>
   </ol>
-  <div class="mr3-ai"><span class="ai-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9.500 9.500 5 5M14.500 9.500l-5 5"/></svg></span><span class="ai-t"><b>Same morning:</b> an unapproved AI assistant tried to change a supplier's bank account. Fusion blocked it and asked a person.</span><button type="button" class="jbtn" data-axopen="sec">See the block →</button></div>
+    <div class="mr-act"><span class="mr-act-n g">After</span><h3>What changes for Maria</h3></div>
+  <div class="mr-after">
+    <div class="bef"><b>Before</b><ul><li>Four consoles, logs matched by hand</li><li>No clear answer on where the order stopped</li></ul></div>
+    <div class="aft"><b>After</b><ul><li>One trace shows the cause</li><li>A tested, approved fix</li><li>Orders out with time to spare</li><li>A record she can show the bank or an auditor</li></ul></div>
+  </div>
   <p class="mr-tl-note">Illustrative: the point is the order of events, not the minutes.</p>
 </div></section>
 
@@ -6633,8 +6689,8 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
     <div class="exec-head">
       <div class="exec-head-t">
       <span class="exec-kicker">Executive Summary</span>
-      <h2 id="exec-sum-title">The orchestration layer that lets enterprise AI work with core systems safely, without replacing them</h2>
-      <p class="exec-note" style="margin:10px 0 0;color:var(--mute);font-size:16px;line-height:1.55">AI helps build and fix integrations. Tested, rule-based flows run the day-to-day traffic.</p>
+      <h2 id="exec-sum-title">Fusion lets AI work with your core systems safely, without replacing them</h2>
+      <p class="exec-note" style="margin:10px 0 0;color:var(--mute);font-size:16px;line-height:1.55">Maria's morning in three points. AI helps fix integrations. Tested, rule-based flows run the daily traffic.</p>
       </div>
       <div class="exec-viz" aria-hidden="false"><svg viewBox="0 0 420 180" role="img" aria-label="AI agents reach core systems only through Fusion's governed path. An unapproved call is blocked.">
         <g class="vl"><path d="M104 90H160"/><path d="M262 54H318"/><path d="M262 90H318"/><path d="M262 126H318"/></g>
@@ -6649,41 +6705,23 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 
     <div class="exec-cols">
       <div class="exec-col is-prob">
-        <div class="exec-col-h">
-          <span class="exec-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span>
-          <div><small>01 · Situation</small><b>The Challenge</b></div>
-        </div>
-        <ul class="exec-list">
-          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span><b>Fragmented runtimes.</b> APIs, MFT, B2B/EDI, and ERPs run in separate consoles.</span></li>
-          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.700 6.300a4 4 0 0 0-5 5L3 18l3 3 6.700-6.700a4 4 0 0 0 5-5l-2.500 2.500-2.400-.6-.6-2.400z"/></svg></span><span><b>Manual engineering glue.</b> Teams rebuild maps and stitch logs across four tools.</span></li>
-          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.600 6.100A9.700 9.700 0 0 1 12 6c5 0 9 6 9 6a15 15 0 0 1-2.400 3M6.100 7.500C3.900 9.200 3 12 3 12s4 6 9 6c1.200 0 2.300-.3 3.300-.7"/></svg></span><span><b>Unmanaged Shadow AI.</b> Copilots reach core systems without central access policy.</span></li>
-        </ul>
+        <div class="exec-col-h"><span class="exec-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span><div><small>1 · Before</small><b>The problem</b></div></div>
+        <p class="exec-p">Systems run in separate consoles, so a stuck order is hard to find. AI tools reach core systems with no shared rules.</p>
+        <p class="exec-uh"><small>Under the hood</small>APIs, MFT, B2B/EDI and ERPs in separate runtimes. Unmanaged shadow AI.</p>
       </div>
-
       <div class="exec-col">
-        <div class="exec-col-h">
-          <span class="exec-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></span>
-          <div><small>02 · Resolution</small><b>The Architecture</b></div>
-        </div>
-        <ul class="exec-list">
-          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg></span><span><b>Zero rip-and-replace.</b> Keeps SecureTransport, B2Bi, Transfer CFT, and SAP intact.</span></li>
-          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="12" r="2"/><path d="M6 7v10M8 12h8"/></svg></span><span><b>Unified correlation spine.</b> One OpenTelemetry trace links APIs, files, EDI, and AI.</span></li>
-          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 16h6"/></svg></span><span><b>Scoped agentic ops.</b> Agents draft flows, triage failures, and flag drift overnight.</span></li>
-        </ul>
+        <div class="exec-col-h"><span class="exec-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></span><div><small>2 · Steps 1 and 2</small><b>The answer</b></div></div>
+        <p class="exec-p">One trace follows an order through every system, and fixes are tested on a safe copy first. Nothing is replaced.</p>
+        <p class="exec-uh"><small>Under the hood</small>One OpenTelemetry trace across APIs, files, EDI and AI. Agents draft flows and triage failures. SecureTransport, B2Bi, Transfer CFT and SAP stay in place.</p>
       </div>
-
       <div class="exec-col">
-        <div class="exec-col-h">
-          <span class="exec-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
-          <div><small>03 · Control</small><b>Governance &amp; Proof</b></div>
-        </div>
-        <ul class="exec-list">
-          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span><b>Deterministic fast path.</b> Healthy traffic commits in milliseconds with zero LLM latency.</span></li>
-          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.500 3 8 7 10 4-2 7-5.500 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span><span><b>Governed AI edge.</b> Enforces MCP allowlists, PII redaction, and live token caps.</span></li>
-          <li><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="8" height="14" rx="2"/><path d="m15 9 2 2 4-4M14 17h7"/></svg></span><span><b>Mirror-verified releases.</b> Replays YAML suites on a read-only mirror before human sign-off.</span></li>
-        </ul>
+        <div class="exec-col-h"><span class="exec-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><small>3 · Steps 3 and 4</small><b>The control</b></div></div>
+        <p class="exec-p">A named person approves every change that goes live. AI tools can only do what the rules allow, and every step is recorded.</p>
+        <p class="exec-uh"><small>Under the hood</small>Human sign-off. MCP allowlists, PII redaction and token caps. Releases checked on a read-only mirror. Normal traffic runs on fixed, tested flows.</p>
       </div>
     </div>
+
+    <div class="mr3-ai exec-proof"><span class="ai-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9.500 9.500 5 5M14.500 9.500l-5 5"/></svg></span><span class="ai-t"><b>Proof, same morning:</b> an unapproved AI assistant tried to change a supplier's bank account. Fusion blocked it and asked a person.</span><button type="button" class="jbtn" data-axopen="sec">See the block →</button></div>
 
     <div class="exec-strat">
       <div class="es-h">Strategy at a glance</div>
@@ -6695,16 +6733,12 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
       </div>
     </div>
 
-    <div class="exec-foot">
-      <div class="exec-fitem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg><div><b>Hybrid Backbone</b><span>APIs, Kafka, SecureTransport, Transfer CFT, B2Bi, and SAP</span></div></div>
-      <div class="exec-fitem"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg><div><b>Human Authority</b><span>Named engineers approve every promotion, cert rotation, and policy change</span></div></div>
-      <div class="exec-fitem" data-axopen="traffic" role="button" tabindex="0" title="Open the prototype"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3V9Z"/></svg><div><b>Interactive Proof</b><span>Follow one incident through the 11-screen prototype, plus the full-screen Agentic Eval Canvas</span></div></div>
-    </div>
+    
   </div>
 </div></section>
 
 <section class="bridge" aria-label="Try it"><div class="wrap"><div class="br-in">
-  <div><b>That is the idea. Now see it work.</b><span>Follow one incident through the prototype, or take the 9-step tour.</span></div>
+  <div><b>That is the idea. Now see it work.</b><span>Follow one incident through the 11-screen prototype, or take the 9-step tour.</span></div>
   <div class="br-a"><button type="button" class="jbtn pri" data-axopen="traffic">Open the prototype</button><button type="button" class="jbtn" data-axopen="traffic" data-axtour>Take the guided tour</button></div>
 </div></div></section>
 
