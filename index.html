@@ -6454,6 +6454,24 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 .intro-benefits li{gap:8px!important;padding:5px 13px 5px 5px!important;align-items:center!important;white-space:nowrap}
 .intro-benefits li b{font-size:13.5px!important;font-weight:650;margin:0!important;line-height:26px!important;display:block!important;align-self:center}
 .intro-benefits .ib{width:26px!important;height:26px!important;margin:0!important;flex:none;align-self:center}
+
+/* round 25: about the author */
+.ab2-body{gap:26px}
+.ab2-cols{display:grid;grid-template-columns:1.25fr 1fr;gap:34px}
+.ab2-cols>div{display:grid;gap:12px;align-content:start}
+.ab2-do,.ab2-cos{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ab2-do li{display:grid;gap:2px;padding-left:14px;border-left:3px solid var(--line)}
+.ab2-do li:nth-child(1){border-left-color:#E4002B}.ab2-do li:nth-child(2){border-left-color:#E8A317}.ab2-do li:nth-child(3){border-left-color:#3D63DD}.ab2-do li:nth-child(4){border-left-color:#1F9D6B}
+.ab2-do b,.ab2-cos b{font-size:15px;color:var(--ink)}
+.ab2-do span,.ab2-cos span{font-size:14px;line-height:1.5;color:var(--mute)}
+.ab2-how{margin:0;font-size:15px;line-height:1.6;color:var(--mute)}
+.ab2-lang{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ink)}
+.ab2-lang svg{width:18px;height:18px;color:var(--accent);flex:none}
+.ab2-cos{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:12px}
+.ab2-cos li{display:grid;gap:3px;align-content:start;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--surface2)}
+.ab2-lead .ab-n{font-size:inherit;font-weight:800}
+.ab2-also{margin:12px 0 0;font-size:14px;color:var(--mute)}
+@media(max-width:900px){.ab2-cols{grid-template-columns:1fr;gap:24px}}
 </style>
 </head><body>
 <a class="skip-l" href="#story-main">Skip to content</a>
@@ -7653,7 +7671,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
       <div class="ab2-photo"><img src="assets/ashish.jpg" alt="Ashish Anand" width="132" height="132" loading="lazy"></div>
       <div class="ab2-id">
         <h3>Ashish Anand</h3>
-        <p class="ab2-role">Product manager · Agentic AI</p>
+        <p class="ab2-role">Principal AI Product Manager · Agentic AI platforms</p>
         <span class="ab2-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Paris, France</span>
       </div>
       <div class="ab2-cta">
@@ -7666,13 +7684,41 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
       </div>
     </div>
     <div class="ab2-body">
-      <p class="ab2-lead ab-i" style="--d:1"><b>Ashish Anand</b> is a product manager based in Paris, working on agentic AI products. This is a personal concept, written to think through what an orchestration layer for enterprise AI could look like.</p>
+      <p class="ab2-lead ab-i" style="--d:1">I take agentic AI products from zero to production, with evals, human review and a clear way to make money. I started as a software engineer in banking systems, then spent <strong class="ab-n"><em data-to="15">15</em>+</strong> years in B2B software, fintech and payments. In payments, a cut-off time and an audit trail are not optional. That is the lens for this concept: integration that is fast, governed, and that a team can prove.</p>
+      <div class="ab-i" style="--d:2"><span class="ab2-outl">Why this concept looks the way it does</span></div>
       <ul class="ab2-tiles">
-        <li class="ab-i" style="--d:2"><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><b>Experience</b><span><strong class="ab-n"><em data-to="15">15</em>+</strong> years in B2B software, fintech and payments, now focused on AI agents and how to evaluate them.</span></li>
-        <li class="ab-i" style="--d:3"><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></span><b>Roots</b><span>Started as a software engineer in banking systems.</span></li>
-        <li class="ab-i" style="--d:4"><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6l-7-3z"/><path d="m9 12 2 2 4-4"/></svg></span><b>Focus</b><span>Interested in evals, guardrails and human review for AI in production.</span></li>
+        <li class="ab-i" style="--d:2"><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8m4-8v8m6-8v8m4-8v8M3 20h18"/></svg></span><b>Payments and banking</b><span>Years in card, wallet, QR and BNPL acceptance. So the story starts with a payment file and a bank cut-off.</span></li>
+        <li class="ab-i" style="--d:3"><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.4 3.2 7.6 8 9 4.8-1.4 8-4.6 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><b>Evals and trust</b><span>Today I work on how agents are tested and kept safe. You see it in chapters 05 and 06 and the Safety Checks screen.</span></li>
+        <li class="ab-i" style="--d:4"><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></span><b>Agent platforms</b><span>I have worked on an agent studio, low-code agent builders and a skills marketplace. That shapes the gateway, the specialist agents and the Studio screen.</span></li>
       </ul>
-      <div class="ab2-out ab-i" style="--d:5"><span class="ab2-outl">Outside work</span><ul class="ab2-chips"><li style="--d:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v6m0 0-4 7m4-7 4 7M6 11h12"/></svg>Yoga</li><li style="--d:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 20 6-11 4 6 3-4 5 9z"/><circle cx="17" cy="6" r="1.5"/></svg>Hiking</li><li style="--d:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="4.5" r="1.8"/><path d="m11 21 2-6-3-3 2-4 4 2 3 1M7 12l3-3"/></svg>Running</li><li style="--d:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c2 3 2 5 0 7-2-2-2-4 0-7zM5 20c0-4 3-6 7-6s7 2 7 6M3 20h18"/></svg>Vipassana meditation</li><li style="--d:4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.5-6 6-6s6 2.5 6 6M17 7a3 3 0 0 1 0 6M21 20c0-2.5-1.5-4.5-4-5.5"/></svg>Product mentoring</li></ul></div>
+      <div class="ab2-cols ab-i" style="--d:5">
+        <div>
+          <span class="ab2-outl">What I do</span>
+          <ul class="ab2-do">
+            <li><b>Agentic AI products</b><span>Agent harness, multi-agent orchestration, tool calling, MCP, RAG</span></li>
+            <li><b>AI evaluation and trust</b><span>Evals, LLM-as-judge, guardrails, agent observability</span></li>
+            <li><b>AI platform strategy</b><span>Agent Studio, low-code builders, SDKs and APIs</span></li>
+            <li><b>Product leadership</b><span>Strategy, pricing, go-to-market, multi-team organisations</span></li>
+          </ul>
+        </div>
+        <div>
+          <span class="ab2-outl">How I work</span>
+          <p class="ab2-how">Hands-on engineering background, first-principles thinking and an evaluation-driven approach to AI. I trade off capability, latency, cost and complexity, and I mentor product professionals on their first AI roadmaps.</p>
+          <span class="ab2-lang"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18"/></svg>English and Hindi (native) · French (professional working)</span>
+        </div>
+      </div>
+      <div class="ab-i" style="--d:6"><span class="ab2-outl">Recent work</span>
+        <ul class="ab2-cos">
+          <li><b>LexisNexis Risk Solutions</b><span>Agentic financial crime screening, fine-tuned models</span></li>
+          <li><b>Fountain</b><span>Agentic platform, evaluation system, Agent Studio</span></li>
+          <li><b>Inno3</b><span>Privacy-safe, self-hosted AI agent suite</span></li>
+          <li><b>Ingenico</b><span>Payment terminals, SoftPOS, GenAI agent for merchants</span></li>
+          <li><b>Fime</b><span>Payment testing platform, SaaS and PaaS pricing</span></li>
+        </ul>
+        <p class="ab2-also">Also in payments and banking software at FIS Global and Fiserv.</p>
+      </div>
+      <div class="ab2-out ab-i" style="--d:7"><span class="ab2-outl">Outside work</span><ul class="ab2-chips"><li style="--d:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v6m0 0-4 7m4-7 4 7M6 11h12"/></svg>Yoga</li><li style="--d:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 20 6-11 4 6 3-4 5 9z"/><circle cx="17" cy="6" r="1.5"/></svg>Hiking</li><li style="--d:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="4.5" r="1.8"/><path d="m11 21 2-6-3-3 2-4 4 2 3 1M7 12l3-3"/></svg>Running</li><li style="--d:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c2 3 2 5 0 7-2-2-2-4 0-7zM5 20c0-4 3-6 7-6s7 2 7 6M3 20h18"/></svg>Vipassana meditation</li><li style="--d:4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.5-6 6-6s6 2.5 6 6M17 7a3 3 0 0 1 0 6M21 20c0-2.5-1.5-4.5-4-5.5"/></svg>Product mentoring</li></ul></div>
+    </div>
     </div>
   </div>
 </div></section>
