@@ -11764,7 +11764,16 @@ safe_copy_assert:
           await c.go("traffic", { force: ch });
           c.cap("The orders go through", "€14.2M on time, and every step is on the record.");
           await c.look("#held");
-          await c.wait(4200); } }
+          await c.wait(4200); } },
+        { async run(c) {
+          S.bulkReplayed = false;
+          await c.go("bulk", { force: true });
+          c.cap("Another line is stuck", "140 invoices were sent, but no receipt came back.");
+          await c.look(".ho-chk");
+          await c.wait(3200);
+          await c.press('[data-act="replay-bulk"]', null, 900);
+          c.cap("Checked first, replayed once", "134 were missing in the ERP and replayed. 0 duplicates.");
+          await c.wait(3200); } }
       ] },
     { n: "Anticipate", c: "#7B3FE4", tag: "That afternoon: the next problem, before it breaks.",
       prep(carry) { if (!carry) resetDemo(); go("traffic", false); },
