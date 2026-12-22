@@ -6963,7 +6963,7 @@ html.dark .pr-3 .rk-c.pr-stop b{color:#FF8FA2}
   </ol>
   <div class="mr3-ai mr-next mr-strip b3"><span class="ai-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="ai-t"><b class="bt"><i class="bn">3</i>Anticipate</b>That afternoon, 3 more certificates were about to expire. Maria approves the renewals first.</span></div>
 <div class="mr3-ai mr-strip b4"><span class="ai-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-6"/></svg></span><span class="ai-t"><b class="bt"><i class="bn">4</i>Know the whole picture</b>By evening, leaders ask what all of it is worth. One view shows cost, speed and savings.</span></div>
-<div class="mr-cta"><button type="button" class="jbtn pri" data-axopen="traffic" data-axjourney="0">&#9654; Watch this story play in the prototype</button><span>Four short journeys. Pause any time and take over.</span></div>
+<div class="mr-cta"><button type="button" class="jbtn pri" data-axopen="traffic" data-axjourney="0">&#9654; Watch this story play in the prototype</button><span>Pause any time and take over, or pick one journey from the menu.</span></div>
   <p class="mr-tl-note">Illustrative: the point is the order of events, not the minutes.</p>
 </div></section>
 <section class="why" id="why" aria-labelledby="why-t"><div class="wrap">
@@ -11291,7 +11291,7 @@ safe_copy_assert:
     if (!el) return;
     const launcher = el.closest("[data-axopen]");
     if (launcher) {
-      e.preventDefault(); const jl = launcher.dataset.axjourney; openPrototype(jl !== undefined ? ["studio", "traffic", "traffic", "reports"][+jl] || "traffic" : launcher.dataset.axopen || "traffic", launcher.hasAttribute("data-axplay")); if (jl !== undefined) { window.__axJP.start(+jl, +(launcher.dataset.axstep || 0), launcher.dataset.axchain !== "0"); return; } if (launcher.dataset.axtab) { S.studioTab = launcher.dataset.axtab; render(); }
+      e.preventDefault(); const jl = launcher.dataset.axjourney; openPrototype(jl !== undefined ? ["studio", "traffic", "traffic", "reports", "onboard"][+jl] || "traffic" : launcher.dataset.axopen || "traffic", launcher.hasAttribute("data-axplay")); if (jl !== undefined) { window.__axJP.start(+jl, +(launcher.dataset.axstep || 0), launcher.dataset.axchain !== "0"); return; } if (launcher.dataset.axtab) { S.studioTab = launcher.dataset.axtab; render(); }
  if (launcher.dataset.axfocus) { setTimeout(() => { const t = FS.querySelector(launcher.dataset.axfocus); if (t) t.scrollIntoView({ block: "center", behavior: "auto" }); }, 300); }
       if (launcher.hasAttribute("data-axtour")) { resetDemo(); S.pres = { on: true, i: 0, min: false }; presGo(0); presAutoOn(); }
       return;
@@ -11532,6 +11532,7 @@ safe_copy_assert:
   const jtested = () => { if (S.certTested) return; S.incTraced = true; S.certTested = true; S.certTest = { st: "done", n: INC_N, rid: (S.certTest && S.certTest.rid) || 0 }; };
   const jresolve = () => { if (S.approvalsDone["app-cert"]) return false; jtested(); S.reqd = true; S.approvalsDone["app-cert"] = true; S.certSigner = "Daniel Moreau"; if (S.incLeft == null) S.incLeft = clockLeft(); return true; };
 
+  function jwave(pre, sub, appr) { S.onboardView = "wave"; S.wave.pre = pre; S.wave.submitted = sub; if (appr) S.approvalsDone["app-wave"] = true; else delete S.approvalsDone["app-wave"]; }
   const JOURNEYS = [
     { n: "Connect safely", c: "#3D63DD", tag: "AI agents work under one set of rules.",
       prep() { resetDemo(); S.studioTab = "disc"; go("studio", false); },
@@ -11703,6 +11704,16 @@ safe_copy_assert:
           await c.look('[data-act="led-all"]', ".axp-card", 1500);
           await c.wait(3600); } }
       ] }
+  , { n: "Build it in days", short: "Build", c: "#0E7C86", tag: "Next week: a partner builds the next one.",
+    prep() { resetDemo(); S.onboardView = "one"; go("onboard", false); },
+    steps: [
+      { async run(c) { S.onboardView = "one"; S.onboardChecked = false; S.onboardSubmitted = false; await c.go("onboard", { force: true }); c.cap("Start from a ready bundle", "Profile, file route, ERP flow and AI limits come built in."); await c.press('[data-act="pick-partner"][data-v="Apex Retail"]', null, 900); await c.wait(500); await c.look(".axp-grid2.eq", null, 900); await c.wait(2400); } },
+      { async run(c) { S.onboardView = "one"; S.onboardChecked = false; S.onboardSubmitted = false; await c.go("onboard", { force: true }); c.cap("Check before it goes live", "12 checks run on a safe copy. Production is untouched."); await c.look('[data-act="check-onboard"]', null, 900); await c.wait(900); await c.press('[data-act="check-onboard"]', null, 900); await c.wait(500); await c.look(".axp-card ul", ".axp-card", 900); await c.wait(2400); } },
+      { async run(c) { jwave(false, false, false); await c.go("onboard", { force: true }); c.cap("Then the whole wave", "35 partners on one board. It shows who owes what."); await c.look(".wv-stats", null, 900); await c.wait(3000); } },
+      { async run(c) { jwave(false, false, false); await c.go("onboard", { force: true }); c.cap("Check them all together", "The ready partners are checked and sent for approval in one go."); await c.press('[data-act="wv-pre"]', null, 900); await c.wait(1300); await c.press('[data-act="wv-submit"]', null, 900); await c.wait(1400); } },
+      { async run(c) { jwave(true, true, false); await c.go("sec", { force: true }); c.cap("One approval for the batch", "A person signs once, and it goes on the audit trail."); await c.look('[data-act="sign-approval"][data-id="app-wave"]', ".axp-card", 900); await c.wait(1800); await c.press('[data-act="sign-approval"][data-id="app-wave"]', null, 900); await c.wait(1200); } },
+      { async run(c) { jwave(true, true, true); await c.go("onboard", { force: true }); c.cap("They go live", "Ready partners are live. The rest wait on their own side."); await c.look(".wv-stats", null, 900); await c.wait(3800); } }
+    ] }
   ];
 
   const JUI = document.createElement("div");
@@ -11720,7 +11731,7 @@ safe_copy_assert:
   JCARD.innerHTML = '<small></small><i class="jn"></i><b></b><span class="t"></span>';
   JBODY.append(JUI, JCUR, JRING, JCARD);
   const JMENU = document.createElement("div"); JMENU.className = "axp-jmenu"; JMENU.id = "axp-jmenu"; JMENU.hidden = true; JMENU.setAttribute("role", "menu"); JMENU.setAttribute("aria-label", "Story journeys");
-  JMENU.innerHTML = '<button type="button" class="jm-all" role="menuitem" data-jp="all"><span aria-hidden="true">\u25B6</span>Play all four</button><div class="jm-h">Or pick one</div>' + JOURNEYS.map((j, i) => '<button type="button" class="jm-it" role="menuitem" data-jp="solo' + i + '" style="--c:' + j.c + '"><i>' + (i + 1) + '</i><b>' + j.n + '</b><span>' + j.tag + '</span><em>' + j.steps.length + ' steps</em></button>').join("");
+  JMENU.innerHTML = '<button type="button" class="jm-all" role="menuitem" data-jp="all"><span aria-hidden="true">\u25B6</span>Play all ' + (["one", "two", "three", "four", "five", "six"][JOURNEYS.length - 1] || JOURNEYS.length) + '</button><div class="jm-h">Or pick one</div>' + JOURNEYS.map((j, i) => '<button type="button" class="jm-it" role="menuitem" data-jp="solo' + i + '" style="--c:' + j.c + '"><i>' + (i + 1) + '</i><b>' + j.n + '</b><span>' + j.tag + '</span><em>' + j.steps.length + ' steps</em></button>').join("");
   FS.append(JMENU);
   const JBTN = FS.querySelector('[data-jp="menu"]');
   function jmClose() { JMENU.hidden = true; if (JBTN) JBTN.setAttribute("aria-expanded", "false"); }
@@ -11814,7 +11825,7 @@ safe_copy_assert:
   }
   function jfinish() {
     JP.ended = true; JP.find = null; JCUR.hidden = true; JRING.hidden = true;
-    if (JP.j === JOURNEYS.length - 1) jcap("That is the story", "Connect safely. Investigate. See problems coming. Know the whole picture.");
+    if (JP.j === JOURNEYS.length - 1) jcap("That is the story", "Connect. Investigate. Anticipate. Know it all. Build.");
     else jcap("Journey done", "Next: " + JOURNEYS[JP.j + 1].n + ".");
     uiSync();
   }
@@ -11836,7 +11847,7 @@ safe_copy_assert:
       }
     } catch (e) { if (e !== JCANCEL) console.error("journey", e); }
   }
-  function jstart(j, s = 0, chain = true) { if (FS.hidden) openPrototype(["studio", "traffic", "traffic", "reports"][j] || "traffic"); JP.chain = chain; play(j, s, { prep: true, title: s === 0 }); }
+  function jstart(j, s = 0, chain = true) { if (FS.hidden) openPrototype(["studio", "traffic", "traffic", "reports", "onboard"][j] || "traffic"); JP.chain = chain; play(j, s, { prep: true, title: s === 0 }); }
   function jpause() { JP.tk++; JP.paused = true; JP.find = null; JCUR.hidden = true; JRING.hidden = true; JCARD.hidden = true; uiSync(); }
   function jresume() { play(JP.j, JP.s, {}); }
   function jexit() { JP.tk++; JP.on = false; JP.paused = false; JP.find = null; JUI.hidden = true; JCUR.hidden = true; JRING.hidden = true; JCARD.hidden = true; FS.classList.remove("jp-on"); }

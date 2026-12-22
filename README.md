@@ -20,7 +20,7 @@ A €14.2M payment is stuck 14 minutes before the bank cut-off. The page tells t
 - **Free play:** "Open interactive prototype". The clock in the top bar jumps to the next step of the incident, and the replay button resets it.
 - **Deep links:** `#proto=traffic`, `#proto=trace`, `#proto=sec`, `#proto=reports` and the other screen ids open the prototype on that screen.
 - **Ask Fusion** and the `⌘K` palette both know where the incident stands.
-- **Open prototype** plays four short story journeys by itself (connect safely, investigate, anticipate, know the whole picture). Click anywhere to pause and take over, use the bar at the bottom, or pick one journey from the **Journeys** menu in the top bar.
+- **Open prototype** plays five short story journeys by itself (connect safely, investigate, anticipate, know the whole picture, build it in days). Click anywhere to pause and take over, use the bar at the bottom, or pick one journey from the **Journeys** menu in the top bar.
 - **Business Insights:** "Find me savings" costs the savings from sample telemetry, with sliders for the assumptions.
 
 ## Files
