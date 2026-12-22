@@ -6510,6 +6510,26 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 .ab4-foot .ab2-chips li{padding:6px 12px 6px 9px;font-size:13px}
 @media(max-width:1000px){.ab4-arc{position:static;width:auto;font-size:21px;margin:0 0 14px}.ab4-foot{grid-template-columns:1fr 1fr}.ab4-foot>div:last-child{grid-column:1/-1}.ab4-steps{grid-template-columns:repeat(3,minmax(0,1fr))}.ab4-steps li{margin-top:0}}
 @media(max-width:640px){.ab2-hero,.ab4{padding-left:22px;padding-right:22px}.ab4-foot{grid-template-columns:1fr;padding:22px}.ab4-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.ab4-cta{flex-direction:row;width:100%}.ab4-cta .ab2-btn{flex:1}}
+
+/* round 30: expandable about */
+.ab4-more>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px 24px;flex-wrap:wrap;padding:18px 36px;cursor:pointer;transition:background .2s}
+.ab4-more>summary::-webkit-details-marker{display:none}
+.ab4-more>summary:hover{background:var(--surface2)}
+.ab4-more>summary:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+.ab4-sum{display:grid;gap:3px;min-width:0;flex:1 1 320px}
+.ab4-sum b{font-size:17px;color:var(--ink)}
+.ab4-sum span{font-size:14px;line-height:1.5;color:var(--mute)}
+.ab4-pill{display:inline-flex;align-items:center;gap:8px;padding:8px 14px 8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:14px;font-weight:650;color:var(--ink);transition:border-color .2s,background .2s}
+.ab4-more>summary:hover .ab4-pill{border-color:var(--accent)}
+.ab4-pill svg{width:18px;height:18px;color:var(--accent);transition:transform .3s}
+.ab4-more[open] .ab4-pill svg{transform:rotate(180deg)}
+.ab4-c{display:none}.ab4-more[open] .ab4-o{display:none}.ab4-more[open] .ab4-c{display:inline}
+.ab4-more[open]>summary{border-bottom:1px solid var(--line)}
+.ab4-more[open]>.ab4,.ab4-more[open]>.ab4-foot{animation:ab4In .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes ab4In{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@media(max-width:640px){.ab4-more>summary{padding:16px 22px}}
+@media print{.ab4-more>summary{display:none}}
+@media(prefers-reduced-motion:reduce){.ab4-more[open]>.ab4,.ab4-more[open]>.ab4-foot{animation:none}}
 </style>
 </head><body>
 <a class="skip-l" href="#story-main">Skip to content</a>
@@ -7721,6 +7741,8 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
         <a class="ab2-btn li" href="https://www.linkedin.com/in/aa7" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
       </div>
     </div>
+<details class="ab4-more">
+      <summary><span class="ab4-sum"><b>Career and background</b><span>Fiserv · FIS Global · Fime · Ingenico · Freelance · LexisNexis. Plus education, languages and life outside work.</span></span><span class="ab4-pill"><span class="ab4-o">Show</span><span class="ab4-c">Hide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
     <div class="ab4">
       <div class="ab4-head"><h4>Career</h4><span class="ab4-leg"><i class="ph-e"></i>Engineering<i class="ph-p"></i>Payments products<i class="ph-a"></i>Agentic AI</span></div>
       <p class="ab4-arc">From banking systems to agentic AI.</p>
@@ -7754,6 +7776,7 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
         <ul class="ab2-chips"><li style="--d:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v6m0 0-4 7m4-7 4 7M6 11h12"/></svg>Yoga</li><li style="--d:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 20 6-11 4 6 3-4 5 9z"/><circle cx="17" cy="6" r="1.5"/></svg>Hiking</li><li style="--d:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="4.5" r="1.8"/><path d="m11 21 2-6-3-3 2-4 4 2 3 1M7 12l3-3"/></svg>Running</li><li style="--d:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c2 3 2 5 0 7-2-2-2-4 0-7zM5 20c0-4 3-6 7-6s7 2 7 6M3 20h18"/></svg>Vipassana meditation</li><li style="--d:4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.5-6 6-6s6 2.5 6 6M17 7a3 3 0 0 1 0 6M21 20c0-2.5-1.5-4.5-4-5.5"/></svg>Product mentoring</li></ul>
       </div>
     </div>
+    </details>
   </div>
 </div></section>
 </main>
