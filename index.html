@@ -6473,54 +6473,41 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 .ab2-also{margin:12px 0 0;font-size:14px;color:var(--mute)}
 @media(max-width:900px){.ab2-cols{grid-template-columns:1fr;gap:24px}}
 
-/* round 26: about, split layout */
-.ab2{display:grid;grid-template-columns:minmax(300px,400px) minmax(0,1fr)}
-.ab3-id{position:relative;display:flex;flex-direction:column;gap:16px;padding:32px 30px;color:#fff;isolation:isolate;background:radial-gradient(420px 220px at 0% 0%,rgba(228,0,43,.38),transparent 70%),radial-gradient(420px 260px at 100% 100%,rgba(61,99,221,.34),transparent 70%),linear-gradient(160deg,#0C2340,#13304F)}
-.ab3-id::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.45;background-image:radial-gradient(rgba(255,255,255,.22) 1px,transparent 1.4px);background-size:22px 22px;mask-image:linear-gradient(160deg,#000,transparent 75%);-webkit-mask-image:linear-gradient(160deg,#000,transparent 75%)}
-.ab3-top{display:flex;align-items:center;gap:18px}
-.ab3-top .ab2-photo{width:104px;height:104px}
-.ab3-top h3{margin:0;font-size:27px;line-height:1.1;letter-spacing:-.02em;color:#fff}
-.ab3-top .ab2-role{margin:5px 0 9px;font-size:15px}
-.ab3-say{margin:4px 0 0;font-size:20px;line-height:1.35;font-weight:650;letter-spacing:-.01em;color:#fff}
-.ab3-sub{margin:0;font-size:14.5px;line-height:1.55;color:#C9D8E8}
-.ab3-sub .ab-n{color:#fff;font-weight:800}
-.ab3-edu{margin-top:auto;display:grid;gap:8px}
-.ab3-eh{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#AFC3D6}
-.ab3-edu ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.ab3-edu li{display:grid;grid-template-columns:44px 1fr auto;gap:8px;align-items:baseline;font-size:14px;color:#C9D8E8}
-.ab3-edu li b{color:#fff;font-size:13px}
-.ab3-edu li em{font-style:normal;font-weight:700;color:#FF8FA1;font-variant-numeric:tabular-nums}
-.ab3-ct{display:grid;gap:8px;margin-top:6px}
-.ab3-ct .ab2-btns{flex-wrap:nowrap}
-.ab3-ct .ab2-btns .ab2-btn{flex:1;min-width:0;justify-content:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.ab3-ct>.ab2-btn{justify-content:center}
-.ab3-lang{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:#C9D8E8}
-.ab3-lang svg{width:17px;height:17px;color:#FF6B7F;flex:none}
-.ab3-main{display:grid;gap:22px;padding:30px 34px;align-content:start}
-.ab3-blk h4{margin:0 0 12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--faint)}
-.ab3-why{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.ab3-why li{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-content:start;padding:14px;border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:14px;background:var(--surface2)}
-.ab3-why li:nth-child(2){border-top-color:#E8A317}.ab3-why li:nth-child(3){border-top-color:#3D63DD}
-.ab3-why b{align-self:center;font-size:15px;color:var(--ink)}
-.ab3-why li>span:last-child{grid-column:1/-1;font-size:14px;line-height:1.45;color:var(--mute)}
-.ab3-two{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:26px}
-.ab3-two>.ab3-blk{display:flex;flex-direction:column}
-.ab3-do{list-style:none;margin:0;padding:0;display:grid;gap:10px;flex:1;grid-template-rows:repeat(4,1fr)}
-.ab3-do li{display:flex;align-items:center}
-.ab3-do li{padding:10px 14px;border-radius:12px;background:var(--surface2);border:1px solid var(--line);border-left:4px solid #E4002B;font-size:15px;font-weight:650;color:var(--ink)}
-.ab3-do li:nth-child(2){border-left-color:#E8A317}.ab3-do li:nth-child(3){border-left-color:#3D63DD}.ab3-do li:nth-child(4){border-left-color:#1F9D6B}
-.ab3-path{list-style:none;margin:0;padding:0 0 0 18px;display:grid;gap:12px;position:relative}
-.ab3-path::before{content:"";position:absolute;left:4px;top:8px;bottom:8px;width:2px;background:var(--line)}
-.ab3-path li{position:relative;display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:baseline}
-.ab3-path time{font-size:13px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
-.ab3-path li>div{display:grid;gap:1px}
-.ab3-path li::before{content:"";position:absolute;left:-18px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--surface);border:2px solid var(--accent)}
-.ab3-path b{font-size:15px;color:var(--ink)}
-.ab3-path span{font-size:14px;line-height:1.4;color:var(--mute)}
-.ab3-foot{grid-column:1/-1;display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 30px;border-top:1px solid var(--line);background:var(--surface2)}
-.ab3-foot .ab2-chips li{background:var(--surface)}
-@media(max-width:1000px){.ab2{grid-template-columns:1fr}.ab3-id{padding:26px 22px}.ab3-main{padding:24px 22px}.ab3-foot{padding:16px 22px}.ab3-why{grid-template-columns:1fr}.ab3-two{grid-template-columns:1fr}}
-@media(max-width:520px){.ab3-path li{grid-template-columns:60px minmax(0,1fr);gap:8px}.ab3-ct .ab2-btns{flex-wrap:wrap}}
+/* round 28: about, band + career staircase */
+.ab2-photo{width:112px;height:112px}
+.ab2-hero{padding:28px 36px;gap:22px 28px}
+.ab4-say{flex:1 1 260px;max-width:440px;display:grid;gap:6px}
+.ab4-say p{margin:0;font-size:20px;line-height:1.35;font-weight:650;letter-spacing:-.01em;color:#fff}
+.ab4-say small{font-size:14px;color:#C9D8E8}
+.ab4-say .ab-n{color:#fff;font-weight:800}
+.ab4-cta{display:flex;flex-direction:column;gap:8px;min-width:150px}
+.ab4-cta .ab2-btn{justify-content:center}
+.ab4{padding:26px 36px 10px;position:relative}
+.ab4-arc{position:absolute;left:36px;top:70px;width:34%;margin:0;font-size:26px;line-height:1.2;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.ab4 h4,.ab4-foot h4{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--faint)}
+.ab4-head{display:flex;align-items:center;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;margin-bottom:16px}
+.ab4-leg{display:flex;align-items:center;gap:8px 8px;flex-wrap:wrap;font-size:13px;font-weight:600;color:var(--mute)}
+.ab4-leg i{width:10px;height:10px;border-radius:50%;background:var(--c);margin-left:10px}
+.ab4-leg i:first-child{margin-left:0}
+.ph-e{--c:#3D63DD}.ph-p{--c:#E8A317}.ph-a{--c:#E4002B}
+.ab4-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:start}
+.ab4-steps li{display:grid;gap:2px;align-content:start;margin-top:calc((5 - var(--i))*18px);padding:14px 14px 16px;border-radius:14px;background:var(--surface2);border:1px solid var(--line);border-top:4px solid var(--c);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.ab4-steps li:hover{transform:translateY(-4px);box-shadow:0 16px 30px -18px rgba(19,38,58,.45)}
+.ab4-steps time{font-size:13px;font-weight:800;color:var(--c);font-variant-numeric:tabular-nums}
+.ab4-steps b{font-size:16px;color:var(--ink)}
+.ab4-steps span{font-size:14px;line-height:1.4;color:var(--mute)}
+.ab4-foot{display:grid;grid-template-columns:1.25fr 1.1fr 1fr;gap:28px;padding:22px 36px 26px;margin-top:6px;border-top:1px solid var(--line);background:var(--surface2)}
+.ab4-foot h4{margin-bottom:12px}
+.ab4-why,.ab4-edu{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ab4-why li,.ab4-edu li{display:flex;align-items:center;gap:10px;font-size:14px;line-height:1.4;color:var(--mute)}
+.ab4-why b{color:var(--ink);margin-right:4px}
+.ab4-edu em{font-style:normal;font-weight:700;color:var(--ink)}
+.ab4-foot .ab2-ic{flex:none;width:32px;height:32px;border-radius:10px}
+.ab4-foot .ab2-ic svg{width:18px;height:18px}
+.ab4-foot .ab2-chips{gap:6px}
+.ab4-foot .ab2-chips li{padding:6px 12px 6px 9px;font-size:13px}
+@media(max-width:1000px){.ab4-arc{position:static;width:auto;font-size:21px;margin:0 0 14px}.ab4-foot{grid-template-columns:1fr 1fr}.ab4-foot>div:last-child{grid-column:1/-1}.ab4-steps{grid-template-columns:repeat(3,minmax(0,1fr))}.ab4-steps li{margin-top:0}}
+@media(max-width:640px){.ab2-hero,.ab4{padding-left:22px;padding-right:22px}.ab4-foot{grid-template-columns:1fr;padding:22px}.ab4-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.ab4-cta{flex-direction:row;width:100%}.ab4-cta .ab2-btn{flex:1}}
 </style>
 </head><body>
 <a class="skip-l" href="#story-main">Skip to content</a>
@@ -7716,60 +7703,55 @@ html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-p
 <section id="about" class="about"><div class="wrap">
   <div class="eyebrow" role="heading" aria-level="2">About the author</div>
   <div class="ab2 rv">
-    <aside class="ab3-id">
-      <div class="ab3-top">
-        <div class="ab2-photo"><img src="assets/ashish.jpg" alt="Ashish Anand" width="132" height="132" loading="lazy"></div>
-        <div>
-          <h3>Ashish Anand</h3>
-          <p class="ab2-role">Principal AI Product Manager</p>
-          <span class="ab2-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Paris, France</span>
-        </div>
+    <div class="ab2-hero">
+      <div class="ab2-photo"><img src="assets/ashish.jpg" alt="Ashish Anand" width="132" height="132" loading="lazy"></div>
+      <div class="ab2-id">
+        <h3>Ashish Anand</h3>
+        <p class="ab2-role">Principal AI Product Manager</p>
+        <span class="ab2-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Paris, France</span>
       </div>
-      <p class="ab3-say">Agentic AI products, from zero to production: evals, human review and a path to revenue.</p>
-      <p class="ab3-sub"><strong class="ab-n"><em data-to="15">15</em>+</strong> years in B2B software, fintech and payments. Started as a banking-systems engineer. Hands-on, first-principles, evaluation-driven.</p>
-      <div class="ab3-edu"><span class="ab3-eh">Education</span><ul><li><b>MBA</b>ESCP Business School<em>2019</em></li><li><b>CORe</b>Harvard Business School Online<em>2018</em></li><li><b>B.E.</b>Siddaganga Institute of Technology<em>2008</em></li></ul></div>
-      <div class="ab3-ct">
-        <div class="ab2-btns">
-          <a class="ab2-btn mail" href="mailto:ashishanand1701@gmail.com" id="ab2-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg>ashishanand1701@gmail.com</a>
-          <button type="button" class="ab2-copy" id="ab2-copy" title="Copy email address" aria-label="Copy email address"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button>
-        </div>
+      <div class="ab4-say">
+        <p>Agentic AI products, from zero to production, with evals and human review.</p>
+        <small><strong class="ab-n"><em data-to="15">15</em>+</strong> years in B2B, fintech and payments.</small>
+      </div>
+      <div class="ab4-cta">
+        <a class="ab2-btn mail" href="mailto:ashishanand1701@gmail.com" id="ab2-mail" title="ashishanand1701@gmail.com" aria-label="Email Ashish Anand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg>Email me</a>
         <a class="ab2-btn li" href="https://www.linkedin.com/in/aa7" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
       </div>
-      <span class="ab3-lang"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18"/></svg>English, Hindi · French (working)</span>
-    </aside>
-    <div class="ab3-main">
-      <section class="ab3-blk">
+    </div>
+    <div class="ab4">
+      <div class="ab4-head"><h4>Career</h4><span class="ab4-leg"><i class="ph-e"></i>Engineering<i class="ph-p"></i>Payments products<i class="ph-a"></i>Agentic AI</span></div>
+      <p class="ab4-arc">From banking systems to agentic AI.</p>
+      <ol class="ab4-steps">
+        <li class="ph-e" style="--i:0"><time>2009–14</time><b>Fiserv</b><span>Software engineer</span></li>
+        <li class="ph-p" style="--i:1"><time>2015–18</time><b>FIS Global</b><span>Product manager</span></li>
+        <li class="ph-p" style="--i:2"><time>2020–22</time><b>Fime</b><span>Product manager</span></li>
+        <li class="ph-p" style="--i:3"><time>2023–24</time><b>Ingenico</b><span>Product lead</span></li>
+        <li class="ph-a" style="--i:4"><time>2025–26</time><b>Freelance</b><span>Fountain, Inno3</span></li>
+        <li class="ph-a" style="--i:5"><time>2026</time><b>LexisNexis</b><span>Principal AI PM</span></li>
+      </ol>
+    </div>
+    <div class="ab4-foot">
+      <div>
         <h4>Why the concept looks like this</h4>
-        <ul class="ab3-why">
-          <li><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8m4-8v8m6-8v8m4-8v8M3 20h18"/></svg></span><b>Payments roots</b><span>The story opens with a bank cut-off.</span></li>
-          <li><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.4 3.2 7.6 8 9 4.8-1.4 8-4.6 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><b>Evals and trust</b><span>Chapters 05 and 06, Safety Checks.</span></li>
-          <li><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></span><b>Agent platforms</b><span>The gateway, agents and Studio.</span></li>
+        <ul class="ab4-why">
+          <li><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8m4-8v8m6-8v8m4-8v8M3 20h18"/></svg></span><span><b>Payments roots</b> The story opens with a bank cut-off.</span></li>
+          <li><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.4 3.2 7.6 8 9 4.8-1.4 8-4.6 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><span><b>Evals and trust</b> Chapters 05 and 06.</span></li>
+          <li><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></span><span><b>Agent platforms</b> Gateway, agents, Studio.</span></li>
         </ul>
-      </section>
-      <div class="ab3-two">
-        <section class="ab3-blk">
-          <h4>What I do</h4>
-          <ul class="ab3-do">
-            <li>Agentic AI products</li>
-            <li>AI evals and trust</li>
-            <li>AI platform strategy</li>
-            <li>Product leadership</li>
-          </ul>
-        </section>
-        <section class="ab3-blk">
-          <h4>Where I have worked</h4>
-          <ol class="ab3-path">
-            <li><time>2026</time><div><b>LexisNexis Risk Solutions</b><span>Principal AI PM, financial crime screening agents</span></div></li>
-            <li><time>2025–26</time><div><b>Freelance: Fountain, Inno3</b><span>Agent platform, evals, Agent Studio, self-hosted agent suite</span></div></li>
-            <li><time>2023–24</time><div><b>Ingenico</b><span>Product Lead, SoftPOS, GenAI agent for merchants</span></div></li>
-            <li><time>2020–22</time><div><b>Fime</b><span>Product Manager, payment testing, SaaS and PaaS pricing</span></div></li>
-            <li><time>2015–18</time><div><b>FIS Global</b><span>Product Manager, India</span></div></li>
-            <li><time>2009–14</time><div><b>Fiserv</b><span>Software engineer, banking systems</span></div></li>
-          </ol>
-        </section>
+      </div>
+      <div>
+        <h4>Education and languages</h4>
+        <ul class="ab4-edu">
+          <li><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-5 9 5-9 5-9-5Z"/><path d="M7 11.5V16c0 1.5 2.2 3 5 3s5-1.500 5-3v-4.500"/></svg></span><span>MBA, ESCP <em>2019</em> · HBS CORe <em>2018</em> · B.E. <em>2008</em></span></li>
+          <li><span class="ab2-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18"/></svg></span><span>English, Hindi · French (working)</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Outside work</h4>
+        <ul class="ab2-chips"><li style="--d:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v6m0 0-4 7m4-7 4 7M6 11h12"/></svg>Yoga</li><li style="--d:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 20 6-11 4 6 3-4 5 9z"/><circle cx="17" cy="6" r="1.5"/></svg>Hiking</li><li style="--d:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="4.5" r="1.8"/><path d="m11 21 2-6-3-3 2-4 4 2 3 1M7 12l3-3"/></svg>Running</li><li style="--d:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c2 3 2 5 0 7-2-2-2-4 0-7zM5 20c0-4 3-6 7-6s7 2 7 6M3 20h18"/></svg>Vipassana meditation</li><li style="--d:4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.5-6 6-6s6 2.5 6 6M17 7a3 3 0 0 1 0 6M21 20c0-2.5-1.5-4.5-4-5.5"/></svg>Product mentoring</li></ul>
       </div>
     </div>
-    <div class="ab3-foot"><span class="ab2-outl">Outside work</span><ul class="ab2-chips"><li style="--d:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v6m0 0-4 7m4-7 4 7M6 11h12"/></svg>Yoga</li><li style="--d:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 20 6-11 4 6 3-4 5 9z"/><circle cx="17" cy="6" r="1.5"/></svg>Hiking</li><li style="--d:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="4.5" r="1.8"/><path d="m11 21 2-6-3-3 2-4 4 2 3 1M7 12l3-3"/></svg>Running</li><li style="--d:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c2 3 2 5 0 7-2-2-2-4 0-7zM5 20c0-4 3-6 7-6s7 2 7 6M3 20h18"/></svg>Vipassana meditation</li><li style="--d:4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.5-6 6-6s6 2.5 6 6M17 7a3 3 0 0 1 0 6M21 20c0-2.5-1.5-4.5-4-5.5"/></svg>Product mentoring</li></ul></div>
   </div>
 </div></section>
 </main>
